@@ -61,11 +61,10 @@ Each layout template selects one template set. The set supplies framework assets
 
 The fallback order for a content part template is:
 
-1. The selected template in `template/inc_cntpart/<type>/`.
-2. The matching file in the active set under `custom/cntpart/<type>/`.
-3. The active set fallback `tmpl/<name>.tmpl`.
-4. The legacy set fallback.
-5. The built-in minimal markup of the renderer, when one exists.
+1. The selected template: a set-qualified name `<set>:<name>` resolves to that set's `custom/cntpart/<type>/<name>`. An unqualified name resolves to `template/inc_cntpart/<type>/<name>`, then to the active set's `custom/cntpart/<type>/<name>`.
+2. The active set fallback `custom/tmpl/<name>.tmpl`, then `tmpl/<name>.tmpl`.
+3. The legacy set fallback `sets/legacy/custom/tmpl/<name>.tmpl`, then `sets/legacy/tmpl/<name>.tmpl`.
+4. The built-in minimal markup of the renderer, when one exists.
 
 If a structure level has no layout template assigned, the template flagged as default is used. If the layout template references no page layout, the page layout flagged as default is used.
 

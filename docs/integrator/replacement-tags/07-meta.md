@@ -6,7 +6,7 @@ sidebar_position: 7
 
 # Meta and head tags
 
-phpwcms builds the head of the document automatically: doctype and document language, content type, base href, page title, description, keywords, canonical link and social sharing meta. You add to it with `set_meta()` from a frontend render script, or with custom code in a template's head fields.
+phpwcms builds the head of the document automatically: doctype and document language, content type, base href, page title, description, keywords, canonical link and social sharing meta. You add to it with head entries registered by a frontend render script, or with custom code in a template's head fields.
 
 ## Syntax
 
@@ -42,7 +42,7 @@ A custom title wins over the composed one: the article page title for the articl
 | `description` | Info text of the current level | Fallback when the page has no description yet and the level carries an info text. |
 | `keywords` | Article keywords plus level keywords | Merged, `*CSS-…*` class keywords filtered out, added as one `keywords` meta when none was defined. |
 
-`set_meta()` registers the tag in the custom head block; a template or script can set the same key earlier to keep its own value — the automatic pass checks for an existing `description` or `keywords` meta before adding.
+Automatic description and keywords are added to the custom head block only when no `description` or `keywords` meta was set earlier — a template or a frontend render script can set the same entry earlier to keep its own value.
 
 Robots: when the article meta defines `noindex` or `nofollow`, phpwcms emits a `robots` meta element and the matching `X-Robots-Tag` HTTP header.
 
@@ -71,7 +71,7 @@ When social link rendering is enabled and the page allows sharing (per level or 
 | `og:site_name` | Layout title when set. |
 | `og:locale` | Locale set by a frontend script, otherwise the canonical locale of `{DOCTYPE_LANG}` with the default language and `en` as fallbacks. |
 | `og:description` | Article description when set. |
-| `og:image` | Shop, news or article image in the configured Open Graph image size (default `1200x630x1`), else the default Open Graph image when present. |
+| `og:image` | Shop, news or article image in the configured Open Graph image size (default `1200x630x0`; `1200x630x1` is used only when the setting is empty), else the default Open Graph image when present. |
 
 Twitter and X Cards: `twitter:card` defaults to `summary_large_image` when the page has an image, else `summary`. A template comment `<!--TWITTER:summary-->`, `<!--TWITTER:summary_large_image-->`, `<!--TWITTER:player-->` or `<!--TWITTER:app-->` overrides it, as does the `twitter:card` value set by a frontend script. `twitter:site` comes from the configured Twitter site value; `twitter:creator` comes from the article author name when it starts with `@`.
 
@@ -85,27 +85,25 @@ phpwcms adds a base element when `base_href` is set (`true` uses the installatio
 
 ## Adding meta from scripts
 
-Frontend render scripts call `set_meta()` to register additional head entries:
+Frontend render scripts register additional head entries with these values:
 
-| Parameter | Default | Description |
-| --------- | ------- | ----------- |
-| `name` | — | Meta name (`description`) or property (`og:image`). |
-| `content` | — | Value, HTML escaped on output. |
-| `type` | FALSE | FALSE = `name`, `property` or `prop` = `property`, `itemprop`, `http-equiv` (or TRUE), or any attribute name. |
-| `return` | FALSE | TRUE returns the built meta string instead of registering it in head code. |
-| `allow_multiple` | FALSE | TRUE appends instead of overwriting — used for several `og:image` values. |
+| Value | Default | Description |
+| ----- | ------- | ----------- |
+| Name or property | — | Meta name (`description`) or property (`og:image`). |
+| Content | — | Value, HTML escaped on output. |
+| Attribute type | `name` | `name`, `property`, `itemprop`, `http-equiv` or any attribute name. |
+| Return markup | off | On, returns the built meta string instead of registering it in head code. |
+| Allow multiple | off | On, appends instead of overwriting — used for several `og:image` values. |
 
 ## Examples
 
 ```html
 <!-- template source -->
-<title>{PAGE_TITLE}</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
 ```
 
-```php
-set_meta('og:image', '{SITE}images/share.png', 'property', false, true);
-```
+Custom head entries are inserted as written and are not passed through the replacement pass. Write a full URL for an `og:image` entry, for example `https://example.com/images/share.png`; a `{SITE}` tag inside head code stays literal.
 
 ## Notes
 

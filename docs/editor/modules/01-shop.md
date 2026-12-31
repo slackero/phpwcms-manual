@@ -33,8 +33,10 @@ A shop page shows the category menu, a product list or product detail, or the ca
 
 ## Payment methods
 
-The checkout offers four payment choices:
+The checkout offers the payment methods enabled on the **Preferences** tab. By default, all six methods are enabled:
 
+- **PayPal**
+- **Credit card**
 - **Advance payment**
 - **Cash on delivery**
 - **On account**

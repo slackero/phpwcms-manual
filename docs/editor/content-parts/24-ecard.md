@@ -31,7 +31,7 @@ The E-card content part shows a pick-and-send greeting card form. A visitor choo
 | Size | Card image size. Set **Max. width** and **Max. height** in pixels. Leave one value at 0 to keep the image proportional. |
 | Column | Number of card images per row, from 1 to 25. |
 | Image space | Horizontal space between card images in pixels. |
-| Click enlarge | Allow visitors to enlarge the card image. |
+| Click enlarge | Stored with the content part, but the e-card renderer does not use it; the option has no effect. |
 | Title/e-card | One caption line per image, in the same order as the images. A line starting with `~` is used as caption only and the image is not offered as a card. Add a second part after `\|` to keep the first line for the chooser list. |
 | Form tmpl | HTML layout of the form. |
 | Sent tmpl | HTML layout of the message shown after a successful send. |
@@ -43,7 +43,7 @@ The E-card content part shows a pick-and-send greeting card form. A visitor choo
 2. Choose the **Selector**: **Radio button** or **JavaScript functionality**. Fill in **onMouseOver**, **onClick**, and **onMouseOut** only for JavaScript mode.
 3. Pick the card images with the image browser, then order them with **Move up** and **Move down**.
 4. Set **Alignment**, **Size** (**Max. width** and **Max. height**), **Column**, and **Image space**.
-5. Optional: turn on **Click enlarge**.
+5. **Click enlarge** has no effect on e-cards; leave it off.
 6. Enter one caption line per image in **Title/e-card**. A line starting with `~` is shown as caption only and is not offered as a card.
 7. Optional: edit the **Form tmpl**, **Sent tmpl**, and **Mail tmpl** layouts.
 8. Click **Save & close**.

@@ -12,7 +12,8 @@ An article has two parts: its basic details and a stack of content parts. The co
 
 1. Open **Articles** in the main menu and choose **Article center**.
 2. Expand the level that holds the article.
-3. Click the pencil button on the article row, or click the article title and then the pencil button in the article header.
+3. Click the pencil button on the article row to open **Edit article**. The article title link opens the frontend preview instead.
+   In the **Edit article** header, click the article title or the pencil button to open the basic details.
 
 ![Article with one plain text content part](/img/manual/edit-and-publish/01-article-stack.webp)
 
@@ -28,7 +29,7 @@ The content part appears in the block list, for example under **Main column** `{
 
 ## Edit the basic details
 
-Click the pencil button next to the article title to open the basic details again. Use the four tabs:
+Click the article title or the pencil button next to it to open the basic details again. Use the four tabs:
 
 - **Content**: category, title, subtitle, alias, and summary.
 - **Images**: an image for the article page and an image for article listings.

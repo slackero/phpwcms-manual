@@ -26,7 +26,7 @@ Use the **Images `<div>`** content part to show an image gallery built from stru
 | Max width | Set the maximum thumbnail width in pixels. |
 | Max height | Set the maximum thumbnail height in pixels. |
 | Crop thumbnail | Crop thumbnails to the given size instead of scaling them proportionally. The option is available only when both sizes are set. |
-| Images max. | Limit how many images are shown. Choose **All** to show every image. |
+| Images max. | Limit how many images are shown. Leave the field empty to show every image. |
 | Select images randomly | Shuffle the images before they are shown. |
 | Column | Set how many images appear per row. |
 | Image space | Set the spacing value that the template uses between images. |

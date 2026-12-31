@@ -41,7 +41,7 @@ The markup is placed on the page as entered, without editor cleanup.
 - The markup is stored exactly as you type it. Line breaks, indentation, and trailing markup are preserved.
 - This content part has no rich text editor, so no editor cleanup runs when you save.
 - The output is not sanitized. Enter only markup you trust, and check the page after saving.
-- Markup tags and replacement tags in the text are output as entered. Wrap tag-like placeholders in backticks when you document them.
+- Markup tags and replacement tags in the text are output as entered.
 - If a template is selected, its title and subtitle are shown around the markup when the template defines them.
 - The editor applies HTML syntax highlighting while you type. The highlighting is an editing aid only and does not change the stored markup.
 - Check the page after saving, because malformed or unbalanced tags can affect the surrounding layout.

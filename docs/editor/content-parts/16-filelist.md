@@ -22,7 +22,7 @@ Use the **File list** content part to publish files from the file center as an o
 | Field | Purpose |
 | --- | --- |
 | Template | Select the template for the download list. The option **default** uses the template of the active template set. |
-| Direct download | Link directly to the file instead of using the download handler. This option is disabled when the file archive blocks direct access. |
+| Download | Turn on **Direct (not recommend!)** to link directly to the file instead of using the download handler. This option is disabled when the file archive blocks direct access. |
 | Files | Select the files from the file center. Use the arrow buttons to change the order and the remove button to drop a file. |
 | Description | Enter one line per file. Separate the parts with a pipe: `description \| display name \| title \| target \| imagesize \| copyright \| custom URL`. |
 | Text | Add a text that appears above the file list. |
@@ -33,7 +33,7 @@ Use the **File list** content part to publish files from the file center as an o
 - The **Description** line belongs to the file at the same position in the **Files** list. The hint under the field lists the columns in order.
 - In the **target** part, enter `_blank`, `_parent` or `_self`. If it is empty, the link opens in a new window. Any other value is treated as a custom link URL, and the next word is its target.
 - Set the **imagesize** part for image files to show a thumbnail of that size. Leave it empty to show the file icon instead.
-- With **Direct download** on, the link points to the file in the file archive. This only works when the file archive allows direct access.
+- With **Direct (not recommend!)** on, the link points to the file in the file archive. This only works when the file archive allows direct access.
 - If the file list is empty, the content part shows nothing.
 - The template set offers variants such as card grids and compact single-line lists. Select the variant in the **Template** field.
 - The **display name** part replaces the real file name in the list. Leave it empty to show the real file name.

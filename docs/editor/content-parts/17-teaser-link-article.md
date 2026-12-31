@@ -22,31 +22,31 @@ Use the **Teaser/link article** content part to list articles as teasers. You ca
 | Field | Purpose |
 | --- | --- |
 | Template | Select the template for the teaser list. The option **default** uses the template of the active template set. |
-| Unique teaser entry | Skip articles that another teaser content part on the same page has already shown. |
-| Columns | Set how many teasers appear per row. |
-| Check against category alias | When an article is the only article in its structure level, link to the structure level instead of the article. |
-| Wordlimit | Truncate the summary after this many words. A negative value counts characters instead of words. |
-| No summary | Do not show the summary for any teaser. |
+| Show teaser/link article only once per page | Skip articles that another teaser content part on the same page has already shown. |
+| Column | Set how many teasers appear per row. |
+| Link single article inside structure level with structure level | When an article is the only article in its structure level, link to the structure level instead of the article. The option sits beside the **[More…] link** row label. |
+| Summary | Enter the word limit shown inline as **Max. words for summary**. Truncate the summary after this many words. A negative value counts characters instead of words. |
+| Hide summary text | Do not show the summary for any teaser. |
 | Allowed tags | Set the HTML tags that stay in the summary. Leave it empty to remove all tags. |
 | Max width | Set the width of the list image in pixels. |
 | Max height | Set the height of the list image in pixels. |
-| Crop image | Crop the list image to the given size instead of scaling it proportionally. |
-| Sorting | Choose how the articles are ordered. **Manual** uses the order of the selection list. Other values sort by date, title, keywords, article sort order or random. |
+| Crop thumbnail | Crop the list image to the given size instead of scaling it proportionally. |
+| Selector | Choose how the articles are ordered. **Manual (arrow up/down)** uses the order of the selection list. Other values sort by date, title, keywords, article sort order or random. |
 | Use prio | Sort articles with a higher priority first. |
 | Selection | Move articles between the available list and the selected list. Use the arrow buttons to change the order of the selected articles. |
 | Filter | Restrict the available list to a structure level and, optionally, to articles with matching tags. |
 | Max articles | Set how many articles the automatic collection returns. |
 | Site level | Select the structure levels that the automatic collection reads. |
 | Tags | Select keyword tags for the automatic collection. |
-| And/or | Choose how the tags combine: **OR** keeps articles with at least one tag, **AND** keeps articles with all tags, **NOT** excludes articles with all tags, **NOR** keeps articles with no tag. |
+| And/or | Choose how the tags combine: **Or** keeps articles with at least one tag, **AND** keeps articles with all tags, **Not** excludes articles with all tags, **None** keeps articles with no tag. |
 
 ## Notes
 
-- **Selection** and **Filter** appear in manual mode. **Max articles** and **Site level** appear in automatic mode.
-- Choose **Manual** in **Sorting** to use the articles in the **Selection** list in their listed order. Any other value collects articles automatically and ignores the manual list.
+- **Selection** and **Filter** appear when **Selector** is set to **Manual (arrow up/down)**. **Max articles** and **Site level** appear in automatic mode.
+- Choose **Manual (arrow up/down)** in **Selector** to use the articles in the **Selection** list in their listed order. Any other value collects articles automatically and ignores the manual list.
 - The automatic collection shows only published articles that are not set as no teaser. Scheduled start and end dates apply outside preview mode.
 - The list image comes from the article summary image options. Set an image in the article settings to show one.
 - A teaser shows the link to the article only when the article has the more-link option enabled.
-- **Wordlimit** and **Max width** / **Max height** override the article settings for the teasers in this content part.
+- The **Summary** word limit and **Max width** / **Max height** override the article settings for the teasers in this content part.
 - When no article matches the selection or filter, the content part shows nothing.
 - For other article lists, use **Article menu** or **News**.

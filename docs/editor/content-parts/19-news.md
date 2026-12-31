@@ -33,7 +33,7 @@ The News content part lists news records in the frontend. It acts as list and de
 | Pagination | Add page links below the list. |
 | Pagination basis | Choose how pages split: by **Count**, **Day**, **Week**, **Month**, or **Year**. |
 | Items (next to Pagination basis) | Number of entries per page. Used when the pagination basis is **Count**. |
-| Archive | Target article for the archive link. |
+| Archive | Target article for the archive link. The form stores this value, but the news renderer does not evaluate it, so the setting has no effect. |
 | News article | Target article that opens the detail view. Leave the field empty to open details on the article that holds this content part. |
 
 ## Configure the list
@@ -45,7 +45,7 @@ The News content part lists news records in the frontend. It acts as list and de
 5. Choose the **Archived items** behavior: **Include**, **Exclude**, **Solely**, or list all records whose start date has passed.
 6. Optional: limit the list with **Items** and **Skip top items**.
 7. Optional: turn on **Pagination** and choose the **Pagination basis** and the number of **Items** per page.
-8. Optional: enter the **Archive** and **News article** target articles with the article browser.
+8. Optional: enter the **News article** target article with the article browser. The **Archive** target is stored but not evaluated by the news renderer, so it has no effect on links.
 9. Click **Save & close**.
 
 ## Notes
@@ -53,4 +53,4 @@ The News content part lists news records in the frontend. It acts as list and de
 - A record appears only when its start date has passed and the archive setting allows it.
 - Detail links work only for records that allow the read-more option.
 - In the detail view, the record title replaces the page title and the teaser text is used as the page description for search engines.
-- Use **Archive** and **News article** with an article alias or an article ID. You can pick the article with the article browser next to the field.
+- Use **News article** with an article alias or an article ID. You can pick the article with the article browser next to the field. The **Archive** target has no effect.

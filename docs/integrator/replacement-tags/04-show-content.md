@@ -39,8 +39,6 @@ The `|count` and `|template` suffixes apply to `AS` modes: `AS|10` limits output
 | `AST` / `ASTD` | keyword ascending / descending | keyword |
 | `ASR` | random | random |
 
-> **Note:** `ASCD` does not work in current releases; output sorted by change date descending fails. Use `AS` with a frontend render script workaround until this is fixed.
-
 ### AS selection options
 
 Instead of an ID list, the second parameter may be a keyword:

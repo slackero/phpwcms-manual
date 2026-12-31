@@ -10,9 +10,9 @@ A user account holds login credentials and belongs to either the frontend, the b
 
 Open **Admin → User administration** to manage accounts and **Admin → User groups** to manage groups.
 
-![User overview listing backend and frontend accounts](/img/manual/users-usergroups/01-users.webp)
+![User overview listing backend and frontend accounts](/img/manual/users-and-usergroups/01-users.webp)
 
-![User groups page with the group editor and group overview](/img/manual/users-usergroups/02-usergroups.webp)
+![User groups page with the group editor and group overview](/img/manual/users-and-usergroups/02-usergroups.webp)
 
 ## Backend and frontend users
 
@@ -24,16 +24,16 @@ Use **Login section** on the user form to choose where the account can log in:
 | Backend | The account logs in to the phpwcms backend only. |
 | Frontend and backend | The account can log in to both areas. |
 
-Only accounts with the **User is admin** switch enabled see the backend and its admin menu. An account with both sections and the admin switch sees the backend and can also enter frontend-protected levels.
+The **Login section** decides where an account can log in: only accounts with **Backend** or **Frontend and backend** can access the backend. The **User is admin** switch grants admin panel rights; it does not control backend access. An account with **Frontend and backend** and the admin switch sees the backend and can also enter frontend-protected levels.
 
 ## Create a user
 
 1. Open **Admin → User administration**.
 2. Click **Create new user**.
 3. Enter **Username**, **Password**, **Email**, and **Real name**.
-4. Select the **Login section**.
+4. Select the **Login section**. Choose **Backend** or **Frontend and backend** for backend access.
 5. Set **Set user active** so the account can log in.
-6. Enable **User is admin** when the account needs backend access.
+6. Enable **User is admin** when the account needs admin panel rights.
 7. Optionally enable **Send an email to new user with the account information**.
 8. Click **Send user data**.
 
@@ -58,7 +58,7 @@ On the edit form you can also reset or disable two-factor authentication for the
 | Real name | Display name of the user. |
 | Login section | Frontend, Backend, or Frontend and backend. |
 | Set user active | Inactive accounts cannot log in but stay in the list. |
-| User is admin | Grants backend and admin rights. |
+| User is admin | Grants admin panel rights. Backend access is controlled by the Login section. |
 | Verification | Sends the account data to the new user by email. |
 | Select content parts | Limits the content part types the user may insert. |
 
@@ -106,7 +106,7 @@ The admin page visibility follows these permissions:
 | Security Check | Super admin only |
 | Configuration | Super admin only |
 
-Two maintenance actions in the System menu need any admin permission: **Flush image cache** and **Remove delete files**.
+The **System** menu is rendered only for super admins. Other admins can still execute the two maintenance actions directly when they have the matching permission: **Flush image cache** requires the admin (`adm`) permission, and **Remove delete files** requires the admin (`adm`) or file delete (`filedelete`) permission.
 
 ## Notes
 

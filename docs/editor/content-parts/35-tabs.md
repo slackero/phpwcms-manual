@@ -27,7 +27,7 @@ The Tabs content part shows several titled sections that switch without reloadin
 | Tab | Title shown on the tab or accordion heading. |
 | Headline | Optional heading above the tab body. |
 | Link | Optional read-more link for the tab. |
-| Text (multi-line) | Body of the tab. The label changes to **WYSIWYG HTML** when the editor is enabled. |
+| Text (multi-line) | Body of the tab. The label is **WYSIWYG HTML** when **Disable WYSIWYG editor** is checked, and **Text (multi-line)** when the editor is enabled. |
 | Eye button | Shows or hides the tab in the frontend. A hidden tab keeps its content. |
 | Custom fields | Extra fields defined by the selected template appear for each tab. |
 

@@ -6,7 +6,7 @@ sidebar_position: 1
 
 # File storage
 
-All uploaded files are stored in one file storage directory on the server. The database maps each file to its stored name. File storage values are configuration settings. Edit them in **System → Configuration** under the **Paths** and **Content** groups.
+All uploaded files are stored in one file storage directory on the server. The database maps each file to its stored name. File storage values are configuration settings. Edit them in **System → Configuration** under the **Paths**, **Content**, **Content defaults**, and **Images & media** groups.
 
 ![The Paths settings group in the Configuration page](/img/manual/file-storage/01-paths.webp)
 
@@ -20,18 +20,18 @@ Open **System → Configuration** and expand **Paths** to view these settings:
 | `file_path` | `filearchive` | Name of the file storage directory below the document root. |
 | `templates` | `template` | Name of the template directory below the document root. |
 | `storage_path` | `../phpwcms-storage` | Private storage directory outside the document root. It holds backups, temporary files, cache files, and logs. |
-| `ftp_path` | `upload` | Directory that **Files → FTP takeover** reads. Do not start or end the value with a slash. |
+| `ftp_path` | `upload` | Directory that the **FTP takeover** section in **Files → Multiple file upload** reads. Do not start or end the value with a slash. |
 
-Open the **Content** or **Backend** groups for the upload and download settings:
+Open the **Content**, **Content defaults**, and **Images & media** groups for the upload and download settings:
 
-| Setting | Default | Effect |
-| --- | --- | --- |
-| `file_maxsize` | `52428800` | Maximum upload size per file in bytes (50 MB). |
-| `allowed_upload_ext` | long list | Comma-separated list of allowed upload extensions. Uploads with other extensions are rejected. |
-| `multimedia_ext` | list of audio and video extensions | Extensions that the file browser treats as multimedia entries. |
-| `trash_delete_files` | `false` | When enabled, emptying the file trash deletes the stored file. When disabled, the file moves to the deletion folder. |
-| `sanitize_dlname` | `0` | Rewrites special characters in download file names when a browser has problems with them. |
-| `inline_download` | `1` | Opens supported files in the browser instead of forcing a download. Images, PDF, plain text, CSV, audio, and video qualify. Other types always download. |
+| Setting | Default | Group | Effect |
+| --- | --- | --- | --- |
+| `file_maxsize` | `52428800` | Content | Maximum upload size per file in bytes (50 MB). |
+| `allowed_upload_ext` | long list | Content defaults | Comma-separated list of allowed upload extensions. Uploads with other extensions are rejected. |
+| `multimedia_ext` | list of audio and video extensions | Images & media | Extensions that the file browser treats as multimedia entries. |
+| `trash_delete_files` | `false` | Content defaults | When enabled, emptying the file trash deletes the stored file. When disabled, the file moves to the deletion folder. |
+| `sanitize_dlname` | `0` | Content defaults | Rewrites special characters in download file names when a browser has problems with them. |
+| `inline_download` | `1` | Content defaults | Opens supported files in the browser instead of forcing a download. Images, PDF, plain text, CSV, audio, and video qualify. Other types always download. |
 
 Change the value and click **Save values**. Some values live in `conf.inc.php` on the server. Edit them there when the setting is not shown in the Configuration page.
 
@@ -62,7 +62,7 @@ The PHP limits `upload_max_filesize` and `post_max_size` also cap every upload. 
 ## FTP takeover
 
 1. Upload files by FTP into the `ftp_path` directory.
-2. Open **Files → FTP takeover** in the backend.
+2. Open **Files → Multiple file upload** in the backend and use the **FTP takeover** section.
 3. Select the files to import.
 4. Choose a target file folder.
 5. Submit the form.
@@ -84,5 +84,5 @@ Downloads run through the phpwcms download script with range support and ETag he
 
 - There is no storage quota. The only limits are `file_maxsize` per file and the disk space of the host.
 - After you change `trash_delete_files`, run **System → Remove delete files** to process files already marked as deleted.
-- Flush the image cache after you change image settings. See [Image processing](/administrator/image-processing/image-processing).
+- Flush the image cache after you change image settings. See [Image processing](../image-processing/01-image-processing.md).
 - The deletion folder is not removed by updates. Check its contents from time to time and delete old files manually.

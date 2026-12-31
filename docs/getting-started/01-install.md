@@ -12,7 +12,7 @@ phpwcms 2.x runs on a web server with PHP 8.5 or newer and a MySQL or MariaDB da
 
 1. A web server with PHP 8.5 or newer and the MySQLi database driver.
 2. A MySQL 5.5+ or MariaDB 10.4+ database with a user that can create tables.
-3. Image processing available on the server: GD, ImageMagick or GraphicsMagick. At least one is needed for thumbnails.
+3. Image processing available on the server: GD, Imagick, ImageMagick, GraphicsMagick, or NetPBM. At least one is needed for thumbnails.
 4. The phpwcms files uploaded to a web directory you can write to during setup.
 
 Docker users can start the bundled stack instead of installing PHP and the database by hand; the stack exposes phpwcms at `http://localhost:8080` and the setup wizard at `http://localhost:8080/setup/`.
@@ -21,7 +21,7 @@ Docker users can start the bundled stack instead of installing PHP and the datab
 
 1. Open `http://<your-site>/setup/` in a browser.
 2. Read the license, confirm the checkbox, and click **I Agree & Continue**.
-3. **System Check**: review the environment checks and click **Continue**.
+3. **2. System Requirements & Environment Check**: review the environment checks and click **Continue**.
 4. **Edition & Whitelabel License**: choose the Standard Edition, or enter your whitelabel license key. Click **Start Setup**.
 5. **Database Server Connection**: enter the database host, user, password and database name. Leave the table prefix `phpwcms` unless you need a different one. Set the default language, then click **Save & Continue**.
 6. **Superuser Administrator Settings**: enter the admin name, username, password and email address. Click **Save & Continue**.

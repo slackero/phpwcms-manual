@@ -8,7 +8,7 @@ sidebar_position: 3
 
 The **Orders** tab lists all open orders of the Shop/Products module. Open an order to see the customer address, the ordered products, the totals, the selected payment method, and both stored order mails. The tab opens first when you select **Modules** > **Shop/Products**.
 
-![Orders tab with the order list columns and status actions](/img/manual/shop-ordering/01-orders.webp)
+![Shop/Products page with Orders tab open and an empty order list](/img/manual/shop-ordering/01-orders.webp)
 
 ## View and handle orders
 
@@ -69,5 +69,5 @@ After a successful submit, the customer sees the confirmation and both order mai
 - Closed and archived orders do not appear in the list.
 - Stock counts drop on a successful order unless **do NOT reduce inventory on order** is active in preferences.
 - Shipping costs, discounts, and the low order surcharge come from the **Preferences** tab.
-- Payment methods are **Advance payment**, **Cash on delivery**, **On account**, and **Cash**. The module has no payment gateway.
+- The checkout offers all payment methods enabled on the **Preferences** tab. By default, all six are enabled: **PayPal**, **Credit card**, **Advance payment**, **Cash on delivery**, **On account**, and **Cash**. The module has no payment gateway.
 - The order mails use the subjects set in the shop template and send from the **Email sender (From)** address in preferences.

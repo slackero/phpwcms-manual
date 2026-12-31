@@ -26,11 +26,11 @@ The editor syntax mode follows the selected format: plain text, Markdown or Text
 | **MarkDown** | Converts Markdown markup to HTML |
 | **Textile** | Converts Textile markup to HTML |
 
-The same **List** content part also formats its entries as plain text.
+The nested **List** content part (CP 100) also formats its entries as plain text. The flat template-driven **List** content part (CP 4, also labelled List) applies its selected template and only HTML-escapes its entries; it does not render BBCode.
 
 ## Basic BBCode in plain text
 
-Plain text and list entries render these BBCode tags:
+Plain text and nested **List** (CP 100) entries render these BBCode tags:
 
 | Tag | Result |
 | --- | --- |
@@ -69,7 +69,7 @@ The **List** content part builds a nested list from plain text. Select the list 
 | --- | --- |
 | **Unordered list** | `<ul>` with one `<li>` per line |
 | **Numbered list** | `<ol>` with one `<li>` per line |
-| **Definition list** | `<dl>` with a `|` separating term and description |
+| **Definition list** | `<dl>` with a pipe separating term and description |
 
 Entries accept the basic BBCode tags. In a definition list, write `Term|Description` on one line.
 
@@ -79,7 +79,7 @@ The **WYSIWYG HTML** content part edits rich text in the configured editor and s
 
 ## Custom field render modes
 
-Custom fields in WYSIWYG HTML, Tabs, Images `<div>` and Custom CP content parts accept a render mode. The render mode decides how the stored value appears in the frontend.
+Custom fields in WYSIWYG HTML, Tabs, Images `<div>`, Images special and Custom CP content parts accept a render mode. The render mode decides how the stored value appears in the frontend.
 
 | Render mode | Output |
 | --- | --- |
@@ -88,14 +88,16 @@ Custom fields in WYSIWYG HTML, Tabs, Images `<div>` and Custom CP content parts 
 | `plain` | Stored value escaped as plain text with line breaks converted |
 | `wysiwyg` | Edited in a rich text editor in the backend and output as stored |
 
-A field definition sets the render mode, for example on a textarea field. Fields without a render mode output their value HTML-escaped with line breaks converted. Option and select fields select a conditional template block instead of printing the value.
+WYSIWYG HTML, Images `<div>` and Images special support `html`, `markdown`, `plain` and `wysiwyg`. Tabs supports `html`, `markdown` and `plain`, without `wysiwyg`. Custom CP supports `markdown`, `plain`, `html` and `wysiwyg`.
+
+A field definition sets the render mode, for example on a textarea field. Fields without a render mode output their value HTML-escaped with line breaks converted. Option and select fields print the selected value/key and fill the option-specific conditional blocks.
 
 | Field type | Behavior |
 | --- | --- |
 | Boolean | Toggles the conditional block |
 | Integer, float | Prints the number |
 | Textarea | Uses the render mode |
-| Option, select | Fills the block for the selected option |
+| Option, select | Prints the selected value/key and fills the block for the selected option |
 
 ## Custom CP text fields
 

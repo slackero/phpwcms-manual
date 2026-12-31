@@ -8,18 +8,18 @@ sidebar_position: 1
 
 The file center holds every file and folder your website uploads. Open **Files** in the main menu and choose **File center** to work with your private files, the public file list, the file search and the trash can.
 
-![File center with private file tree, folder rows and file rows](/img/manual/file-center/01-file-center.webp)
+![File center with Private files, Public files, Search and Trash can tabs](/img/manual/file-center/01-file-center.webp)
 
 ## Tabs
 
 | Tab | Purpose |
 | --- | --- |
 | Private files | Your own folder tree and files. A user with full admin rights sees files of all users. |
-| Public files | Read-only list of files that are marked public. Use the user filter to narrow the list. |
+| Public files | Read-only list of files that are marked public. Files are grouped by user. |
 | Search | Search file names, descriptions and tags. Select **AND** or **Or**, select **All files**, **Private** or **Public**, enter your term in **Search for** and click **Start search**. |
 | Trash can | Files you moved to the trash. Restore a file with **Restore (undo trash)** or delete it with **Final deletion**. |
 
-The toolbar above the list is specific to the open tab. In **Private files** it offers a button to upload a file to the root directory and a button to create a new folder in the root. Both tabs offer **Open all directories** and **Close all open directories**, a thumbnails switch and the file help dialog that explains every icon.
+The toolbar on the right of the tab row is specific to the open tab. In **Private files** it offers a button to upload a file to the root directory and a button to create a new folder in the root. Both tabs offer **Open all directories** and **Close all open directories**, a thumbnails switch and the file help dialog that explains every icon.
 
 ## Folder and file rows
 
@@ -45,9 +45,9 @@ Each file row shows a colored dot that tells you whether the file is in use:
 ## Cut and paste
 
 1. Open the action menu of a file and choose **Cut** to put the file on the clipboard.
-2. Open the target folder. The new-folder button now offers **Paste clipboard file**.
+2. Find the target folder row. In its action menu, **Paste clipboard file** replaces **Make new directory**.
 3. Click **Paste clipboard file** to move the file into the folder.
-4. To move the file back to the base level, use the paste button in the root row.
+4. To move the file back to the base level, click the **Paste clipboard file into root directory** toolbar button. It replaces the new-folder button in the toolbar while a file is on the clipboard.
 
 ## Trash can
 

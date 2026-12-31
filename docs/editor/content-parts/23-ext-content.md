@@ -29,20 +29,20 @@ The Ext. content content part pulls the content of a file or a web address into 
 ## Configure the source
 
 1. Choose **File from structure** to use a file from the page file list.
-2. Click the radio button next to a file under **Select file**. The file path fills the text field.
+2. Click the radio button next to a file under **Select file**. The selected file is stored directly; the **File/URL** field is not used in this mode.
 3. Or choose **Custom path/file or URL** and type a path or web address in the **File/URL** field.
 4. Click **Save & close**.
 
 ## Notes
 
-- In **Custom path/file or URL** mode, the address is checked when you save. A web address that cannot be reached clears the field.
+- In **Custom path/file or URL** mode, the address is checked when you save. A malformed address or an address that does not use HTTP or HTTPS is rejected and the field is cleared. A valid address that cannot be reached is kept.
 - Text from a remote web address is cleaned before output. Scripts, styles, event handlers, and unknown elements are removed. Links and images keep working because relative addresses become absolute.
 - HTML from a remote page shows only the content between the body tags, not the surrounding page.
 - When the installation does not allow inline PHP, local PHP files show as plain text instead of running. A warning below the file list reminds you of this.
-- A trailing `CACHE=seconds` at the end of a web address stores the fetched content for that many seconds, for example `https://example.com/page.html#CACHE=3600`.
+- Add `CACHE=seconds` as a second space-separated word after a web address to store the fetched content for that many seconds, for example `https://example.com/page.html CACHE=3600`.
 - The content part has no template. The included text shows as is after cleaning.
 - Only files inside the page files folder are accepted. A path that leaves this folder is cleared when you save.
-- Plain text files show as text with the line breaks kept.
+- Plain text files are HTML-encoded when shown as text. Line breaks are not converted, so they collapse into a single line.
 - HTML files show the content between the body tags. Markup without a body tag shows as it is.
 - The content part title and subtitle show above the included content like in other content parts.
 - The content part shows the same file on every page request. Use the cache option in manual URL mode to reduce remote requests.

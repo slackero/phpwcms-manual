@@ -28,7 +28,7 @@ phpwcms serves feeds from its feed endpoint, and the template layer offers the R
 {RSSIMG}
 ```
 
-Overwrite the RSS image template default in a template default override file to place your own icon markup. `{RSSIMG}` is resolved in the same late cascade slot as the search and browse tags.
+Overwrite the RSS image template default in a template default override file to place your own icon markup. `{RSSIMG}` is resolved in the late cascade block with the other global tags (`{RELATED}`, `{NEW}`, `{KEYWORD}`, `{URL}` and `{BROWSE}`), after the search form placeholders.
 
 ```html
 <a href="{SITE}feeds.php?feed=1" title="RSS feed">{RSSIMG}</a>

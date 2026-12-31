@@ -32,7 +32,7 @@ Layout block tags such as `{CONTENT}`, `{HEADER}`, `{LEFT}`, `{RIGHT}` and `{FOO
 | `<!--NAME_START//-->…<!--NAME_END//-->` | Comment section markers; the inner content is kept or removed as a whole. |
 | `[comment]…[/comment]` | Removed before the replacement pass; use it for explanations or to hide markup. |
 
-Parameters are separated by commas unless a tag documents a different separator. Do not wrap class names or values in braces. Tag names are case-insensitive.
+Parameters are separated by commas unless a tag documents a different separator. Do not wrap class names or values in braces. Tag names are case-sensitive: write `{SITE}`, `{TEMPLATE}`, `{DATE_LONG}`, `{NAV_LIST_UL:…}` and `{SHOW_CONTENT:…}` exactly as shown. Bracket sections such as `[IMAGE]…[/IMAGE]` and the `{URL:…}` and `{SOCIAL_SHARE}` tags match regardless of case.
 
 ## Processing order
 

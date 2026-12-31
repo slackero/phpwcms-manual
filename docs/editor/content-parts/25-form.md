@@ -84,7 +84,8 @@ For menu, checkbox, radio, and list fields, enter one option per line as `label-
 - Upload fields accept files up to the given size and store them privately. The mail links to the file instead of attaching it, unless you choose to attach it.
 - Captcha fields, **Math spam protect**, and reCAPTCHA fields are each allowed once per form.
 - Add one **Send button** field at the end of the form so visitors can submit it.
-- In the **On success** and **On error** texts you can insert the value of any form field with `{Field}`, the visitor's anonymized address with `{REMOTE_IP}`, the page address with `{FORM_URL}`, and the date with `{DATE:format}`. Unknown placeholders are removed.
-- In the custom HTML layout, the tags `{Field}`, `{LABEL:Field}`, and `{ERROR:Field}` insert a field control, its label, and its error text. Blocks between `[IF_ERROR:Field]` and `[/IF_ERROR:Field]` show only when that field fails the check; use `[ELSE_ERROR:Field]` for the passing case.
+- In the **On success** text you can insert the value of any form field with `{Field}`, the visitor's anonymized address with `{REMOTE_IP}`, and a copy address block with `[EMAIL_COPY]…[/EMAIL_COPY]`. Unknown placeholders are removed. The **On error** text does not replace form field values.
+- In the **Recipient template** and **Copy template** mail bodies you can insert the value of any form field with `{Field}`, the visitor's anonymized address with `{REMOTE_IP}`, the page address with `{FORM_URL}`, and the date with `{DATE:format}`. Unknown placeholders are removed.
+- In the custom HTML layout, the tags `{Field}`, `{LABEL:Field}`, and `{ERROR:Field}` insert a field control, its label, and its error text. Blocks between `[IF_ERROR:Field]` and `[/IF_ERROR]` show only when that field fails the check; use `[ELSE_ERROR:Field]` and `[/ELSE_ERROR]` for the passing case.
 - With **Save form results** on, use **Download** on the **Result** tab to export the stored submissions.
 - **Allow download** creates a public link with the API key. Use **Reset** to create a new key, then copy the link.

@@ -22,17 +22,17 @@ Use the **Text w/image** content part to combine a block of rich text with one i
 | Field | Purpose |
 | --- | --- |
 | Template | Select a content part template from the list, or leave it empty to use the default. |
-| Text | Enter the main text. The field uses the rich text editor you configured for your account, or its source mode. |
+| HTML text | Enter the main text. The field uses the rich text editor you configured for your account, or its source mode. |
 | Image | Choose an image from the file center with the image browser, or remove the current image. |
 | Position | Select one of ten placements: top left, top center, top right, bottom left, bottom center, bottom right, float left, float right, column left, or column right. |
 | Max width | Enter the maximum image width in pixels. Leave it empty to use the default content width. |
 | Max height | Enter the maximum image height in pixels. Leave both size fields at 0 to scale proportionally. |
-| Crop | Turn on to crop the image to the given size instead of scaling it proportionally. |
-| Zoom | Turn on to link the image to the original file. Requires a lightbox on the page. |
-| Lightbox | Turn on to force the lightbox script for this image. This option also enables zoom. |
-| No caption | Turn on to hide the caption for this image. |
-| Caption title | Enter the first line of the caption. |
-| Description (alt) | Enter the alternative text for the image. It is also shown as the second caption line. |
+| Crop thumbnail | Turn on to crop the image to the given size instead of scaling it proportionally. |
+| Click enlarge | Turn on to link the image to the original file. Requires a lightbox on the page. |
+| Gallery image | Turn on to force the lightbox script for this image. This option also enables **Click enlarge**. |
+| Hide caption for thumbnails | Turn on to hide the caption for this image. |
+| Title | Enter the first line of the caption, in the **Caption** section. |
+| Description | Enter the alternative text for the image. It is also shown as the second caption line. |
 | Link | Enter a URL to wrap around the caption. |
 | Target | Choose where the caption link opens: in a new window, in the parent frame, in the same window without frames, or in the same frame or window. Leave it blank for the default. |
 
@@ -47,11 +47,11 @@ Use the **Text w/image** content part to combine a block of rich text with one i
 
 - The ten positions map to CSS classes defined by your template. Only the chosen position block is output.
 - With no image selected, the content part renders the rich text on its own.
-- **Lightbox** implies **Zoom**, so you do not need to enable both.
-- A zoomed image opens in a lightbox only when the page has an enabled lightbox script.
+- **Gallery image** implies **Click enlarge**, so you do not need to enable both.
+- An enlarged image opens in a lightbox only when the page has an enabled lightbox script.
 - If you set a maximum width and height both to 0, the image scales proportionally to fit.
 - Float placements use a narrower maximum width so that wrapped text remains readable.
-- **No caption** suppresses all caption output, including the **Description (alt)** text.
-- The **Description (alt)** value also serves as the image alternative text for accessibility.
+- **Hide caption for thumbnails** suppresses all caption output, including the **Description** text.
+- The **Description** value also serves as the image alternative text for accessibility.
 - **Target** applies to the **Link** value around the caption, not to the image itself.
 - For image-only content parts, use **Images**, **Images &lt;div&gt;**, or **Images special**. For plain text with a single link, use **Link & email**.

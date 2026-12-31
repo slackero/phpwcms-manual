@@ -18,8 +18,8 @@ Every level row in the structure tree has an **Actions** menu. Use it to add lev
    | ------ | ------------ |
    | **Insert structure level** | Opens the level form. The new level is placed inside the current level. |
    | **Create new article** | Opens the article form with this level already selected. |
-   | **Copy structure level** | Marks the level for copying. Open the **Actions** menu of another level and choose **Paste in structure level** to copy it there together with its articles and child levels. |
-   | **Cut structure level** | Marks the level for moving. Open the **Actions** menu of another level and choose **Paste in structure level** to move it there. |
+   | **Copy structure level** | Marks the level for copying. After that, a paste button appears on every level row. Click the paste button on the target level row. Its tooltip reads **Paste in structure level**. This copies the level there together with its articles and child levels. |
+   | **Cut structure level** | Marks the level for moving. After that, a paste button appears on every level row. Click the paste button on the target level row. Its tooltip reads **Paste in structure level**. This moves the level there. |
    | **Sort up** | Moves the level one position up among its neighbors. |
    | **Sort down** | Moves the level one position down among its neighbors. |
    | **Delete structure level** | Marks the level and everything inside it as deleted. |
@@ -40,7 +40,8 @@ The form header shows the parent level, for example **Site structure (Child of):
 | **Category alternative title** | A second name for the level, if you need one. |
 | **Alias this category** | The part of the web address for this level. The buttons next to it fill the alias from the title and the parent. |
 | **Page title** | Overwrites the page title in the browser tab. |
-| **Keywords**, **Category infotext** | Short description text for the level. |
+| **Keywords** | Keywords for search engines. |
+| **Category infotext** | Free description text for the level. |
 | **Template** | The layout template used for pages of this level. |
 | **Settings** | Optional settings file that overrides the default settings for this level. |
 | **Sort value** | Manual position among sibling levels. |

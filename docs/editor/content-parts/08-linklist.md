@@ -8,7 +8,7 @@ sidebar_position: 8
 
 Use the **Link list** content part to add a list of links. You enter one entry per line in plain text, with a name, a URL, and an optional tooltip title. The chosen template defines how each link is rendered.
 
-![The Link list content part form with the Linklist text area](/img/manual/linklist/01-editor.webp)
+![The Link list content part form with the Link list text area](/img/manual/linklist/01-editor.webp)
 
 ## Add this content part
 
@@ -22,7 +22,7 @@ Use the **Link list** content part to add a list of links. You enter one entry p
 | Field | Purpose |
 | --- | --- |
 | Template | Select a content part template from the list, or leave it empty to use the default. |
-| Linklist | Enter one entry per line in the form `name | link | title`. The title is optional. |
+| Link list | Enter one entry per line in the form `name | link | title`. The title is optional. |
 
 ## Line syntax
 

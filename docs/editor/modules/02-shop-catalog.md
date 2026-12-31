@@ -48,8 +48,9 @@ The **Products** tab lists all shop products, and the **Categories** tab builds 
 | Product info 1 | Additional plain text field. |
 | Product info 2 | Additional plain text field. |
 | Image | Product images from the file center. The first image is the list image. |
-| Description | Caption lines for the selected images and files. |
+| Caption | Caption lines for the selected images. |
 | Files | Downloadable files selected from the file center. |
+| Description | Caption lines for the selected files. |
 | Product link | Optional external product URL. |
 | Product category | One or more shop categories for the product. |
 | Tag (*,*) | Comma-separated tags. |

@@ -24,7 +24,7 @@ The RSS feed content part loads an external RSS or Atom feed and shows the feed 
 | Template | Layout for the feed information and item list. **Default** uses the template of the active template set. |
 | RSS url | Web address of the feed to import. Without a URL the content part shows nothing. |
 | Items | Maximum number of feed items to show. Leave the field empty to show all items, or set a **Max.** value. |
-| Source | Character set of the feed, used when the feed does not declare one. **Automatic** is the default. |
+| Source Content-type | Character set of the feed, used when the feed does not declare one. **Automatic** is the default. |
 | Cache | Leave **Off** unchecked to store the fetched feed for reuse. Check **Off** to fetch the feed on every request. |
 | Timeout | How long the cached feed stays valid, from **Minute** to **Month**. The default is one hour. Picking a value switches caching back on. |
 
@@ -33,7 +33,7 @@ The RSS feed content part loads an external RSS or Atom feed and shows the feed 
 1. Pick the **Template** for the feed information and item list. Leave **Default** to use the template of the active template set.
 2. Enter the **RSS url** of the feed, for example `https://example.com/feed.xml`.
 3. Optional: enter the maximum number of **Items**. Leave the field empty to show all items.
-4. Optional: choose the **Source** character set when the feed does not declare one. Leave **Automatic** when unsure.
+4. Optional: choose the **Source Content-type** character set when the feed does not declare one. Leave **Automatic** when unsure.
 5. Leave the **Cache** checkbox unchecked to reuse fetched items. Enter a **Timeout** for the cache, or check **Off** to fetch the feed on every request.
 6. Click **Save & close**.
 

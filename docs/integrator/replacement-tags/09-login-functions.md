@@ -78,7 +78,7 @@ The backend login form handles editors and administrators. The stored redirect U
 Show a logout link only while logged in:
 
 ```html
-<!--LOGGED_IN_START//--><a href="{CURRENT_URL}&feLogout=1">Log out</a><!--LOGGED_IN_END//-->
+<!--LOGGED_IN_START//--><a href="https://example.com/index.php?feLogout=1">Log out</a><!--LOGGED_IN_END//-->
 <!--LOGGED_OUT_START//--><a href="{SITE}login">Log in</a><!--LOGGED_OUT_END//-->
 ```
 

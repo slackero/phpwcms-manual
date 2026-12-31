@@ -52,7 +52,7 @@ When next/previous links are not disabled in the configuration, the renderer als
 | - | --------- | ------- | ----------- |
 | 1 | `item_prefix` | `link-prefix` | HTML before each item link. |
 | 2 | `item_suffix` | `link-suffix` | HTML after each item link. |
-| 3 | `active_class` | `cp-paginate-link-active` | Class for the active page link; empty removes classes. |
+| 3 | `active_class` | `cp-paginate-link-active` | Class for the active page link; when empty, the default `cp-paginate-link-active` class (`page-link active`) is used. |
 | 4 | `hide_active` | `0` | `1` drops the active page from the menu instead of marking it. |
 
 With custom parameters the outer wrap (`wrap-prefix` and `wrap-suffix`) is dropped; without them the defaults apply, so the menu renders as a `<ul class="pagination">` list by default.

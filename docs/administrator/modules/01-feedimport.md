@@ -35,7 +35,7 @@ The Feed to article module imports items from an RSS or Atom feed as articles. Y
 | Update interval | Time between two imports. You can choose from 1 Minute to 1 Month. Default is 4 Hours. |
 | Set new articles visible by default | Shows imported articles on the frontend immediately. Leave off to import them hidden. |
 | Article owner | Backend user set as owner of imported articles. |
-| Fallback Author | Author name used when no backend user is selected. |
+| Fallback Author | Author name used when a feed item has no author. The article owner is set separately. |
 | Add feed item source link | Appends a link to the original feed item to the article text. |
 | Source link text | Label of the source link. The default text is `@@Source@@`. |
 | Import status email | Email address that receives the import log after each run. |

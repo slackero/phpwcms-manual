@@ -10,7 +10,7 @@ This page collects the replacement tags outside the groups with dedicated pages.
 
 ## NEW and RELATED
 
-### `{NEW:max[,category]}`
+### `{NEW:max[:category]}`
 
 Lists the newest articles of the installation or of one category.
 
@@ -34,21 +34,21 @@ Matching is `LIKE %KEY%` against every keyword; visible mode, deletion and live/
 
 ## `{KEYWORD:keyword[,keyword]}`
 
-Matches articles whose keyword field contains `*keyword*` markers and returns a link. One matching article renders as a single link with the keyword list as the link text. Several matches render the keyword as plain text followed by numbered links in brackets: `Keyword [1][2]`. No match renders the keywords as text. The output wraps with the `article` `keyword_before` and `keyword_after` template defaults.
+Matches articles whose keyword field contains `*keyword*` markers and returns a link. One matching article renders as a single link with the keyword list as the link text. Several matches render the keyword as plain text followed by one bracket pair with pipe separated numbered links: `Keyword [1|2]`. No match renders the keywords as text. The output wraps with the `article` `keyword_before` and `keyword_after` template defaults.
 
-## `{BROWSE:UP|NEXT|PREV:text[,flag]}`
+## `{BROWSE:UP:text}`, `{BROWSE:NEXT:text:flag}` and `{BROWSE:PREV:text:flag}`
 
 | Tag | Behavior | Flag |
 | --- | -------- | ---- |
 | `{BROWSE:UP:text}` | Link to the parent structure level. | — |
-| `{BROWSE:NEXT:text,flag}` | Link to the next article of the current level. | `1` continues into sub levels and then to the next level of the same parent depth. |
-| `{BROWSE:PREV:text,flag}` | Link to the previous article of the current level. | Same continuation behavior. |
+| `{BROWSE:NEXT:text:flag}` | Link to the next article of the current level. | `1` continues into sub levels and then to the next level of the same parent depth. |
+| `{BROWSE:PREV:text:flag}` | Link to the previous article of the current level. | Same continuation behavior. |
 
 The `text` parameter is the link text (`UP`, `NEXT`, `PREV` when empty). When no target exists the text renders as plain text; with a target it becomes an `a` element. Hidden levels without alias use level ID URLs.
 
-## `{URL:address[,CACHE=seconds]}`
+## `{URL:address [CACHE=seconds]}`
 
-Includes an external HTML page — but only the part between `body` and `body` end tags. Relative `href`, `src` and `action` attributes become absolute. The markup is filtered against an allowlist that removes scripts, styles, event handlers, unknown elements and unsafe URLs, prefixes all `id` values with `ext-` so they cannot override the layout's own IDs, and allows `target` (`_blank`, `_self`, `_parent`, `_top`). Other attributes such as `data-*` are dropped, the charset converts to the installation charset, and PHP markers are HTML escaped before insertion.
+The `address` and `CACHE=seconds` parts are separated by a space. Includes an external HTML page — but only the part between `body` and `body` end tags. Relative `href`, `src` and `action` attributes become absolute. The markup is filtered against an allowlist that removes scripts, styles, event handlers, unknown elements and unsafe URLs, prefixes all `id` values with `ext-` so they cannot override the layout's own IDs, and allows `target` (`_blank`, `_self`, `_parent`, `_top`). Other attributes such as `data-*` are dropped, the charset converts to the installation charset, and PHP markers are HTML escaped before insertion.
 
 ```
 {URL:https://example.com/news.html CACHE=3600}
@@ -65,7 +65,7 @@ Renders the path of structure levels from the current level up to the root.
 | 1 | `end level` | `0` | Level ID where the path stops (inclusive). A negative value never stops early and walks to root. |
 | 2 | `category only` | `0` | `1` omits the article title — without it, article pages name the article after the path. |
 
-Output: level names in path order, linked except the current position; hidden level rules and the breadcrumb setting of each level decide whether a level appears and whether it links. The active part carries the breadcrumb active prefix and suffix (default `<strong aria-current="page">`), non-linking entries wrap with the breadcrumb no-link prefix and suffix, and parts separate by the breadcrumb spacer template default (default ` <span class="breadcrumb-spacer">&gt;</span> `).
+Output: level names in path order. The current position is linked too, with the `breadcrumb-active` class, unless the level's breadcrumb setting disables links; hidden level rules and the breadcrumb setting of each level decide whether a level appears and whether it links. The active part carries the breadcrumb active prefix and suffix (default `<strong aria-current="page">`), non-linking entries wrap with the breadcrumb no-link prefix and suffix, and parts separate by the breadcrumb spacer template default (default ` <span class="breadcrumb-spacer">&gt;</span> `).
 
 ## Search form placeholders
 
@@ -86,7 +86,7 @@ Search result highlighting works with the markers `<!--SEARCH_HIGHLIGHT_START//-
 | `[LANG:xx]…[/LANG:xx]` | Language split markup, kept for the active frontend language with `lang_parse` enabled; the legacy `[xx]…[/xx]` form works as well. |
 | `@@Text@@` | i18n substitution, applied when `i18n_parse` is enabled; tokens are stored per frontend language in the template language folder. |
 
-> **Note:** Since 2.0, an `@@Text@@` token above `i18n_token_max_length` characters or containing control characters renders as plain text and is not written to the language file. A language file above `i18n_lang_file_max_size` stops receiving new entries. Both settings are documented in the configuration file reference.
+> **Note:** Since 2.0, an `@@Text@@` token above `i18n_token_max_length` characters or containing control characters renders as plain text and is not written to the language file. A language file above `i18n_lang_file_max_size` stops receiving new entries.
 
 Language block example:
 
@@ -129,7 +129,7 @@ Shipped template set and content part templates use `[comment]<!-- … -->[/comm
 
 ```
 {BREADCRUMB}
-{BROWSE:NEXT:Next article,1}
+{BROWSE:NEXT:Next article:1}
 [LANG:en]Read more[/LANG:en]
 @@read_more@@
 ```

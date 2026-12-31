@@ -40,7 +40,7 @@ Output compression is not handled by phpwcms. The web server handles gzip or Bro
 
 ## Lazy loading
 
-The `lazy_loading` setting in the **Output & rendering** group controls how images and iframes load:
+The `lazy_loading` setting in the **Images & media** group controls how images and iframes load:
 
 | Value | Effect |
 | --- | --- |

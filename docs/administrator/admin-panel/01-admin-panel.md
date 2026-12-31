@@ -34,7 +34,7 @@ The **System** menu contains these entries:
 | --- | --- |
 | Flush image cache | Deletes every generated image size in the image cache. Source images are untouched. |
 | Remove delete files | Moves files marked as deleted to the deletion folder, or deletes them, depending on your storage setting. |
-| System Update | Checks for a new release and runs the update. See [Updates](/administrator/updates/updates). |
+| System Update | Checks for a new release and runs the update. See [Updates](../updates/01-updates.md). |
 | Security Check | Scans storage directories, deny files, and server rules, and lists findings as OK, Warning, or Problem. |
 | Configuration | Compares the configuration with the shipped default and edits values. |
 | phpinfo() | Shows PHP version, loaded extensions, and environment values in read-only form. |
@@ -70,19 +70,19 @@ The page rejects a save when the configuration was changed by someone else since
 | Site | Site name, domain, and site-level switches. |
 | Paths | Document root, file storage, template directory, and storage path. |
 | Content | Content defaults and content handling switches. |
-| URLs & aliases | URL rewriting, alias rules, and redirects. See [SEO settings](/administrator/seo-settings/seo-settings). |
+| URLs & aliases | URL rewriting, alias rules, and redirects. See [SEO settings](../seo-settings/01-seo-settings.md). |
 | Language & charset | Frontend language and character set. |
-| Images & media | Graphics engine, quality, WebP, and multimedia extensions. See [Image processing](/administrator/image-processing/image-processing). |
+| Images & media | Graphics engine, quality, WebP, lazy loading, and multimedia extensions. See [Image processing](../image-processing/01-image-processing.md). |
 | Editor | WYSIWYG editor and editor options. |
-| Cache | Cache timeout and legacy cache switches. See [Cache and performance](/administrator/cache-performance/cache-performance). |
+| Cache | Cache timeout and legacy cache switches. See [Cache and performance](../cache-performance/01-cache-performance.md). |
 | Security & sessions | Session and security options. |
 | Content defaults | Default templates and content settings. |
-| Output & rendering | Output mode, lazy loading, and rendering switches. |
+| Output & rendering | Output mode and rendering switches. |
 | Backend | Backend display and language options. |
 | Email | Mail transport and mail addresses. |
 | Backend dashboard support/contact | Support and contact data for the backend dashboard. |
 | Other settings | Remaining top-level settings. |
-| White Label Branding | License key and brand settings. See [Whitelabel](/administrator/whitelabel/whitelabel). |
+| White Label Branding | License key and brand settings. See [Whitelabel](../whitelabel/01-whitelabel.md). |
 
 ### Notes
 

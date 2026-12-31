@@ -72,7 +72,7 @@ A content part assigned to a custom block renders at the matching tag such as `{
 | --- | --- |
 | **Page title** | Base title used when no level or article title overrides it |
 | **Add to title** | Order of page title, level name and article name in the composed title |
-| **Break** | Separator between the title parts, default ` | ` |
+| **Break** | Separator between the title parts, default space, pipe, space |
 
 The title is composed automatically. There is no `{TITLE}` layout tag.
 

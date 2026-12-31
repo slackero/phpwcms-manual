@@ -39,7 +39,7 @@ The FAQ content part shows one question with its answer. Add one FAQ content par
 
 - The Question field is plain text. Use the Answer field for formatting, lists, and links.
 - Add one content part for each question. Use the same **Template** for all entries in one FAQ list.
-- The default layout does not print the content part title or subtitle.
+- The default template option uses `faq.tmpl` from the active template set, which prints the content part title and subtitle when they are filled. Only the built-in fallback and `default.tmpl` hide them.
 - A link in the caption takes priority over **Click enlarge**.
 - If you leave the image field empty, the FAQ entry shows only the question and answer.
 - Shipped accordion layouts let each entry open on its own. Cards show all content at once.

@@ -37,7 +37,7 @@ The Statistics module reports on data that other parts of phpwcms already store.
 - Click **Add missing aliases or descriptions** to open the maintenance page for missing aliases and descriptions.
 - The **Image aliases** card shows images in the file center and images without alias.
 - The **Content parts used** card counts active content parts by type. Click a content part name to list the articles that use it.
-- The **Expired articles** card lists articles whose end date has passed. Click a row or the pencil button to open the article.
+- The **Expired articles** card lists articles whose end date has passed and active articles with no end date. Click a row or the pencil button to open the article.
 
 ## Newsletter tab
 

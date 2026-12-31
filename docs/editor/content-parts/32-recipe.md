@@ -42,7 +42,7 @@ Salt
 
 - A line without `|` shows the whole line without an amount.
 - Write one ingredient per line. The amount and ingredient split at the first `|`.
-- Use `*` on its own line to start a new ingredient group.
+- Start a new ingredient group with `*` followed by the heading text on the same line, for example `* Dough`. A bare `*` produces an empty heading.
 - The difficulty value is passed to the layout as a number from 1 to 5.
 - The content part title and subtitle appear only when the selected layout prints them.
 - Energy is stored in kJ. The layout can also show the value in kcal.

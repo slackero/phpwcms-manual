@@ -46,5 +46,4 @@ Use the **WYSIWYG HTML** content part to add formatted text with the rich text e
 - You can leave optional custom fields empty. The template decides whether and how an empty field is shown.
 - The editor height is fixed, and longer text scrolls inside the editor area.
 - You can paste formatted content from other programs. Review the result, because the editor may keep or drop some formatting.
-- Wrap tag-like placeholders such as `{TITLE}` in backticks when you document them.
 - Use **HTML** for raw markup, **Plain text** for unformatted text, and **Text w/image** for text with an image.

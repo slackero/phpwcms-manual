@@ -27,7 +27,7 @@ The Frontend login content part adds login, logout, password reminder, registrat
 | Locale | Language and region for dates in the profile editor, such as `de` or `de_DE`. |
 | Validate login against | **User profile database**: accept frontend user profiles. **Backend user database**: accept backend users. **Accept email as login**: allow the email address in the login field. |
 | Frontend user profile | **Registration**: allow visitors to create a profile. **Managed by user**: allow visitors to edit their profile. |
-| Manage redirect | Page for the profile management link. Enter an alias, `aid=ID`, or `id=ID`, or use the article browser button. |
+| Alias, aid=ID, id=ID | Page for the profile management link. Enter an alias, `aid=ID`, or `id=ID`, or use the article browser button. |
 
 ### Forms and states
 

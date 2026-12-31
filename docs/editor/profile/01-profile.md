@@ -41,21 +41,20 @@ The card **Two-Factor Authentication (2FA)** protects your account with an addit
 
 ### Enable 2FA
 
-1. In the 2FA card, click **Setup Two-Factor Authentication**.
-2. Step **1. Scan QR Code with Authenticator App**: scan the QR code with your authenticator app, or enter the **Secret Key** manually.
-3. Step **2. Enter Verification Code**: enter the **6-digit code** from your authenticator app.
-4. Click **Confirm & Enable 2FA**.
-5. The card shows **Backup Recovery Codes** with eight single-use codes. Save the codes in a safe place, or use **Copy Codes** to copy them. The codes are shown only this one time.
+1. In the 2FA card, go to Step **1. Scan QR Code with Authenticator App**: scan the QR code with your authenticator app, or enter the secret key manually.
+2. In Step **2. Enter Verification Code**, enter the **6-digit code** from your authenticator app.
+3. Click **Confirm & Enable 2FA**.
+4. The card shows **Backup Recovery Codes** with eight single-use codes. Save the codes in a safe place, or use **Copy Codes** to copy them. The codes are shown only this one time.
 
 ### Disable 2FA
 
 1. In the 2FA card, enter your **Current password** in the field with the placeholder **Enter current password to disable**.
 2. Click **Disable 2FA**.
-3. The **2FA status** changes to **Disabled** and the stored backup codes are cleared.
+3. A success message confirms that two-factor authentication has been disabled. The stored backup codes are cleared and the setup form returns.
 
 ## Notes
 
-- **2FA status** shows **Enabled** or **Disabled** and, when enabled, how many backup recovery codes are still available.
+- When 2FA is enabled, the card shows a green **Enabled** badge and how many backup recovery codes are still available.
 - Every backup recovery code works once. If you lose access to your authenticator device, log in with one backup recovery code.
 - Changing your password sends a confirmation email to the account address.
 - The profile does not change group memberships, admin rights or structure level permissions. Ask an administrator for those changes.

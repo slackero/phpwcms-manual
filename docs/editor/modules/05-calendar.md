@@ -18,12 +18,11 @@ The page heading is **calendar** and the main panel is **calendar overview**. It
 - Click **today** to return to the current month.
 - Click the calendar-plus button on a day row to create an event on that day.
 - Click the pencil button on an event to edit it, and the delete button to remove it.
-- Use the calendar filter to search titles, tags, and descriptions. Status checkboxes limit the view to active or inactive entries.
 
 ## Create an event
 
 1. Open **Modules** > **calendar/events**.
-2. Click the calendar-plus button on the day row, or create a new calendar entry.
+2. Click the calendar-plus button on the day row.
 3. Fill in **what** and the date in **when**.
 4. Set **to** for the end date and time.
 5. Turn on **all day** when the event has no time.

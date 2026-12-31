@@ -27,7 +27,7 @@ Use the **Plain text** content part to add a text block without a rich text edit
 
 ## Formatting examples
 
-With **Plain text** as the format, a single line break becomes a line break on the page, and a blank line starts a new paragraph. Basic BBCode is recognized:
+With **Plain text** as the format, a single line break becomes a line break on the page, and a blank line starts a new paragraph. HTML is escaped and not interpreted. Basic BBCode is recognized: `[b]`, `[i]`, `[u]`, `[s]`, `[strong]`, `[em]`, `[p]`, `[br]`, and `[nowrap]`.
 
 ```text
 This is the first paragraph.
@@ -39,14 +39,9 @@ With **MarkDown**, you use Markdown syntax such as headings, lists, and emphasis
 
 ## Notes
 
-- **Plain text** format keeps your line breaks: a single line break becomes a line break on the page, and a blank line starts a new paragraph. HTML is escaped and not interpreted.
-- **Plain text** format also recognizes basic BBCode: `[b]`, `[i]`, `[u]`, `[s]`, `[strong]`, `[em]`, `[p]`, `[br]`, and `[nowrap]`.
-- **MarkDown** format converts Markdown syntax such as headings, lists, and emphasis.
-- **Textile** format converts Textile syntax.
 - Your text is stored exactly as typed. Leading and trailing whitespace is not removed.
-- You can use replacement tags in the text, for example `{TITLE}` or `{SUBTITLE}`, if the chosen template displays them. Wrap tag-like placeholders in backticks when you document them.
+- The template displays the content part title and subtitle above the text when they are filled. You cannot set them from the text area.
 - If a format is not available or the stored value is invalid, the output falls back to **Plain text**.
 - The editor highlighting follows the selected format, so you can spot syntax errors while typing.
-- The content part title and subtitle are filled from the article content part fields, not from the text area.
 - For formatted text with headings and inline styling, use the **WYSIWYG HTML** content part. For text mixed with an image, use **Text w/image**.
 - For source code that must be shown exactly as typed, use **Code**.

@@ -8,13 +8,13 @@ sidebar_position: 3
 
 Subscription lists group newsletter recipients, for example one list per topic or per language. Open **Communication** in the main menu and choose **Newsletter subscriptions** to view all lists, their subscriber counts and their actions.
 
-![Newsletter subscriptions overview with subscriber counts and list actions](/img/manual/communication-subscriptions/01-subscriptions.webp)
+![Newsletter subscriptions overview with empty list and Create new mailing list buttons](/img/manual/communication-subscriptions/01-subscriptions.webp)
 
 ## Subscription list
 
-The card **Overview Newsletter subscriptions** lists every list:
+The card **Overview Newsletter subscriptions** lists every list. When no subscription list exists yet, the card stays empty.
 
-- The row **All subscriptions** is always present and shows the number of all subscribers.
+- The row **All subscriptions** is present when at least one subscription list exists and shows the number of all subscribers.
 - Every other row shows the subscription name, the number of **Subscribers** and the actions for the list.
 
 Each list row offers these actions:
@@ -27,13 +27,13 @@ Each list row offers these actions:
 
 1. Open **Communication** and choose **Newsletter subscriptions**.
 2. Click **Create new mailing list**.
-3. Enter **Name**.
+3. The form **Add newsletter subscription** opens. Enter **Name**.
 4. Enter **Info** for the list description shown to subscribers.
-5. Click **Save subscription** to store the list, or **Cancel** to return to the overview without saving.
+5. Click **Add newsletter subscription** to store the list, or **Cancel** to return to the overview without saving.
 
 ## Edit a subscription list
 
-1. Click the pencil button of a list or the list name.
+1. Click the pencil button of a list or the list name. The form **Edit newsletter subscription** opens.
 2. Change **Name** or **Info**.
 3. Click **Save subscription**.
 
@@ -48,4 +48,4 @@ A list that still has subscribers cannot be deleted. Its trash button is disable
 
 - The active state of a list controls whether visitors can choose it in the newsletter subscription form on the website.
 - A newsletter issue sends only to the subscriptions selected in its **Subscription** field. **All subscriptions** sends to every verified subscriber.
-- Only backend users with newsletter permissions can open the page.
+- Only super admin users can open the page. The **Communication** menu also requires newsletter permissions in your usergroup.

@@ -55,14 +55,14 @@ Typical uses:
 - Replace custom `{MYTAG}` placeholders in the page markup.
 - Rewrite links or shortcodes after all content parts render.
 - Add generated markup to the page.
-- Register custom replacement tags for the final parsing pass.
+- Register custom replacement tags for a later parsing pass (requires `parse_html_mode` set to `after` or `before+after`).
 - Add scripts or styles to the page head.
 
 Render scripts run before the final device pass and before the meta and OpenGraph insertion. Markup they write still passes the remaining parsing steps.
 
 ## Custom replacement tags in render scripts
 
-A render script can register custom global replacement tags in the `globalRT` content entry. phpwcms replaces these tags in one final parsing pass. This lets a script add tags such as `{MYTAG}` to template or content markup and define their values at render time.
+A render script can register custom global replacement tags in the `globalRT` content entry. phpwcms replaces these tags in the `html_parser()` pass that also processes `globalRT`. With the default `parse_html_mode` value `before`, that pass runs before render scripts, so tags registered by a render script are not replaced. Set `parse_html_mode` to `after` or `before+after` to run the pass after render scripts, or replace the placeholders in `$content['all']` directly.
 
 ## Content part triggers
 
@@ -88,7 +88,7 @@ Module render scripts follow the same rules and use the same globals as scripts 
 | `$phpwcms` | Both | Configuration values and user agent data |
 | `$content` | Both | Structure data, main content, articles, content blocks |
 | `$content['all']` | Render only | Complete page markup |
-| `$content['globalRT']` | Render only | Custom replacement tags for the final pass |
+| `$content['globalRT']` | Render only | Custom replacement tags, replaced only when `parse_html_mode` includes `after` |
 | `$template_default` | Both | Classes, attributes and settings arrays |
 | `$block` | Both | Layout template settings and custom head entries |
 | `$pagelayout` | Both | Page layout values |
@@ -109,7 +109,7 @@ Both layers are off when their gate is disabled. A hardened public installation 
 | --- | --- |
 | Redirect or set context before rendering | `frontend_init` |
 | Modify final page markup | `frontend_render` |
-| Add a global replacement tag | `frontend_render` with `globalRT` |
+| Add a global replacement tag | `frontend_render` with `globalRT` (requires `parse_html_mode` `after` or `before+after`) |
 | Add content part values from the database record | Content part trigger |
 | Extend behavior for a module | Module init or render script |
 

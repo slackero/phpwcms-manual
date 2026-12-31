@@ -26,9 +26,11 @@ Use the **Rollover images** content part to show a large image with a row of sma
 | Image | Select the images from the file center. Use the arrow buttons to change the order. The first image is the large view. |
 | Caption | Enter one line per image. The line number matches the image number. The line is used as alt text, title and caption layer text. |
 | Zoom | Open the enlarged image in a popup window when a thumbnail is clicked. |
+| **Large reference image** |  |
 | Max width | Set the maximum width of the large image in pixels. |
 | Max height | Set the maximum height of the large image in pixels. |
 | Border | Set the border width of the large image in pixels. |
+| **Small reference images** |  |
 | Alignment | Choose **Horizontal** to place all thumbnails in one row, or **Vertical** to place one thumbnail per row. |
 | Cell position | Set the alignment of each thumbnail cell. Choose a combination of left, center or right and top, middle or bottom. |
 | Block w | Set the available width for the thumbnail row in pixels. |

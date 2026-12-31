@@ -10,7 +10,7 @@ Layout tags are placeholders in layout template block texts and page markup. A t
 
 Two notations exist: `{TAG}` inserts a value, optionally with parameters as `{TAG:parameter}`. `[TAG]…[/TAG]` keeps its content when the value exists, and `[TAG_ELSE]…[/TAG_ELSE]` renders when the value is empty.
 
-Tags work in layout template blocks and content part templates alike. Tags are case-insensitive.
+Tags work in layout template blocks and content part templates alike. Most tags are case-sensitive and must be written in uppercase; a few handlers accept mixed case, such as `{URL:…}` and `{SOCIAL_SHARE…}`.
 
 ## Content blocks
 
@@ -44,10 +44,10 @@ Each block also understands `[BLOCK]…[/BLOCK]` and `[BLOCK_ELSE]…[/BLOCK_ELS
 
 | Tag | Description |
 | --- | --- |
-| `{SITE}` | Absolute site URL including the installation folder; alias `{PHPWCMS_URL}` |
-| `{TEMPLATE}` | Relative template directory path; alias `{PHPWCMS_TEMPLATE}` |
+| `{SITE}` | Absolute site URL including the installation folder. `{PHPWCMS_URL}` is an alias only in `replaceGlobalRT()` contexts such as newsletter and verification mail. |
+| `{TEMPLATE}` | Relative template directory path. `{PHPWCMS_TEMPLATE}` is an alias only in `replaceGlobalRT()` contexts such as newsletter and verification mail. |
 | `{SITE_URL}` | Host name in mail and system contexts |
-| `{LAZY_LOADING}` | `loading="lazy" decoding="async"` or empty, per configuration |
+| `{LAZY_LOADING}` | `loading="lazy"`, `loading="eager"` or `loading="auto"` with `decoding="async"`; empty only when the setting is invalid or empty |
 | `{PHPWCMS_RESIZE_IMAGE}` | Image resizer path, or `im` when URL rewriting is on |
 
 ## Navigation and structure
@@ -73,11 +73,13 @@ Each block also understands `[BLOCK]…[/BLOCK]` and `[BLOCK_ELSE]…[/BLOCK_ELS
 | `{TIME_LONG}`, `{TIME_SHORT}` | Current time |
 | `{TIME_ARTICLE}` | Article time |
 | `{DATE:<format>}` | Current date in any PHP date format |
-| `{NOW:<format>}` | Current date; accepts `SET:<timestamp>` |
+| `{NOW:<format>}` | Current date; accepts lowercase `set=<timestamp>` |
 | `{LIVEDATE:<format>}` | Article start date |
 | `{KILLDATE:<format>}` | Article end date |
 | `{AUTHOR}` | Article author name or level fallback |
 | `{CATEGORY}` | Current level name |
+
+In page templates, date tags accept a lowercase `set=<timestamp>` suffix, for example `{DATE:d.m.Y set=1700000000}`. The uppercase `SET:<timestamp>` form is handled only by `replaceGlobalRT()` for `{DATE:…}` and `{GMDATE:…}` in mail contexts.
 
 ## Content selection
 
@@ -86,16 +88,16 @@ Each block also understands `[BLOCK]…[/BLOCK]` and `[BLOCK_ELSE]…[/BLOCK_ELS
 | `{SHOW_CONTENT:MODE,parameter}` | Pulls articles or content parts into any block |
 | `{RELATED:<count>}` | Articles sharing keywords with the current article |
 | `{RELATED:<count>:<opts>}` | Related articles with options |
-| `{NEW:<count>:<start>}` | Newest articles |
+| `{NEW:<count>[:<category-id>]}` | Newest articles; the optional structure-level category ID limits the list |
 | `{KEYWORD:<keywords>}` | Turns a keyword list into links to matching articles |
-| `{URL:<url>}` | Includes the body of an external HTML page; accepts `,CACHE=<seconds>` |
-| `{BROWSE:UP:<text>}` | Link to the parent level; `{BROWSE:NEXT:<text>,<catdown>}` and `{BROWSE:PREV:<text>,<catup>}` link to the next and previous article |
+| `{URL:<url>}` | Includes the body of an external HTML page. Disabled unless `enable_url_rptag = true`. Cache with a space: `{URL:<url> CACHE=<seconds>}`. |
+| `{BROWSE:UP:<text>}` | Link to the parent level; `{BROWSE:NEXT:<text>:<catdown>}` and `{BROWSE:PREV:<text>:<catup>}` link to the next and previous article; the flag `0` or `1` controls descending into sublevels |
 
-`SHOW_CONTENT` modes include `AS`, sort variants such as `ASL`, `AST` and `ASC` with optional `D` for descending or `R` for random, `CP` for content part IDs, `CPS`, `CPC`, `CPAD`, `CPAS` and `CPASD`. The form `AS:<count>|<list template>` limits the count and selects a list template.
+`SHOW_CONTENT` modes include `AS`, sort variants such as `ASL`, `AST`, `ASC` and `ASR` (random), optional `D` on the sort variants for descending, `CP` for content part IDs, `CPS`, `CPC`, `CPAD`, `CPAS` and `CPASD`. Append pipe options to the `AS` mode: `{SHOW_CONTENT:AS|5,new}` limits the count, and `{SHOW_CONTENT:AS|5|template.tmpl,…}` also selects a list template.
 
 ```text
 {SHOW_CONTENT:CP,12,15}
-{NEW:5:0}
+{NEW:5}
 {RELATED:3}
 ```
 
@@ -135,13 +137,13 @@ Print and PDF views use the active set's `print.tmpl` or `pdf.tmpl`.
 Head injection comments place scripts and stylesheets in the page head:
 
 ```html
-<!-- JS: jquery.ui.slider -->
-<!-- JS: ready| myInit(); -->
+<!-- JS: fancybox -->
+<!-- JS: ready myInit(); -->
 <!-- CSS: my-extension.css -->
 <!-- CSS: body{margin:0} -->
 ```
 
-A file path ending in `.js` or `.css` links an external file relative to the template path. A plain JavaScript line without a prefix emits inline code once per unique code. CSS without the `.css` extension becomes an inline style block.
+A `.js` or `.css` path is emitted as written. Use `{TEMPLATE}` or a root-relative path for script and stylesheet files; a bare `.css` name resolves under `template/inc_css/`. A JS value that contains `;`, `//` or `/*` is treated as inline code and emitted once per unique code; prefix it with `ready`, `domready` or `onload` (followed by whitespace or `:`) to merge it into the DOM-ready block. Any other JS value is treated as a plugin name from `template/lib/jquery/plugin/`. CSS without the `.css` extension becomes an inline style block.
 
 With frontend language parsing enabled, `[LANG:de]…[/LANG:de]` and the legacy `[de]…[/de]` keep content for the active frontend language. The token `@@Text@@` resolves against the translation tables when translation token parsing is enabled.
 

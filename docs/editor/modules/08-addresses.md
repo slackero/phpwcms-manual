@@ -24,7 +24,7 @@ The Addresses module manages company and contact records in the backend. Public,
 
 The page heading is **phpwcms address management**. The list shows **Company/Name**, **City**, **C**, **S**, and **Actions**.
 
-- Type in the search field to filter by name or company.
+- Type in the search field to filter by first name, last name, company, city, zip code, street, addition, or email.
 - Select a country in the **- Country -** filter to limit the list.
 - Use the status buttons to switch between active and inactive entries.
 - Choose the number of rows per page in the list selector.

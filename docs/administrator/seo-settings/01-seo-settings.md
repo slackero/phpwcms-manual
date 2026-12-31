@@ -26,10 +26,11 @@ Open **System → Configuration** and expand **URLs & aliases**:
 | `force301_id2alias` | `false` | Redirects requests by article or structure ID to the alias. |
 | `force301_2struct` | `false` | Redirects to the structure level when the level contains exactly one article. |
 | `remove_empty_get_vars` | `true` | Removes empty GET parameters from URLs. |
-| `log_404error` | `false` | Logs 404 hits so you can create redirects from them. |
 | `disable_next_prev` | `false` | Suppresses the previous and next link tags from content part pagination. |
 
 Change the values and click **Save values**. URL rewriting needs rewrite rules on the web server. Ask your hosting provider when rewritten URLs do not resolve.
+
+`log_404error` (default `false`) logs 404 hits so you can create redirects from them. It is in the **Content defaults** group, not in **URLs & aliases**.
 
 ## Rebuild aliases
 
@@ -69,7 +70,7 @@ The per-article and per-level OpenGraph switch overrides the defaults. The share
 - A level or article is listed in the sitemap only when its **Sitemap** checkbox is set.
 - The sitemap output is cached for 12 hours in the private storage cache folder. Delete that file to regenerate it immediately.
 - Custom sitemap entries use the provided sitemap templates in the configuration directory.
-- The shipped `robots.txt`, `ai.txt`, and `llms.txt` examples are plain files in the document root. Copy and adapt them for your domain.
+- The shipped crawler files in the document root are plain files. `example.robots.txt` is an example to copy as `robots.txt`, while `ai.txt` and `llms.txt` are active files. Adapt them for your domain.
 
 ## Notes
 

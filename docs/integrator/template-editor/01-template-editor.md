@@ -22,13 +22,13 @@ The template editor edits a layout template. A layout template holds the HTML sk
 | Field | Purpose |
 | --- | --- |
 | **Name** | Label shown in the template list |
-| **Set as default** | Used for structure levels without a selected template |
+| **Default** | Used for structure levels without a selected template |
 | **Layout** | Page layout used to assemble the blocks |
 | **Template set** | Fallback templates and framework assets from `template/sets/<slug>/` |
 | **Treat as OnePage template** | Links all structure levels as `#<alias>` anchors on one page |
-| **Overwrite** | File from `template/inc_settings/template_default/` that overrides template defaults |
+| **Settings** | File from `template/inc_settings/template_default/` that overrides template defaults |
 | **CSS file** | Multi-select of files from `template/inc_css/`; each file renders as a stylesheet link |
-| **Frontend login URL** | Redirect target for registered-only levels; `{SITE}` is replaced by the site URL |
+| **FE login url** | Redirect target for registered-only levels; `{SITE}` is replaced by the site URL |
 
 Changing the page layout can change the available blocks. The editor shows a warning and asks for confirmation when block-relevant differences exist.
 
@@ -65,11 +65,11 @@ The block texts also accept navigation tags such as `{NAV_LIST_UL:…}`, site ta
 | Field | Purpose |
 | --- | --- |
 | **HTML head** | Markup emitted into the page head as written, such as meta tags, links and scripts |
-| **JavaScript library** | Base JavaScript library for the template |
-| **Load library permanently** | Loads the base library on every page |
+| **JS Library** | Base JavaScript library for the template |
+| **Always load** | Loads the base library on every page |
 | **Use CDN** | Loads the JavaScript library from a CDN when available |
 | **Js onload** | JavaScript calls merged into the DOM-ready block |
-| **frontend.js** | Always loads `template/inc_js/frontend.js` |
+| **Load frontend.js (more for historical reasons)** | Always loads `template/inc_js/frontend.js` |
 
 An invalid library value falls back to `jquery-3.8-migrate`.
 
@@ -79,7 +79,7 @@ The editor offers enable switches and ID fields for Google Analytics with gtag.j
 
 | Service | Required values |
 | --- | --- |
-| Google Analytics | Enable switch, measurement ID, optional anonymize IP and cookie options |
+| Google Analytics | Enable switch, **Tracking ID** (legacy `UA-XXXXX-Y` placeholder), optional anonymize IP and cookie options |
 | Google Tag Manager | Enable switch and container ID |
 | Matomo / Piwik | Enable switch, host URL without scheme and site ID |
 
@@ -94,12 +94,12 @@ The editor supports two consent variants. When both are enabled, version 3 takes
 | Version 2 | Message, dismiss, more and link texts, link target and theme |
 | Version 3 | Enable, reload on change, button and modal texts, theme, modal layout and per-category texts |
 
-Version 3 categories are general, necessary, functionality, analytics, marketing, social and more. Each category has an active flag, a title and a description. Translations load from `template/lib/cookieconsent3/lang/<lang>.json` with English fallback.
+Version 3 categories are General, Necessary, Functional, Analytics, Marketing, Social and More. Each category has an active flag, a title and a description. Translations load from `template/lib/cookieconsent3/lang/<lang>.json` with English fallback.
 
 | Option | Purpose |
 | --- | --- |
 | **Do not track** | Evaluates the browser Do not track header |
-| **Require consent** | Blocks script rendering until the consent cookie with the configured name and value exists |
+| **Deactivate tracking code without consent** | Suppresses tracking scripts until the consent cookie with the configured name and value exists. Other script rendering is not affected. |
 
 ## Save, copy and delete
 

@@ -6,7 +6,7 @@ sidebar_position: 13
 
 # Glossary
 
-The Glossary module stores term definitions and highlights matching keywords on frontend pages as tooltips. It also provides a **Plug-in** content part that lists glossary terms with an alphabet filter. Open **Modules** in the main menu and choose **Glossary**.
+The Glossary module stores term definitions and turns explicit glossary tags in frontend content into tooltips. It also provides a **Plug-in** content part that lists glossary terms with an alphabet filter. Open **Modules** in the main menu and choose **Glossary**.
 
 ![Glossary backend with Create glossary entry button, search, and Title, Keyword, Tag, and Actions columns](/img/manual/glossary/01-glossary.webp)
 
@@ -18,7 +18,7 @@ The Glossary module stores term definitions and highlights matching keywords on 
 4. Enter the comma-separated keywords in **Glossary keyword**.
 5. Fill in **Glossary tag** when you filter entries by tag.
 6. Write the definition in **Glossary description**.
-7. Turn on **Tag glossary keyword in frontend** to highlight matching keywords on pages.
+7. Turn on **Tag glossary keyword in frontend** to make the entry available for glossary tags on pages.
 8. Turn on **Activated** and save the entry.
 
 ## List view
@@ -38,7 +38,7 @@ The list shows **Title**, **Keyword**, **Tag**, and **Actions**.
 | Glossary keyword | Comma-separated keywords that trigger the tooltip. |
 | Glossary tag | Tag for filtering in the glossary content part. |
 | Glossary description | Definition text shown in the tooltip and lists. |
-| Tag glossary keyword in frontend | Highlights matching keywords on frontend pages. |
+| Tag glossary keyword in frontend | Required for glossary tags: only entries with this flag on resolve into tooltips. |
 | Activated | Entry state. Inactive entries do not appear on the frontend. |
 
 ## Use the Glossary content part
@@ -56,20 +56,20 @@ The list shows **Title**, **Keyword**, **Tag**, and **Actions**.
 | Glossary tag | Shows only entries with this tag. |
 | No entry found text | Message shown when the filter returns no entries. |
 
-## Frontend highlighting
+## Frontend tooltips
 
-Active entries with **Tag glossary keyword in frontend** on replace keyword matches in page text with a tooltip. You can also mark terms directly in content with the glossary tag:
+Mark a term in content with the glossary tag:
 
 ```text
 [glossary CMS]content management system[/glossary]
 ```
 
-The matching entry supplies the title and description for the tooltip. When several entries match, the entry with the most matching keywords wins. The tooltip uses the CSS class `glossary` on the output element.
+The module turns this markup into a tooltip. The keyword between `[glossary ` and `]` must match one keyword of an active entry that has **Tag glossary keyword in frontend** on. The matching entry supplies the title and description for the tooltip. The visible text between the tags is wrapped in an element with the CSS class `glossary`. The module does not scan page text for keywords automatically; only explicit glossary tags create tooltips.
 
 ## Notes
 
 - A tooltip needs an active entry with **Tag glossary keyword in frontend** on.
-- Keyword matching is exact per comma-separated keyword. Use the keyword forms that appear in your text.
-- The glossary content part lists entries and supports the alphabet filter. It does not replace the automatic highlighting.
+- Keyword matching is exact per comma-separated keyword. The glossary tag must use the exact keyword form of the entry.
+- The glossary content part lists entries and supports the alphabet filter. It does not add glossary tags to page text.
 - Glossary text also participates in the frontend search.
 - For the content part form, add the **Plug-in** content part and choose the glossary module.

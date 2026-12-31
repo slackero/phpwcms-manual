@@ -36,9 +36,9 @@ Use the **HTML5/Flash media player** content part to add a media player for vide
 | Autostart | Start playback as soon as the page loads. |
 | Loop | Repeat the media after it ends. |
 | Hide HTML5 download button | Hide the download button in the player controls. |
-| Preload | Set how the browser loads the media: **auto**, **metadata** or **none**. |
+| Preload | Set how the browser loads the media: **Automatic**, **Metadata**, or **Off**. |
 | Skin HTML5 | Choose the style of the HTML5 player controls. |
-| Controlbar | Choose **bottom**, **over** or **none** for the control bar. **none** hides the bar. |
+| Controlbar | Choose **Default**, **Hide**, or **Over** for the control bar. **Hide** hides the bar. |
 | Volume | Set the start volume from 0 to 100. The value 0 starts the player muted. |
 | Background color (HEX) | Set the background color of the Flash control bar. |
 | Foreground color (HEX) | Set the text and icon color of the Flash control bar. |

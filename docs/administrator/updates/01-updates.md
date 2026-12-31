@@ -44,7 +44,7 @@ The updater performs these steps:
 
 1. Dumps the database to the backup folder.
 2. Downloads the release package from GitHub and verifies its file list.
-3. Plans added, modified, and deleted files and skips your configuration, templates, storage, and uploaded files.
+3. Plans added, modified, and deleted files. It skips `include/config/`, `include/vendor-mpdf/`, `filearchive/`, `content/`, `upload/`, `setup/`, and selected root files (`.htaccess`, `robots.txt`). Template files are part of the release and are updated.
 4. Applies the file changes in maintenance mode.
 5. Updates the database schema.
 6. Records the run in **Update history**.
@@ -57,7 +57,7 @@ The updater requires:
 
 When migrations are pending, log in to the backend once to run them before you update. Installs at version 2.0.0 or older use the standalone upgrade script or a manual archive upgrade instead.
 
-The update panel offers a field for the private storage path. Set an absolute path when the configured storage root is not writable.
+The System Update panel has no private storage path field. Change `storage_path` in the **Paths** configuration group when the configured storage root is not writable.
 
 ## Restore a previous version
 
