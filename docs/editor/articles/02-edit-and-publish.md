@@ -39,7 +39,7 @@ Click the pencil button next to the article title to open the basic details agai
 
 On the **Settings** tab:
 
-1. Check or clear **Active**. An active article is published on the website; an inactive article is hidden from visitors.
+1. Switch **Active** on or off. An active article is published on the website; an inactive article is hidden from visitors.
 2. Optional: set a **From** date to publish the article later, or an **Ends** date to hide it after a date.
 3. Optional: change **Sort value** or **Prioritization** to influence where the article appears.
 4. Review the **Status** switches: **Sitemap**, **No search**, **RSS**, **Allow Social Sharing**, and **Available after end date (archive)**.
