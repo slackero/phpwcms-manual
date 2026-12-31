@@ -18,8 +18,8 @@ Every level row in the structure tree has an **Actions** menu. Use it to add lev
    | ------ | ------------ |
    | **Insert structure level** | Opens the level form. The new level is placed inside the current level. |
    | **Create new article** | Opens the article form with this level already selected. |
-   | **Copy structure level** | Marks the level for copying. Click the paste arrow on another level to copy it there together with its articles and child levels. |
-   | **Cut structure level** | Marks the level for moving. Click the paste arrow on another level to move it there. |
+   | **Copy structure level** | Marks the level for copying. Open the **Actions** menu of another level and choose **Paste in structure level** to copy it there together with its articles and child levels. |
+   | **Cut structure level** | Marks the level for moving. Open the **Actions** menu of another level and choose **Paste in structure level** to move it there. |
    | **Sort up** | Moves the level one position up among its neighbors. |
    | **Sort down** | Moves the level one position down among its neighbors. |
    | **Delete structure level** | Marks the level and everything inside it as deleted. |

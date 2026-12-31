@@ -23,7 +23,11 @@ const config: Config = {
   projectName: 'phpwcms-manual',
 
   onBrokenLinks: 'throw',
-  onBrokenMarkdownLinks: 'throw',
+  markdown: {
+    hooks: {
+      onBrokenMarkdownLinks: 'throw',
+    },
+  },
 
   i18n: {
     defaultLocale: 'en',
@@ -60,7 +64,7 @@ const config: Config = {
   ],
 
   themeConfig: {
-    image: 'img/phpwcms-logo.png',
+    image: 'img/phpwcms-social-card.png',
     colorMode: {
       respectPrefersColorScheme: true,
     },

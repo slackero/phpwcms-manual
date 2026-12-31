@@ -137,3 +137,52 @@ test('fails on orphan file in static/img/manual', () => {
   assert.equal(res.status, 1);
   assert.match(res.stdout, /orphan|unreferenced/i);
 });
+
+test('ignores image syntax inside fenced code blocks', () => {
+  const root = makeRepo({
+    docs: {
+      'guide.md': [
+        'Example:',
+        '',
+        '```markdown',
+        '![Shot](/img/manual/guide/01-shot.webp)',
+        '```',
+        '',
+      ].join('\n'),
+    },
+  });
+  const res = runCli(root);
+  assert.equal(res.status, 0, res.stdout + res.stderr);
+});
+
+test('fails on symlink escaping static/img/manual', () => {
+  const root = makeRepo({
+    docs: {'guide.md': '![Shot](/img/manual/guide/01-shot.webp)\n'},
+    images: {'guide/real.webp': WEBP_HEADER},
+  });
+  const outside = path.join(root, 'outside.webp');
+  fs.writeFileSync(outside, WEBP_HEADER);
+  const link = path.join(root, 'static', 'img', 'manual', 'guide', '01-shot.webp');
+  fs.symlinkSync(outside, link);
+  const res = runCli(root);
+  assert.equal(res.status, 1);
+  assert.match(res.stdout, /symlink|outside/i);
+});
+
+test('fails on multi-line HTML img tag in markdown', () => {
+  const root = makeRepo({
+    docs: {
+      'guide.md': '<img\n  src="/img/manual/guide/01-shot.webp"\n  alt="Shot">\n',
+    },
+    images: {'guide/01-shot.webp': WEBP_HEADER},
+  });
+  const res = runCli(root);
+  assert.equal(res.status, 1);
+  assert.match(res.stdout, /html|<img/i);
+});
+
+test('fails with usage error when --root has no value', () => {
+  const res = spawnSync(process.execPath, [scriptPath, '--root'], {encoding: 'utf8'});
+  assert.equal(res.status, 2);
+  assert.match(res.stderr, /--root requires/i);
+});

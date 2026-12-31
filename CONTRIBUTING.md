@@ -10,6 +10,9 @@ not belong here.
 ### Page structure
 
 - One page per task or per content part type.
+- Sidebars are defined explicitly in `sidebars.ts`: add every new page to the
+  matching category's `items` list there, otherwise the page stays reachable
+  by URL only.
 - Frontmatter has exactly three keys: `title`, `description`, `sidebar_position`.
 - One `# H1` heading equal to the `title`.
 - `##` for sections, `###` for sub-blocks. Do not go deeper on one page.
@@ -40,7 +43,7 @@ not belong here.
   form.
 - Path: `static/img/manual/<page-slug>/<NN>-<what>.webp`.
   `<page-slug>` is the page file name without the `NN-` prefix and `.md`
-  extension. Example: `static/img/manual/articles/03-select-content-part.webp`.
+  extension. Example: `static/img/manual/create-article/03-select-content-part.webp`.
 - Reference in Markdown: `![Alt text](/img/manual/<page-slug>/<file>.webp)`.
   Alt text is always non-empty and describes what the screenshot shows.
 - `NN` orders images on the page.
@@ -67,6 +70,7 @@ No Markdown change is needed when the content stays the same:
 ### Pull request checklist
 
 - Page follows the authoring rules above.
+- New page is listed in `sidebars.ts` next to related pages.
 - Screenshots are WebP, under 300 KB, show no personal data, and were replaced
   at the same path.
 - `npm run build` passes locally.
