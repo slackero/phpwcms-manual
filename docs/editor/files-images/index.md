@@ -8,4 +8,6 @@ sidebar_position: 0
 
 Upload, organize and edit files and images.
 
-Content follows.
+- [File center](01-file-center.md)
+- [Upload files](02-upload-files.md)
+- [Multiple file upload](03-multiple-upload.md)

@@ -1,11 +1,13 @@
 ---
 title: "Messaging"
-description: "Send messages to other backend users."
+description: "Newsletter pages under the Communication menu."
 sidebar_position: 0
 ---
 
 # Messaging
 
-Send messages to other backend users.
+Newsletter pages under the Communication menu.
 
-Content follows.
+- [Newsletter](01-newsletter.md)
+- [Newsletter subscribers](02-subscribers.md)
+- [Newsletter subscriptions](03-subscriptions.md)

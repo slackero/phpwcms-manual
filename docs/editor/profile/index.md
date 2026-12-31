@@ -8,4 +8,4 @@ sidebar_position: 0
 
 Change your own account settings.
 
-Content follows.
+- [Profile](01-profile.md)

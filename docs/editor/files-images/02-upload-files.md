@@ -1,0 +1,52 @@
+---
+title: Upload files
+description: Upload a single file with its title, description, copyright, alternative text, tags and status settings.
+sidebar_position: 2
+---
+
+# Upload files
+
+Use the upload form to add a single file to a file center folder and to describe it directly. The stored file gets an entry in the file list with all metadata you enter here.
+
+![Upload form with directory, file selection, metadata fields and status switches](/img/manual/upload-files/01-upload-form.webp)
+
+1. Open **Files** in the main menu and choose **File center**.
+2. Click the upload button in the toolbar of **Private files** to upload into the root directory, or open the action menu of a folder and choose **Upload file**.
+3. Choose the target in **Directory** and select the file in **Upload**.
+4. Fill in the metadata, check the status switches and click **Upload files**.
+5. Click **Close** to return to the file list without uploading.
+
+## Fields
+
+| Field | Purpose |
+| --- | --- |
+| Directory | Target folder for the upload. **Root directory** is the base level of your private files. |
+| Upload | The file to upload. You upload one file per submit. |
+| IPTC data | Checkbox **Use for caption, copyright etc. as long yet unset** fills title, description, copyright and alternative text from the IPTC data of an image, but only for fields that are still empty. |
+| Title (attribute) | Title of the file and title attribute for files shown in content parts. |
+| Description | Longer description of the file. |
+| Copyright | Copyright note for the file. |
+| Alternative text | Alternative text for images. |
+| Keywords | Predefined keyword categories. A category marked **Required (select at least one file)** needs a selected value. |
+| Additional | Short additional info line for the file. |
+| Tags | Free tags for the file. Enter a term and confirm with the tab key; existing tags are suggested. |
+| Sorting | Sort value inside the folder. Files with the same value sort by name. |
+| Status | Switches **Active**, **Secured frontend download only**, **Public** and **Allow download in gallery**. |
+| Replace eponymous files | When an active file with the same name exists in the target folder, the upload replaces its content and keeps the file ID and link. |
+
+The switches work as follows:
+
+- **Active** makes the file visible in listings. Inactive files stay in the file center but are not offered.
+- **Public** shows the file in the public file list and makes it available to other backend users.
+- **Secured frontend download only** restricts frontend downloads to visitors who are logged in.
+- **Allow download in gallery** marks the file for download handling in galleries.
+- **Replace eponymous files** replaces the content of a file with the same name instead of adding a second file. The old upload stays in the trash can as a replaced file, and cached thumbnails of the replaced file are cleared.
+
+When the site allows more than one language, the metadata fields show one tab per language. The **Default** tab holds the default language, and the other tabs hold translations of the title, description, copyright and alternative text.
+
+## Notes
+
+- Files named `.htaccess`, `web.config`, `lighttpd.conf` or `nginx.conf`, and names that start with a dot, are rejected for security reasons.
+- Files without an extension and files with an extension outside the allowed upload list are rejected with a message that names the allowed extensions.
+- The upload size is limited by the server upload limit and by the configured maximum file size. A larger file is rejected with a message that names the maximum allowed size.
+- If a file with the same name exists in the target folder and **Replace eponymous files** is off, the upload is rejected with a message that names the existing file.
