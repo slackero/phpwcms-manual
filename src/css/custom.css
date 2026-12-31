@@ -35,7 +35,8 @@
 }
 
 .navbar__logo {
-  height: 3rem;
+  flex: none;
+  height: 2.5rem;
 }
 
 /* Same gap between brand and first menu item as between menu items. */
