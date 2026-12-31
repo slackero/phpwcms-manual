@@ -50,7 +50,7 @@
   height: 100%;
 }
 
-.markdown img {
+.markdown p > img {
   border: 1px solid var(--ifm-color-emphasis-300);
   border-radius: var(--ifm-global-radius);
 }
