@@ -9,7 +9,11 @@ const sidebars: SidebarsConfig = {
       label: 'Getting started',
       link: {type: 'doc', id: 'getting-started/index'},
       collapsible: false,
-      items: [],
+      items: [
+        'getting-started/install',
+        'getting-started/login',
+        'getting-started/backend-tour',
+      ],
     },
   ],
 
