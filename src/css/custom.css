@@ -29,9 +29,17 @@
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 }
 
-/* Keep the phpwcms wordmark readable in the navbar at a compact height. */
+/* Give the phpwcms wordmark room in the navbar. */
+:root {
+  --ifm-navbar-height: 4.75rem;
+}
+
 .navbar__logo {
-  height: 2.25rem;
+  height: 3rem;
+}
+
+.navbar__inner {
+  gap: 0.5rem;
 }
 
 .navbar__logo img {
