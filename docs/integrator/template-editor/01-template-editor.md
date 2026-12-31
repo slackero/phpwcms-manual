@@ -83,7 +83,7 @@ The editor offers enable switches and ID fields for Google Analytics with gtag.j
 | Google Tag Manager | Enable switch and container ID |
 | Matomo / Piwik | Enable switch, host URL without scheme and site ID |
 
-Tracking scripts render only when a matching ID is set. They respect the *Do not track* setting.
+Tracking scripts render only when a matching ID is set.
 
 ## Cookie consent
 
@@ -98,7 +98,6 @@ Version 3 categories are General, Necessary, Functional, Analytics, Marketing, S
 
 | Option | Purpose |
 | --- | --- |
-| **Do not track** | Evaluates the browser Do not track header |
 | **Deactivate tracking code without consent** | Suppresses tracking scripts until the consent cookie with the configured name and value exists. Other script rendering is not affected. |
 
 ## Save, copy and delete

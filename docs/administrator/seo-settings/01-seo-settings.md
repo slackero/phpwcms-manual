@@ -22,7 +22,6 @@ Open **System → Configuration** and expand **URLs & aliases**:
 | `alias_allow_utf8` | `1` | Keeps UTF-8 special characters in aliases. The character set must be UTF-8. |
 | `alias_auto_path` | `0` | Builds aliases from the structure path, for example `folder/folder/article`. Requires `alias_allow_slash`. |
 | `allow_empty_alias` | `false` | When `true`, leaves the alias empty when the field is left empty. |
-| `reserved_alias` | empty | List of alias names that may never be used. |
 | `force301_id2alias` | `false` | Redirects requests by article or structure ID to the alias. |
 | `force301_2struct` | `false` | Redirects to the structure level when the level contains exactly one article. |
 | `remove_empty_get_vars` | `true` | Removes empty GET parameters from URLs. |
@@ -30,7 +29,7 @@ Open **System → Configuration** and expand **URLs & aliases**:
 
 Change the values and click **Save values**. URL rewriting needs rewrite rules on the web server. Ask your hosting provider when rewritten URLs do not resolve.
 
-`log_404error` (default `false`) logs 404 hits so you can create redirects from them. It is in the **Content defaults** group, not in **URLs & aliases**.
+`log_404error` (default `false`) logs 404 hits so you can create redirects from them. It is in the **Content defaults** group, not in **URLs & aliases**. `reserved_alias` (default empty) lists alias names that may never be used and belongs to the **Other settings** group.
 
 ## Rebuild aliases
 

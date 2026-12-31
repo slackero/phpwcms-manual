@@ -10,7 +10,7 @@ Layout tags are placeholders in layout template block texts and page markup. A t
 
 Two notations exist: `{TAG}` inserts a value, optionally with parameters as `{TAG:parameter}`. `[TAG]…[/TAG]` keeps its content when the value exists, and `[TAG_ELSE]…[/TAG_ELSE]` renders when the value is empty.
 
-Tags work in layout template blocks and content part templates alike. Most tags are case-sensitive and must be written in uppercase; a few handlers accept mixed case, such as `{URL:…}` and `{SOCIAL_SHARE…}`.
+Tags work in layout template blocks and content part templates alike. Most tags are case-sensitive and must be written in uppercase; only a few handlers accept mixed case, such as `{URL:…}`.
 
 ## Content blocks
 

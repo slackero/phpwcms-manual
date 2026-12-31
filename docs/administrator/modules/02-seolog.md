@@ -8,7 +8,7 @@ sidebar_position: 2
 
 The SEO Log module lists visitors that arrived from search engine results. Each row combines repeated hits for one domain and query, so you can see which search engines refer visitors and which search terms they use. The log is filled automatically when visitors click a search result.
 
-![SEO Log module listing with search filter, pagination, and referrer table](/img/manual/seolog/01-seolog.webp)
+![SEO Log module listing with search filter and empty result table](/img/manual/seolog/01-seolog.webp)
 
 ## View the log
 

@@ -22,7 +22,7 @@ Use the **Link list** content part to add a list of links. You enter one entry p
 | Field | Purpose |
 | --- | --- |
 | Template | Select a content part template from the list, or leave it empty to use the default. |
-| Link list | Enter one entry per line in the form `name | link | title`. The title is optional. |
+| Link list | Enter one entry per line in the form `name \| link \| title`. The title is optional. |
 
 ## Line syntax
 

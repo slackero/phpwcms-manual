@@ -8,7 +8,7 @@ sidebar_position: 3
 
 A template set packages fallback templates, template defaults and framework assets for one CSS framework. Each layout template selects one template set.
 
-![Template set list in the phpwcms backend](/img/manual/template-sets/01-template-sets.webp)
+![Template set selector in the template editor](/img/manual/template-sets/01-template-sets.webp)
 
 ## Built-in template sets
 

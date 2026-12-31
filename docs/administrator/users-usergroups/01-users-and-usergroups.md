@@ -12,7 +12,7 @@ Open **Admin → User administration** to manage accounts and **Admin → User g
 
 ![User overview listing backend and frontend accounts](/img/manual/users-and-usergroups/01-users.webp)
 
-![User groups page with the group editor and group overview](/img/manual/users-and-usergroups/02-usergroups.webp)
+![User groups page with the group overview list](/img/manual/users-and-usergroups/02-usergroups.webp)
 
 ## Backend and frontend users
 

@@ -23,7 +23,7 @@ The Recipe content part stores one recipe with ingredients, times, nutrition, di
 | --- | --- |
 | Keywords | Comma-separated keywords for categories and filters. Reuse keywords from earlier recipes with the keyword picker. |
 | Template | Layout of the recipe. |
-| Zutaten (Ingredients) | Ingredient lines. A line starting with `*` starts a group heading. A `|` separates amount and ingredient. |
+| Zutaten (Ingredients) | Ingredient lines. A line starting with `*` starts a group heading. A `\|` separates amount and ingredient. |
 | Zuber.Zeit (Preparation time) | Preparation time in minutes, plus optional **Addition** text. |
 | Nährwert (Nutritional value) | Energy value in kJ, plus optional **Addition** text. |
 | Schwierigkeit (Difficulty) | Difficulty from 1 to 5. |

@@ -85,7 +85,7 @@ phpwcms adds a base element when `base_href` is set (`true` uses the installatio
 
 ## Adding meta from scripts
 
-Frontend render scripts register additional head entries with these values:
+Frontend render scripts register additional head entries with `set_meta($name, $content, $type, $return, $allow_multiple)`:
 
 | Value | Default | Description |
 | ----- | ------- | ----------- |

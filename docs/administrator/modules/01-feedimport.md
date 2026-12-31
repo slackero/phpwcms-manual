@@ -8,7 +8,7 @@ sidebar_position: 1
 
 The Feed to article module imports items from an RSS or Atom feed as articles. You create a feed source, choose the target structure level and templates, and run imports by requesting the import trigger URL. The module does not schedule imports itself.
 
-![Feed to article module listing with feed sources and action buttons](/img/manual/feedimport/01-feedimport.webp)
+![Feed to article module listing (empty search result)](/img/manual/feedimport/01-feedimport.webp)
 
 ## Create a feed source
 

@@ -47,7 +47,7 @@ All parameters are comma separated. Unset trailing parameters can be left empty 
 | `HCSS` / `HCSSP` | Horizontal sample CSS menu, optionally with parent link. |
 | `VCSS` / `VCSSP` | Vertical sample CSS menu, optionally with parent link. |
 
-`HCSS*` and `VCSS*` emit a wrapping `<div class="hcss_menu">` or `<div class="vcss_menu">` scaffold (lowercased type plus `_menu`) intended as a starting point for your own CSS.
+`HCSS`, `HCSSP`, `VCSS` and `VCSSP` emit a wrapping `<div class="hcss_menu">`, `<div class="hcssp_menu">`, `<div class="vcss_menu">` or `<div class="vcssp_menu">` scaffold (lowercased type plus `_menu`) intended as a starting point for your own CSS.
 
 ## Article menu options
 
@@ -61,7 +61,7 @@ The 9th parameter is used only by types containing `A`. It is pipe separated, wi
 | ---- | ------ | ------- |
 | 1 | integer start depth | Article menu renders from this recursion depth onward; empty or `0` renders at every depth. |
 | 2 | `W×H[×1]` | Article summary image size; the trailing `×1` enables cropping. |
-| 3 | `description[:N]`, `menutitle[:N]`, `teaser[:N]`, `teaser:HTML` | Text source: summary description, article menutitle (falling back to the title) or teaser text; positive `N` = word limit, negative `N` = character limit. |
+| 3 | `description[:N]`, `menutitle[:N]`, `teaser[:N]`, `teaser:HTML` | Text source: summary description, article menutitle or teaser text; the link text falls back to the article title when no menutitle is set. Positive `N` = word limit, negative `N` = character limit. |
 | 4 | `inside` | Render the summary span inside the link instead of after it. |
 | 5 | HTML | Custom wrap template for the summary with `[%IMAGE%]`, `[%IMAGE_NAME%]` and `[%TEXT%]` placeholders; default is `<span class="amenu-extended">…</span>`. |
 

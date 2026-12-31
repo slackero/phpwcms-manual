@@ -40,7 +40,7 @@ The switches work as follows:
 - **Public** shows the file in the public file list and makes it available to other backend users.
 - **Secured frontend download only** restricts frontend downloads to visitors who are logged in.
 - **Allow download in gallery** marks the file for download handling in galleries.
-- **Replace eponymous files** replaces the content of a file with the same name instead of adding a second file. The old upload is marked as a replaced file and does not appear in the trash can. A user with file deletion permission removes replaced files with **System** → **Remove delete files**. Cached thumbnails of the replaced file are cleared.
+- **Replace eponymous files** replaces the content of a file with the same name instead of adding a second file. The old upload is marked as a replaced file and does not appear in the trash can. A super admin removes replaced files with **System** → **Remove delete files**. Cached thumbnails of the replaced file are cleared.
 
 When the site allows more than one language, the metadata fields show one tab per language. The **Default** tab holds the default language, and the other tabs hold translations of the title, description, copyright and alternative text.
 

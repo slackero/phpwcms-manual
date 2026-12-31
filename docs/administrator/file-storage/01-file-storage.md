@@ -20,7 +20,7 @@ Open **System → Configuration** and expand **Paths** to view these settings:
 | `file_path` | `filearchive` | Name of the file storage directory below the document root. |
 | `templates` | `template` | Name of the template directory below the document root. |
 | `storage_path` | `../phpwcms-storage` | Private storage directory outside the document root. It holds backups, temporary files, cache files, and logs. |
-| `ftp_path` | `upload` | Directory that the **FTP takeover** section in **Files → Multiple file upload** reads. Do not start or end the value with a slash. |
+| `ftp_path` | `upload` | Directory that the **Select previously uploaded files** section in **Files → Multiple file upload** reads. Do not start or end the value with a slash. |
 
 Open the **Content**, **Content defaults**, and **Images & media** groups for the upload and download settings:
 
@@ -59,10 +59,10 @@ Every upload passes these checks in order:
 
 The PHP limits `upload_max_filesize` and `post_max_size` also cap every upload. The effective limit is the smaller of `file_maxsize` and the PHP limits.
 
-## FTP takeover
+## Select previously uploaded files
 
 1. Upload files by FTP into the `ftp_path` directory.
-2. Open **Files → Multiple file upload** in the backend and use the **FTP takeover** section.
+2. Open **Files → Multiple file upload** in the backend and use the **Select previously uploaded files** section.
 3. Select the files to import.
 4. Choose a target file folder.
 5. Submit the form.
