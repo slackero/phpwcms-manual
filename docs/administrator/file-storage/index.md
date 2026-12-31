@@ -8,4 +8,4 @@ sidebar_position: 0
 
 Configure file storage and FTP settings.
 
-Content follows.
+- [File storage](01-file-storage.md)

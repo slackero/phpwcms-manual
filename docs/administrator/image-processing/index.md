@@ -8,4 +8,4 @@ sidebar_position: 0
 
 Configure image sizes and processing.
 
-Content follows.
+- [Image processing](01-image-processing.md)

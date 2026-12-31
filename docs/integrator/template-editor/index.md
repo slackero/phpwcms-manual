@@ -8,4 +8,4 @@ sidebar_position: 0
 
 Edit templates in the backend.
 
-Content follows.
+- [Template editor](01-template-editor.md)

@@ -8,4 +8,4 @@ sidebar_position: 0
 
 Configure SEO and URL settings.
 
-Content follows.
+- [SEO settings](01-seo-settings.md)

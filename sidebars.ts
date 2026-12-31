@@ -145,55 +145,75 @@ const sidebars: SidebarsConfig = {
           type: 'category',
           label: 'Admin panel',
           link: {type: 'doc', id: 'administrator/admin-panel/index'},
-          items: [],
+          items: [
+            'administrator/admin-panel/admin-panel',
+          ],
         },
         {
           type: 'category',
           label: 'Users and usergroups',
           link: {type: 'doc', id: 'administrator/users-usergroups/index'},
-          items: [],
+          items: [
+            'administrator/users-usergroups/users-and-usergroups',
+          ],
         },
         {
           type: 'category',
           label: 'File storage',
           link: {type: 'doc', id: 'administrator/file-storage/index'},
-          items: [],
+          items: [
+            'administrator/file-storage/file-storage',
+          ],
         },
         {
           type: 'category',
           label: 'Image processing',
           link: {type: 'doc', id: 'administrator/image-processing/index'},
-          items: [],
+          items: [
+            'administrator/image-processing/image-processing',
+          ],
         },
         {
           type: 'category',
           label: 'SEO settings',
           link: {type: 'doc', id: 'administrator/seo-settings/index'},
-          items: [],
+          items: [
+            'administrator/seo-settings/seo-settings',
+          ],
         },
         {
           type: 'category',
           label: 'Cache and performance',
           link: {type: 'doc', id: 'administrator/cache-performance/index'},
-          items: [],
+          items: [
+            'administrator/cache-performance/cache-performance',
+          ],
         },
         {
           type: 'category',
           label: 'Whitelabel',
           link: {type: 'doc', id: 'administrator/whitelabel/index'},
-          items: [],
+          items: [
+            'administrator/whitelabel/whitelabel',
+          ],
         },
         {
           type: 'category',
           label: 'Modules',
           link: {type: 'doc', id: 'administrator/modules/index'},
-          items: [],
+          items: [
+            'administrator/modules/feedimport',
+            'administrator/modules/seolog',
+            'administrator/modules/statistic',
+          ],
         },
         {
           type: 'category',
           label: 'Updates',
           link: {type: 'doc', id: 'administrator/updates/index'},
-          items: [],
+          items: [
+            'administrator/updates/updates',
+          ],
         },
       ],
     },
@@ -211,25 +231,61 @@ const sidebars: SidebarsConfig = {
           type: 'category',
           label: 'Templates',
           link: {type: 'doc', id: 'integrator/templates/index'},
-          items: [],
+          items: [
+            'integrator/templates/template-system',
+            'integrator/templates/layout-templates',
+            'integrator/templates/template-sets',
+          ],
         },
         {
           type: 'category',
           label: 'Template editor',
           link: {type: 'doc', id: 'integrator/template-editor/index'},
-          items: [],
+          items: [
+            'integrator/template-editor/template-editor',
+          ],
         },
         {
           type: 'category',
           label: 'Layout tags',
           link: {type: 'doc', id: 'integrator/layout-tags/index'},
-          items: [],
+          items: [
+            'integrator/layout-tags/layout-tags',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Replacement tags',
+          link: {type: 'doc', id: 'integrator/replacement-tags/index'},
+          items: [
+            'integrator/replacement-tags/overview',
+            'integrator/replacement-tags/nav-list-ul',
+            'integrator/replacement-tags/site',
+            'integrator/replacement-tags/show-content',
+            'integrator/replacement-tags/article',
+            'integrator/replacement-tags/cp-paginate',
+            'integrator/replacement-tags/meta',
+            'integrator/replacement-tags/date-time',
+            'integrator/replacement-tags/login-functions',
+            'integrator/replacement-tags/rss',
+            'integrator/replacement-tags/functions-misc',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Text formatting',
+          link: {type: 'doc', id: 'integrator/text-formatting/index'},
+          items: [
+            'integrator/text-formatting/text-formatting',
+          ],
         },
         {
           type: 'category',
           label: 'Frontend scripts',
           link: {type: 'doc', id: 'integrator/frontend-scripts/index'},
-          items: [],
+          items: [
+            'integrator/frontend-scripts/frontend-scripts',
+          ],
         },
       ],
     },

@@ -8,4 +8,4 @@ sidebar_position: 0
 
 Customize backend branding.
 
-Content follows.
+- [Whitelabel](01-whitelabel.md)

@@ -8,4 +8,4 @@ sidebar_position: 0
 
 Configure caching and performance settings.
 
-Content follows.
+- [Cache and performance](01-cache-performance.md)

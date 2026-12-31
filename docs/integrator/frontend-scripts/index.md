@@ -8,4 +8,4 @@ sidebar_position: 0
 
 Add frontend render and init scripts.
 
-Content follows.
+- [Frontend scripts](01-frontend-scripts.md)

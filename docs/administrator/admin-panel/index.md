@@ -8,4 +8,4 @@ sidebar_position: 0
 
 Overview of the admin panel.
 
-Content follows.
+- [Admin panel](01-admin-panel.md)

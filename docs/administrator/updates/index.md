@@ -8,4 +8,4 @@ sidebar_position: 0
 
 Update phpwcms to a newer version.
 
-Content follows.
+- [Updates](01-updates.md)
