@@ -1,0 +1,51 @@
+---
+title: PHP variables
+description: Set custom values for an article that site scripts and replacement tags can read.
+sidebar_position: 30
+---
+
+# PHP variables
+
+The PHP variables content part stores custom values for an article. It does not show anything on the page. Site scripts and replacement tags read the values, so you can set options for each article without changing code.
+
+![PHP variables block in the article editor](/img/manual/php-variables/01-editor.webp)
+
+## Add this content part
+
+1. Open **Articles** in the main menu and choose **Article center**.
+2. Expand the level and click the pencil button on the article row.
+3. Choose the content type in the drop-down list and click **Add new content part**.
+4. Fill in the form and click **Save & close**.
+
+## Fields
+
+| Field | Purpose |
+| --- | --- |
+| Variables | Custom values in `key = value` format, one pair per line. Put text values in quotation marks. Numbers and `true` or `false` values are accepted. |
+
+Example:
+
+```text
+accent_color = "#0055aa"
+show_banner = true
+map_key = "abc123"
+```
+
+### Writing values
+
+- Put each `key = value` pair on its own line.
+- Put text values in double quotes, especially text with spaces or punctuation.
+- Write numbers without quotes and switches as `true` or `false`.
+- Leave out a key when the article should not provide a value for it.
+
+## Notes
+
+- The content part has no frontend output. It only provides values to the article.
+- An empty field adds no values.
+- If two content parts on the same page use the same key, the content part that appears later on the page wins.
+- Values apply only to the article where this content part appears.
+- Key names depend on the site setup. Ask the site integrator which keys are available.
+- Reuse key names from other articles that work with the same site script.
+- The content part adds no visible title or spacing in the frontend.
+- If you remove the content part, the values are no longer provided to the article.
+- The values can be read by site scripts and replacement tags. Changes to the script behavior are made outside the article editor.

@@ -1,0 +1,51 @@
+---
+title: FAQ
+description: Show one question with a formatted answer and an optional image.
+sidebar_position: 33
+---
+
+# FAQ
+
+The FAQ content part shows one question with its answer. Add one FAQ content part per question to build a list. Shipped layouts can show entries as cards or as collapsible accordions.
+
+![FAQ settings in the article editor](/img/manual/faq/01-editor.webp)
+
+## Add this content part
+
+1. Open **Articles** in the main menu and choose **Article center**.
+2. Expand the level and click the pencil button on the article row.
+3. Choose the content type in the drop-down list and click **Add new content part**.
+4. Fill in the form and click **Save & close**.
+
+## Fields
+
+| Field | Purpose |
+| --- | --- |
+| Template | Layout of the question and answer, such as cards or a collapsible accordion. |
+| Question | Plain-text question. It is shown as a heading. |
+| Answer | Formatted answer in the rich-text editor. |
+| Image | Optional image selected from the file center. Use the delete button to remove it. |
+| Size | **Max. width** and **Max. height** limit the image in pixels. **Click enlarge** links the image to a larger view. |
+| Caption | Text under the image. The first line is shown as caption text. Further lines set caption link and title data. |
+
+### Image and caption
+
+- Select an image from the file center. The preview appears beside the caption field.
+- The first caption line prints under the image.
+- Further caption lines set the image link and title.
+- A caption link replaces the **Click enlarge** link.
+
+## Notes
+
+- The Question field is plain text. Use the Answer field for formatting, lists, and links.
+- Add one content part for each question. Use the same **Template** for all entries in one FAQ list.
+- The default layout does not print the content part title or subtitle.
+- A link in the caption takes priority over **Click enlarge**.
+- If you leave the image field empty, the FAQ entry shows only the question and answer.
+- Shipped accordion layouts let each entry open on its own. Cards show all content at once.
+- The template controls whether the question appears as a heading or a button.
+- Use the delete button next to **Image** to remove an image before you save.
+- **Max. width** and **Max. height** limit the image shown with the answer.
+- The **Answer** field accepts the same rich text formatting as other rich text fields.
+- Check the FAQ list on the frontend after you change the **Template** of one entry.
+- Keep question text short so the heading or accordion button stays readable.
