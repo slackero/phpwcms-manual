@@ -35,7 +35,7 @@ jobs:
         run: |
           BASE_URL=/manual/ npm run build
           if find static/img/manual -type f -print -quit 2>/dev/null | grep -q .; then
-            grep -q '/manual/img/manual/' build/index.html
+            grep -rq '/manual/assets/images/' build/
           fi
 
       - name: Upload build artifact

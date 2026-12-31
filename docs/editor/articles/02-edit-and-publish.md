@@ -1,0 +1,46 @@
+---
+title: Edit and publish an article
+description: Add content parts to an article, edit its details, and make it active on the website.
+sidebar_position: 2
+---
+
+# Edit and publish an article
+
+An article has two parts: its basic details and a stack of content parts. The content parts hold what visitors see on the page.
+
+## Open the article
+
+1. Open **Articles** in the main menu and choose **Article center**.
+2. Expand the level that holds the article.
+3. Click the pencil button on the article row, or click the article title and then the pencil button in the article header.
+
+![Article with one plain text content part](/img/manual/edit-and-publish/01-article-stack.webp)
+
+The page **Edit article** shows the article information at the top: alias, category, status badges, author, dates, sort value, and prioritization.
+
+## Add a content part
+
+1. Below the article information, choose a content type in the drop-down list, for example **Plain text**.
+2. Click **Add new content part**.
+3. Fill in the content part form and click **Save & close**.
+
+The content part appears in the block list, for example under **Main column** `{CONTENT}`. Each row has a grip handle to drag it to a new position, arrow buttons to move it up or down, and buttons to edit, show or hide, and delete it. A preview button **Preview** opens the article in the frontend.
+
+## Edit the basic details
+
+Click the pencil button next to the article title to open the basic details again. Use the four tabs:
+
+- **Content**: category, title, subtitle, alias, and summary.
+- **Images**: an image for the article page and an image for article listings.
+- **Meta data**: page title, menu title, keywords, description, author, and search engine switches.
+- **Settings**: visibility and scheduling.
+
+![Settings tab of an article](/img/manual/edit-and-publish/02-settings-tab.webp)
+
+On the **Settings** tab:
+
+1. Check or clear **Active**. An active article is published on the website; an inactive article is hidden from visitors.
+2. Optional: set a **From** date to publish the article later, or an **Ends** date to hide it after a date.
+3. Optional: change **Sort value** or **Prioritization** to influence where the article appears.
+4. Review the **Status** switches: **Sitemap**, **No search**, **RSS**, **Allow Social Sharing**, and **Available after end date (archive)**.
+5. Click **Save & close** to apply your changes.
