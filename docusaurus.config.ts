@@ -60,15 +60,16 @@ const config: Config = {
   ],
 
   themeConfig: {
-    image: 'img/docusaurus-social-card.jpg',
+    image: 'img/phpwcms-logo.png',
     colorMode: {
       respectPrefersColorScheme: true,
     },
     navbar: {
-      title: 'phpwcms',
+      title: 'User Manual',
       logo: {
         alt: 'phpwcms',
-        src: 'img/logo.svg',
+        src: 'img/phpwcms-logo.svg',
+        srcDark: 'img/phpwcms-logo-white.svg',
       },
       items: [
         {
@@ -115,10 +116,23 @@ const config: Config = {
           ],
         },
         {
+          title: 'phpwcms',
+          items: [
+            {
+              label: 'phpwcms.org',
+              href: 'https://www.phpwcms.org/',
+            },
+            {
+              label: 'phpwcms source',
+              href: 'https://github.com/slackero/phpwcms',
+            },
+          ],
+        },
+        {
           title: 'Source',
           items: [
             {
-              label: 'GitHub',
+              label: 'Manual repository',
               href: 'https://github.com/slackero/phpwcms-manual',
             },
           ],
