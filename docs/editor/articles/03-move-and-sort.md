@@ -16,7 +16,7 @@ You can move articles and levels without editing their content. Sorting changes 
 ![Actions menu of an article](/img/manual/move-and-sort/01-article-actions.webp)
 
 3. Choose **Cut article**. The article is marked for moving.
-4. Open the **Actions** menu of the target level. It now offers a paste action. Choose it to place the article in that level.
+4. Open the **Actions** menu of the target level and choose **Paste article in structure level**.
 5. Choose **Copy article** instead of **Cut article** when you want the article to stay in its current level and gain a copy in the target level.
 
 To move an article from the article form, open the article, click the pencil button, and choose the new destination in the **Category** field on the **Content** tab.
