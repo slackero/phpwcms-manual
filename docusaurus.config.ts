@@ -73,9 +73,27 @@ const config: Config = {
       items: [
         {
           type: 'docSidebar',
-          sidebarId: 'mainSidebar',
+          sidebarId: 'gettingStarted',
           position: 'left',
-          label: 'User Manual',
+          label: 'Getting started',
+        },
+        {
+          type: 'docSidebar',
+          sidebarId: 'roleEditor',
+          position: 'left',
+          label: 'Editor',
+        },
+        {
+          type: 'docSidebar',
+          sidebarId: 'roleAdministrator',
+          position: 'left',
+          label: 'Administrator',
+        },
+        {
+          type: 'docSidebar',
+          sidebarId: 'roleIntegrator',
+          position: 'left',
+          label: 'Integrator',
         },
         {
           href: 'https://github.com/slackero/phpwcms-manual',
