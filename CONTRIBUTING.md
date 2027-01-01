@@ -49,7 +49,10 @@ forward at the bottom.
   ```
 
   Use `:::note`, `:::tip`, `:::info`, `:::warning` and `:::caution`. Do not
-  nest admonitions and do not use them for essential steps.
+  nest admonitions and do not use them for essential steps. An optional title
+  goes in square brackets on the opening line — `:::note[Title]` — with a blank
+  line after it and before the closing `:::`. A plain `:::note Title` is not
+  parsed and renders as text.
 - **Tables:** use tables for fields, options, defaults and comparisons. Use
   lists for procedures.
 - **Cross-links:** link to related pages inside the intro, inside the steps, or

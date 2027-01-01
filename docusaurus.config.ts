@@ -101,6 +101,12 @@ const config: Config = {
           label: 'Integrator',
         },
         {
+          type: 'docSidebar',
+          sidebarId: 'tips',
+          position: 'left',
+          label: 'Tips & tricks',
+        },
+        {
           href: 'https://github.com/slackero/phpwcms-manual',
           label: 'GitHub',
           position: 'right',
@@ -129,6 +135,10 @@ const config: Config = {
             {
               label: 'phpwcms source',
               href: 'https://github.com/slackero/phpwcms',
+            },
+            {
+              label: 'Support forum',
+              href: 'https://forum.phpwcms.org/',
             },
           ],
         },

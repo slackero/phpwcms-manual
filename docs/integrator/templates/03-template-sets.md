@@ -8,6 +8,8 @@ sidebar_position: 3
 
 A template set packages fallback templates, template defaults and framework assets for one CSS framework. Each layout template selects one template set.
 
+Template sets are how phpwcms 2.x ships ready-to-use frontends. A set contains complete fallback templates for every content part, the framework's CSS and JavaScript files with their licenses, and optional page layout presets. On a fresh installation the setup wizard creates the layout templates from the presets of the selected sets, so a new site renders styled pages without editing any template. Your own templates always win over set files, which keeps customizations separate from shipped files and safe across updates.
+
 ![Template set selector in the template editor](/img/manual/template-sets/01-template-sets.webp)
 
 ## Built-in template sets
@@ -108,7 +110,30 @@ Do not reference `template/lib/` from a set. For a modern layout, use the assets
 
 When your layout template still includes Bootstrap or Bootstrap Icons manually in the **HTML head** field, remove those links after you select the Bootstrap 5 set. Otherwise the page includes the assets twice.
 
+## Related projects
+
+The bundled frameworks and libraries are open source projects. Their files ship under `template/sets/<slug>/vendor/` together with their license files.
+
+| Set or library | Project |
+| --- | --- |
+| **Bootstrap 5**, **Bootstrap 6** | [getbootstrap.com](https://getbootstrap.com/) — Bootstrap 5.3 and Bootstrap 6 preview |
+| **Bootstrap Icons** | [icons.getbootstrap.com](https://icons.getbootstrap.com/) |
+| **Tailwind CSS** | [tailwindcss.com](https://tailwindcss.com/) — Tailwind CSS 4 |
+| **UIkit** | [getuikit.com](https://getuikit.com/) — UIkit 3 |
+| **Bulma** | [bulma.io](https://bulma.io/) — Bulma 1.0 |
+| **Pico CSS** | [picocss.com](https://picocss.com/) — Pico CSS 2 |
+| **GLightbox** | [biati-digital.github.io/glightbox](https://biati-digital.github.io/glightbox/) — lightbox for galleries |
+| **jQuery** | [jquery.com](https://jquery.com/) — used by `template/lib/jquery/` and plugins |
+| **Cookie Consent 2 / 3** | [cookieconsent.orestbida.com](https://cookieconsent.orestbida.com/) — consent banner |
+| **Splide** | [splidejs.com](https://splidejs.com/) — slider library |
+| **Video.js** | [videojs.com](https://videojs.com/) — video player |
+| **SimpleGmaps** | [github.com/simplegmaps/simplegmaps](https://github.com/simplegmaps/simplegmaps) — Google Maps wrapper |
+
+The complete list with licenses lives on the backend **About** page and in the phpwcms repository README. See also [Directory structure](../../getting-started/08-directory-structure.md) for the folder layout of `template/sets/` and `template/lib/`.
+
 ## Related pages
 
 - [Template system](01-template-system.md)
 - [Template editor](../template-editor/01-template-editor.md)
+- [Directory structure](../../getting-started/08-directory-structure.md)
+- [Integrator tips](../../tips/integrator-tips.md)

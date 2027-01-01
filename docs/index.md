@@ -31,6 +31,7 @@ If you only want to edit content, read [How phpwcms works](getting-started/04-co
 - [Create a user](administrator/users-usergroups/01-users-and-usergroups.md)
 - [Change the page layout](integrator/templates/02-layout-templates.md)
 - [Look up a replacement tag](integrator/replacement-tags/01-overview.md)
+- [Fix a common problem](tips/troubleshooting.md) and [browse tips for editors, administrators and integrators](tips/index.md)
 
 ## How this manual is organised
 
@@ -38,7 +39,10 @@ If you only want to edit content, read [How phpwcms works](getting-started/04-co
 - [Editor](editor/index.md) — everyday content work, all content part types, files, languages and the editor modules.
 - [Administrator](administrator/index.md) — site administration, configuration and the administration modules.
 - [Integrator](integrator/index.md) — templates, layouts, replacement tags, text formatting and frontend scripts.
+- [Tips and tricks](tips/index.md) — practical recipes, gotchas and troubleshooting collected from the community and updated for phpwcms 2.x.
 
-:::note Historical documentation
-Earlier phpwcms documentation lives at the [old phpwcms.org project site](https://www.phpwcms.org/index.php?id=3,0,0,1,0,0), which also links to the 1.1 backend PDFs (English and German). It describes phpwcms 1.x and is kept for historical reference only — paths, tags, requirements and the backend have changed. The former community manual at `phpwcms-docu.de` no longer serves phpwcms documentation. This manual replaces all of them for phpwcms 2.x.
+:::note[Historical documentation]
+
+Earlier phpwcms documentation lives at the [old phpwcms.org project site](https://www.phpwcms.org/index.php?id=3,0,0,1,0,0), which also links to the 1.1 backend PDFs (English and German), the former community HowTo wiki at `wiki.phpwcms.org`, the restored documentation site at `docu.phpwcms.org` and the [support forum](https://forum.phpwcms.org/). That material describes phpwcms 1.x and is kept for historical reference only — paths, tags, requirements and the backend have changed. The [Tips and tricks](tips/index.md) section carries the still useful recipes from these sources in a form that works with phpwcms 2.x. This manual replaces all of them.
+
 :::

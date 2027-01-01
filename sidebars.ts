@@ -11,6 +11,9 @@ const sidebars: SidebarsConfig = {
       collapsible: false,
       items: [
         'getting-started/install',
+        'getting-started/install-wizard',
+        'getting-started/configuration',
+        'getting-started/directory-structure',
         'getting-started/login',
         'getting-started/backend-tour',
         'getting-started/concepts',
@@ -293,6 +296,23 @@ const sidebars: SidebarsConfig = {
             'integrator/frontend-scripts/frontend-scripts',
           ],
         },
+      ],
+    },
+  ],
+
+  tips: [
+    {
+      type: 'category',
+      label: 'Tips and tricks',
+      link: {type: 'doc', id: 'tips/index'},
+      collapsible: false,
+      items: [
+        'tips/editor-tips',
+        'tips/administrator-tips',
+        'tips/integrator-tips',
+        'tips/frontend-scripts',
+        'tips/troubleshooting',
+        'tips/migrating-from-1x',
       ],
     },
   ],
