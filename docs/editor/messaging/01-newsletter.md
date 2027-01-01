@@ -8,6 +8,10 @@ sidebar_position: 1
 
 The **Communication** menu contains three entries: **Newsletter**, **Newsletter subscribers** and **Newsletter subscriptions**. Use **Newsletter** to write an issue, prepare its recipients and send it. phpwcms 2.x does not offer internal messaging between backend users in this menu; the old Message center and New message pages are not reachable. Contact forms and other frontend forms send their data by email.
 
+:::note
+Only super admin users can open the newsletter pages. The **Communication** menu also requires newsletter permissions in your usergroup and shows only the entries those permissions allow.
+:::
+
 ![Newsletter overview page with Communication menu, empty issue list and Create new buttons](/img/manual/communication-newsletter/01-newsletter.webp)
 
 ## Newsletter overview
@@ -33,6 +37,10 @@ Click **Create new** to open an empty newsletter form. On a row, the pencil butt
 5. Click **Save & close** to store the newsletter and return to the overview.
 6. Open the send view with the paper plane button to send the issue.
 
+:::warning
+Deactivating **Newsletter active** deletes unsent rows from the queue. Activating the newsletter again resets old unsent rows and rebuilds the queue.
+:::
+
 ## Fields
 
 | Field | Purpose |
@@ -52,6 +60,10 @@ Click **Create new** to open an empty newsletter form. On a row, the pencil butt
 
 The available placeholders are `###RECIPIENT_NAME###`, `###RECIPIENT_EMAIL###`, `###VERIFY_LINK###`, `###DELETE_LINK###`, `###SITE_URL###` and `###OPENER###`. The sender replaces them per recipient. `###OPENER###` inserts the tracking image that counts an opened newsletter.
 
+:::note
+The **Open** counter counts the tracking image `###OPENER###`. Recipients without HTML mail receive a text version of the HTML content.
+:::
+
 ## Send a newsletter
 
 1. Open the send view with the paper plane button in the newsletter overview.
@@ -62,10 +74,17 @@ The available placeholders are `###RECIPIENT_NAME###`, `###RECIPIENT_EMAIL###`, 
 6. Click **Send newsletter**.
 7. Keep the browser window open during the send process. The **Send process** card shows the progress of the batches.
 
-## Notes
+:::warning
+Save the newsletter before you send it. Changes that are not saved are not used for the send.
+:::
 
-- Save the newsletter before you send it. Changes that are not saved are not used for the send.
-- The send is driven by the open browser window. Do not stop the send process, otherwise a recipient may receive the newsletter more than once.
-- Deactivating **Newsletter active** deletes unsent rows from the queue. Activating the newsletter again resets old unsent rows and rebuilds the queue.
-- The **Open** counter counts the tracking image `###OPENER###`. Recipients without HTML mail receive a text version of the HTML content.
-- Only super admin users can open the newsletter pages. The **Communication** menu also requires newsletter permissions in your usergroup and shows only the entries those permissions allow.
+:::warning
+The send is driven by the open browser window. Do not stop the send process, otherwise a recipient may receive the newsletter more than once.
+:::
+
+## Next steps
+
+- Manage subscribers: [Newsletter subscribers](02-subscribers.md).
+- Group recipients into lists: [Newsletter subscriptions](03-subscriptions.md).
+- Add the subscription form to a page: [Newsletter content part](../content-parts/27-newsletter-cp.md).
+- Read the module overview: [Newsletter](../modules/06-newsletter.md).

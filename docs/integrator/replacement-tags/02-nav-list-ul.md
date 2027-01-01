@@ -95,7 +95,17 @@ Bootstrap dropdown with article titles and summary images:
 {NAV_LIST_UL:BAH,0,2,,active,,2,|,0|120x90|description:60|inside|<span class="menu-desc">[%TEXT%]</span>}
 ```
 
-## Notes
+:::warning
+Deprecated navigation tags — `{NAV_LIST}`, `{NAV_LIST_TOP}`, `{NAV_LIST_CURRENT}`, `{NAV_ROW}`, `{NAV_TABLE_SIMPLE}` and `{NAV_TABLE_COLUMN}` — still exist but render only when deprecated mode is enabled in the configuration file. Do not use them in new templates.
+:::
 
-- Deprecated navigation tags — `{NAV_LIST}`, `{NAV_LIST_TOP}`, `{NAV_LIST_CURRENT}`, `{NAV_ROW}`, `{NAV_TABLE_SIMPLE}` and `{NAV_TABLE_COLUMN}` — still exist but render only when deprecated mode is enabled in the configuration file. Do not use them in new templates.
-- The felogin logout link appears as a virtual last level in navigation when the logout link is configured in the login INI file; the navigation renderer picks it up as a normal entry.
+:::note
+The felogin logout link appears as a virtual last level in navigation when the logout link is configured in the login INI file; the navigation renderer picks it up as a normal entry.
+:::
+
+## See also
+
+- [Replacement tags overview](01-overview.md)
+- [Site and server tags](03-site.md)
+- [Functions and misc tags](11-functions-misc.md)
+- [Layout tags](../layout-tags/01-layout-tags.md)

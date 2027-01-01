@@ -55,9 +55,21 @@ Brand fields appear in the **White Label Branding** group once a valid license i
 - Release notes in the System Update panel use the brand name.
 - The generator meta tag and the phpwcms response headers are removed.
 
-## Notes
-
+:::note
 - The database table prefix is independent of the whitelabel license. A license key never changes the table prefix.
 - A legacy brand table prefix setting inside an old license key is ignored. The table prefix comes from the configuration only.
-- Keep the license key in a safe place. The page shows the key as a blank password field after saving.
-- If whitelabel mode does not activate, check the `sodium` extension and confirm that the site host name matches the license domain pattern.
+:::
+
+:::warning
+Keep the license key in a safe place. The page shows the key as a blank password field after saving.
+:::
+
+:::tip
+If whitelabel mode does not activate, check the `sodium` extension and confirm that the site host name matches the license domain pattern.
+:::
+
+## See also
+
+- [Admin panel](../admin-panel/01-admin-panel.md)
+- [Updates](../updates/01-updates.md)
+- [Users and usergroups](../users-usergroups/01-users-and-usergroups.md)

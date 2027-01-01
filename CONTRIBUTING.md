@@ -19,6 +19,43 @@ not belong here.
 - Every cross-link is a relative path between real files, ending in `.md`.
   Broken links fail the CI build.
 
+### Editorial style
+
+Pages follow the pattern of established CMS manuals such as the TYPO3
+documentation: a short orientation at the top, task-focused body, and a way
+forward at the bottom.
+
+- **Intro:** one or two sentences that say what the page is for and what the
+  reader can do after reading it.
+- **Tutorials and guides:** start with a short `## What you will do` list (or a
+  one-line purpose), name prerequisites, use numbered steps, and end with
+  `## What you learned` and `## Next steps`.
+- **Task pages:** numbered steps in order of the backend workflow, screenshots
+  after the key step, a `## Fields` table for forms, and a final
+  `## Next steps` or `## See also` section with two to four relative links.
+- **Concepts:** explain terms in plain language with examples and link to the
+  pages that use them.
+- **Admonitions:** use Docusaurus admonitions for side notes, recommendations
+  and warnings. Keep each one short and put it next to what it applies to.
+
+  ```markdown
+  :::tip
+  Press **Preview** to check the result in the frontend before you continue.
+  :::
+
+  :::warning
+  Deactivating a level hides all its articles from visitors.
+  :::
+  ```
+
+  Use `:::note`, `:::tip`, `:::info`, `:::warning` and `:::caution`. Do not
+  nest admonitions and do not use them for essential steps.
+- **Tables:** use tables for fields, options, defaults and comparisons. Use
+  lists for procedures.
+- **Cross-links:** link to related pages inside the intro, inside the steps, or
+  in the closing `Next steps` section. Never leave a page without a way
+  forward.
+
 ### Tone
 
 - Second person, present tense: "Click **Save**", not "The user clicks Save".

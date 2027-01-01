@@ -20,6 +20,10 @@ The Banner ads module manages banner campaigns and ad places. An ad place is the
 6. Keep **Activated** on and click **Save & close**.
 7. Copy the **banner code** and paste it into an article or template where the banner should appear.
 
+:::tip
+For the banner code, paste it in the same position where the ad should appear.
+:::
+
 ## Create a campaign
 
 1. Open **Modules** > **Banner ads** and click **Create new campaign**.
@@ -31,7 +35,11 @@ The Banner ads module manages banner campaigns and ad places. An ad place is the
 7. Fill in **ALT text**, **TITLE text**, **Background color**, and **Border color** when needed.
 8. Keep **Activated** on and click **Save & close**.
 
-Upload and selection of media files is possible only when you create a new campaign. The form also stores an **Annotations** note and a **Save entry as duplicate** copy option.
+:::warning
+Upload and selection of media files is possible only when you create a new campaign.
+:::
+
+The form also stores an **Annotations** note and a **Save entry as duplicate** copy option.
 
 ## Campaign fields
 
@@ -70,12 +78,32 @@ Upload and selection of media files is possible only when you create a new campa
 - Duplicating a campaign copies its settings and media references.
 - Deleting a campaign hides it and renames its media files with a deleted prefix.
 
-## Notes
+:::note
+The `{ADS_<id>}` placeholder triggers banner delivery on the frontend. Each ad place has its own ID, shown in **banner code**.
+:::
 
-- The `{ADS_<id>}` placeholder triggers banner delivery on the frontend. Each ad place has its own ID, shown in **banner code**.
-- Delivery picks a random matching campaign that is active, inside its date window, and below all limits.
-- Bots and unknown browsers receive no banner.
-- View and click counters are stored per visitor and campaign.
-- Click tracking forwards the visitor to the **Target URL**.
-- Uploaded campaign media is stored in the content directory and cannot run PHP scripts.
-- For the banner code, paste it in the same position where the ad should appear.
+:::note
+Delivery picks a random matching campaign that is active, inside its date window, and below all limits.
+:::
+
+:::note
+Bots and unknown browsers receive no banner.
+:::
+
+:::note
+View and click counters are stored per visitor and campaign.
+:::
+
+:::note
+Click tracking forwards the visitor to the **Target URL**.
+:::
+
+:::note
+Uploaded campaign media is stored in the content directory and cannot run PHP scripts.
+:::
+
+## See also
+
+- Add the banner code to a page: [Edit and publish an article](../articles/02-edit-and-publish.md).
+- Look up replacement tags: [Replacement tags](../../integrator/replacement-tags/01-overview.md).
+- Browse the content part types: [Content parts](../content-parts/index.md).

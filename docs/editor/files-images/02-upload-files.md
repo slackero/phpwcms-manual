@@ -8,6 +8,10 @@ sidebar_position: 2
 
 Use the upload form to add a single file to a file center folder and to describe it directly. The stored file gets an entry in the file list with all metadata you enter here.
 
+## Before you start
+
+- You are signed in to the backend with access to **Files** in the main menu. See [Log in to the backend](../../getting-started/02-login.md).
+
 ![Upload form with directory, file selection, metadata fields and status switches](/img/manual/upload-files/01-upload-form.webp)
 
 1. Open **Files** in the main menu and choose **File center**.
@@ -44,9 +48,26 @@ The switches work as follows:
 
 When the site allows more than one language, the metadata fields show one tab per language. The **Default** tab holds the default language, and the other tabs hold translations of the title, description, copyright and alternative text.
 
-## Notes
+## Upload restrictions
 
-- Files named `.htaccess`, `web.config`, `lighttpd.conf` or `nginx.conf`, and names that start with a dot, are rejected for security reasons.
-- Files without an extension and files with an extension outside the allowed upload list are rejected with a message that names the allowed extensions.
-- The upload size is limited by the server upload limit and by the configured maximum file size. A larger file is rejected with a message that names the maximum allowed size.
-- If a file with the same name exists in the target folder and **Replace eponymous files** is off, the upload is rejected with a message that names the existing file.
+:::note
+Files named `.htaccess`, `web.config`, `lighttpd.conf` or `nginx.conf`, and names that start with a dot, are rejected for security reasons.
+:::
+
+:::note
+Files without an extension and files with an extension outside the allowed upload list are rejected with a message that names the allowed extensions.
+:::
+
+:::note
+The upload size is limited by the server upload limit and by the configured maximum file size. A larger file is rejected with a message that names the maximum allowed size.
+:::
+
+:::warning
+If a file with the same name exists in the target folder and **Replace eponymous files** is off, the upload is rejected with a message that names the existing file.
+:::
+
+## Next steps
+
+- Organize files and folders: [File center](01-file-center.md).
+- Upload many files at once: [Multiple file upload](03-multiple-upload.md).
+- Use images in an article: [Images](../content-parts/09-images.md).

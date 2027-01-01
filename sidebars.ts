@@ -13,6 +13,8 @@ const sidebars: SidebarsConfig = {
         'getting-started/install',
         'getting-started/login',
         'getting-started/backend-tour',
+        'getting-started/concepts',
+        'getting-started/first-page',
       ],
     },
   ],

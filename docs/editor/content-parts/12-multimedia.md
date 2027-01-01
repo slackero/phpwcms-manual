@@ -6,7 +6,7 @@ sidebar_position: 12
 
 # Multimedia
 
-Use the **Multimedia** content part to insert one video or audio file into an article. The file can come from the file center or from an external URL. You can set the player type, the size and the position, and add a fallback image and text.
+Use the **Multimedia** content part to insert one video or audio file into an article from the file center or an external URL. You can set the player type, the size and the position, and add a fallback image and text.
 
 ## Add this content part
 
@@ -36,15 +36,56 @@ Use the **Multimedia** content part to insert one video or audio file into an ar
 
 ## Notes
 
-- An external URL is used before an internal file when both are set.
-- Internal files must be public and active in the file center. Files that need a frontend login only play for logged-in visitors.
-- A media file from the file center is played from the file archive. Check that the file is available there.
-- Choosing **Flash** switches the player to **Flash Plugin**. To use an HTML5 player again, choose **Video** or **Audio**.
-- **Show control bar** adds play and pause buttons to the HTML5 player. Turn it off for a player without controls.
-- **Autoplay** starts the media on page load. Many browsers block autoplay with sound until the visitor interacts with the page.
-- Use the size preset buttons to fill common sizes, or enter **Width** and **Height** yourself. The clear button empties both fields.
-- **Alt. image** and **Alt. text** are shown while the media loads, and in browsers that cannot play the file.
-- **Flash transparent** lets the page background show through the Flash player, for example behind transparent video.
-- Only one media file fits in this content part. For a player with several format sources, use **HTML5/Flash media player**.
-- For a single MP3 or video file without extra options, this content part is enough.
-- If no media source is set, only the title and subtitle of the content part are shown.
+:::note
+A media file from the file center is played from the file archive. Check that the file is available there.
+:::
+
+:::note
+Choosing **Flash** switches the player to **Flash Plugin**. To use an HTML5 player again, choose **Video** or **Audio**.
+:::
+
+:::note
+**Show control bar** adds play and pause buttons to the HTML5 player. Turn it off for a player without controls.
+:::
+
+:::note
+Use the size preset buttons to fill common sizes, or enter **Width** and **Height** yourself. The clear button empties both fields.
+:::
+
+:::note
+**Alt. image** and **Alt. text** are shown while the media loads, and in browsers that cannot play the file.
+:::
+
+:::note
+**Flash transparent** lets the page background show through the Flash player, for example behind transparent video.
+:::
+
+:::note
+Only one media file fits in this content part. For a player with several format sources, use **HTML5/Flash media player**.
+:::
+
+:::tip
+For a single MP3 or video file without extra options, this content part is enough.
+:::
+
+:::warning
+An external URL is used before an internal file when both are set.
+:::
+
+:::warning
+Internal files must be public and active in the file center. Files that need a frontend login only play for logged-in visitors.
+:::
+
+:::warning
+**Autoplay** starts the media on page load. Many browsers block autoplay with sound until the visitor interacts with the page.
+:::
+
+:::warning
+If no media source is set, only the title and subtitle of the content part are shown.
+:::
+
+## See also
+
+- [HTML5/Flash media player](13-flashplayer.md)
+- [File center](../files-images/01-file-center.md)
+- [Edit and publish an article](../articles/02-edit-and-publish.md)

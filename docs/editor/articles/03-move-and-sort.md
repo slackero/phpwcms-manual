@@ -27,3 +27,10 @@ To move an article from the article form, open the article, click the pencil but
 - Automatic order: on the level form, use **Ordering of assigned articles** to order by creation date, change date, start date, end date, or title, ascending or descending.
 
 The article form shows the current **Sort value** and **Prioritization** in the article information, so you can check the order after changing it.
+
+## Next steps
+
+- Create an article: [Create an article](01-create-article.md).
+- Add content and publish: [Edit and publish an article](02-edit-and-publish.md).
+- Sort levels in the structure tree: [Level actions](../structure/02-level-actions.md).
+- Read the tree layout: [Structure tree](../structure/01-structure-tree.md).

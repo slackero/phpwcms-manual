@@ -62,12 +62,36 @@ The **Cart / order** content part runs three steps:
 
 After a successful submit, the customer sees the confirmation and both order mails are created. On failure, the customer sees an error section with a mail fallback.
 
-## Notes
+:::note
+The cart lives in the visitor session. It has no backend view.
+:::
 
-- The cart lives in the visitor session. It has no backend view.
-- The order number is random or follows the **Order number format** set in the cart content part, for example `EN%05s`.
-- Closed and archived orders do not appear in the list.
-- Stock counts drop on a successful order unless **do NOT reduce inventory on order** is active in preferences.
-- Shipping costs, discounts, and the low order surcharge come from the **Preferences** tab.
-- The checkout offers all payment methods enabled on the **Preferences** tab. By default, all six are enabled: **PayPal**, **Credit card**, **Advance payment**, **Cash on delivery**, **On account**, and **Cash**. The module has no payment gateway.
-- The order mails use the subjects set in the shop template and send from the **Email sender (From)** address in preferences.
+:::note
+The order number is random or follows the **Order number format** set in the cart content part, for example `EN%05s`.
+:::
+
+:::note
+Closed and archived orders do not appear in the list.
+:::
+
+:::note
+Stock counts drop on a successful order unless **do NOT reduce inventory on order** is active in preferences.
+:::
+
+:::note
+Shipping costs, discounts, and the low order surcharge come from the **Preferences** tab.
+:::
+
+:::note
+The checkout offers all payment methods enabled on the **Preferences** tab. By default, all six are enabled: **PayPal**, **Credit card**, **Advance payment**, **Cash on delivery**, **On account**, and **Cash**. The module has no payment gateway.
+:::
+
+:::note
+The order mails use the subjects set in the shop template and send from the **Email sender (From)** address in preferences.
+:::
+
+## Next steps
+
+- Read the module overview: [Shop/Products](01-shop.md).
+- Manage products and categories: [Products and categories](02-shop-catalog.md).
+- Change shipping, discounts, and payment methods: [Shop preferences](04-shop-options.md).

@@ -69,13 +69,38 @@ The **Products** tab lists all shop products, and the **Categories** tab builds 
 4. Fill in **Info text** and **Sorting**.
 5. Keep **Activated** on and click **Save & close**.
 
-Categories support one nesting level. A category can be the child of a top-level category only. Category names must be unique. Deleting a category also deletes its subcategories.
+Categories support one nesting level. A category can be the child of a top-level category only. Category names must be unique.
 
-## Notes
+:::warning
+Deleting a category also deletes its subcategories.
+:::
 
-- Products without an active category still show when **List under "All products"** is on.
-- Option lines use the format `Description|price|suffix`. See [Shop preferences](04-shop-options.md) for the option rules.
-- Product image sizes come from the shop template, not from product fields.
-- Only the first image appears in product lists. The detail view shows all images.
-- Inactive and deleted categories disappear from product selection and frontend lists.
-- The delete action hides a product. It does not remove the record from the database.
+:::note
+Inactive and deleted categories disappear from product selection and frontend lists.
+:::
+
+:::tip
+Option lines use the format `Description|price|suffix`. See [Shop preferences](04-shop-options.md) for the option rules.
+:::
+
+:::note
+Products without an active category still show when **List under "All products"** is on.
+:::
+
+:::note
+Product image sizes come from the shop template, not from product fields.
+:::
+
+:::note
+Only the first image appears in product lists. The detail view shows all images.
+:::
+
+:::note
+The delete action hides a product. It does not remove the record from the database.
+:::
+
+## Next steps
+
+- Read the module overview: [Shop/Products](01-shop.md).
+- Review incoming orders: [Orders](03-shop-ordering.md).
+- Set currency, VAT, and shipping: [Shop preferences](04-shop-options.md).

@@ -6,7 +6,7 @@ sidebar_position: 23
 
 # Ext. content
 
-The Ext. content content part pulls the content of a file or a web address into the article. You can pick a file from the page files or enter a custom path or URL.
+Use the **Ext. content** content part to pull the content of a file or a web address into the article. You can pick a file from the page files or enter a custom path or URL.
 
 ![Ext. content content part form](/img/manual/ext-content/01-editor.webp)
 
@@ -35,16 +35,60 @@ The Ext. content content part pulls the content of a file or a web address into 
 
 ## Notes
 
-- In **Custom path/file or URL** mode, the address is checked when you save. A malformed address or an address that does not use HTTP or HTTPS is rejected and the field is cleared. A valid address that cannot be reached is kept.
-- Text from a remote web address is cleaned before output. Scripts, styles, event handlers, and unknown elements are removed. Links and images keep working because relative addresses become absolute.
-- HTML from a remote page shows only the content between the body tags, not the surrounding page.
-- When the installation does not allow inline PHP, local PHP files show as plain text instead of running. A warning below the file list reminds you of this.
-- Add `CACHE=seconds` as a second space-separated word after a web address to store the fetched content for that many seconds, for example `https://example.com/page.html CACHE=3600`.
-- The content part has no template. The included text shows as is after cleaning.
-- Only files inside the page files folder are accepted. A path that leaves this folder is cleared when you save.
-- Plain text files are HTML-encoded when shown as text. Line breaks are not converted, so they collapse into a single line.
-- HTML files show the content between the body tags. Markup without a body tag shows as it is.
-- The content part title and subtitle show above the included content like in other content parts.
-- The content part shows the same file on every page request. Use the cache option in manual URL mode to reduce remote requests.
-- Edit or replace a page file at the source. The content part does not copy the file into the article.
-- Contact the administrator when a remote web address is rejected. The installation can block remote content.
+:::note
+Text from a remote web address is cleaned before output. Scripts, styles, event handlers, and unknown elements are removed. Links and images keep working because relative addresses become absolute.
+:::
+
+:::note
+HTML from a remote page shows only the content between the body tags, not the surrounding page.
+:::
+
+:::note
+The content part has no template. The included text shows as is after cleaning.
+:::
+
+:::note
+Plain text files are HTML-encoded when shown as text. Line breaks are not converted, so they collapse into a single line.
+:::
+
+:::note
+HTML files show the content between the body tags. Markup without a body tag shows as it is.
+:::
+
+:::note
+The content part title and subtitle show above the included content like in other content parts.
+:::
+
+:::note
+Edit or replace a page file at the source. The content part does not copy the file into the article.
+:::
+
+:::tip
+Add `CACHE=seconds` as a second space-separated word after a web address to store the fetched content for that many seconds, for example `https://example.com/page.html CACHE=3600`.
+:::
+
+:::tip
+The content part shows the same file on every page request. Use the cache option in manual URL mode to reduce remote requests.
+:::
+
+:::warning
+In **Custom path/file or URL** mode, the address is checked when you save. A malformed address or an address that does not use HTTP or HTTPS is rejected and the field is cleared. A valid address that cannot be reached is kept.
+:::
+
+:::warning
+Only files inside the page files folder are accepted. A path that leaves this folder is cleared when you save.
+:::
+
+:::warning
+When the installation does not allow inline PHP, local PHP files show as plain text instead of running. A warning below the file list reminds you of this.
+:::
+
+:::warning
+Contact the administrator when a remote web address is rejected. The installation can block remote content.
+:::
+
+## See also
+
+- [HTML](02-html.md)
+- [Code](04-code.md)
+- [Plain text](00-plaintext.md)

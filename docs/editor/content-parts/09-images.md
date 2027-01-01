@@ -6,7 +6,7 @@ sidebar_position: 9
 
 # Images
 
-Use the **Images** content part to show a gallery of images from the file center. You choose the images, arrange them in columns, and add one caption line per image. You can also enlarge images on click, either in a popup or in a lightbox, and crop thumbnails to a fixed size.
+Use the **Images** content part to show a gallery of images from the file center. You choose the images, arrange them in columns, add one caption line per image, and can enlarge images on click in a popup or lightbox and crop thumbnails to a fixed size.
 
 ## Add this content part
 
@@ -39,13 +39,44 @@ Use the **Images** content part to show a gallery of images from the file center
 
 ## Notes
 
-- The images appear in the same order as in the **Images** list.
-- When **Gallery image** is on, all images of the content part open in one lightbox group.
-- If a caption line contains a link target, clicking the image opens that link instead of the enlarged image.
-- **Images max.** and **Select images randomly** work together. For example, select 20 images, turn on **Select images randomly**, and set **Images max.** to 3 to show 3 random images.
-- **Image space** only affects the spacing when **Table** is on. Without **Table**, the template controls the spacing.
-- **Max width** and **Max height** set the thumbnail size. The original image stays unchanged in the file center.
-- **Click enlarge** without **Gallery image** opens the enlarged image in a popup window.
-- **Gallery image** opens the enlarged image in a lightbox and lets visitors move between all images of the gallery.
-- **Select images randomly** runs each time the page is loaded. The order can change between visits.
-- For galleries with more layout options, use **Images `<div>`** or **Images special**.
+:::note
+The images appear in the same order as in the **Images** list.
+:::
+
+:::note
+When **Gallery image** is on, all images of the content part open in one lightbox group.
+:::
+
+:::note
+**Max width** and **Max height** set the thumbnail size. The original image stays unchanged in the file center.
+:::
+
+:::note
+**Click enlarge** without **Gallery image** opens the enlarged image in a popup window.
+:::
+
+:::note
+**Gallery image** opens the enlarged image in a lightbox and lets visitors move between all images of the gallery.
+:::
+
+:::tip
+**Images max.** and **Select images randomly** work together. For example, select 20 images, turn on **Select images randomly**, and set **Images max.** to 3 to show 3 random images.
+:::
+
+:::tip
+**Image space** only affects the spacing when **Table** is on. Without **Table**, the template controls the spacing.
+:::
+
+:::warning
+If a caption line contains a link target, clicking the image opens that link instead of the enlarged image.
+:::
+
+:::warning
+**Select images randomly** runs each time the page is loaded. The order can change between visits.
+:::
+
+## See also
+
+- [Images `<div>`](10-images-div.md) and [Images special](11-images-special.md) for galleries with more layout options
+- [Rollover images](14-rollover-images.md)
+- [File center](../files-images/01-file-center.md)

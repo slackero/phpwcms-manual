@@ -71,9 +71,22 @@ The per-article and per-level OpenGraph switch overrides the defaults. The share
 - Custom sitemap entries use the provided sitemap templates in the configuration directory.
 - The shipped crawler files in the document root are plain files. `example.robots.txt` is an example to copy as `robots.txt`, while `ai.txt` and `llms.txt` are active files. Adapt them for your domain.
 
-## Notes
+:::warning
+`alias_auto_path` rebuilds subtree aliases when you rename or move a level.
+:::
 
-- `alias_auto_path` rebuilds subtree aliases when you rename or move a level.
+:::note
 - Use **Admin → Link & Redirect** to manage redirect entries and 404 redirects.
 - Search engine referrer logging is a separate configuration switch. Bot user agents do not start sessions.
-- Test a rewrite change on one URL before you rebuild all aliases.
+:::
+
+:::tip
+Test a rewrite change on one URL before you rebuild all aliases.
+:::
+
+## See also
+
+- [SEO Log](../modules/02-seolog.md)
+- [Create an article](../../editor/articles/01-create-article.md)
+- [Structure tree](../../editor/structure/01-structure-tree.md)
+- [Admin panel](../admin-panel/01-admin-panel.md)

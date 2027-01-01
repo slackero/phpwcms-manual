@@ -6,7 +6,11 @@ sidebar_position: 0
 
 # Administrator
 
-Site administration: users, storage, SEO, cache, whitelabel, modules and updates.
+This section is for administrators who manage users, configuration and the backend modules. Configuration pages live under System and are described together with the settings they contain.
+
+:::tip
+Start here: [Users and usergroups](users-usergroups/01-users-and-usergroups.md).
+:::
 
 - [Admin panel](admin-panel/index.md) — Overview of the admin panel.
 - [Cache and performance](cache-performance/index.md) — Configure caching and performance settings.

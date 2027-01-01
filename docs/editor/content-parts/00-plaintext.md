@@ -6,7 +6,7 @@ sidebar_position: 0
 
 # Plain text
 
-Use the **Plain text** content part to add a text block without a rich text editor. You type plain text, and phpwcms converts it to formatted HTML when the page is shown. A **Format** option decides which formatting rules apply.
+Use the **Plain text** content part to add a text block without a rich text editor. You type plain text, and phpwcms converts it to formatted HTML according to the **Format** option when the page is shown.
 
 ![The Plain text content part form with the Format option and text area](/img/manual/plaintext/01-editor.webp)
 
@@ -39,9 +39,25 @@ With **MarkDown**, you use Markdown syntax such as headings, lists, and emphasis
 
 ## Notes
 
-- Your text is stored exactly as typed. Leading and trailing whitespace is not removed.
-- The template displays the content part title and subtitle above the text when they are filled. You cannot set them from the text area.
-- If a format is not available or the stored value is invalid, the output falls back to **Plain text**.
-- The editor highlighting follows the selected format, so you can spot syntax errors while typing.
-- For formatted text with headings and inline styling, use the **WYSIWYG HTML** content part. For text mixed with an image, use **Text w/image**.
-- For source code that must be shown exactly as typed, use **Code**.
+:::note
+Your text is stored exactly as typed. Leading and trailing whitespace is not removed.
+:::
+
+:::note
+The template displays the content part title and subtitle above the text when they are filled. You cannot set them from the text area.
+:::
+
+:::note
+If a format is not available or the stored value is invalid, the output falls back to **Plain text**.
+:::
+
+:::tip
+The editor highlighting follows the selected format, so you can spot syntax errors while typing.
+:::
+
+## See also
+
+- [WYSIWYG HTML](03-wysiwyg-html.md) for formatted text with headings and inline styling
+- [Text w/image](01-text-with-image.md) for text mixed with an image
+- [Code](04-code.md) for source code that must be shown exactly as typed
+- [Text formatting](../../integrator/text-formatting/01-text-formatting.md)

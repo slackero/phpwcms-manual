@@ -113,3 +113,10 @@ Tags such as `{CONTENT_LEFT}` or `{CONTENT_TOP}` do not exist. Use the plain blo
 4. Save the template.
 
 A layout template stores one page layout. Several layout templates can share the same page layout.
+
+## See also
+
+- [Template system](01-template-system.md)
+- [Template sets](03-template-sets.md)
+- [Template editor](../template-editor/01-template-editor.md)
+- [Layout tags](../layout-tags/01-layout-tags.md)

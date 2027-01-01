@@ -50,12 +50,36 @@ The page heading is **calendar** and the main panel is **calendar overview**. It
 | Status | **Activated** shows the event on the frontend. |
 | Save entry as duplicate | Stores the event again as a new copy. |
 
-## Notes
+:::note
+The module has no content part. Show events on a page with the `{CALENDAR}` replacement tag in an article or template.
+:::
 
-- The module has no content part. Show events on a page with the `{CALENDAR}` replacement tag in an article or template.
-- Tag entries are managed on the event form. There is no separate tag management page.
-- Repeat rules include daily, weekdays only, Monday to Friday, single weekdays, weekly, monthly, yearly, Wednesday to Sunday, and weekends.
-- Repeat dates only apply inside **time period** and **till**.
-- **AID/alias/url** accepts a page ID, an article alias, or a full URL.
-- Events need an active status and a date inside the selected range to appear in frontend queries.
-- Visitors can change the date range and place filter on the frontend when the template offers these controls.
+:::note
+Tag entries are managed on the event form. There is no separate tag management page.
+:::
+
+:::note
+Repeat rules include daily, weekdays only, Monday to Friday, single weekdays, weekly, monthly, yearly, Wednesday to Sunday, and weekends.
+:::
+
+:::note
+Repeat dates only apply inside **time period** and **till**.
+:::
+
+:::note
+**AID/alias/url** accepts a page ID, an article alias, or a full URL.
+:::
+
+:::note
+Events need an active status and a date inside the selected range to appear in frontend queries.
+:::
+
+:::note
+Visitors can change the date range and place filter on the frontend when the template offers these controls.
+:::
+
+## See also
+
+- Add the replacement tag to a page: [Edit and publish an article](../articles/02-edit-and-publish.md).
+- Look up replacement tags: [Replacement tags](../../integrator/replacement-tags/01-overview.md).
+- Browse the content part types: [Content parts](../content-parts/index.md).

@@ -86,7 +86,14 @@ Show the level name and a formatted article date:
 {CATEGORY} — {DATE_ARTICLE}
 ```
 
-## Notes
-
+:::note
 - `{ARTICLE:FIELD}` variants known from older documentation do not exist in phpwcms 2.x. Article fields reach templates through the summary template fields above, or through article meta values — description and keywords — described in [meta and head tags](07-meta.md).
 - The date tags are resolved page wide, so you can place `{DATE_ARTICLE}` and `{TIME_ARTICLE}` in the layout template too.
+:::
+
+## See also
+
+- [SHOW_CONTENT](04-show-content.md)
+- [Meta and head tags](07-meta.md)
+- [Date and time](08-date-time.md)
+- [Replacement tags overview](01-overview.md)

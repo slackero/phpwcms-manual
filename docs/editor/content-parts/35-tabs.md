@@ -6,7 +6,7 @@ sidebar_position: 35
 
 # Tabs
 
-The Tabs content part shows several titled sections that switch without reloading the page. Use it for product details, instructions, or questions. You can also group separate content parts into a tab or accordion block.
+Use the **Tabs** content part to show several titled sections that switch without reloading the page, for product details, instructions, or questions. You can also group separate content parts into a tab or accordion block.
 
 ![Tabs content part settings in the article editor](/img/manual/tabs/01-editor.webp)
 
@@ -33,12 +33,29 @@ The Tabs content part shows several titled sections that switch without reloadin
 
 ## Notes
 
-- Tab text is included in the article search.
-- The active eye button shows the tab. A crossed-out eye hides the tab without deleting its content.
-- Add a **Headline** when the tab body needs its own heading. This heading is separate from the tab title.
-- A **Link** adds a read-more link to the tab. It does not replace the tab body.
-- Custom fields appear only when the selected template defines them. The field labels come from the template definition.
-- Tab titles and custom text accept `@@...@@` language tags. phpwcms replaces them with the translation for the visitor's language.
+:::note
+Tab text is included in the article search.
+:::
+
+:::note
+The active eye button shows the tab. A crossed-out eye hides the tab without deleting its content.
+:::
+
+:::note
+Add a **Headline** when the tab body needs its own heading. This heading is separate from the tab title.
+:::
+
+:::note
+A **Link** adds a read-more link to the tab. It does not replace the tab body.
+:::
+
+:::note
+Custom fields appear only when the selected template defines them. The field labels come from the template definition.
+:::
+
+:::note
+Tab titles and custom text accept `@@...@@` language tags. phpwcms replaces them with the translation for the visitor's language.
+:::
 
 ## Group content parts with Subsection
 
@@ -51,3 +68,9 @@ Use the **Subsection** setting in the common content part settings to combine se
 5. Save the content parts. They appear together in one block in the order of the article.
 
 Content parts with different **Number** values form separate tab or accordion blocks.
+
+## See also
+
+- [FAQ](33-faq.md)
+- [Languages](../languages/01-languages.md)
+- [Edit and publish an article](../articles/02-edit-and-publish.md)

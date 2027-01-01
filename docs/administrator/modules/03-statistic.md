@@ -48,8 +48,7 @@ The Statistics module reports on data that other parts of phpwcms already store.
 - Click the ban button to add the subscriber address to the blacklist.
 - Click the status button to switch an address between verified and unverified.
 
-## Notes
-
+:::note
 - The **Downloads** tab appears only when files have download traffic.
 - The **Newsletter** tab appears only when newsletter addresses exist.
 - The **Polls** tab appears only when active poll content parts exist.
@@ -58,3 +57,10 @@ The Statistics module reports on data that other parts of phpwcms already store.
 - The **Downloads** list can be sorted by filename, download starts, completed downloads, or upload date.
 - Report views do not change content data. Actions on the **Newsletter** tab change newsletter address data.
 - Access to the module follows the module group settings in the usergroup editor.
+:::
+
+## See also
+
+- [SEO Log](02-seolog.md)
+- [Feed to article](01-feedimport.md)
+- [SEO settings](../seo-settings/01-seo-settings.md)

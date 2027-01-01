@@ -80,3 +80,10 @@ Older releases and third party documentation list additional site tags that no l
 | `{PHPWCMS_ROOT}` | not available as a replacement tag |
 | `{PHPWCMS_USER_IP}`, `{USER_AGENT}`, `{HTTP_DNT}` | not handled; use device conditionals `<!--if:…-->` or a frontend render script |
 | `{PHPWCMS_DOMAIN}` | not handled |
+
+## See also
+
+- [Meta and head tags](07-meta.md)
+- [Login functions](09-login-functions.md)
+- [RSS](10-rss.md)
+- [Functions and misc tags](11-functions-misc.md)

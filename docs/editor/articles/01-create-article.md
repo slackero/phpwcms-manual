@@ -8,6 +8,11 @@ sidebar_position: 1
 
 Articles hold the content of a page. Every article belongs to one structure level, and you create it from that level.
 
+## Before you start
+
+- You are signed in to the backend with access to **Articles** in the main menu. See [Log in to the backend](../../getting-started/02-login.md).
+- You know the structure level the article should belong to. See [Structure tree](../structure/01-structure-tree.md).
+
 ![Content tab of the Article basis information form for a new article](/img/manual/create-article/01-article-basis.webp)
 
 1. Open **Articles** in the main menu and choose **Article center**.
@@ -27,3 +32,9 @@ Articles hold the content of a page. Every article belongs to one structure leve
 7. Use **Create** to save the article and stay on the form, or **Save & close** to save and return to the structure tree. **Cancel** leaves without saving.
 
 After saving, the article appears under its level in the structure tree. The next step is to add content to it: see [Edit and publish an article](02-edit-and-publish.md).
+
+## Next steps
+
+- Move the article to another level: [Move and sort](03-move-and-sort.md).
+- Change the level or its articles: [Level actions](../structure/02-level-actions.md).
+- Browse the content part types: [Content parts](../content-parts/index.md).

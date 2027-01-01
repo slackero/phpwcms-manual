@@ -88,7 +88,13 @@ Place the felogin form in a layout template:
 {FELOGIN}
 ```
 
-## Notes
-
+:::note
 - `{LOGIN}`, `{LOGIN_REDIRECT_ELSE}` and `{PERMIT_ACCESS…}` tags from older documentation have no handler in phpwcms 2.x. Use the section markup above and the `PERMIT_ACCESS` behavior, or a frontend render script.
 - The login redirect uses HTTP 401; the redirect goes to the template's fe-login URL or the login form URL default.
+:::
+
+## See also
+
+- [Site and server tags](03-site.md)
+- [Meta and head tags](07-meta.md)
+- [Functions and misc tags](11-functions-misc.md)

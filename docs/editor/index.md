@@ -6,7 +6,11 @@ sidebar_position: 0
 
 # Editor
 
-Everyday content work: structure, articles, content parts, files and modules.
+This section is for editors who create and maintain content in the backend. Start with the structure tree and creating an article, then add the content part types you need.
+
+:::tip
+Start here: [Create an article](articles/01-create-article.md).
+:::
 
 - [Articles](articles/index.md) — Create, edit, publish and move articles.
 - [Content parts](content-parts/index.md) — Insert and edit all content part types.

@@ -6,7 +6,7 @@ sidebar_position: 2
 
 # HTML
 
-Use the **HTML** content part to place your own HTML markup on a page. You edit the markup in a source editor, and the frontend outputs it unchanged. phpwcms does not clean, reformat, or escape the markup in this content part.
+Use the **HTML** content part to place your own HTML markup on a page. You edit the markup in a source editor, and the frontend outputs it unchanged without cleaning, reformatting, or escaping.
 
 ![The HTML content part form with the Plain html source editor](/img/manual/html/01-editor.webp)
 
@@ -38,13 +38,37 @@ The markup is placed on the page as entered, without editor cleanup.
 
 ## Notes
 
-- The markup is stored exactly as you type it. Line breaks, indentation, and trailing markup are preserved.
-- This content part has no rich text editor, so no editor cleanup runs when you save.
-- The output is not sanitized. Enter only markup you trust, and check the page after saving.
-- Markup tags in the text are output as entered. Global replacement tags such as `{SITE}` are still resolved by the replacement pass.
-- If a template is selected, its title and subtitle are shown around the markup when the template defines them.
-- The editor applies HTML syntax highlighting while you type. The highlighting is an editing aid only and does not change the stored markup.
-- Check the page after saving, because malformed or unbalanced tags can affect the surrounding layout.
-- To edit formatted text with a rich text editor instead, use **WYSIWYG HTML**.
-- To display code as code rather than render it, use **Code**.
-- If you need plain text without markup, use **Plain text**.
+:::note
+The markup is stored exactly as you type it. Line breaks, indentation, and trailing markup are preserved.
+:::
+
+:::note
+This content part has no rich text editor, so no editor cleanup runs when you save.
+:::
+
+:::note
+Markup tags in the text are output as entered. Global replacement tags such as `{SITE}` are still resolved by the replacement pass.
+:::
+
+:::note
+If a template is selected, its title and subtitle are shown around the markup when the template defines them.
+:::
+
+:::note
+The editor applies HTML syntax highlighting while you type. The highlighting is an editing aid only and does not change the stored markup.
+:::
+
+:::warning
+The output is not sanitized. Enter only markup you trust, and check the page after saving.
+:::
+
+:::warning
+Check the page after saving, because malformed or unbalanced tags can affect the surrounding layout.
+:::
+
+## See also
+
+- [WYSIWYG HTML](03-wysiwyg-html.md) to edit formatted text with a rich text editor
+- [Code](04-code.md) to display code as code rather than render it
+- [Plain text](00-plaintext.md) for plain text without markup
+- [Replacement tags](../../integrator/replacement-tags/01-overview.md)

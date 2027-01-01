@@ -31,9 +31,17 @@ Your profile holds your own account settings and applies to your backend session
 
 The password fields have a **Show password** button that reveals the entered text.
 
+:::note
+Changing your password sends a confirmation email to the account address.
+:::
+
 ## Select content parts
 
 The checkbox grid **Select content parts** lists every content part type. A checked type is offered when you add a content part to an article. Types that your account is not allowed to use are shown disabled and cannot be checked.
+
+:::note
+The profile does not change group memberships, admin rights or structure level permissions. Ask an administrator for those changes.
+:::
 
 ## Two-factor authentication
 
@@ -46,15 +54,23 @@ The card **Two-Factor Authentication (2FA)** protects your account with an addit
 3. Click **Confirm & Enable 2FA**.
 4. The card shows **Backup Recovery Codes** with eight single-use codes. Save the codes in a safe place, or use **Copy Codes** to copy them. The codes are shown only this one time.
 
+:::warning
+Every backup recovery code works once. If you lose access to your authenticator device, log in with one backup recovery code.
+:::
+
 ### Disable 2FA
 
 1. In the 2FA card, enter your **Current password** in the field with the placeholder **Enter current password to disable**.
 2. Click **Disable 2FA**.
 3. A success message confirms that two-factor authentication has been disabled. The stored backup codes are cleared and the setup form returns.
 
-## Notes
+:::note
+When 2FA is enabled, the card shows a green **Enabled** badge and how many backup recovery codes are still available.
+:::
 
-- When 2FA is enabled, the card shows a green **Enabled** badge and how many backup recovery codes are still available.
-- Every backup recovery code works once. If you lose access to your authenticator device, log in with one backup recovery code.
-- Changing your password sends a confirmation email to the account address.
-- The profile does not change group memberships, admin rights or structure level permissions. Ask an administrator for those changes.
+## Next steps
+
+- Sign in with your account: [Log in to the backend](../../getting-started/02-login.md).
+- Choose the content parts you work with: [Content parts](../content-parts/index.md).
+- Add a content part to an article: [Edit and publish an article](../articles/02-edit-and-publish.md).
+- Change the editor used for content parts: [WYSIWYG HTML](../content-parts/03-wysiwyg-html.md).

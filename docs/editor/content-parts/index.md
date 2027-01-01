@@ -6,7 +6,11 @@ sidebar_position: 0
 
 # Content parts
 
-Insert and edit all content part types.
+Content parts are the building blocks of an article: each item in the article stack holds one piece of what visitors see on the page, such as text, images, a form, or a list of articles. The pages below follow the order of the content type list in the article editor.
+
+:::tip
+To add a content part, open the article in **Article center**, choose the content type in the drop-down list, and click **Add new content part**. See [Edit and publish an article](../articles/02-edit-and-publish.md).
+:::
 
 - [Plain text](00-plaintext.md)
 - [Text w/image](01-text-with-image.md)
@@ -45,3 +49,9 @@ Insert and edit all content part types.
 - [Frontend login](34-frontend-login.md)
 - [Tabs](35-tabs.md)
 - [Custom CP](36-custom-cp.md)
+
+## See also
+
+- [Create an article](../articles/01-create-article.md)
+- [Edit and publish an article](../articles/02-edit-and-publish.md)
+- [Text formatting](../../integrator/text-formatting/01-text-formatting.md)

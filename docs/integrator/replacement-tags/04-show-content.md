@@ -107,7 +107,17 @@ Pagination: the article list renderer also renders the article list navigation w
 {SHOW_CONTENT:AS|5,new}
 ```
 
-## Notes
+:::warning
+Do not nest `{SHOW_CONTENT}` inside content it embeds; the tag is resolved once per page.
+:::
 
-- Do not nest `{SHOW_CONTENT}` inside content it embeds; the tag is resolved once per page.
-- For a single article's detail view, use the [article tags](05-article.md) and the summary template fields instead.
+:::tip
+For a single article's detail view, use the [article tags](05-article.md) and the summary template fields instead.
+:::
+
+## See also
+
+- [Article tags](05-article.md)
+- [NAV_LIST_UL](02-nav-list-ul.md)
+- [Date and time](08-date-time.md)
+- [Replacement tags overview](01-overview.md)

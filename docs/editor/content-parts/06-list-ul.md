@@ -6,7 +6,7 @@ sidebar_position: 6
 
 # List (HTML list)
 
-Use the **List (HTML list)** content part to build a nested list from plain text. You enter one entry per line, and leading tildes mark the nesting depth. You also choose whether the list is unordered, numbered, or a definition list.
+Use the **List (HTML list)** content part to build a nested list from plain text. You enter one entry per line, and leading tildes mark the nesting depth; you also choose whether the list is unordered, numbered, or a definition list.
 
 ![The List (HTML list) content part form with list type options and text area](/img/manual/list-ul/01-editor.webp)
 
@@ -46,12 +46,36 @@ For a definition list, write each entry as a term and a description:
 
 ## Notes
 
-- The first line starts with one tilde. Each extra tilde adds one level of nesting.
-- The form hint reads: `~ = 1st level, ~~ = 2nd level, etc.`
-- If a line has no leading tilde, phpwcms adds one automatically.
-- With no tilde anywhere in the text, the content is shown as plain escaped text instead of a list.
-- The **List** field accepts basic BBCode such as `[b]`, `[i]`, `[u]`, `[s]`, `[strong]`, `[em]`, and `[nowrap]`, and keeps single line breaks.
-- For a definition list, a line without a vertical bar shows only the term.
-- The output markup is fixed, and this content part has no template selection.
-- For a flat bullet list with template-defined item markup, use **List**.
-- For a list of links, use **Link list**.
+:::note
+The first line starts with one tilde. Each extra tilde adds one level of nesting.
+:::
+
+:::note
+The form hint reads: `~ = 1st level, ~~ = 2nd level, etc.`
+:::
+
+:::note
+If a line has no leading tilde, phpwcms adds one automatically.
+:::
+
+:::note
+The **List** field accepts basic BBCode such as `[b]`, `[i]`, `[u]`, `[s]`, `[strong]`, `[em]`, and `[nowrap]`, and keeps single line breaks.
+:::
+
+:::note
+For a definition list, a line without a vertical bar shows only the term.
+:::
+
+:::note
+The output markup is fixed, and this content part has no template selection.
+:::
+
+:::warning
+With no tilde anywhere in the text, the content is shown as plain escaped text instead of a list.
+:::
+
+## See also
+
+- [List](05-list.md) for a flat bullet list with template-defined item markup
+- [Link list](08-linklist.md) for a list of links
+- [Plain text](00-plaintext.md)

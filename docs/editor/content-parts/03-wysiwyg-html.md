@@ -6,7 +6,7 @@ sidebar_position: 3
 
 # WYSIWYG HTML
 
-Use the **WYSIWYG HTML** content part to add formatted text with the rich text editor configured for your account. The editor produces HTML, which phpwcms stores and outputs as entered. Depending on the chosen template, the form can show extra custom fields for structured content.
+Use the **WYSIWYG HTML** content part to add formatted text with the rich text editor configured for your account. The editor produces HTML, which phpwcms stores and outputs as entered; depending on the chosen template, the form can show extra custom fields for structured content.
 
 ![The WYSIWYG HTML content part form with the rich text editor and optional custom fields](/img/manual/wysiwyg-html/01-editor.webp)
 
@@ -35,15 +35,53 @@ Use the **WYSIWYG HTML** content part to add formatted text with the rich text e
 
 ## Notes
 
-- The editor you see depends on your backend user setting: TinyMCE, CKEditor, or a plain text input.
-- On save, trailing empty editor markup is removed. Empty tags that carry a class, ID, or style are kept, so icons and spacers survive.
-- Custom fields appear only when a template defines them for this content part.
-- If you change the template, entered custom values remain in the form as hidden fields when their definition moves to another template.
-- Your editor content is stored as entered, including line breaks.
-- The content part title and subtitle appear above the text when the template displays them.
-- If a custom field is a selection field, its options are fixed by the template. You can only choose from the list shown.
-- If a custom field has a default value, the form shows that value until you change it.
-- You can leave optional custom fields empty. The template decides whether and how an empty field is shown.
-- The editor height is fixed, and longer text scrolls inside the editor area.
-- You can paste formatted content from other programs. Review the result, because the editor may keep or drop some formatting.
-- Use **HTML** for raw markup, **Plain text** for unformatted text, and **Text w/image** for text with an image.
+:::note
+The editor you see depends on your backend user setting: TinyMCE, CKEditor, or a plain text input.
+:::
+
+:::note
+On save, trailing empty editor markup is removed. Empty tags that carry a class, ID, or style are kept, so icons and spacers survive.
+:::
+
+:::note
+Custom fields appear only when a template defines them for this content part.
+:::
+
+:::note
+If you change the template, entered custom values remain in the form as hidden fields when their definition moves to another template.
+:::
+
+:::note
+Your editor content is stored as entered, including line breaks.
+:::
+
+:::note
+The content part title and subtitle appear above the text when the template displays them.
+:::
+
+:::note
+If a custom field is a selection field, its options are fixed by the template. You can only choose from the list shown.
+:::
+
+:::note
+If a custom field has a default value, the form shows that value until you change it.
+:::
+
+:::note
+The editor height is fixed, and longer text scrolls inside the editor area.
+:::
+
+:::tip
+You can leave optional custom fields empty. The template decides whether and how an empty field is shown.
+:::
+
+:::tip
+You can paste formatted content from other programs. Review the result, because the editor may keep or drop some formatting.
+:::
+
+## See also
+
+- [HTML](02-html.md) for raw markup
+- [Plain text](00-plaintext.md) for unformatted text
+- [Text w/image](01-text-with-image.md) for text with an image
+- [Profile](../profile/01-profile.md) for your backend user editor setting

@@ -115,3 +115,10 @@ The following tags still exist but render only when deprecated mode is enabled i
 - Images: `{RANDOM:…}`, `{RANDOM_GIF:…}`, `{RANDOM_JPEG:…}`, `{RANDOM_PNG:…}`, `{IMAGE:…}`, `{IMAGE_LEFT:…}`, `{IMAGE_RIGHT:…}`, `{IMAGE_CENTER:…}`
 
 Two further legacy behaviors do not depend on that switch: `{GT:…}` renders only when the Google translation module option is set, and legacy resized-image URLs are rewritten to the current resize path on output. Do not use deprecated tags in new templates.
+
+## See also
+
+- [NAV_LIST_UL](02-nav-list-ul.md)
+- [SHOW_CONTENT](04-show-content.md)
+- [Functions and misc tags](11-functions-misc.md)
+- [Layout tags](../layout-tags/01-layout-tags.md)

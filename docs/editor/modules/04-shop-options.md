@@ -98,3 +98,9 @@ The **Action settings** panel changes with the selected action:
 - **Product list** adds **Thumbnail size**, **Crop thumbnail**, and **Thumbnail lightbox**.
 - **Cart / order** adds **Order number format**, for example `EN%05s` or `RANDOM`.
 - **Small cart** adds **Custom Cart URL**.
+
+## Next steps
+
+- Read the module overview: [Shop/Products](01-shop.md).
+- Manage products and categories: [Products and categories](02-shop-catalog.md).
+- Review incoming orders: [Orders](03-shop-ordering.md).

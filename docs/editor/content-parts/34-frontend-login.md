@@ -6,7 +6,7 @@ sidebar_position: 34
 
 # Frontend login
 
-The Frontend login content part adds login, logout, password reminder, registration, and profile management for visitors. Use it to protect articles and structure levels for registered frontend users.
+Use the **Frontend login** content part to add login, logout, password reminder, registration, and profile management for visitors. Use it to protect articles and structure levels for registered frontend users.
 
 ![Frontend login settings in the article editor](/img/manual/frontend-login/01-editor.webp)
 
@@ -38,13 +38,44 @@ The Frontend login content part adds login, logout, password reminder, registrat
 
 ## Notes
 
-- Protected articles and levels redirect visitors to the login page set in the site template. After login, visitors return to the protected page.
-- The login field accepts a login name. Enable **Accept email as login** to accept email addresses too.
-- The profile management link opens the configured redirect page when **Managed by user** is enabled.
-- A password reminder with a known email address sends the login name. With a known login name, it resets the password and sends the new password by email.
-- To log out, link to a page with the `feLogout` parameter. Logout ends the frontend session for the whole site.
-- The Remember cookie is set only when the visitor selects Remember and the cookie lifetime is greater than zero.
-- If both login databases are disabled, no visitor can log in through this content part.
-- Disable **Registration** or **Managed by user** to hide the matching link from the profile block.
-- Registration and profile editing need a matching profile form setup on the site. The content part adds the links and states.
-- Logout also clears a saved Remember login for that browser.
+:::note
+The login field accepts a login name. Enable **Accept email as login** to accept email addresses too.
+:::
+
+:::note
+The profile management link opens the configured redirect page when **Managed by user** is enabled.
+:::
+
+:::note
+A password reminder with a known email address sends the login name. With a known login name, it resets the password and sends the new password by email.
+:::
+
+:::note
+The Remember cookie is set only when the visitor selects Remember and the cookie lifetime is greater than zero.
+:::
+
+:::note
+Registration and profile editing need a matching profile form setup on the site. The content part adds the links and states.
+:::
+
+:::tip
+Disable **Registration** or **Managed by user** to hide the matching link from the profile block.
+:::
+
+:::warning
+Protected articles and levels redirect visitors to the login page set in the site template. After login, visitors return to the protected page.
+:::
+
+:::warning
+To log out, link to a page with the `feLogout` parameter. Logout ends the frontend session for the whole site and also clears a saved Remember login for that browser.
+:::
+
+:::warning
+If both login databases are disabled, no visitor can log in through this content part.
+:::
+
+## See also
+
+- [Guestbook/comment](28-guestbook.md)
+- [Form](25-form.md)
+- [Languages](../languages/01-languages.md)

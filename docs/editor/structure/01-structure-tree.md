@@ -8,6 +8,10 @@ sidebar_position: 1
 
 The structure tree shows how your website is organized: the home page at the top, your structure levels below it, and the articles inside each level. This is where you open a level or article to work on it.
 
+## Before you start
+
+- You are signed in to the backend with access to **Articles** in the main menu. See [Log in to the backend](../../getting-started/02-login.md).
+
 ![Article center with expanded structure tree](/img/manual/structure-tree/01-structure-tree.webp)
 
 1. Open **Articles** in the main menu and choose **Article center**.
@@ -20,3 +24,9 @@ The structure tree shows how your website is organized: the home page at the top
    - the eye button shows or hides the level or article.
 
 Levels that sit inside another level are indented below their parent. The example above shows the home page with the articles and levels directly under it.
+
+## Next steps
+
+- Add, copy, move and edit levels: [Level actions](02-level-actions.md).
+- Add an article to a level: [Create an article](../articles/01-create-article.md).
+- Change the order of levels and articles: [Move and sort](../articles/03-move-and-sort.md).

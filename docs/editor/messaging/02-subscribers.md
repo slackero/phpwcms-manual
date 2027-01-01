@@ -8,6 +8,10 @@ sidebar_position: 2
 
 The subscriber list holds every email address that subscribes to your newsletters. Open **Communication** in the main menu and choose **Newsletter subscribers** to view the list, check the verified status, import addresses from a CSV file or export the list.
 
+:::note
+Only super admin users can open the page. The **Communication** menu also requires newsletter permissions in your usergroup.
+:::
+
 ![Newsletter subscribers overview with action buttons, filters and subscriber table](/img/manual/communication-subscribers/01-subscribers.webp)
 
 ## Subscriber list
@@ -42,6 +46,14 @@ Each row offers three actions:
 4. Switch **Status** **Activated** on when the address is verified.
 5. Click **Create** or **Update** to save and stay on the form, **Save & close** to save and return to the list, or **Close** to return without saving.
 
+:::note
+A subscriber row can belong to more than one subscription list.
+:::
+
+:::note
+Subscribers register through the newsletter subscription content part and confirm their address by the verification link in the registration mail.
+:::
+
 ## CSV import
 
 1. Click **Import** to open the card **Import of newsletter recipients**.
@@ -52,13 +64,16 @@ Each row offers three actions:
 6. Switch **Status** **Activated** on when the imported addresses are verified.
 7. Submit the form to import the addresses. The result page reports the imported entries.
 
+:::note
+The import reads the email address from the first column and the name from the second column.
+:::
+
 ## Export
 
 Click **Export selection** to download the subscriber list as an HTML table file named `*_newsletterRecipients.html`. The export respects the active filter and the active or inactive selection. It contains the columns **verified**, **email**, **name**, **last change**, **all** and one column per subscription list. The download opens in a new browser tab or window.
 
-## Notes
+## Next steps
 
-- The import reads the email address from the first column and the name from the second column.
-- Subscribers register through the newsletter subscription content part and confirm their address by the verification link in the registration mail.
-- A subscriber row can belong to more than one subscription list.
-- Only super admin users can open the page. The **Communication** menu also requires newsletter permissions in your usergroup.
+- Write and send an issue: [Newsletter](01-newsletter.md).
+- Create subscription lists: [Newsletter subscriptions](03-subscriptions.md).
+- Add the subscription form to a page: [Newsletter content part](../content-parts/27-newsletter-cp.md).

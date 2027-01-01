@@ -10,6 +10,11 @@ The Feed to article module imports items from an RSS or Atom feed as articles. Y
 
 ![Feed to article module listing (empty search result)](/img/manual/feedimport/01-feedimport.webp)
 
+## Before you start
+
+- A valid and reachable RSS or Atom feed URL.
+- A target structure level, templates for the imported articles, and a file folder for enclosure images.
+
 ## Create a feed source
 
 1. Open **Modules** in the main menu and choose **Feed to article**.
@@ -57,13 +62,22 @@ The Feed to article module imports items from an RSS or Atom feed as articles. Y
 - Click the trash button to delete a feed source. Confirm the message to delete it.
 - The listing shows the **Name**, the **Source Host**, and the available actions.
 
-## Notes
-
+:::note
 - The feed source URL is checked when you save the form. Invalid or unreachable URLs show an error.
 - Each import skips items that were imported earlier. The feed URL, item title, and item date identify an item.
 - The item date becomes the article start date, and the item summary becomes the article summary.
 - The cleaned item body is stored in the first content part of the new article.
 - Enclosure images are downloaded to the folder set in **Import image to folder**.
-- Inactive feed sources are not imported and their trigger URLs do nothing.
 - The update interval applies only when **Enable custom update intervals** is on. Otherwise imports run on every request to the trigger URL.
 - Access to the module follows the module group settings in the usergroup editor.
+:::
+
+:::warning
+Inactive feed sources are not imported and their trigger URLs do nothing.
+:::
+
+## See also
+
+- [SEO Log](02-seolog.md)
+- [Statistics](03-statistic.md)
+- [RSS feed content part](../../editor/content-parts/22-rss-feed.md)

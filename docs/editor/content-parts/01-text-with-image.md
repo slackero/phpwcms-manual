@@ -6,7 +6,7 @@ sidebar_position: 1
 
 # Text w/image
 
-Use the **Text w/image** content part to combine a block of rich text with one image from the file center. You choose where the image sits relative to the text, its size, and how the caption behaves. Without an image, the content part shows the text alone.
+Use the **Text w/image** content part to combine a block of rich text with one image from the file center. You choose where the image sits relative to the text, its size, and how the caption behaves; without an image, the content part shows the text alone.
 
 ![The Text w/image content part form with text editor, image selector, and position options](/img/manual/text-with-image/01-editor.webp)
 
@@ -45,13 +45,44 @@ Use the **Text w/image** content part to combine a block of rich text with one i
 
 ## Notes
 
-- The ten positions map to CSS classes defined by your template. Only the chosen position block is output.
-- With no image selected, the content part renders the rich text on its own.
-- **Gallery image** implies **Click enlarge**, so you do not need to enable both.
-- An enlarged image opens in a lightbox only when the page has an enabled lightbox script.
-- If you set a maximum width and height both to 0, the image scales proportionally to fit.
-- Float placements use a narrower maximum width so that wrapped text remains readable.
-- **Hide caption for thumbnails** suppresses all caption output, including the **Description** text.
-- The **Description** value also serves as the image alternative text for accessibility.
-- **Target** applies to the **Link** value around the caption, not to the image itself.
-- For image-only content parts, use **Images**, **Images &lt;div&gt;**, or **Images special**. For plain text with a single link, use **Link & email**.
+:::note
+The ten positions map to CSS classes defined by your template. Only the chosen position block is output.
+:::
+
+:::note
+With no image selected, the content part renders the rich text on its own.
+:::
+
+:::note
+Float placements use a narrower maximum width so that wrapped text remains readable.
+:::
+
+:::note
+The **Description** value also serves as the image alternative text for accessibility.
+:::
+
+:::note
+**Target** applies to the **Link** value around the caption, not to the image itself.
+:::
+
+:::tip
+**Gallery image** implies **Click enlarge**, so you do not need to enable both.
+:::
+
+:::tip
+If you set a maximum width and height both to 0, the image scales proportionally to fit.
+:::
+
+:::warning
+An enlarged image opens in a lightbox only when the page has an enabled lightbox script.
+:::
+
+:::warning
+**Hide caption for thumbnails** suppresses all caption output, including the **Description** text.
+:::
+
+## See also
+
+- [Images](09-images.md), [Images `<div>`](10-images-div.md), and [Images special](11-images-special.md) for image-only content parts
+- [Link & email](07-link-email.md) for plain text with a single link
+- [File center](../files-images/01-file-center.md)

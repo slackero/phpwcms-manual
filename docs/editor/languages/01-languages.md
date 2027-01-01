@@ -69,9 +69,25 @@ Limits protect the generated language files:
 - A language file that grows beyond the configured maximum file size no longer receives new entries. Existing translations still render, and new tokens render as their plain text. The default maximum is 1 MiB.
 - Both limits can be set to unlimited in the configuration.
 
-## Notes
+:::warning
+A translation token is plain text only. Do not place code, HTML or binary data in a token text.
+:::
 
-- Language block parsing and translation token parsing are enabled by default. An administrator can turn them off in **System** → **Configuration**.
-- Language block tags and translation tokens are processed late in page rendering, after content parts are rendered.
-- When content language handling is enabled, phpwcms uses the language of the structure level or article to resolve content.
-- A translation token is plain text only. Do not place code, HTML or binary data in a token text.
+:::note
+Language block parsing and translation token parsing are enabled by default. An administrator can turn them off in **System** → **Configuration**.
+:::
+
+:::note
+Language block tags and translation tokens are processed late in page rendering, after content parts are rendered.
+:::
+
+:::note
+When content language handling is enabled, phpwcms uses the language of the structure level or article to resolve content.
+:::
+
+## Next steps
+
+- Set the language of a level: [Level actions](../structure/02-level-actions.md).
+- Set the language of an article: [Create an article](../articles/01-create-article.md).
+- Translate file metadata: [Upload files](../files-images/02-upload-files.md).
+- Browse the content part types: [Content parts](../content-parts/index.md).

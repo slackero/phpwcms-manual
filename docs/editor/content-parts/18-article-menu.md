@@ -6,7 +6,7 @@ sidebar_position: 18
 
 # Article menu
 
-The Article menu lists the articles of one structure level as a simple menu. You can show optional summary text below each entry and mark the article that is currently open.
+Use the **Article menu** content part to list the articles of one structure level as a simple menu. You can show optional summary text below each entry and mark the article that is currently open.
 
 ![Article menu content part form](/img/manual/article-menu/01-editor.webp)
 
@@ -45,6 +45,20 @@ The Article menu lists the articles of one structure level as a simple menu. You
 
 ## Notes
 
-- Entries follow the article order you set for the structure level. Articles marked with a priority are listed first.
-- Only active, visible articles appear. Hidden entries and entries outside their date range are skipped.
-- The link of the open article receives the class name `-active`, for example `menu-active` when your CSS class is `menu`. Without a CSS class the suffix is `alink-active`.
+:::note
+Entries follow the article order you set for the structure level. Articles marked with a priority are listed first.
+:::
+
+:::note
+The link of the open article receives the class name `-active`, for example `menu-active` when your CSS class is `menu`. Without a CSS class the suffix is `alink-active`.
+:::
+
+:::warning
+Only active, visible articles appear. Hidden entries and entries outside their date range are skipped.
+:::
+
+## See also
+
+- [Teaser/link article](17-teaser-link-article.md)
+- [News](19-news.md)
+- [Sitemap](21-sitemap.md)

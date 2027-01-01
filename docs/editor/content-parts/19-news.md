@@ -6,7 +6,7 @@ sidebar_position: 19
 
 # News
 
-The News content part lists news records in the frontend. It acts as list and detail view at the same time: visitors see the list by default, and open one record when they follow its detail link.
+Use the **News** content part to list news records in the frontend. It acts as list and detail view at the same time: visitors see the list by default, and open one record when they follow its detail link.
 
 ![News content part form](/img/manual/news/01-editor.webp)
 
@@ -50,7 +50,24 @@ The News content part lists news records in the frontend. It acts as list and de
 
 ## Notes
 
-- A record appears only when its start date has passed and the archive setting allows it.
-- Detail links work only for records that allow the read-more option.
-- In the detail view, the record title replaces the page title and the teaser text is used as the page description for search engines.
-- Use **News article** with an article alias or an article ID. You can pick the article with the article browser next to the field. The **Archive** target has no effect.
+:::note
+In the detail view, the record title replaces the page title and the teaser text is used as the page description for search engines.
+:::
+
+:::note
+Use **News article** with an article alias or an article ID. You can pick the article with the article browser next to the field. The **Archive** target has no effect.
+:::
+
+:::warning
+A record appears only when its start date has passed and the archive setting allows it.
+:::
+
+:::warning
+Detail links work only for records that allow the read-more option.
+:::
+
+## See also
+
+- [Teaser/link article](17-teaser-link-article.md)
+- [Article menu](18-article-menu.md)
+- [RSS feed](22-rss-feed.md)

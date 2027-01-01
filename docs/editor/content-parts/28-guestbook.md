@@ -6,7 +6,7 @@ sidebar_position: 28
 
 # Guestbook/comment
 
-The Guestbook/comment content part adds a sign form and a list of visitor entries. Use it for a guestbook page or for comments on an article. Entries are stored apart from the article text, so editing the article does not delete them.
+Use the **Guestbook/comment** content part to add a sign form and a list of visitor entries for a guestbook page or for comments on an article. Entries are stored apart from the article text, so editing the article does not delete them.
 
 ![Guestbook and comment settings in the article editor](/img/manual/guestbook/01-editor.webp)
 
@@ -37,14 +37,52 @@ The Guestbook/comment content part adds a sign form and a list of visitor entrie
 
 ## Notes
 
-- Entries are stored separately from the article. Edits to the article do not remove them.
-- Mark an entry as trash in the **Edit** area to hide it from the list.
-- Messages that contain link markup are treated as spam and hidden from the list.
-- Use the same **Alias ID** in several content parts to share one entry thread.
-- Login-only options use the visitor's frontend login status. The site needs a Frontend login content part for visitors to sign in.
-- Email notifications use a default message unless a custom notification message is installed.
-- The entry form lets visitors show their email address, hide it, or show an obfuscated address.
-- The **Per page** value applies only when **Listing** is set to **List**.
-- Entries are sorted by their creation date and time.
-- The **Banned words** list filters new and existing entries.
-- With **Image upload** on, visitors can attach one image in JPG, GIF, or PNG format.
+:::note
+Entries are stored separately from the article. Edits to the article do not remove them.
+:::
+
+:::note
+Login-only options use the visitor's frontend login status. The site needs a Frontend login content part for visitors to sign in.
+:::
+
+:::note
+Email notifications use a default message unless a custom notification message is installed.
+:::
+
+:::note
+The entry form lets visitors show their email address, hide it, or show an obfuscated address.
+:::
+
+:::note
+The **Per page** value applies only when **Listing** is set to **List**.
+:::
+
+:::note
+Entries are sorted by their creation date and time.
+:::
+
+:::note
+The **Banned words** list filters new and existing entries.
+:::
+
+:::note
+With **Image upload** on, visitors can attach one image in JPG, GIF, or PNG format.
+:::
+
+:::tip
+Use the same **Alias ID** in several content parts to share one entry thread.
+:::
+
+:::warning
+Mark an entry as trash in the **Edit** area to hide it from the list.
+:::
+
+:::warning
+Messages that contain link markup are treated as spam and hidden from the list.
+:::
+
+## See also
+
+- [Frontend login](34-frontend-login.md)
+- [Form](25-form.md)
+- [Newsletter](27-newsletter-cp.md)

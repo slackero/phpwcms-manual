@@ -8,6 +8,10 @@ sidebar_position: 2
 
 An article has two parts: its basic details and a stack of content parts. The content parts hold what visitors see on the page.
 
+## Before you start
+
+- The article exists in the structure tree. See [Create an article](01-create-article.md).
+
 ## Open the article
 
 1. Open **Articles** in the main menu and choose **Article center**.
@@ -45,3 +49,10 @@ On the **Settings** tab:
 3. Optional: change **Sort value** or **Prioritization** to influence where the article appears.
 4. Review the **Status** switches: **Sitemap**, **No search**, **RSS**, **Allow Social Sharing**, and **Available after end date (archive)**.
 5. Click **Save & close** to apply your changes.
+
+## Next steps
+
+- Reorder or move the article: [Move and sort](03-move-and-sort.md).
+- Add a new article: [Create an article](01-create-article.md).
+- Explore all content part types: [Content parts](../content-parts/index.md).
+- Upload an image for the article: [Upload files](../files-images/02-upload-files.md).

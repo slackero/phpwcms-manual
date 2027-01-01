@@ -63,10 +63,19 @@ The flush deletes generated resized and cropped files only. Uploaded originals s
 
 **Admin → Pictures Alias** lists image files without an alias. Use it to generate aliases in batches from the file names, optionally with a prefix. Aliases stay editable per file in the file center.
 
-## Notes
-
+:::note
 - The PHP memory limit affects GD2 resizing. Raise it when large images fail to process.
 - `imgext_disabled` is a list of file extensions. Separate values with commas and do not add spaces.
+- Command-line engines need the configured `library_path` to point to the directory that contains the binaries.
+:::
+
+:::tip
 - If colors look wrong with ImageMagick-based engines, try switching the image colorspace to SRGB.
 - The image cache stores one file per size, crop, quality, sharpen, and colorspace combination. Changing a value does not update existing cached files until you flush the cache.
-- Command-line engines need the configured `library_path` to point to the directory that contains the binaries.
+:::
+
+## See also
+
+- [File storage](../file-storage/01-file-storage.md)
+- [Cache and performance](../cache-performance/01-cache-performance.md)
+- [Admin panel](../admin-panel/01-admin-panel.md)

@@ -6,7 +6,7 @@ sidebar_position: 27
 
 # Newsletter
 
-The Newsletter content part adds a subscription form. Visitors enter their email address and optional name, choose one or more lists, and confirm the subscription through a verification mail. The newsletter module uses confirmed addresses for sending.
+Use the **Newsletter** content part to add a subscription form. Visitors enter their email address and optional name, choose one or more lists, and confirm the subscription through a verification mail; the newsletter module uses confirmed addresses for sending.
 
 ![Newsletter subscription form settings in the article editor](/img/manual/newsletter-cp/01-editor.webp)
 
@@ -40,11 +40,41 @@ The Newsletter content part adds a subscription form. Visitors enter their email
 
 ## Notes
 
-- Mail texts accept `{NEWSLETTER_NAME}`, `{NEWSLETTER_EMAIL}`, `{NEWSLETTER_VERIFY}`, `{NEWSLETTER_DELETE}`, `{IP}`, and `{DATE:m/d/Y}`. Use `[SUBJECT]...[/SUBJECT]` to set the mail subject.
-- Leave a mail field empty to use the built-in verification message.
-- Label and button text accept `@@...@@` language tags. For example, `@@Subscribe@@` uses the translation for the visitor's language.
-- When you offer exactly one list, visitors see no checkbox. The form subscribes them to that list.
-- Visitors must confirm the address through the mail before the address counts as verified.
-- If **URL 1** or **URL 2** is empty, the subscriber stays on the confirmation page after the action.
-- A subscriber who changes an existing address must confirm the lists again.
-- The form styles follow the active site template. The alignment option applies where the template supports it.
+:::note
+Mail texts accept `{NEWSLETTER_NAME}`, `{NEWSLETTER_EMAIL}`, `{NEWSLETTER_VERIFY}`, `{NEWSLETTER_DELETE}`, `{IP}`, and `{DATE:m/d/Y}`. Use `[SUBJECT]...[/SUBJECT]` to set the mail subject.
+:::
+
+:::note
+Leave a mail field empty to use the built-in verification message.
+:::
+
+:::note
+Label and button text accept `@@...@@` language tags. For example, `@@Subscribe@@` uses the translation for the visitor's language.
+:::
+
+:::note
+When you offer exactly one list, visitors see no checkbox. The form subscribes them to that list.
+:::
+
+:::note
+Visitors must confirm the address through the mail before the address counts as verified.
+:::
+
+:::note
+If **URL 1** or **URL 2** is empty, the subscriber stays on the confirmation page after the action.
+:::
+
+:::note
+The form styles follow the active site template. The alignment option applies where the template supports it.
+:::
+
+:::warning
+A subscriber who changes an existing address must confirm the lists again.
+:::
+
+## See also
+
+- [Newsletter subscriptions](../messaging/03-subscriptions.md)
+- [Newsletter](../messaging/01-newsletter.md)
+- [Languages](../languages/01-languages.md)
+- [Newsletter module](../modules/06-newsletter.md)

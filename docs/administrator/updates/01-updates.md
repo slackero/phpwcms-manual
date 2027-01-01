@@ -72,11 +72,23 @@ Restore is offered for rows with a stored file backup. Restoring copies the back
 
 During file changes, the site runs in maintenance mode. The flag expires automatically after 15 minutes. After a failed update, the flag stays active so a broken state is not exposed. Click **Clear maintenance mode** after you repair the cause.
 
-## Notes
-
+:::note
 - Updates preserve your configuration and installation-owned files.
 - The updater preserves `robots.txt`.
 - The backup folder contains a gzipped database dump, a file mirror, and a list of changed files with hashes. It is protected by a deny file.
 - A free disk space check runs before the update. A run aborts when less than 10 MB is free.
-- If an update is rejected for an invalid manifest signature, do not bypass the check. Verify the release source.
-- After an update, empty the private storage temporary and cache folders and flush the image cache when image handling changed.
+:::
+
+:::warning
+If an update is rejected for an invalid manifest signature, do not bypass the check. Verify the release source.
+:::
+
+:::tip
+After an update, empty the private storage temporary and cache folders and flush the image cache when image handling changed.
+:::
+
+## See also
+
+- [Admin panel](../admin-panel/01-admin-panel.md)
+- [Cache and performance](../cache-performance/01-cache-performance.md)
+- [File storage](../file-storage/01-file-storage.md)

@@ -61,11 +61,32 @@ The page heading is **phpwcms address management**. The list shows **Company/Nam
 
 The locator shows only records with **Public** and **Active** on. Visitors can filter by continent, country, city, zip code, and free text. Each card shows the contact data, and optional contact persons and attached files expand inside the card.
 
-## Notes
+:::note
+The locator layout is fixed and follows the site's Bootstrap styles. It has no template selection.
+:::
 
-- The locator layout is fixed and follows the site's Bootstrap styles. It has no template selection.
-- Entries are ordered by **Sort**, zip code, and company.
-- **Get coordinates** needs the street, zip code, and city.
-- Deleting an entry hides it. It does not remove the record from the database.
-- There is no CSV import or export for address records.
-- Newsletter subscribers are separate from this module. They live under **Communication**.
+:::note
+Entries are ordered by **Sort**, zip code, and company.
+:::
+
+:::tip
+**Get coordinates** needs the street, zip code, and city.
+:::
+
+:::note
+Deleting an entry hides it. It does not remove the record from the database.
+:::
+
+:::note
+There is no CSV import or export for address records.
+:::
+
+:::note
+Newsletter subscribers are separate from this module. They live under **Communication**, see [Newsletter subscribers](../messaging/02-subscribers.md).
+:::
+
+## See also
+
+- Add the placeholder to a page: [Edit and publish an article](../articles/02-edit-and-publish.md).
+- Look up replacement tags: [Replacement tags](../../integrator/replacement-tags/01-overview.md).
+- Browse the content part types: [Content parts](../content-parts/index.md).

@@ -6,7 +6,7 @@ sidebar_position: 13
 
 # HTML5/Flash media player
 
-Use the **HTML5/Flash media player** content part to add a media player for video or audio. You can add a source file for each format, so the player works in more browsers. You can also set a poster image, captions, markers and the player behavior.
+Use the **HTML5/Flash media player** content part to add a media player for video or audio. You can add a source file for each format so the player works in more browsers, and set a poster image, captions, markers and the player behavior.
 
 ## Add this content part
 
@@ -46,10 +46,36 @@ Use the **HTML5/Flash media player** content part to add a media player for vide
 
 ## Notes
 
-- Add as many format sources as your browsers need. The player picks a source that the visitor's browser can play.
-- Use **Thumbnail** to show a preview image before playback. A source with an image extension cancels the poster image.
-- The **Flash**, **Background color**, **Foreground color** and **Watermark** options only affect the Flash fallback. With **HTML5 only** on, they are ignored.
-- Files from the file center play through the download link of the file. Make sure that the file is public and active.
-- Markers seek to a time in seconds. A link can jump to a player position with the URL parameter `?fmp=<content part ID>-<seconds>`.
-- Set **Audio only** for MP3 and other audio files so the browser treats the source as audio.
-- For a single simple media file, use **Multimedia**.
+:::note
+Add as many format sources as your browsers need. The player picks a source that the visitor's browser can play.
+:::
+
+:::note
+Use **Thumbnail** to show a preview image before playback. A source with an image extension cancels the poster image.
+:::
+
+:::note
+The **Flash**, **Background color**, **Foreground color** and **Watermark** options only affect the Flash fallback. With **HTML5 only** on, they are ignored.
+:::
+
+:::note
+Markers seek to a time in seconds. A link can jump to a player position with the URL parameter `?fmp=<content part ID>-<seconds>`.
+:::
+
+:::note
+Set **Audio only** for MP3 and other audio files so the browser treats the source as audio.
+:::
+
+:::tip
+For a single simple media file, use **Multimedia**.
+:::
+
+:::warning
+Files from the file center play through the download link of the file. Make sure that the file is public and active.
+:::
+
+## See also
+
+- [Multimedia](12-multimedia.md)
+- [File center](../files-images/01-file-center.md)
+- [Edit and publish an article](../articles/02-edit-and-publish.md)

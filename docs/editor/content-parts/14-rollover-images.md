@@ -6,7 +6,7 @@ sidebar_position: 14
 
 # Rollover images
 
-Use the **Rollover images** content part to show a large image with a row of small thumbnails. The first image in the list is the large view. When a visitor moves the mouse over a thumbnail, the large image changes to that image and the caption layer updates.
+Use the **Rollover images** content part to show a large image with a row of small thumbnails. The first image in the list is the large view; when a visitor moves the mouse over a thumbnail, the large image changes to that image and the caption layer updates.
 
 ## Add this content part
 
@@ -40,13 +40,43 @@ Use the **Rollover images** content part to show a large image with a row of sma
 
 ## Notes
 
-- You need at least two images. With only one image, the thumbnail row does not appear.
-- Every image, including the first one, appears as a thumbnail. Moving the mouse over a thumbnail replaces the large image.
-- The thumbnail size is calculated from the **Block w** and **Block h** values, the **Image space** and the number of thumbnails. The result is at least 10 pixels.
-- The large image width is capped to the width of the content area.
-- **Zoom** opens a popup window. This content part does not use a lightbox.
-- The caption layer shows only the first caption line.
-- The large image is swapped with the thumbnail shown at large size. For best quality, use images of similar size.
-- The **Plain text** field appears right of the image block. Keep it short so the images have room.
-- Change the **Alignment** to **Vertical** when you have many thumbnails and they do not fit in one row.
-- For galleries with lightbox and more layout options, use **Images** or **Images `<div>`**.
+:::note
+Every image, including the first one, appears as a thumbnail. Moving the mouse over a thumbnail replaces the large image.
+:::
+
+:::note
+The thumbnail size is calculated from the **Block w** and **Block h** values, the **Image space** and the number of thumbnails. The result is at least 10 pixels.
+:::
+
+:::note
+The large image width is capped to the width of the content area.
+:::
+
+:::note
+**Zoom** opens a popup window. This content part does not use a lightbox.
+:::
+
+:::note
+The caption layer shows only the first caption line.
+:::
+
+:::tip
+The large image is swapped with the thumbnail shown at large size. For best quality, use images of similar size.
+:::
+
+:::tip
+The **Plain text** field appears right of the image block. Keep it short so the images have room.
+:::
+
+:::tip
+Change the **Alignment** to **Vertical** when you have many thumbnails and they do not fit in one row.
+:::
+
+:::warning
+You need at least two images. With only one image, the thumbnail row does not appear.
+:::
+
+## See also
+
+- [Images](09-images.md) and [Images `<div>`](10-images-div.md) for galleries with lightbox and more layout options
+- [Images special](11-images-special.md)

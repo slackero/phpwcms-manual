@@ -68,8 +68,15 @@ The RSS feed import content part ships its own template fields, resolved within 
 
 The news content part wraps its output in `[NEWS_ENTRIES]…[/NEWS_ENTRIES]` for the same reason.
 
-## Notes
-
+:::note
 - `{RSS_TITLE}`, `{RSS_DESCRIPTION}` and other per-feed replacement tags from older documentation have no handler in phpwcms 2.x. Generate feed pages through the feed endpoint or a frontend render script.
 - `{RSSIMG}` is also listed among the global [site and server tags](03-site.md).
 - The search and browse tags share the same cascade slot; see [functions and misc tags](11-functions-misc.md).
+:::
+
+## See also
+
+- [Site and server tags](03-site.md)
+- [Functions and misc tags](11-functions-misc.md)
+- [Replacement tags overview](01-overview.md)
+- [RSS feed content part](../../editor/content-parts/22-rss-feed.md)

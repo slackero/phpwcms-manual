@@ -6,7 +6,7 @@ sidebar_position: 31
 
 # Poll
 
-The Poll content part adds a single-choice vote. Visitors select one choice and submit the form. After voting, they see the result as percentage bars. Each visitor can vote once per IP address.
+Use the **Poll** content part to add a single-choice vote. Visitors select one choice and submit it, then see the results as percentage bars; each visitor can vote once per IP address.
 
 ![Poll settings in the article editor](/img/manual/poll/01-editor.webp)
 
@@ -37,14 +37,52 @@ Not sure
 
 ## Notes
 
-- Each visitor votes once per IP address. After voting, the form is replaced by the result table.
-- Choices are plain text. Line breaks define the order of the answers.
-- Image order matches choice order. The first image belongs to the first choice line.
-- Leave the image field empty to show text-only choices.
-- The result shows each choice, its image, a percentage, and a bar.
-- **Max. width** limits the choice images. Leave **Max. height** at 0 to keep the image proportions.
-- The vote form and the result use the same image size limits.
-- **Click enlarge** is stored with the images but does not change poll images in this version.
-- Visitors see the result immediately after voting. Later visits from the same IP address show the result table.
-- Changing the order of choice lines also changes which stored total belongs to which text.
-- The poll stores only the vote totals. It does not keep individual vote records.
+:::note
+Choices are plain text. Line breaks define the order of the answers.
+:::
+
+:::note
+Image order matches choice order. The first image belongs to the first choice line.
+:::
+
+:::note
+Leave the image field empty to show text-only choices.
+:::
+
+:::note
+The result shows each choice, its image, a percentage, and a bar.
+:::
+
+:::note
+**Max. width** limits the choice images. Leave **Max. height** at 0 to keep the image proportions.
+:::
+
+:::note
+The vote form and the result use the same image size limits.
+:::
+
+:::note
+**Click enlarge** is stored with the images but does not change poll images in this version.
+:::
+
+:::note
+Visitors see the result immediately after voting. Later visits from the same IP address show the result table.
+:::
+
+:::note
+The poll stores only the vote totals. It does not keep individual vote records.
+:::
+
+:::warning
+Each visitor votes once per IP address. After voting, the form is replaced by the result table.
+:::
+
+:::warning
+Changing the order of choice lines also changes which stored total belongs to which text.
+:::
+
+## See also
+
+- [Form](25-form.md)
+- [Guestbook/comment](28-guestbook.md)
+- [Frontend login](34-frontend-login.md)

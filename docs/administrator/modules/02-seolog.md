@@ -40,8 +40,7 @@ The SEO Log module lists visitors that arrived from search engine results. Each 
 | Page | Current page number and total number of pages. |
 | Rows per page | Number of rows on each page: 10, 25, 50, 100, 250, or All. |
 
-## Notes
-
+:::note
 - The log stores search engine referrers only. Direct visits and referrers without a recognizable search query are not recorded.
 - Filtering matches the domain and the query together. Clear the field and apply the filter to show all rows again.
 - The filter stays active until you clear it or end your session.
@@ -49,5 +48,15 @@ The SEO Log module lists visitors that arrived from search engine results. Each 
 - The module has no delete button for log entries.
 - Repeated hits for the same domain and query are grouped in one row. The **Count** column shows the total number of those hits.
 - The **SEO Log** tab of the Statistics module shows the same data with dates and positions.
-- If the list stays empty, check that search engine referrer logging is enabled in the site configuration.
 - Access to the module follows the module group settings in the usergroup editor.
+:::
+
+:::tip
+If the list stays empty, check that search engine referrer logging is enabled in the site configuration.
+:::
+
+## See also
+
+- [Statistics](03-statistic.md)
+- [Feed to article](01-feedimport.md)
+- [SEO settings](../seo-settings/01-seo-settings.md)

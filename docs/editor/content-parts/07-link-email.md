@@ -6,7 +6,7 @@ sidebar_position: 7
 
 # Link & email
 
-Use the **Link & email** content part to output one link on the page. The link can be an external URL or an email address. The link text and the link target are the same value, so an external URL is shown as its own address.
+Use the **Link & email** content part to output one link on the page. The link can be an external URL or an email address, and the link text and the link target are the same value, so an external URL is shown as its own address.
 
 ![The Link & email content part form with the Direct link and Target fields](/img/manual/link-email/01-editor.webp)
 
@@ -45,11 +45,32 @@ The full address is shown as the link text.
 
 ## Notes
 
-- For an email address, enter `mailto:` followed by the address. The page shows the address without the `mailto:` prefix.
-- For an external URL, the address doubles as the visible link text.
-- The target attribute is added only when you select a target.
-- The output is wrapped by the layout defaults of your template, so the link appears in its own block.
-- The **Template** selection has no effect on this content part because its markup is fixed.
-- The link is stored as you enter it. Check the result on the page after saving.
-- For several links, use **Link list**.
-- For a teaser that links to an article, use **Teaser/link article**.
+:::note
+For an email address, enter `mailto:` followed by the address. The page shows the address without the `mailto:` prefix.
+:::
+
+:::note
+For an external URL, the address doubles as the visible link text.
+:::
+
+:::note
+The target attribute is added only when you select a target.
+:::
+
+:::note
+The output is wrapped by the layout defaults of your template, so the link appears in its own block.
+:::
+
+:::note
+The **Template** selection has no effect on this content part because its markup is fixed.
+:::
+
+:::tip
+The link is stored as you enter it. Check the result on the page after saving.
+:::
+
+## See also
+
+- [Link list](08-linklist.md) for several links
+- [Teaser/link article](17-teaser-link-article.md) for a teaser that links to an article
+- [Edit and publish an article](../articles/02-edit-and-publish.md)

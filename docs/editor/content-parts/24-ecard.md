@@ -6,7 +6,7 @@ sidebar_position: 24
 
 # E-card
 
-The E-card content part shows a pick-and-send greeting card form. A visitor chooses an image, enters sender and recipient details and an optional message, and the site mails the card to the recipient.
+Use the **E-card** content part to show a pick-and-send greeting card form. A visitor chooses an image, enters sender and recipient details and an optional message, and the site mails the card to the recipient.
 
 ![E-card content part form](/img/manual/ecard/01-editor.webp)
 
@@ -50,7 +50,24 @@ The E-card content part shows a pick-and-send greeting card form. A visitor choo
 
 ## Notes
 
-- The visitor must enter valid sender and recipient email addresses. When an address is missing or invalid, the form shows an error and keeps the entered values.
-- A successful send shows the confirmation text and mails the card right away. Nothing is stored in the backend.
-- The form, confirmation, and mail layouts use placeholders such as `###ECARD_CHOOSER###`, `###ECARD_TITLE###`, `###ECARD_IMAGE###`, `###SENDER_NAME###`, `###SENDER_EMAIL###`, `###SENDER_MESSAGE###`, `###RECIPIENT_NAME###`, `###RECIPIENT_EMAIL###`, and `###ECARD_SUBJECT###`. The chooser list replaces `###ECARD_CHOOSER###`; a form tag is added around your layout automatically, so leave out `<form>` tags.
-- The card is sent with the email settings of the site.
+:::note
+A successful send shows the confirmation text and mails the card right away. Nothing is stored in the backend.
+:::
+
+:::note
+The form, confirmation, and mail layouts use placeholders such as `###ECARD_CHOOSER###`, `###ECARD_TITLE###`, `###ECARD_IMAGE###`, `###SENDER_NAME###`, `###SENDER_EMAIL###`, `###SENDER_MESSAGE###`, `###RECIPIENT_NAME###`, `###RECIPIENT_EMAIL###`, and `###ECARD_SUBJECT###`. The chooser list replaces `###ECARD_CHOOSER###`; a form tag is added around your layout automatically, so leave out `<form>` tags.
+:::
+
+:::note
+The card is sent with the email settings of the site.
+:::
+
+:::warning
+The visitor must enter valid sender and recipient email addresses. When an address is missing or invalid, the form shows an error and keeps the entered values.
+:::
+
+## See also
+
+- [Form](25-form.md)
+- [Images](09-images.md)
+- [File center](../files-images/01-file-center.md)

@@ -6,7 +6,7 @@ sidebar_position: 36
 
 # Custom CP
 
-The Custom CP content part displays data records based on a definition from the admin area **Custom Content Parts**. An administrator sets the fields, mode, and layout. Editors fill in the values for each article.
+Use the **Custom CP** content part to display data records based on a definition from the admin area **Custom Content Parts**. An administrator sets the fields, mode, and layout; editors fill in the values for each article.
 
 ![Custom CP settings in the article editor](/img/manual/custom-cp/01-editor.webp)
 
@@ -45,10 +45,37 @@ The Custom CP content part displays data records based on a definition from the 
 
 ## Notes
 
-- Definitions are created and edited in **Custom Content Parts** in the admin area. Editors choose an existing definition through the content type list.
-- **Single Item** shows one record with all fields. **Repeater (List)** shows one or more records in a sortable list.
-- The form shows only the fields defined for the selected custom content part. Field labels and instructions come from the definition.
-- Text fields can render as plain text, HTML, Markdown, or WYSIWYG depending on the field definition. Use the field as configured by the administrator.
-- Values can use `@@...@@` language tags. phpwcms replaces each tag with the translation for the visitor's language.
-- Select **Template** to use a layout prepared for this definition. The default layout applies when no template is selected.
-- Changes to a definition affect all content parts that use it.
+:::note
+Definitions are created and edited in **Custom Content Parts** in the admin area. Editors choose an existing definition through the content type list.
+:::
+
+:::note
+**Single Item** shows one record with all fields. **Repeater (List)** shows one or more records in a sortable list.
+:::
+
+:::note
+The form shows only the fields defined for the selected custom content part. Field labels and instructions come from the definition.
+:::
+
+:::note
+Text fields can render as plain text, HTML, Markdown, or WYSIWYG depending on the field definition. Use the field as configured by the administrator.
+:::
+
+:::note
+Values can use `@@...@@` language tags. phpwcms replaces each tag with the translation for the visitor's language.
+:::
+
+:::note
+Select **Template** to use a layout prepared for this definition. The default layout applies when no template is selected.
+:::
+
+:::warning
+Changes to a definition affect all content parts that use it.
+:::
+
+## See also
+
+- [FAQ](33-faq.md)
+- [Recipe](32-recipe.md)
+- [Tabs](35-tabs.md)
+- [Languages](../languages/01-languages.md)

@@ -66,10 +66,28 @@ Mark a term in content with the glossary tag:
 
 The module turns this markup into a tooltip. The keyword between `[glossary ` and `]` must match one keyword of an active entry that has **Tag glossary keyword in frontend** on. The matching entry supplies the title and description for the tooltip. The visible text between the tags is wrapped in an element with the CSS class `glossary`. The module does not scan page text for keywords automatically; only explicit glossary tags create tooltips.
 
-## Notes
+:::note
+A tooltip needs an active entry with **Tag glossary keyword in frontend** on.
+:::
 
-- A tooltip needs an active entry with **Tag glossary keyword in frontend** on.
-- Keyword matching is exact per comma-separated keyword. The glossary tag must use the exact keyword form of the entry.
-- The glossary content part lists entries and supports the alphabet filter. It does not add glossary tags to page text.
-- Glossary text also participates in the frontend search.
-- For the content part form, add the **Plug-in** content part and choose the glossary module.
+:::note
+Keyword matching is exact per comma-separated keyword. The glossary tag must use the exact keyword form of the entry.
+:::
+
+:::note
+The glossary content part lists entries and supports the alphabet filter. It does not add glossary tags to page text.
+:::
+
+:::note
+Glossary text also participates in the frontend search.
+:::
+
+:::tip
+For the content part form, add the **Plug-in** content part and choose the glossary module. See [Edit and publish an article](../articles/02-edit-and-publish.md).
+:::
+
+## See also
+
+- Add the glossary content part to a page: [Edit and publish an article](../articles/02-edit-and-publish.md).
+- Browse the content part types: [Content parts](../content-parts/index.md).
+- Look up replacement tags: [Replacement tags](../../integrator/replacement-tags/01-overview.md).

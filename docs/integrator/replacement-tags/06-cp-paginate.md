@@ -85,9 +85,15 @@ Menu with page titles and the active page hidden:
 [CP_PAGINATE_MENU:<li>|</li>||1]
 ```
 
-## Notes
-
+:::note
 - Page 1 links back to the page alias — article alias when the article has one, else level alias, else the article ID; all other pages use the article ID and page number even when the article has an alias.
 - Default class and attribute names come from the default configuration: classes `page-link`, `page-link active` and `page-link disabled`, and the `cp-paginate` attributes `wrap-prefix` (`<ul class="pagination">`), `wrap-suffix` (`</ul>`), `link-prefix` (`<li class="page-item">`), `link-suffix` (`</li>`), with empty `value-prefix`, `value-suffix` and `href-disabled`. A template can overwrite them in its template default include.
 - The `CP_PAGINATE_START` and `CP_PAGINATE_END` comment markers around the pagination block are stripped while pagination works, and the complete section disappears when the article has no pages.
 - The article's canonical link uses the paginated URL (`aid=<id>-<page>`); see [meta and head tags](07-meta.md).
+:::
+
+## See also
+
+- [Article tags](05-article.md)
+- [Meta and head tags](07-meta.md)
+- [Replacement tags overview](01-overview.md)

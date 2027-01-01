@@ -12,6 +12,10 @@ The multiple file upload page brings many files into the file center at once. Dr
 
 Open **Files** in the main menu and choose **Multiple file upload**. The page contains two cards: **Multiple file upload** and **Select previously uploaded files**.
 
+:::note
+The page is available only to backend users with the multiple file upload permission.
+:::
+
 ## Dropzone upload
 
 1. Drag one or more files from your computer into the dropzone, or click the dropzone to select files.
@@ -28,6 +32,14 @@ Open **Files** in the main menu and choose **Multiple file upload**. The page co
 5. Fill in the form below the list. The values apply to every marked file.
 6. Click **Take over selected files**. The message **Every selected file was taken over!** confirms the import.
 
+:::note
+When the FTP folder contains no files, the list shows **There are no files available – you have to upload one by ftp or the the multiple file upload.**
+:::
+
+:::note
+The button **Take over selected files** stays disabled until at least one file is marked.
+:::
+
 ## Takeover fields
 
 | Field | Purpose |
@@ -41,11 +53,20 @@ Open **Files** in the main menu and choose **Multiple file upload**. The page co
 | Tags | Free tags. Enter a term and confirm with the tab key. |
 | Status | Switches **Active**, **Public** and **Replace eponymous files** for all marked files. |
 
-## Notes
+:::note
+**Replace eponymous files** replaces active files with the same name in the target folder and keeps their file ID and link, like the single-file upload form.
+:::
 
-- When the FTP folder contains no files, the list shows **There are no files available – you have to upload one by ftp or the the multiple file upload.**
-- The button **Take over selected files** stays disabled until at least one file is marked.
-- **Replace eponymous files** replaces active files with the same name in the target folder and keeps their file ID and link, like the single-file upload form.
-- The dropzone rejects a file that already exists in the FTP folder with a message that names the file.
-- Files uploaded by FTP or with the dropzone are not visible in the file center until you take them over. After the takeover they become normal file rows with the status set in the takeover form.
-- The page is available only to backend users with the multiple file upload permission.
+:::note
+The dropzone rejects a file that already exists in the FTP folder with a message that names the file.
+:::
+
+:::warning
+Files uploaded by FTP or with the dropzone are not visible in the file center until you take them over. After the takeover they become normal file rows with the status set in the takeover form.
+:::
+
+## Next steps
+
+- Browse and organize files: [File center](01-file-center.md).
+- Upload a single file: [Upload files](02-upload-files.md).
+- Use images in an article: [Images](../content-parts/09-images.md).

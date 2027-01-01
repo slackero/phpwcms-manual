@@ -150,3 +150,10 @@ With frontend language parsing enabled, `[LANG:de]…[/LANG:de]` and the legacy 
 ## Deprecated tags
 
 Tags such as `{NAV_ROW}`, `{NAV_LIST}`, `{NAV_TABLE_SIMPLE}`, `{RANDOM}` and `{GT:…}` render only when deprecated tag support is enabled.
+
+## See also
+
+- [Replacement tags](../replacement-tags/01-overview.md)
+- [Template system](../templates/01-template-system.md)
+- [Template editor](../template-editor/01-template-editor.md)
+- [Page layout](../templates/02-layout-templates.md)

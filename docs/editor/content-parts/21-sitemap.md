@@ -6,7 +6,7 @@ sidebar_position: 21
 
 # Sitemap
 
-The Sitemap content part walks the structure levels below a start level and prints them as a nested list. You can add the sitemap-flagged articles of every level.
+Use the **Sitemap** content part to walk the structure levels below a start level and print them as a nested list. You can add the sitemap-flagged articles of every level.
 
 ![Sitemap content part form](/img/manual/sitemap/01-editor.webp)
 
@@ -44,8 +44,28 @@ The Sitemap content part walks the structure levels below a start level and prin
 
 ## Notes
 
-- Only levels that are visible to visitors appear. Hidden levels, levels that only registered users may open, and levels flagged **No sitemap** are skipped.
-- A level with a redirect links directly to its redirect target.
-- Articles appear only when the article is active, visible, and has the **Sitemap** status switch enabled.
-- A level lists its articles only when more than one article is flagged for the sitemap.
-- Articles follow the article order of the structure level. Articles with a priority are listed first.
+:::note
+A level with a redirect links directly to its redirect target.
+:::
+
+:::note
+A level lists its articles only when more than one article is flagged for the sitemap.
+:::
+
+:::note
+Articles follow the article order of the structure level. Articles with a priority are listed first.
+:::
+
+:::warning
+Only levels that are visible to visitors appear. Hidden levels, levels that only registered users may open, and levels flagged **No sitemap** are skipped.
+:::
+
+:::warning
+Articles appear only when the article is active, visible, and has the **Sitemap** status switch enabled.
+:::
+
+## See also
+
+- [Article menu](18-article-menu.md)
+- [Structure tree](../structure/01-structure-tree.md)
+- [Move and sort](../articles/03-move-and-sort.md)

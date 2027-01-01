@@ -29,22 +29,72 @@ Use the **File list** content part to publish files from the file center as an o
 
 ## Notes
 
-- Only files that are public, active and in a public category appear in the file selection dialog.
-- The **Description** line belongs to the file at the same position in the **Files** list. The hint under the field lists the columns in order.
-- In the **target** part, enter `_blank`, `_parent` or `_self`. If it is empty, the link opens in a new window. Any other value is treated as a custom link URL, and the next word is its target.
-- Set the **imagesize** part for image files to show a thumbnail of that size. Leave it empty to show the file icon instead.
-- With **Direct (not recommend!)** on, the link points to the file in the file archive. This only works when the file archive allows direct access.
-- If the file list is empty, the content part shows nothing.
-- The template set offers variants such as card grids and compact single-line lists. Select the variant in the **Template** field.
-- The **display name** part replaces the real file name in the list. Leave it empty to show the real file name.
-- The **title** part appears as the link title. Leave it empty to show no title.
-- The **copyright** part appears next to the file entry where the template places it.
-- The **custom URL** part makes the file name link to that address instead of the download. Add a target after the URL if needed.
-- Each file entry shows its extension, size, date and download counter where the template places them.
-- The **Files** list order is the order on the website. Use the arrow buttons to move a file up or down.
-- The **Description** line stays with the file at the same position. Reorder the files and check that the lines still match.
-- Files that need a frontend login are not listed in the selection dialog. Check the access of the file in the file center first.
-- The **Text** field is shown above the download list. Use it to explain the files.
-- The download counter of each file counts the clicks on the download link.
-- Set the file to public and active in the file center before you select it here.
-- To list links instead of files, use **Link list**.
+:::note
+The **Description** line belongs to the file at the same position in the **Files** list. The hint under the field lists the columns in order.
+:::
+
+:::note
+In the **target** part, enter `_blank`, `_parent` or `_self`. If it is empty, the link opens in a new window. Any other value is treated as a custom link URL, and the next word is its target.
+:::
+
+:::note
+Set the **imagesize** part for image files to show a thumbnail of that size. Leave it empty to show the file icon instead.
+:::
+
+:::note
+The template set offers variants such as card grids and compact single-line lists. Select the variant in the **Template** field.
+:::
+
+:::note
+The **display name** part replaces the real file name in the list. Leave it empty to show the real file name.
+:::
+
+:::note
+The **title** part appears as the link title. Leave it empty to show no title.
+:::
+
+:::note
+The **copyright** part appears next to the file entry where the template places it.
+:::
+
+:::note
+The **custom URL** part makes the file name link to that address instead of the download. Add a target after the URL if needed.
+:::
+
+:::note
+Each file entry shows its extension, size, date and download counter where the template places them. The download counter of each file counts the clicks on the download link.
+:::
+
+:::note
+The **Files** list order is the order on the website. Use the arrow buttons to move a file up or down.
+:::
+
+:::tip
+The **Description** line stays with the file at the same position. Reorder the files and check that the lines still match.
+:::
+
+:::tip
+The **Text** field is shown above the download list. Use it to explain the files.
+:::
+
+:::tip
+Set the file to public and active in the file center before you select it here.
+:::
+
+:::warning
+Only files that are public, active and in a public category appear in the file selection dialog. Files that need a frontend login are not listed in the selection dialog. Check the access of the file in the file center first.
+:::
+
+:::warning
+With **Direct (not recommend!)** on, the link points to the file in the file archive. This only works when the file archive allows direct access.
+:::
+
+:::warning
+If the file list is empty, the content part shows nothing.
+:::
+
+## See also
+
+- [Link list](08-linklist.md) to list links instead of files
+- [File center](../files-images/01-file-center.md)
+- [Upload files](../files-images/02-upload-files.md)

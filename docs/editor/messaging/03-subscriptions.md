@@ -8,6 +8,10 @@ sidebar_position: 3
 
 Subscription lists group newsletter recipients, for example one list per topic or per language. Open **Communication** in the main menu and choose **Newsletter subscriptions** to view all lists, their subscriber counts and their actions.
 
+:::note
+Only super admin users can open the page. The **Communication** menu also requires newsletter permissions in your usergroup.
+:::
+
 ![Newsletter subscriptions overview with empty list and Create new mailing list buttons](/img/manual/communication-subscriptions/01-subscriptions.webp)
 
 ## Subscription list
@@ -22,6 +26,14 @@ Each list row offers these actions:
 - The pencil button opens the form **Edit newsletter subscription**.
 - The eye button switches the list between active and not active. A green eye means active; a warning-colored eye means inactive.
 - The trash button deletes the list.
+
+:::note
+The active state of a list controls whether visitors can choose it in the newsletter subscription form on the website.
+:::
+
+:::note
+A newsletter issue sends only to the subscriptions selected in its **Subscription** field. **All subscriptions** sends to every verified subscriber.
+:::
 
 ## Create a subscription list
 
@@ -44,8 +56,8 @@ Each list row offers these actions:
 
 A list that still has subscribers cannot be deleted. Its trash button is disabled and shows the hint **Mailing list cannot be deleted because subscribers exist**. Remove the subscribers from the list or delete the subscribers first.
 
-## Notes
+## Next steps
 
-- The active state of a list controls whether visitors can choose it in the newsletter subscription form on the website.
-- A newsletter issue sends only to the subscriptions selected in its **Subscription** field. **All subscriptions** sends to every verified subscriber.
-- Only super admin users can open the page. The **Communication** menu also requires newsletter permissions in your usergroup.
+- Write and send an issue: [Newsletter](01-newsletter.md).
+- Manage the recipients of a list: [Newsletter subscribers](02-subscribers.md).
+- Add the subscription form to a page: [Newsletter content part](../content-parts/27-newsletter-cp.md).

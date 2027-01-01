@@ -86,7 +86,9 @@ Search result highlighting works with the markers `<!--SEARCH_HIGHLIGHT_START//-
 | `[LANG:xx]…[/LANG:xx]` | Language split markup, kept for the active frontend language with `lang_parse` enabled; the legacy `[xx]…[/xx]` form works as well. |
 | `@@Text@@` | i18n substitution, applied when `i18n_parse` is enabled; tokens are stored per frontend language in the template language folder. |
 
-> **Note:** Since 2.0, an `@@Text@@` token above `i18n_token_max_length` characters or containing control characters renders as plain text and is not written to the language file. A language file above `i18n_lang_file_max_size` stops receiving new entries.
+:::note
+Since 2.0, an `@@Text@@` token above `i18n_token_max_length` characters or containing control characters renders as plain text and is not written to the language file. A language file above `i18n_lang_file_max_size` stops receiving new entries.
+:::
 
 Language block example:
 
@@ -134,7 +136,14 @@ Shipped template set and content part templates use `[comment]<!-- … -->[/comm
 @@read_more@@
 ```
 
-## Notes
-
+:::note
 - Older documentation lists more tags in this group that have no handler in phpwcms 2.x: `{COUNT_*}`, `{VERSION}`, `{CACHE_*}` and `{EMAIL_*}`. The `{RANDOM:…}`, `{RANDOM_GIF}`, `{RANDOM_JPEG}` and `{RANDOM_PNG}` image tags exist only when deprecated mode is enabled.
 - The article list pagination fields `{PREV}`, `{NEXT}` and `{NAVI}` are described in [article tags](05-article.md).
+:::
+
+## See also
+
+- [Replacement tags overview](01-overview.md)
+- [Site and server tags](03-site.md)
+- [SHOW_CONTENT](04-show-content.md)
+- [Date and time](08-date-time.md)

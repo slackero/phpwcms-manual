@@ -6,7 +6,7 @@ sidebar_position: 29
 
 # Contentpart alias
 
-The Contentpart alias content part shows an existing content part on another article. It uses the same content, so changes to the original content part appear everywhere the alias is used.
+Use the **Contentpart alias** content part to show an existing content part on another article. It uses the same content, so changes to the original content part appear everywhere the alias is used.
 
 ![Contentpart alias settings in the article editor](/img/manual/contentpart-alias/01-editor.webp)
 
@@ -39,12 +39,44 @@ For **Visibility of contentpart alias**, checked adds a check: the original cont
 
 ## Notes
 
-- The alias content part creates no content of its own. Edit the original content part to change its text or settings.
-- When the alias has a valid target, an edit button next to **Alias ID** opens the original content part.
-- The type of the original content part is shown next to the edit button.
-- A missing, deleted, or trashed target shows nothing. A saved ID that no longer exists is cleared when you save the alias.
-- Do not point an alias at another alias. A chain of aliases shows no content.
-- The alias uses the original content part's layout and settings, except for unchecked take-over values.
-- The Alias ID selects a content part, not a whole article. Use Teaser/link article to show an article.
-- Deleting or changing an alias does not change the original content part.
-- If the original content part is a module part and the module is not installed, the form shows a warning.
+:::note
+The alias content part creates no content of its own. Edit the original content part to change its text or settings.
+:::
+
+:::note
+When the alias has a valid target, an edit button next to **Alias ID** opens the original content part.
+:::
+
+:::note
+The type of the original content part is shown next to the edit button.
+:::
+
+:::note
+The alias uses the original content part's layout and settings, except for unchecked take-over values.
+:::
+
+:::note
+The Alias ID selects a content part, not a whole article. Use Teaser/link article to show an article.
+:::
+
+:::note
+Deleting or changing an alias does not change the original content part.
+:::
+
+:::warning
+A missing, deleted, or trashed target shows nothing. A saved ID that no longer exists is cleared when you save the alias.
+:::
+
+:::warning
+Do not point an alias at another alias. A chain of aliases shows no content.
+:::
+
+:::warning
+If the original content part is a module part and the module is not installed, the form shows a warning.
+:::
+
+## See also
+
+- [Teaser/link article](17-teaser-link-article.md)
+- [Edit and publish an article](../articles/02-edit-and-publish.md)
+- [Content parts](index.md)

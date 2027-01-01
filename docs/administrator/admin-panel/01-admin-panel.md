@@ -84,12 +84,25 @@ The page rejects a save when the configuration was changed by someone else since
 | Other settings | Remaining top-level settings. |
 | White Label Branding | License key and brand settings. See [Whitelabel](../whitelabel/01-whitelabel.md). |
 
-### Notes
-
+:::warning
 - Database settings, admin login, and protected keys cannot be edited, toggled, or removed on this page.
+- A missing or unwritable backup directory stops the save. Check the message above the page.
+:::
+
+:::note
 - Secret fields are empty when the page loads. Leave a secret field blank to keep the stored value.
 - Select **Remove license** and save to delete the stored whitelabel license key.
 - The **Send Test Email** section sends a test message through the saved mail settings. A short wait applies between test sends.
-- A missing or unwritable backup directory stops the save. Check the message above the page.
 - **Flush image cache** and **Remove delete files** ask for confirmation before they run.
-- After you change image settings, flush the image cache so generated images are recreated with the new values.
+:::
+
+:::tip
+After you change image settings, flush the image cache so generated images are recreated with the new values.
+:::
+
+## See also
+
+- [Users and usergroups](../users-usergroups/01-users-and-usergroups.md)
+- [Updates](../updates/01-updates.md)
+- [Cache and performance](../cache-performance/01-cache-performance.md)
+- [Whitelabel](../whitelabel/01-whitelabel.md)

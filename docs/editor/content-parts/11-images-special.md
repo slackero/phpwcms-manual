@@ -6,7 +6,7 @@ sidebar_position: 11
 
 # Images special
 
-Use the **Images special** content part to show a gallery where each image is an entry with its own settings. Every entry can have a separate thumbnail image and zoom image, a caption, an info text, a URL and custom fields. This lets you show one file as the small preview and another file as the enlarged view.
+Use the **Images special** content part to show a gallery where each image is an entry with its own settings. Every entry can have a separate thumbnail image and zoom image, a caption, an info text, a URL and custom fields, so you can show one file as the small preview and another file as the enlarged view.
 
 ## Add this content part
 
@@ -48,9 +48,28 @@ Use the **Images special** content part to show a gallery where each image is an
 
 ## Notes
 
-- The thumbnail and the zoomed view are independent files. You can show a small preview and a different, larger file on click.
-- The **URL** field is available to the template as a link. It does not wrap the image itself. To make the image clickable, set the link target in the **Caption** line.
-- An entry with **Active** off stays in the backend but is not shown on the website.
-- The three effect switches only work when the selected template contains a matching effect block.
-- The gallery does not render when no template is found.
-- For a standard gallery, use **Images `<div>`**. For the classic table gallery, use **Images**.
+:::note
+The thumbnail and the zoomed view are independent files. You can show a small preview and a different, larger file on click.
+:::
+
+:::note
+The three effect switches only work when the selected template contains a matching effect block.
+:::
+
+:::tip
+To make the image clickable, set the link target in the **Caption** line. The **URL** field is available to the template as a link and does not wrap the image itself.
+:::
+
+:::warning
+An entry with **Active** off stays in the backend but is not shown on the website.
+:::
+
+:::warning
+The gallery does not render when no template is found.
+:::
+
+## See also
+
+- [Images `<div>`](10-images-div.md) for a standard gallery
+- [Images](09-images.md) for the classic table gallery
+- [File center](../files-images/01-file-center.md)

@@ -6,7 +6,7 @@ sidebar_position: 8
 
 # Link list
 
-Use the **Link list** content part to add a list of links. You enter one entry per line in plain text, with a name, a URL, and an optional tooltip title. The chosen template defines how each link is rendered.
+Use the **Link list** content part to add a list of links. You enter one entry per line in plain text, with a name, a URL, and an optional tooltip title; the chosen template defines how each link is rendered.
 
 ![The Link list content part form with the Link list text area](/img/manual/linklist/01-editor.webp)
 
@@ -40,11 +40,32 @@ https://www.phpwcms.org/
 
 ## Notes
 
-- If the title is empty, the link has no tooltip.
-- Multiple spaces in a line are collapsed to one before saving.
-- The frame target is taken from the second whitespace-separated word of the link field.
-- With no entries, the list block is not output at all.
-- The template controls the list wrapper and the markup of each entry. The shipped templates render an unordered list of links.
-- The content part title and subtitle appear above the list when the template displays them.
-- For one direct link or an email address, use **Link & email**.
-- For a list of downloads, use **File list**.
+:::note
+If the title is empty, the link has no tooltip.
+:::
+
+:::note
+Multiple spaces in a line are collapsed to one before saving.
+:::
+
+:::note
+The frame target is taken from the second whitespace-separated word of the link field.
+:::
+
+:::note
+The template controls the list wrapper and the markup of each entry. The shipped templates render an unordered list of links.
+:::
+
+:::note
+The content part title and subtitle appear above the list when the template displays them.
+:::
+
+:::warning
+With no entries, the list block is not output at all.
+:::
+
+## See also
+
+- [Link & email](07-link-email.md) for one direct link or an email address
+- [File list](16-filelist.md) for a list of downloads
+- [Teaser/link article](17-teaser-link-article.md)

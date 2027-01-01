@@ -123,3 +123,10 @@ The setting `be_lang_parse` in **System** → **Configuration**, group **Languag
 | `BraceCode` | Backend language block parsing with brace-style language markup |
 
 In the current phpwcms 2.x code the setting is stored and shown in **Configuration**, but no backend text renderer reads it; the default `false` keeps backend language block parsing off. Leave it at `false` unless you run code that reads the setting.
+
+## See also
+
+- [Plain text content part](../../editor/content-parts/00-plaintext.md)
+- [WYSIWYG HTML content part](../../editor/content-parts/03-wysiwyg-html.md)
+- [List content part](../../editor/content-parts/05-list.md)
+- [Functions and misc tags](../replacement-tags/11-functions-misc.md)

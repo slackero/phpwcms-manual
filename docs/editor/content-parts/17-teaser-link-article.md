@@ -6,7 +6,7 @@ sidebar_position: 17
 
 # Teaser/link article
 
-Use the **Teaser/link article** content part to list articles as teasers. You can pick the articles one by one or collect them automatically by structure level, sorting rule and keyword tags. Each teaser shows the article title, summary and image in a format that the selected template controls.
+Use the **Teaser/link article** content part to list articles as teasers. You can pick the articles one by one or collect them automatically by structure level, sorting rule and keyword tags; each teaser shows the article title, summary and image in a format that the selected template controls.
 
 ## Add this content part
 
@@ -42,11 +42,36 @@ Use the **Teaser/link article** content part to list articles as teasers. You ca
 
 ## Notes
 
-- **Selection** and **Filter** appear when **Selector** is set to **Manual (arrow up/down)**. **Max articles** and **Site level** appear in automatic mode.
-- Choose **Manual (arrow up/down)** in **Selector** to use the articles in the **Selection** list in their listed order. Any other value collects articles automatically and ignores the manual list.
-- The automatic collection shows only published articles that are not set as no teaser. Scheduled start and end dates apply outside preview mode.
-- The list image comes from the article summary image options. Set an image in the article settings to show one.
-- A teaser shows the link to the article only when the article has the more-link option enabled.
-- The **Summary** word limit and **Max width** / **Max height** override the article settings for the teasers in this content part.
-- When no article matches the selection or filter, the content part shows nothing.
-- For other article lists, use **Article menu** or **News**.
+:::note
+**Selection** and **Filter** appear when **Selector** is set to **Manual (arrow up/down)**. **Max articles** and **Site level** appear in automatic mode.
+:::
+
+:::note
+Choose **Manual (arrow up/down)** in **Selector** to use the articles in the **Selection** list in their listed order. Any other value collects articles automatically and ignores the manual list.
+:::
+
+:::note
+The list image comes from the article summary image options. Set an image in the article settings to show one.
+:::
+
+:::note
+The **Summary** word limit and **Max width** / **Max height** override the article settings for the teasers in this content part.
+:::
+
+:::warning
+The automatic collection shows only published articles that are not set as no teaser. Scheduled start and end dates apply outside preview mode.
+:::
+
+:::warning
+A teaser shows the link to the article only when the article has the more-link option enabled.
+:::
+
+:::warning
+When no article matches the selection or filter, the content part shows nothing.
+:::
+
+## See also
+
+- [Article menu](18-article-menu.md)
+- [News](19-news.md)
+- [Edit and publish an article](../articles/02-edit-and-publish.md)

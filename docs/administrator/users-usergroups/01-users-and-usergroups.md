@@ -108,9 +108,18 @@ The admin page visibility follows these permissions:
 
 The **System** menu is rendered only for super admins. Other admins can still execute the two maintenance actions directly when they have the matching permission: **Flush image cache** requires the admin (`adm`) permission, and **Remove delete files** requires the admin (`adm`) or file delete (`filedelete`) permission.
 
-## Notes
+:::warning
+Administrators bypass article ownership. Accounts without admin rights can edit only the articles they own, unless they belong to the article-all permission.
+:::
 
-- Administrators bypass article ownership. Accounts without admin rights can edit only the articles they own, unless they belong to the article-all permission.
+:::note
 - Every installed module adds its own group on the first visit to the groups page. Module menu visibility follows membership in that group.
 - Two-factor authentication is configured by each user in their own profile. Administrators can reset it from the user edit form.
 - Passwords must contain at least five characters.
+:::
+
+## See also
+
+- [Admin panel](../admin-panel/01-admin-panel.md)
+- [Login](../../getting-started/02-login.md)
+- [Profile](../../editor/profile/01-profile.md)

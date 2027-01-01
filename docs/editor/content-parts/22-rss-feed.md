@@ -6,7 +6,7 @@ sidebar_position: 22
 
 # RSS feed
 
-The RSS feed content part loads an external RSS or Atom feed and shows the feed title, description, and its items. The content part stays empty when the feed cannot be read.
+Use the **RSS feed** content part to load an external RSS or Atom feed and show the feed title, description, and its items. The content part stays empty when the feed cannot be read.
 
 ![RSS feed content part form](/img/manual/rss-feed/01-editor.webp)
 
@@ -39,13 +39,44 @@ The RSS feed content part loads an external RSS or Atom feed and shows the feed 
 
 ## Notes
 
-- The feed is fetched from the remote server when the page is shown, unless a cached copy is still valid.
-- HTML tags in feed titles, descriptions, and item content are removed before output. Feed text shows as plain text.
-- Picking a cache timeout switches the **Off** checkbox off automatically; you do not need to change both fields.
-- Feed logos and item thumbnails show only when the feed provides images in JPG, JPEG, PNG, or GIF format.
-- A feed that cannot be reached or parsed shows nothing on the page. Check the **RSS url** in a browser when the content part stays empty.
-- The content part shows items in the order the feed delivers them. It does not sort, filter, or store items.
-- Item dates show in the language of the site when the template displays them.
-- Feed text is converted to the character set of the site before output.
-- The content part shows the feed title, description, and a feed image at the top when the template contains them.
-- This content part shows external feeds. For records that you write in the backend, use [News](19-news.md).
+:::note
+The feed is fetched from the remote server when the page is shown, unless a cached copy is still valid.
+:::
+
+:::note
+HTML tags in feed titles, descriptions, and item content are removed before output. Feed text shows as plain text.
+:::
+
+:::note
+Picking a cache timeout switches the **Off** checkbox off automatically; you do not need to change both fields.
+:::
+
+:::note
+Feed logos and item thumbnails show only when the feed provides images in JPG, JPEG, PNG, or GIF format.
+:::
+
+:::note
+The content part shows items in the order the feed delivers them. It does not sort, filter, or store items.
+:::
+
+:::note
+Item dates show in the language of the site when the template displays them.
+:::
+
+:::note
+Feed text is converted to the character set of the site before output.
+:::
+
+:::note
+The content part shows the feed title, description, and a feed image at the top when the template contains them.
+:::
+
+:::warning
+A feed that cannot be reached or parsed shows nothing on the page. Check the **RSS url** in a browser when the content part stays empty.
+:::
+
+## See also
+
+- [News](19-news.md) for records that you write in the backend
+- [Feed to article](../../administrator/modules/01-feedimport.md)
+- [Search](20-search.md)

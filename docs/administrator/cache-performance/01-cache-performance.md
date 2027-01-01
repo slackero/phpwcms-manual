@@ -69,9 +69,18 @@ Templates place the lazy loading value with a replacement tag in the image marku
 
 Turn debug switches off after diagnosis. Whitelabel mode removes the generator and processing time headers regardless of these settings.
 
-## Notes
-
+:::tip
 - After you change image settings, flush the image cache. Old sizes otherwise keep serving the previous dimensions and quality.
-- Frontend login areas start sessions per request. Keep frontend session initialization off when no frontend login is used. Bot user agents never start sessions.
 - The image cache directory grows with every distinct size, crop, quality, and sharpen combination. Flush it after large content changes.
+:::
+
+:::note
+- Frontend login areas start sessions per request. Keep frontend session initialization off when no frontend login is used. Bot user agents never start sessions.
 - Deleting the sitemap cache file forces a fresh sitemap after publishing content.
+:::
+
+## See also
+
+- [Image processing](../image-processing/01-image-processing.md)
+- [File storage](../file-storage/01-file-storage.md)
+- [Admin panel](../admin-panel/01-admin-panel.md)

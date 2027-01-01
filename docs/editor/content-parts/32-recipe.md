@@ -6,7 +6,7 @@ sidebar_position: 32
 
 # Recipe
 
-The Recipe content part stores one recipe with ingredients, times, nutrition, difficulty, and preparation steps. Use the keywords and fields to filter or list recipes.
+Use the **Recipe** content part to store one recipe with ingredients, times, nutrition, difficulty, and preparation steps. Use the keywords and fields to filter or list recipes.
 
 ![Recipe settings in the article editor](/img/manual/recipe/01-editor.webp)
 
@@ -40,11 +40,40 @@ Salt
 
 ## Notes
 
-- A line without `|` shows the whole line without an amount.
-- Write one ingredient per line. The amount and ingredient split at the first `|`.
-- Start a new ingredient group with `*` followed by the heading text on the same line, for example `* Dough`. A bare `*` produces an empty heading.
-- The difficulty value is passed to the layout as a number from 1 to 5.
-- The content part title and subtitle appear only when the selected layout prints them.
-- Energy is stored in kJ. The layout can also show the value in kcal.
-- Keywords help filters and lists find recipes. Separate multiple keywords with commas.
-- Some recipe fields use German labels in the form. The labels in the table above match the form text.
+:::note
+A line without `|` shows the whole line without an amount.
+:::
+
+:::note
+Write one ingredient per line. The amount and ingredient split at the first `|`.
+:::
+
+:::note
+Start a new ingredient group with `*` followed by the heading text on the same line, for example `* Dough`. A bare `*` produces an empty heading.
+:::
+
+:::note
+The difficulty value is passed to the layout as a number from 1 to 5.
+:::
+
+:::note
+The content part title and subtitle appear only when the selected layout prints them.
+:::
+
+:::note
+Energy is stored in kJ. The layout can also show the value in kcal.
+:::
+
+:::note
+Keywords help filters and lists find recipes. Separate multiple keywords with commas.
+:::
+
+:::note
+Some recipe fields use German labels in the form. The labels in the table above match the form text.
+:::
+
+## See also
+
+- [FAQ](33-faq.md)
+- [Custom CP](36-custom-cp.md)
+- [Teaser/link article](17-teaser-link-article.md)

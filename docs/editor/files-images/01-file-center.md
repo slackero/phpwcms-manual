@@ -8,6 +8,10 @@ sidebar_position: 1
 
 The file center holds every file and folder your website uploads. Open **Files** in the main menu and choose **File center** to work with your private files, the public file list, the file search and the trash can.
 
+## Before you start
+
+- You are signed in to the backend with access to **Files** in the main menu. See [Log in to the backend](../../getting-started/02-login.md).
+
 ![File center with Private files, Public files, Search and Trash can tabs](/img/manual/file-center/01-file-center.webp)
 
 ## Tabs
@@ -53,8 +57,20 @@ Each file row shows a colored dot that tells you whether the file is in use:
 
 Files in the trash stay on the server until a user with file deletion permission runs the final cleanup. Open **Trash can** to restore a file with **Restore (undo trash)** or to remove it with **Final deletion**. **Delete all files in trash** removes every file in the trash list, and **Show private files** returns to the private tab.
 
-## Notes
+:::note
+Only the owner of a file or a user with full admin rights can move the file to the trash.
+:::
 
-- Only the owner of a file or a user with full admin rights can move the file to the trash.
-- A folder cannot be deleted while it contains files or subfolders.
-- Files replaced by a new upload with the same name are kept as replaced files and are removed by the same final cleanup.
+:::note
+A folder cannot be deleted while it contains files or subfolders.
+:::
+
+:::note
+Files replaced by a new upload with the same name are kept as replaced files and are removed by the same final cleanup.
+:::
+
+## Next steps
+
+- Upload a single file: [Upload files](02-upload-files.md).
+- Upload many files at once: [Multiple file upload](03-multiple-upload.md).
+- Use images in an article: [Images](../content-parts/09-images.md).

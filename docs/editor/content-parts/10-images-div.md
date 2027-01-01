@@ -6,7 +6,7 @@ sidebar_position: 10
 
 # Images &lt;div&gt;
 
-Use the **Images `<div>`** content part to show an image gallery built from structured template sections. You can choose a grid or slider template, add an intro text above the gallery, and fill custom fields that the template defines. It has no position selector, so the template controls the placement.
+Use the **Images `<div>`** content part to show an image gallery built from structured template sections. You can choose a grid or slider template, add an intro text above the gallery, and fill custom fields that the template defines; the content part has no position selector, so the template controls the placement.
 
 ## Add this content part
 
@@ -40,11 +40,36 @@ Use the **Images `<div>`** content part to show an image gallery built from stru
 
 ## Notes
 
-- The gallery does not render when no template is found. Make sure that a template is available for the selected template set.
-- A caption line can set the alt text, the link target, the title and the copyright. Empty parts use the values stored for the image in the file center.
-- When an image has no caption text, the template can show a fallback block instead.
-- Slider templates use the **Column** and **Image space** values to build their slides and indicators.
-- Custom fields belong to the selected template. Switch the template to see the fields that it provides.
-- **Image alignment** and **Crop thumbnail** need both size fields. Fill in **Max width** and **Max height** first.
-- The **Text** field appears where the selected template places it. Grid templates show it above the gallery.
-- For a simple table-based gallery, use **Images**. For per-image info tabs, use **Images special**.
+:::note
+A caption line can set the alt text, the link target, the title and the copyright. Empty parts use the values stored for the image in the file center.
+:::
+
+:::note
+When an image has no caption text, the template can show a fallback block instead.
+:::
+
+:::note
+Slider templates use the **Column** and **Image space** values to build their slides and indicators.
+:::
+
+:::note
+Custom fields belong to the selected template. Switch the template to see the fields that it provides.
+:::
+
+:::note
+The **Text** field appears where the selected template places it. Grid templates show it above the gallery.
+:::
+
+:::warning
+The gallery does not render when no template is found. Make sure that a template is available for the selected template set.
+:::
+
+:::tip
+**Image alignment** and **Crop thumbnail** need both size fields. Fill in **Max width** and **Max height** first.
+:::
+
+## See also
+
+- [Images](09-images.md) for a simple table-based gallery
+- [Images special](11-images-special.md) for per-image info tabs
+- [File center](../files-images/01-file-center.md)

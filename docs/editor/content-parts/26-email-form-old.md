@@ -6,7 +6,11 @@ sidebar_position: 26
 
 # Email form generator [old]
 
-The Email form generator [old] content part builds a simple form from a text block of field codes and mails the submitted values. This content part is deprecated. Use [Form](25-form.md) for new forms.
+Use the **Email form generator [old]** content part to build a simple form from a text block of field codes and mail the submitted values.
+
+:::warning
+This content part is deprecated. Use [Form](25-form.md) for new forms.
+:::
 
 ![Email form generator (old) content part form](/img/manual/email-form-old/01-editor.webp)
 
@@ -45,10 +49,36 @@ The Email form generator [old] content part builds a simple form from a text blo
 
 ## Notes
 
-- A `required` value of `1` marks the field as required. The captcha field is always required.
-- Lines that do not start with a known field code are ignored.
-- The content part uses a fixed layout without templates. It has no per-field error messages, no result storage, and no double opt-in.
-- The form mail is sent as a plain text table to the global form recipient configured by the administrator.
-- The form checks the referrer, limits the number of submissions per minute from the same address, and answers failed checks with a translated error page.
-- Hidden fields you add manually can set the form language, character set, recipient name, error labels, and redirect targets.
-- Use the current [Form](25-form.md) content part instead. It offers templates, field checks, result storage, uploads, and newsletter opt-in.
+:::note
+A `required` value of `1` marks the field as required. The captcha field is always required.
+:::
+
+:::note
+Lines that do not start with a known field code are ignored.
+:::
+
+:::note
+The content part uses a fixed layout without templates. It has no per-field error messages, no result storage, and no double opt-in.
+:::
+
+:::note
+The form mail is sent as a plain text table to the global form recipient configured by the administrator.
+:::
+
+:::note
+The form checks the referrer, limits the number of submissions per minute from the same address, and answers failed checks with a translated error page.
+:::
+
+:::note
+Hidden fields you add manually can set the form language, character set, recipient name, error labels, and redirect targets.
+:::
+
+:::tip
+Use the current [Form](25-form.md) content part instead. It offers templates, field checks, result storage, uploads, and newsletter opt-in.
+:::
+
+## See also
+
+- [Form](25-form.md)
+- [Newsletter](27-newsletter-cp.md)
+- [Guestbook/comment](28-guestbook.md)

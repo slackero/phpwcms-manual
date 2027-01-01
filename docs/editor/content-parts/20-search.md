@@ -6,7 +6,7 @@ sidebar_position: 20
 
 # Search
 
-The Search content part shows a search form and the matching result list. The same content part serves both states: it shows the form first and the results after a visitor submits a search.
+Use the **Search** content part to show a search form and the matching result list. The same content part serves both states: it shows the form first and the results after a visitor submits a search.
 
 ![Search content part form](/img/manual/search/01-editor.webp)
 
@@ -64,7 +64,24 @@ The Search content part shows a search form and the matching result list. The sa
 
 ## Notes
 
-- Results are sorted by how often the search words occur. With **Search type** set to **AND**, only results that contain every word are shown.
-- Articles flagged with **No search** and structure levels flagged **No search** are never found.
-- Visitors can use `?` and `*` as wildcards in a search word.
-- The pagination line supports the placeholders `{PREV:Back}`, `{NEXT:Next}`, `#` for the current page, `##` for the total page count, `{NAVI:123}` for numbered page links, and `{NAVI:1-3}` for result ranges, for example `{PREV:Back} page #/##`.
+:::note
+Results are sorted by how often the search words occur. With **Search type** set to **AND**, only results that contain every word are shown.
+:::
+
+:::note
+Visitors can use `?` and `*` as wildcards in a search word.
+:::
+
+:::tip
+The pagination line supports the placeholders `{PREV:Back}`, `{NEXT:Next}`, `#` for the current page, `##` for the total page count, `{NAVI:123}` for numbered page links, and `{NAVI:1-3}` for result ranges, for example `{PREV:Back} page #/##`.
+:::
+
+:::warning
+Articles flagged with **No search** and structure levels flagged **No search** are never found.
+:::
+
+## See also
+
+- [Sitemap](21-sitemap.md)
+- [News](19-news.md)
+- [Teaser/link article](17-teaser-link-article.md)

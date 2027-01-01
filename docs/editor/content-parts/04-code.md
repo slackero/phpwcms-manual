@@ -6,7 +6,7 @@ sidebar_position: 4
 
 # Code
 
-Use the **Code** content part to show source code as source code. phpwcms escapes the text and displays it inside a code block. The snippet is never executed, and markers such as replacement tags are shown literally.
+Use the **Code** content part to show source code as source code: phpwcms escapes the text and displays it inside a code block. The snippet is never executed, and markers such as replacement tags are shown literally.
 
 ![The Code content part form with the code source editor](/img/manual/code/01-editor.webp)
 
@@ -38,14 +38,43 @@ The snippet is displayed as typed and is not executed.
 
 ## Notes
 
-- The code is stored without trimming. Leading blank lines in the snippet survive.
-- HTML characters such as `<`, `>`, and `&` are escaped, so the markup is displayed instead of interpreted.
-- Spaces are preserved, and each tab is shown as four spaces.
-- Square and curly brackets are turned into HTML entities, so replacement tag syntax in the snippet is shown literally and never processed.
-- If the template does not wrap the code in a `<pre>` element, line breaks are converted to HTML line breaks.
-- The syntax highlighting in the editor follows PHP syntax. It is an editing aid only and does not affect the stored text.
-- The content part title and subtitle appear above the code block when the template displays them.
-- Long lines are not wrapped unless the template provides wrapping.
-- Check the page after saving to confirm that the code block sits in the intended layout.
-- To render markup instead of showing it, use **HTML** or **WYSIWYG HTML**.
-- For unformatted text without a code block, use **Plain text**.
+:::note
+The code is stored without trimming. Leading blank lines in the snippet survive.
+:::
+
+:::note
+HTML characters such as `<`, `>`, and `&` are escaped, so the markup is displayed instead of interpreted.
+:::
+
+:::note
+Spaces are preserved, and each tab is shown as four spaces.
+:::
+
+:::note
+Square and curly brackets are turned into HTML entities, so replacement tag syntax in the snippet is shown literally and never processed.
+:::
+
+:::note
+If the template does not wrap the code in a `<pre>` element, line breaks are converted to HTML line breaks.
+:::
+
+:::note
+The syntax highlighting in the editor follows PHP syntax. It is an editing aid only and does not affect the stored text.
+:::
+
+:::note
+The content part title and subtitle appear above the code block when the template displays them.
+:::
+
+:::note
+Long lines are not wrapped unless the template provides wrapping.
+:::
+
+:::tip
+Check the page after saving to confirm that the code block sits in the intended layout.
+:::
+
+## See also
+
+- [HTML](02-html.md) and [WYSIWYG HTML](03-wysiwyg-html.md) to render markup instead of showing it
+- [Plain text](00-plaintext.md) for unformatted text without a code block

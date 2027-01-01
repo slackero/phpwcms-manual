@@ -24,7 +24,9 @@ Every level row in the structure tree has an **Actions** menu. Use it to add lev
    | **Sort down** | Moves the level one position down among its neighbors. |
    | **Delete structure level** | Marks the level and everything inside it as deleted. |
 
-   Sort commands only work when the level has a neighbor in that direction. A level cannot be moved inside itself.
+:::note
+Sort commands only work when the level has a neighbor in that direction. A level cannot be moved inside itself.
+:::
 
 ## Edit a structure level
 
@@ -48,3 +50,9 @@ The form header shows the parent level, for example **Site structure (Child of):
 | **Ordering of assigned articles** | How articles of this level are listed: manually, by date or by title, ascending or descending. |
 
 More switches for visibility, cache, search and social sharing follow further down the form. Use **Update** to save and stay on the form, **Save & close** to save and return to the structure tree, or **Cancel** to leave without saving.
+
+## Next steps
+
+- Learn how the tree is organized: [Structure tree](01-structure-tree.md).
+- Create an article inside a level: [Create an article](../articles/01-create-article.md).
+- Reorder levels and articles: [Move and sort](../articles/03-move-and-sort.md).

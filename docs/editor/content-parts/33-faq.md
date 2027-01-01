@@ -6,7 +6,7 @@ sidebar_position: 33
 
 # FAQ
 
-The FAQ content part shows one question with its answer. Add one FAQ content part per question to build a list. Shipped layouts can show entries as cards or as collapsible accordions.
+Use the **FAQ** content part to show one question with its answer, and add one FAQ content part per question to build a list. Shipped layouts can show entries as cards or as collapsible accordions.
 
 ![FAQ settings in the article editor](/img/manual/faq/01-editor.webp)
 
@@ -37,15 +37,56 @@ The FAQ content part shows one question with its answer. Add one FAQ content par
 
 ## Notes
 
-- The Question field is plain text. Use the Answer field for formatting, lists, and links.
-- Add one content part for each question. Use the same **Template** for all entries in one FAQ list.
-- The **Template** list offers the templates of the active template set (for example `bootstrap-5:accordion.tmpl`) plus `default.tmpl`. When no template is stored, phpwcms falls back to `faq.tmpl` from the active template set, which prints the content part title and subtitle when they are filled. Only the built-in fallback and `default.tmpl` hide them.
-- A link in the caption takes priority over **Click enlarge**.
-- If you leave the image field empty, the FAQ entry shows only the question and answer.
-- Shipped accordion layouts let each entry open on its own. Cards show all content at once.
-- The template controls whether the question appears as a heading or a button.
-- Use the delete button next to **Image** to remove an image before you save.
-- **Max. width** and **Max. height** limit the image shown with the answer.
-- The **Answer** field accepts the same rich text formatting as other rich text fields.
-- Check the FAQ list on the frontend after you change the **Template** of one entry.
-- Keep question text short so the heading or accordion button stays readable.
+:::note
+The Question field is plain text. Use the Answer field for formatting, lists, and links.
+:::
+
+:::note
+The **Template** list offers the templates of the active template set (for example `bootstrap-5:accordion.tmpl`) plus `default.tmpl`. When no template is stored, phpwcms falls back to `faq.tmpl` from the active template set, which prints the content part title and subtitle when they are filled. Only the built-in fallback and `default.tmpl` hide them.
+:::
+
+:::note
+If you leave the image field empty, the FAQ entry shows only the question and answer.
+:::
+
+:::note
+Shipped accordion layouts let each entry open on its own. Cards show all content at once.
+:::
+
+:::note
+The template controls whether the question appears as a heading or a button.
+:::
+
+:::note
+**Max. width** and **Max. height** limit the image shown with the answer.
+:::
+
+:::note
+The **Answer** field accepts the same rich text formatting as other rich text fields.
+:::
+
+:::note
+A link in the caption takes priority over **Click enlarge**.
+:::
+
+:::tip
+Add one content part for each question. Use the same **Template** for all entries in one FAQ list.
+:::
+
+:::tip
+Use the delete button next to **Image** to remove an image before you save.
+:::
+
+:::tip
+Check the FAQ list on the frontend after you change the **Template** of one entry.
+:::
+
+:::tip
+Keep question text short so the heading or accordion button stays readable.
+:::
+
+## See also
+
+- [Recipe](32-recipe.md)
+- [Custom CP](36-custom-cp.md)
+- [Tabs](35-tabs.md)

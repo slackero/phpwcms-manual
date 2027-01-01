@@ -105,8 +105,15 @@ Frontend render scripts register additional head entries with `set_meta($name, $
 
 Custom head entries are inserted as written and are not passed through the replacement pass. Write a full URL for an `og:image` entry, for example `https://example.com/images/share.png`; a `{SITE}` tag inside head code stays literal.
 
-## Notes
-
+:::note
 - `{DOCTYPE_LANG}` also selects localized month and day names in the [date tags](08-date-time.md).
 - `{SITE}` inside a canonical value expands to the installation URL; see [site and server tags](03-site.md).
 - A value starting with `{SITE}` in a login form URL expands the same way; see [login functions](09-login-functions.md).
+:::
+
+## See also
+
+- [Site and server tags](03-site.md)
+- [Article tags](05-article.md)
+- [Date and time](08-date-time.md)
+- [Login functions](09-login-functions.md)

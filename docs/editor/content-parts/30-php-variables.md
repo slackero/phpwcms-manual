@@ -6,7 +6,7 @@ sidebar_position: 30
 
 # PHP variables
 
-The PHP variables content part stores custom values for the page. It does not show anything on the page. Site scripts and replacement tags read the values, so you can set options for each article without changing code.
+Use the **PHP variables** content part to store custom values for the page. It does not show anything on the page; site scripts and replacement tags read the values, so you can set options for each article without changing code.
 
 ![PHP variables block in the article editor](/img/manual/php-variables/01-editor.webp)
 
@@ -40,12 +40,48 @@ map_key = "abc123"
 
 ## Notes
 
-- The content part has no frontend output. It merges its values into the global custom values array for the current page.
-- An empty field adds no values.
-- If two content parts on the same page use the same key, the content part that appears later on the page wins.
-- Values are available for the whole page, not only to the article where this content part appears.
-- Key names depend on the site setup. Ask the site integrator which keys are available.
-- Reuse key names from other articles that work with the same site script.
-- The content part itself adds no visible title or content. The common **Space before** and **Space after** settings still apply.
-- If you remove the content part, the values are no longer provided for the page.
-- The values can be read by site scripts and replacement tags. Changes to the script behavior are made outside the article editor.
+:::note
+The content part has no frontend output. It merges its values into the global custom values array for the current page.
+:::
+
+:::note
+An empty field adds no values.
+:::
+
+:::note
+Key names depend on the site setup.
+:::
+
+:::note
+Reuse key names from other articles that work with the same site script.
+:::
+
+:::note
+The content part itself adds no visible title or content. The common **Space before** and **Space after** settings still apply.
+:::
+
+:::note
+If you remove the content part, the values are no longer provided for the page.
+:::
+
+:::note
+The values can be read by site scripts and replacement tags. Changes to the script behavior are made outside the article editor.
+:::
+
+:::tip
+Ask the site integrator which keys are available.
+:::
+
+:::warning
+If two content parts on the same page use the same key, the content part that appears later on the page wins.
+:::
+
+:::warning
+Values are available for the whole page, not only to the article where this content part appears.
+:::
+
+## See also
+
+- [Replacement tags](../../integrator/replacement-tags/01-overview.md)
+- [Frontend scripts](../../integrator/frontend-scripts/01-frontend-scripts.md)
+- [Contentpart alias](29-contentpart-alias.md)

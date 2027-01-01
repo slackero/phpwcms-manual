@@ -94,8 +94,14 @@ The news content part adds `{SORTDATE:format}` inside its entry templates, bound
 [LIVEDATE]<span class="live">Live from {LIVEDATE:d.m.Y}</span>[/LIVEDATE]
 ```
 
-## Notes
-
+:::note
 - Older documentation lists `{DATE_M_<format>}` and similar month variants; no such handler exists in phpwcms 2.x. Use `{DATE:format lang=xx}` to get localized output.
 - `{DOCTYPE_LANG}` sets the default document language for date localization; see [meta and head tags](07-meta.md).
 - The article dates that feed the parametric tags are described in [article tags](05-article.md).
+:::
+
+## See also
+
+- [Article tags](05-article.md)
+- [Meta and head tags](07-meta.md)
+- [SHOW_CONTENT](04-show-content.md)

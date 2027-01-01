@@ -80,9 +80,18 @@ Each imported file receives a stored name and a database entry. Every imported f
 
 Downloads run through the phpwcms download script with range support and ETag headers. Direct links to files in the storage directory are not the intended path.
 
-## Notes
-
+:::note
 - There is no storage quota. The only limits are `file_maxsize` per file and the disk space of the host.
+- The deletion folder is not removed by updates. Check its contents from time to time and delete old files manually.
+:::
+
+:::tip
 - After you change `trash_delete_files`, run **System → Remove delete files** to process files already marked as deleted.
 - Flush the image cache after you change image settings. See [Image processing](../image-processing/01-image-processing.md).
-- The deletion folder is not removed by updates. Check its contents from time to time and delete old files manually.
+:::
+
+## See also
+
+- [Image processing](../image-processing/01-image-processing.md)
+- [Cache and performance](../cache-performance/01-cache-performance.md)
+- [Admin panel](../admin-panel/01-admin-panel.md)
