@@ -38,3 +38,7 @@ If you only want to edit content, read [How phpwcms works](getting-started/04-co
 - [Editor](editor/index.md) — everyday content work, all content part types, files, languages and the editor modules.
 - [Administrator](administrator/index.md) — site administration, configuration and the administration modules.
 - [Integrator](integrator/index.md) — templates, layouts, replacement tags, text formatting and frontend scripts.
+
+:::note Historical documentation
+Earlier phpwcms documentation lives at the [old phpwcms.org project site](https://www.phpwcms.org/index.php?id=3,0,0,1,0,0), which also links to the 1.1 backend PDFs (English and German). It describes phpwcms 1.x and is kept for historical reference only — paths, tags, requirements and the backend have changed. The former community manual at `phpwcms-docu.de` no longer serves phpwcms documentation. This manual replaces all of them for phpwcms 2.x.
+:::
