@@ -127,7 +127,7 @@ The bundled frameworks and libraries are open source projects. Their files ship 
 | **Cookie Consent 2 / 3** | [cookieconsent.orestbida.com](https://cookieconsent.orestbida.com/) — consent banner |
 | **Splide** | [splidejs.com](https://splidejs.com/) — slider library |
 | **Video.js** | [videojs.com](https://videojs.com/) — video player |
-| **SimpleGmaps** | [subzane.github.io/simplegmaps](http://subzane.github.io/simplegmaps/) — Google Maps wrapper |
+| **SimpleGmaps** | [subzane.github.io/simplegmaps](https://subzane.github.io/simplegmaps/) — Google Maps wrapper |
 
 The complete list with licenses lives on the backend **About** page and in the phpwcms repository README. See also [Directory structure](../../getting-started/08-directory-structure.md) for the folder layout of `template/sets/` and `template/lib/`.
 

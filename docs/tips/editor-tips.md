@@ -35,12 +35,14 @@ Long articles can split their content parts across pages.
 2. Add the pagination tags to your article summary template (the active template set fallback, a custom summary template or a paginate variant). A minimal version:
 
 ```html
-<nav class="pagination">
+[CP_PAGINATE]<nav class="pagination">
   [CP_PAGINATE_PREV]<a href="{CP_PAGINATE_PREV}" class="prev">Previous</a>[/CP_PAGINATE_PREV]
   <ul>{CP_PAGINATE}</ul>
   [CP_PAGINATE_NEXT]<a href="{CP_PAGINATE_NEXT}" class="next">Next</a>[/CP_PAGINATE_NEXT]
-</nav>
+</nav>[/CP_PAGINATE]
 ```
+
+The outer `[CP_PAGINATE]…[/CP_PAGINATE]` section removes the whole navigation when the article is not paginated.
 
 The full tag list including the title menu `[CP_PAGINATE_MENU]` is on [Content part pagination](../integrator/replacement-tags/06-cp-paginate.md).
 
