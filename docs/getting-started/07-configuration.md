@@ -35,13 +35,14 @@ Treat `include/config/conf.inc.php` as site data: back it up with every update, 
 
 ## Installation-owned configuration files
 
-These files are created once by the setup wizard from templates that ship next to them:
+These files are seeded once by the setup wizard from the `dist.*` templates that ship next to them. Existing copies are never overwritten, and updates leave them alone.
 
 - `conf.indexpage.inc.php` — mirror of the start page settings. Once the index level exists in the database, the backend is the source of truth and rewrites this file on every save.
 - `conf.template_default.inc.php` — template defaults such as body classes, image markup and date formats. It belongs to the installation and survives updates.
 - `feeds.ini.php` — feed configuration.
 - `sitemap.custom.ini` and `sitemap.custom.php` — custom URLs and entries for the XML sitemap.
-- `iptc.inc.php` — optional IPTC metadata defaults.
+
+`iptc.inc.php` is optional and not created by the wizard. Copy `dist.iptc.inc.php` yourself when you need IPTC metadata defaults.
 
 To change template defaults for a single layout or structure level, do not edit the global file. Use an overwrite file instead. The site directory `template/inc_settings/template_default/` is searched before the template set settings, and per-level settings are selected in the level's **Settings** field.
 

@@ -79,7 +79,7 @@ Private storage lives outside the document root so that temporary files, caches,
 ## Run the setup wizard
 
 1. Open `https://<your-site>/setup/index.php` in a browser.
-2. If `/setup/` redirects to the site root, a placeholder `index.html` on the server is taking precedence; open the full `setup/index.php` path instead.
+2. If `/setup/` redirects to the site root, the shipped `setup/index.html` is taking precedence over `setup/index.php` in the server's directory index order; open the full `setup/index.php` path instead.
 3. Follow the eight wizard pages. Each step is documented with screenshots in the [setup wizard walkthrough](06-install-wizard.md).
 4. Keep the database credentials and the administrator password ready. The wizard creates the database when it does not exist and creates the initial tables.
 

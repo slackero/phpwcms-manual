@@ -128,11 +128,11 @@ if (!defined('PHPWCMS_ROOT')) {
 }
 
 if (!empty($content['all_keywords']) && str_contains($content['all_keywords'], '*CSS-dark*')) {
-    $template_default['body']['class'] = 'theme-dark level-';
+    $template_default['body']['class'] = 'theme-dark';
 }
 ```
 
-The body tag then reads `<body class="theme-dark level-2">`; the level ID from `$content['body_id']` is appended automatically. Keep a trailing space in the class value when you append the level ID. For pure section styling, `inject_body_id.php` is simpler — it sets the level ID as body id.
+The body tag then reads `<body class="theme-dark">`. To add the level ID as well, activate the shipped `inject_body_id.php` init script: it fills `$content['body_id']` with the first-level structure ID, and the body tag appends it to both the id and the class attribute. End the class value with a space in that case, for example `'theme-dark level-'`, to get `<body class="theme-dark level-2">`. For pure section styling, `inject_body_id.php` alone is simpler — it sets the level ID as body id.
 
 ## Custom replacement tags
 

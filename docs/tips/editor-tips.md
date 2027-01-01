@@ -32,13 +32,13 @@ Anchor names are lowercase (`cpid123`, not `CPID123`). Hover the anchor link to 
 Long articles can split their content parts across pages.
 
 1. Open the article settings and tick **Paginate content parts**.
-2. Add the pagination tags to your list or article template. A minimal version:
+2. Add the pagination tags to your article summary template (the active template set fallback, a custom summary template or a paginate variant). A minimal version:
 
 ```html
 <nav class="pagination">
   [CP_PAGINATE_PREV]<a href="{CP_PAGINATE_PREV}" class="prev">Previous</a>[/CP_PAGINATE_PREV]
   <ul>{CP_PAGINATE}</ul>
-  [CP_PAGINATE_NEXT]<a href="{CP_PAGINATE_NEXT}" class="next">Next[/CP_PAGINATE_NEXT]
+  [CP_PAGINATE_NEXT]<a href="{CP_PAGINATE_NEXT}" class="next">Next</a>[/CP_PAGINATE_NEXT]
 </nav>
 ```
 

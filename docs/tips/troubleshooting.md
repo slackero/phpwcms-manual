@@ -100,7 +100,7 @@ The security token did not match, usually because of scheme or host differences.
 
 - PHP must be able to write session files; check PHP's `session.save_path` in your hosting panel.
 - Leave the session name unset in `conf.inc.php`; phpwcms derives a per-installation cookie name.
-- Frontend sessions are off by default (`SESSION_FEinit`). Enable them only when you use the frontend login. The [Frontend login content part](../editor/content-parts/34-frontend-login.md) needs them.
+- The [Frontend login content part](../editor/content-parts/34-frontend-login.md) uses PHP sessions. Check that PHP can start sessions and write the session files.
 - Serve the site over a single scheme and host so the session cookie stays valid.
 
 ## Changes are not visible in the browser
