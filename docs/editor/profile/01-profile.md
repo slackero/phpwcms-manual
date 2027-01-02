@@ -35,6 +35,29 @@ The password fields have a **Show password** button that reveals the entered tex
 Changing your password sends a confirmation email to the account address.
 :::
 
+## Backend languages
+
+The **Language** drop-down offers the same backend languages as the login page: 47 languages from the folders under `include/inc_lang/backend/`, each shown with its native name. See [Log in to the backend](../../getting-started/02-login.md#backend-languages) for the full list with codes and English names.
+
+| Code | Drop-down label | English name | Code | Drop-down label | English name | Code | Drop-down label | English name |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `AR` | العربية | Arabic | `BG` | Български | Bulgarian | `BN` | বাংলা | Bengali |
+| `BS` | Bosanski | Bosnian | `CA` | Català | Catalan | `CS` | Čeština | Czech |
+| `DA` | Dansk | Danish | `DE` | Deutsch | German | `DE-AT` | Deutsch (AT) | German (Austria) |
+| `DE-CH` | Deutsch (CH) | German (Switzerland) | `EN` | English | English | `ES` | Español | Spanish |
+| `ET` | Eesti | Estonian | `EU` | Euskara | Basque | `FI` | Suomi | Finnish |
+| `FR` | Français | French | `GL` | Galego | Galician | `GR` | Ελληνικά | Greek |
+| `HI` | हिन्दी | Hindi | `HR` | Hrvatski | Croatian | `HU` | Magyar | Hungarian |
+| `ID` | Bahasa Indonesia | Indonesian | `IS` | Íslenska | Icelandic | `IT` | Italiano | Italian |
+| `JA` | 日本語 | Japanese | `LT` | Lietuvių | Lithuanian | `LV` | Latviešu | Latvian |
+| `MK` | Македонски | Macedonian | `MS` | MS | Malay | `NL` | Nederlands | Dutch |
+| `NO` | Norsk | Norwegian | `PA` | ਪੰਜਾਬੀ | Punjabi | `PL` | Polski | Polish |
+| `PT` | Português | Portuguese | `RO` | Română | Romanian | `RU` | Русский | Russian |
+| `SK` | Slovenčina | Slovak | `SL` | Slovenščina | Slovenian | `SQ` | Shqip | Albanian |
+| `SR` | Srpski | Serbian | `SV` | Svenska | Swedish | `TA` | தமிழ் | Tamil |
+| `TR` | Türkçe | Turkish | `UA` | Українська | Ukrainian | `UR` | اردو | Urdu |
+| `VI` | Tiếng Việt | Vietnamese | `ZH-CN` | 简体中文 | Chinese (Simplified) |  |  |  |
+
 ## Select content parts
 
 The checkbox grid **Select content parts** lists every content part type. A checked type is offered when you add a content part to an article. Types that your account is not allowed to use are shown disabled and cannot be checked.

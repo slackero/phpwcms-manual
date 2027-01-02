@@ -40,6 +40,8 @@ Click the article title or the pencil button next to it to open the basic detail
 - **Meta data**: page title, menu title, keywords, description, author, and search engine switches.
 - **Settings**: visibility and scheduling.
 
+The **Keywords** field on the **Meta data** tab is a comma-separated list with suggestions. Existing tags from the categories pool (articles, files, news, calendar) are offered while you type; confirm each term with the tab key. Article keywords feed the tag filter of the **Teaser/link article** content part. See [Teaser/link article](../content-parts/17-teaser-link-article.md) and [Upload files](../files-images/02-upload-files.md#keywords-versus-tags).
+
 ![Settings tab of an article](/img/manual/edit-and-publish/02-settings-tab.webp)
 
 On the **Settings** tab:

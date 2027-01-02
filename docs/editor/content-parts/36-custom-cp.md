@@ -46,7 +46,7 @@ Use the **Custom CP** content part to display data records based on a definition
 ## Notes
 
 :::note
-Definitions are created and edited in **Custom Content Parts** in the admin area. Editors choose an existing definition through the content type list.
+Definitions are created and edited in **Design → Custom Content Parts**. Administrators build the fields and modes there and design the output template. See [Build and design Custom Content Parts](../../administrator/custom-content-parts/01-build-and-design.md).
 :::
 
 :::note
@@ -75,6 +75,7 @@ Changes to a definition affect all content parts that use it.
 
 ## See also
 
+- [Build and design Custom Content Parts](../../administrator/custom-content-parts/01-build-and-design.md)
 - [FAQ](33-faq.md)
 - [Recipe](32-recipe.md)
 - [Tabs](35-tabs.md)

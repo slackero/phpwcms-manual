@@ -28,7 +28,7 @@ The menu you see depends on your usergroup permissions.
 ## Header controls
 
 - **Preview** opens your website in the frontend.
-- **Start search** searches the backend.
+- **Start search** opens a search field and filters the two dashboard lists. It matches the search term against article titles, subtitles and summaries, and against content part titles, subtitles, texts and HTML. It does not search files, users or configuration.
 - **Profile** opens your own account settings.
 - **Logout** ends the session.
 

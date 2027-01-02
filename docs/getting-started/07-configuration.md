@@ -44,7 +44,7 @@ These files are seeded once by the setup wizard from the `dist.*` templates that
 
 `iptc.inc.php` is optional and not created by the wizard. Copy `include/config/dist.iptc.inc.php` to `include/config/iptc.inc.php` yourself when you need IPTC metadata defaults; the runtime only loads that exact name.
 
-To change template defaults for a single layout or structure level, do not edit the global file. Use an overwrite file instead. The site directory `template/inc_settings/template_default/` is searched before the template set settings, and per-level settings are selected in the level's **Settings** field.
+To change template defaults for a single layout or structure level, do not edit the global file. Use an overwrite file instead. The site directory `template/inc_settings/template_default/` is searched before the template set settings, and per-level settings are selected in the level's **Settings** field. See [Template defaults](../integrator/templates/04-template-defaults.md) for the load order, the keys and the `settings` array.
 
 ## Private storage
 
@@ -107,6 +107,16 @@ Many switches have no backend field. Edit them in `include/config/conf.inc.php`;
 | `parse_html_mode` | Controls when the text markup layer and custom replacement pairs run: `before` (default), `after` or `before+after`. |
 | `enable_GDPR` | Anonymises stored IP addresses and supports consent handling. Enabled by default. |
 | `SMTP_*` | Mail transport, including OAuth2 for Microsoft 365 and Google. Prefer the **Email** group in **System → Configuration**; see [Administrator tips and troubleshooting](../tips/administrator-tips.md). |
+
+### Frontend edit mode
+
+With `frontend_edit = 1` in `conf.inc.php`, phpwcms adds small edit links to the frontend while a backend user is signed in to the same browser. The link carries a CSRF token and opens the matching backend page in a new window (`target="backend"`).
+
+- Administrators (mode 2) get links to the article, its summary, the structure level, each content part, news entries and module content parts.
+- Editors (mode 1) get the same link types, but content part and module links appear only for articles they own.
+- Anonymous visitors and browsers without a backend session see no edit links, even when the switch is on.
+
+The links use the classes `fe-link fe-<type>` and load `frontend_edit.css` and a FontAwesome stylesheet into the page. Turn the switch off for production sites when editors do not need the links.
 
 :::caution
 Do not enable `enable_deprecated`, `allow_cntPHP_rt` or `enable_inline_php` lightly. Deprecated tags are removed features, and inline PHP grants full PHP execution to anyone who can edit content. See [Moving from phpwcms 1.x](../tips/migrating-from-1x.md).

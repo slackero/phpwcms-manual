@@ -76,6 +76,7 @@ If both login databases are disabled, no visitor can log in through this content
 
 ## See also
 
+- [Protect content with frontend login](../protect-content/01-protect-content.md)
 - [Guestbook/comment](28-guestbook.md)
 - [Form](25-form.md)
 - [Languages](../languages/01-languages.md)

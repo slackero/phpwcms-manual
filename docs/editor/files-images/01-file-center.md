@@ -20,7 +20,7 @@ The file center holds every file and folder your website uploads. Open **Files**
 | --- | --- |
 | Private files | Your own folder tree and files. A user with full admin rights sees files of all users. |
 | Public files | Read-only list of files that are marked public. Files are grouped by user. |
-| Search | Search file names, descriptions and tags. Select **AND** or **Or**, select **All files**, **Private** or **Public**, enter your term in **Search for** and click **Start search**. |
+| Search | Search file names, **Additional** info, **Description** and predefined **Keywords**. Select **AND** or **Or**, select **All files**, **Private** or **Public**, enter your term in **Search for** and click **Start search**. |
 | Trash can | Files you moved to the trash. Restore a file with **Restore (undo trash)** or delete it with **Final deletion**. |
 
 The toolbar on the right of the tab row is specific to the open tab. In **Private files** it offers a button to upload a file to the root directory and a button to create a new folder in the root. Both tabs offer **Open all directories** and **Close all open directories**, a thumbnails switch and the file help dialog that explains every icon.

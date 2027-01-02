@@ -14,6 +14,9 @@ Start here: [Users and usergroups](users-usergroups/01-users-and-usergroups.md).
 
 - [Admin panel](admin-panel/index.md) — Overview of the admin panel.
 - [Cache and performance](cache-performance/index.md) — Configure caching and performance settings.
+- [Custom Content Parts](custom-content-parts/index.md) — Build definitions with fields, modes and templates.
+- [Email Templates](email-templates/index.md) — Customize transactional emails with placeholders.
+- [File categories](file-categories/index.md) — Define keyword categories and keys for files.
 - [File storage](file-storage/index.md) — Configure file storage and FTP settings.
 - [Image processing](image-processing/index.md) — Configure image sizes and processing.
 - [Modules](modules/index.md) — Feedimport, seolog and statistic modules.

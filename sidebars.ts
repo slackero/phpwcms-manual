@@ -18,6 +18,7 @@ const sidebars: SidebarsConfig = {
         'getting-started/backend-tour',
         'getting-started/concepts',
         'getting-started/first-page',
+        'getting-started/third-party-libraries',
       ],
     },
   ],
@@ -84,6 +85,22 @@ const sidebars: SidebarsConfig = {
             'editor/content-parts/frontend-login',
             'editor/content-parts/tabs',
             'editor/content-parts/custom-cp',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'News',
+          link: {type: 'doc', id: 'editor/news/index'},
+          items: [
+            'editor/news/manage-news',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Protect content',
+          link: {type: 'doc', id: 'editor/protect-content/index'},
+          items: [
+            'editor/protect-content/protect-content',
           ],
         },
         {
@@ -156,6 +173,30 @@ const sidebars: SidebarsConfig = {
           link: {type: 'doc', id: 'administrator/admin-panel/index'},
           items: [
             'administrator/admin-panel/admin-panel',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Custom Content Parts',
+          link: {type: 'doc', id: 'administrator/custom-content-parts/index'},
+          items: [
+            'administrator/custom-content-parts/build-and-design',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Email Templates',
+          link: {type: 'doc', id: 'administrator/email-templates/index'},
+          items: [
+            'administrator/email-templates/email-templates',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'File categories',
+          link: {type: 'doc', id: 'administrator/file-categories/index'},
+          items: [
+            'administrator/file-categories/file-categories',
           ],
         },
         {
@@ -244,6 +285,7 @@ const sidebars: SidebarsConfig = {
             'integrator/templates/template-system',
             'integrator/templates/layout-templates',
             'integrator/templates/template-sets',
+            'integrator/templates/template-defaults',
           ],
         },
         {

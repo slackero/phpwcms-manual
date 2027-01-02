@@ -48,6 +48,23 @@ The **Login section** decides where an account can log in: only accounts with **
 
 On the edit form you can also reset or disable two-factor authentication for the account.
 
+### Edit form tabs
+
+The edit form of an existing user has four tabs. The create form has only the **Send user data** and **Select content parts** tabs.
+
+| Tab | Content |
+| --- | --- |
+| Send user data | Login data, contact data, login section, active state, admin switch and 2FA reset |
+| Select content parts | Checkbox grid that limits the content part types this user may insert |
+| User groups | One badge per active group. Green means the user is a member, red means not. Click a green badge to open the group editor (when you are a member of that group) |
+| Users online | Last 30 login times of this account, newest first |
+
+![User edit form with the User groups tab showing green membership badges](/img/manual/users-and-usergroups/03-edit-user-groups-tab.webp)
+
+![User edit form with the Users online tab listing recent logins](/img/manual/users-and-usergroups/04-edit-user-log-tab.webp)
+
+The **User groups** tab is a quick overview; you add or remove members in **Admin → User groups** as described below.
+
 ## User fields
 
 | Field | Purpose |
@@ -83,6 +100,20 @@ Groups control access in two ways:
 - **Permission groups** grant access to backend admin pages. The group names are fixed and cannot be edited in the group editor. Only super admins can modify system or module groups.
 
 Super admins additionally get access to System Update, Security Check, Configuration, and phpinfo().
+
+Editors permissions are granted through the same group editor. The permission keys are internal names; the group editor shows the matching badges such as **Articles - News** or **Files - File center**:
+
+| Feature | Permission key |
+| --- | --- |
+| Structure levels | `artstruc` |
+| Article center | `artcent` |
+| Create articles | `artnew` |
+| **News** page in the Articles menu | `artnews` |
+| File center | `filecent` |
+| File upload | `fileupload` |
+| File actions | `fileaction` |
+| File delete and final cleanup | `filedelete` |
+| Modules menu | Membership in the module's group |
 
 ## Admin panel reference
 

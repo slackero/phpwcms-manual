@@ -20,3 +20,4 @@ Follow the walkthrough in order if you are starting out: install and configure p
 - [Backend tour](03-backend-tour.md) — overview of menus, dashboard and header controls.
 - [How phpwcms works](04-concepts.md) — the building blocks: structure levels, articles, content parts, templates, files, languages and users.
 - [Create your first page](05-first-page.md) — hands-on tutorial: create a level, an article and content, then publish it.
+- [Third-party libraries](09-third-party-libraries.md) — bundled open-source packages and the backend About page.

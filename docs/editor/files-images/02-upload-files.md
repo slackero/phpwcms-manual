@@ -46,6 +46,21 @@ The switches work as follows:
 - **Allow download in gallery** marks the file for download handling in galleries.
 - **Replace eponymous files** replaces the content of a file with the same name instead of adding a second file. The old upload is marked as a replaced file and does not appear in the trash can. A super admin removes replaced files with **System** → **Remove delete files**. Cached thumbnails of the replaced file are cleared.
 
+## Keywords versus tags
+
+The form has two fields that look similar but work differently:
+
+| Field | Kind | Source |
+| --- | --- | --- |
+| **Keywords** | Predefined categories, one select per category with fixed keys | Defined by an administrator in **Admin → File categories** |
+| **Tags** | Free comma-separated terms | Typed per file, with suggestions from existing tags |
+
+**Tags** offer suggestions from the shared categories pool: all stored tag names except `module_shop` entries, so article keywords, file tags, news tags and calendar tags can show up as suggestions. Each item still stores its own list: file tags are saved as categories of type `file`, article keywords as type `article`. File center **Search** matches file names, **Additional**, **Description** and **Keywords**. Free **Tags** are not searched.
+
+**Keywords** are structured metadata: a category marked **Required** rejects the save until a key is chosen. They are defined in **Admin → File categories**. See [File categories](../../administrator/file-categories/01-file-categories.md).
+
+The **Secured frontend download only** switch hides files from anonymous visitors; see [Protect content with frontend login](../protect-content/01-protect-content.md).
+
 When the site allows more than one language, the metadata fields show one tab per language. The **Default** tab holds the default language, and the other tabs hold translations of the title, description, copyright and alternative text.
 
 ## Upload restrictions
@@ -71,3 +86,5 @@ If a file with the same name exists in the target folder and **Replace eponymous
 - Organize files and folders: [File center](01-file-center.md).
 - Upload many files at once: [Multiple file upload](03-multiple-upload.md).
 - Use images in an article: [Images](../content-parts/09-images.md).
+- Define keyword categories: [File categories](../../administrator/file-categories/01-file-categories.md).
+- Hide files from anonymous visitors: [Protect content with frontend login](../protect-content/01-protect-content.md).

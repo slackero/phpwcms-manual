@@ -8,6 +8,8 @@ sidebar_position: 19
 
 Use the **News** content part to list news records in the frontend. It acts as list and detail view at the same time: visitors see the list by default, and open one record when they follow its detail link.
 
+The records themselves are created and edited in the backend page **Articles → News**. See [Manage news entries](../news/01-manage-news.md) for the entry fields, tags, dates and status switches.
+
 ![News content part form](/img/manual/news/01-editor.webp)
 
 ## Add this content part
@@ -68,6 +70,7 @@ Detail links work only for records that allow the read-more option.
 
 ## See also
 
+- [Manage news entries](../news/01-manage-news.md)
 - [Teaser/link article](17-teaser-link-article.md)
 - [Article menu](18-article-menu.md)
 - [RSS feed](22-rss-feed.md)

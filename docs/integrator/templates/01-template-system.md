@@ -88,5 +88,6 @@ Fresh installations create layout templates from the page layout presets of the 
 
 - [Page layout](02-layout-templates.md)
 - [Template sets](03-template-sets.md)
+- [Template defaults](04-template-defaults.md) — `$template_default`, overwrite files and the settings array
 - [Template editor](../template-editor/01-template-editor.md)
 - [Layout tags](../layout-tags/01-layout-tags.md)

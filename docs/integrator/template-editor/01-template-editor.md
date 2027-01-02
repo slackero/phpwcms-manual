@@ -15,7 +15,7 @@ The template editor edits a layout template. A layout template holds the HTML sk
 1. In the backend, open **Design** → **Templates**.
 2. The list shows all layout templates.
 3. Click a template name to edit it, or click **Create new** to add a template.
-4. The editor shows the fields for the selected layout template.
+4. The editor shows the fields for the selected layout template in four tabs: **Layout** (base settings), **Blocks** (block texts), **HTML head** (head markup and JavaScript library) and **Tracking & Cookie Consent** (cookie consent templates and the consent gate for tracking codes). The matching sections below follow that order; the **Tracking** fields belong to the **Tracking & Cookie Consent** tab and are documented next to the cookie consent settings.
 
 ## Base settings
 

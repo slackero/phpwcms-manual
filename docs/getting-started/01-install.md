@@ -32,7 +32,40 @@ phpwcms 2.x runs on current infrastructure only. Check with your host before upl
 Required PHP extensions are `intl`, `gd`, `iconv`, `mbstring`, `mysqli`, `fileinfo`, `xmlreader`/`libxml`/`dom`/`simplexml`, `openssl`, `zip`, `zlib` and `ctype`; `curl` and `bcmath` are needed for external APIs and the optional PDF export. The setup wizard checks all of them for you on its second page.
 
 :::tip
-Docker users can skip PHP and database setup and start the bundled stack instead. The stack serves phpwcms at `http://localhost:8080` with the setup wizard at `http://localhost:8080/setup/index.php`.
+Docker users can skip PHP and database setup and start the bundled stack instead. See [Run the bundled Docker stack](#run-the-bundled-docker-stack).
+:::
+
+## Run the bundled Docker stack
+
+The phpwcms source repository ships a complete local development stack in `docker-compose.yml`. It is a development environment: do not expose it to production as-is.
+
+1. Clone the repository and enter the directory.
+2. Start the stack:
+
+   ```bash
+   docker compose up -d
+   ```
+
+3. Open the setup wizard at `http://localhost:8080/setup/index.php`.
+4. In the database step enter host `db`, port `3306`, database `phpwcms`, user `phpwcms`, password `phpwcmspassword`.
+5. Complete the wizard and sign in at `http://localhost:8080/`.
+
+| Service | Port on the host | Purpose |
+| --- | --- | --- |
+| `web` | `8080` | phpwcms on Apache with the repository bind-mounted at `/var/www/html` |
+| `nginx` | `8082` | The same codebase through nginx and PHP-FPM, to verify the shipped nginx rules |
+| `db` | `3307` | MariaDB 10.11 with `utf8mb4` default character set |
+| `phpmyadmin` | `8081` | Database UI; host `db`, port `3306` |
+| `mailpit` | `8026` web, `1026` SMTP | Catches every outgoing email; the stack routes PHP `mail()` to it |
+
+The named volumes `db_data` and `phpwcms_storage` keep the database and the private storage directory. The web directory is your working copy, so source edits show up immediately. `docker compose down` stops the stack and keeps the volumes; add `-v` to remove them and start from a clean install.
+
+:::note
+The Docker images ship PHP 8.5 with the needed extensions, Imagick with read-only PDF/EPS/PS/XPS support, the image command-line tools, and mail routed to Mailpit. Outgoing mail therefore lands in the Mailpit web UI at `http://localhost:8026` instead of the internet.
+:::
+
+:::warning
+These values (`rootpassword`, `phpwcmspassword`, Mailpit without authentication) are development defaults. Never reuse them on a server reachable from the internet.
 :::
 
 ## Download and upload the files

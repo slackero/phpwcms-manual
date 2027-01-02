@@ -51,6 +51,20 @@ The form header shows the parent level, for example **Site structure (Child of):
 
 More switches for visibility, cache, search and social sharing follow further down the form. Use **Update** to save and stay on the form, **Save & close** to save and return to the structure tree, or **Cancel** to leave without saving.
 
+The **Frontend menu status** section holds the visibility switches:
+
+| Switch | Effect |
+| --- | --- |
+| **Hidden** | The level stays reachable by URL but is left out of menus |
+| **Visible when active** | Shows the level in menus only while it is active |
+| **Visible for users logged on only** | Locks the level and every level below it for anonymous visitors; they are sent to the frontend login form |
+
+See [Protect content with frontend login](../protect-content/01-protect-content.md) for the login form setup and the related content part and file switches.
+
+:::tip
+When `usergroup_support` is enabled in `include/config/conf.inc.php`, the form shows an additional **Access (User groups)** selector. The setting is experimental and the frontend does not evaluate the stored groups yet.
+:::
+
 ## Next steps
 
 - Learn how the tree is organized: [Structure tree](01-structure-tree.md).
