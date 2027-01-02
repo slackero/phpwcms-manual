@@ -8,7 +8,7 @@ sidebar_position: 8
 
 Le module Addresses gère les enregistrements d'entreprises et de contacts dans le backend. Les enregistrements publics et actifs apparaissent dans un annuaire d'adresses filtrable sur le frontend. Ouvrez **Modules** dans le menu principal et choisissez **phpwcms Addresses**.
 
-![Gestion des adresses phpwcms avec le bouton Add entry, le filtre de pays et la liste d'adresses](/img/manual/addresses/01-addresses.webp)
+![Gestion des adresses phpwcms avec le bouton Add entry, le filtre de pays et la liste d'adresses](/img/manual/fr/addresses/01-addresses.webp)
 
 ## Ajouter une adresse {/* #add-an-address */}
 1. Ouvrez **Modules** > **phpwcms Addresses**.

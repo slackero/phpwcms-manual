@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms separa el layout de página del contenido. Cada página del frontend se ensambla a partir de una plantilla de layout, un layout de página y las plantillas de las partes de contenido de la página.
 
-![Vista general de plantillas en el backend de phpwcms](/img/manual/template-system/01-templates.webp)
+![Vista general de plantillas en el backend de phpwcms](/img/manual/es/template-system/01-templates.webp)
 
 ## Bloques de construcción {/* #building-blocks */}
 

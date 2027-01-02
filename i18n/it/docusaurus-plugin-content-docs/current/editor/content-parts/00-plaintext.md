@@ -8,7 +8,7 @@ sidebar_position: 0
 
 Usa il content part **Plain text** per aggiungere un blocco di testo senza un editor di testo formattato. Digiti testo semplice e phpwcms lo converte in HTML formattato in base all'opzione **Format** quando la pagina viene mostrata.
 
-![Modulo del content part Plain text con l'opzione Format e l'area di testo](/img/manual/plaintext/01-editor.webp)
+![Modulo del content part Plain text con l'opzione Format e l'area di testo](/img/manual/it/plaintext/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

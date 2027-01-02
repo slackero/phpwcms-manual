@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Usa la parte de contenido **HTML** para colocar tu propio marcado HTML en una página. Editas el marcado en un editor de código fuente y el frontend lo genera sin cambios, sin limpiarlo, reformatearlo ni escaparlo.
 
-![El formulario de la parte de contenido HTML con el editor de código fuente Plain html](/img/manual/html/01-editor.webp)
+![El formulario de la parte de contenido HTML con el editor de código fuente Plain html](/img/manual/es/html/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 

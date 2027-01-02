@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Eine phpwcms-Website kann Inhalte in mehreren Sprachen bereitstellen. Sie ordnen Strukturebenen und Artikeln eine Sprache zu, schreiben sprachspezifische Inhalte mit Sprachblöcken und übersetzen wiederkehrende Texte mit Übersetzungs-Tokens.
 
-![Spracheinstellung im Formular der Strukturebene](/img/manual/languages/01-language-setting.webp)
+![Spracheinstellung im Formular der Strukturebene](/img/manual/de/languages/01-language-setting.webp)
 
 ## Sprache von Strukturebenen und Artikeln {/* #language-of-structure-levels-and-articles */}
 1. Öffnen Sie eine Strukturebene oder einen Artikel zur Bearbeitung.

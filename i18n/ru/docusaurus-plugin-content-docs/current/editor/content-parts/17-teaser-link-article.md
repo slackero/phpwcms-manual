@@ -14,7 +14,7 @@ sidebar_position: 17
 3. Выберите тип контента в раскрывающемся списке и нажмите **Add new content part**.
 4. Заполните форму и нажмите **Save & close**.
 
-![Форма типа контента Teaser/link article со списками выбора и параметрами сортировки](/img/manual/teaser-link-article/01-editor.webp)
+![Форма типа контента Teaser/link article со списками выбора и параметрами сортировки](/img/manual/ru/teaser-link-article/01-editor.webp)
 
 ## Поля {/* #fields */}
 | Поле | Назначение |

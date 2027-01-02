@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms отправляет транзакционные письма, такие как сброс пароля, уведомления об учётной записи и оповещения безопасности. **Admin → Email Templates** перечисляет все системные письма для каждого языка и позволяет переопределить тему, HTML-содержимое и текстовый вариант.
 
-![Список Email Templates со строками шаблонов, темой и статусом](/img/manual/email-templates/01-list.webp)
+![Список Email Templates со строками шаблонов, темой и статусом](/img/manual/ru/email-templates/01-list.webp)
 
 ## Прежде чем начать {/* #before-you-start */}
 - Вы вошли с учётной записью, имеющей разрешение **Email Templates**. См. [Пользователи и группы пользователей](../users-usergroups/01-users-and-usergroups.md).
@@ -38,7 +38,7 @@ phpwcms отправляет транзакционные письма, таки
 | Email Footer Component | Вставляется в основной макет в месте `{FOOTER}` |
 
 ## Редактирование шаблона {/* #edit-a-template */}
-![Редактирование шаблона Password Reset Request с плейсхолдерами и вкладкой HTML](/img/manual/email-templates/02-edit.webp)
+![Редактирование шаблона Password Reset Request с плейсхолдерами и вкладкой HTML](/img/manual/ru/email-templates/02-edit.webp)
 
 1. Нажмите кнопку с карандашом в строке шаблона.
 2. Измените **Subject**.

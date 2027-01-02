@@ -10,7 +10,7 @@ Das Admin-Panel ist der Verwaltungsbereich des phpwcms-Backends. Es ist in Menü
 
 Ein Menüeintrag erscheint nur, wenn Ihr Konto über die passende Berechtigung verfügt. Das Menü **System** ist nur für Super-Admins sichtbar.
 
-![Die Seite Configuration unter System mit Einstellungsgruppen und fehlenden Parametern](/img/manual/admin-panel/01-configuration.webp)
+![Die Seite Configuration unter System mit Einstellungsgruppen und fehlenden Parametern](/img/manual/de/admin-panel/01-configuration.webp)
 
 ## Admin-Menü {/* #admin-menu */}
 | Eintrag | Zweck |

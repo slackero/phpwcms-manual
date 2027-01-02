@@ -8,7 +8,7 @@ sidebar_position: 4
 
 Usa il content part **Code** per mostrare codice sorgente come codice sorgente: phpwcms applica l'escaping al testo e lo mostra all'interno di un blocco di codice. Il frammento non viene mai eseguito e i marcatori come i tag di sostituzione vengono mostrati letteralmente.
 
-![Modulo del content part Code con l'editor sorgente del codice](/img/manual/code/01-editor.webp)
+![Modulo del content part Code con l'editor sorgente del codice](/img/manual/it/code/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

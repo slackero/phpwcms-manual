@@ -8,7 +8,7 @@ sidebar_position: 3
 
 La scheda **Orders** elenca tutti gli ordini aperti del modulo Shop/Prodotti. Apri un ordine per vedere l'indirizzo del cliente, i prodotti ordinati, i totali, il metodo di pagamento selezionato ed entrambe le email dell'ordine memorizzate. La scheda si apre per prima quando selezioni **Modules** > **Shop/Products**.
 
-![Pagina Shop/Products con la scheda Orders aperta e l'elenco degli ordini vuoto](/img/manual/shop-ordering/01-orders.webp)
+![Pagina Shop/Products con la scheda Orders aperta e l'elenco degli ordini vuoto](/img/manual/it/shop-ordering/01-orders.webp)
 
 ## Visualizzare e gestire gli ordini {/* #view-and-handle-orders */}
 

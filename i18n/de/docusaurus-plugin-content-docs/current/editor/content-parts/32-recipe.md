@@ -8,7 +8,7 @@ sidebar_position: 32
 
 Verwenden Sie den Content Part **Recipe**, um ein Rezept mit Zutaten, Zeiten, Nährwerten, Schwierigkeit und Zubereitungsschritten zu speichern. Verwenden Sie Schlüsselwörter und Felder, um Rezepte zu filtern oder aufzulisten.
 
-![Rezepteinstellungen im Artikelersteller](/img/manual/recipe/01-editor.webp)
+![Rezepteinstellungen im Artikelersteller](/img/manual/de/recipe/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

@@ -10,7 +10,7 @@ Il pannello di amministrazione è l'area di amministrazione del backend di phpwc
 
 Ogni voce di menu appare solo se il tuo account dispone del permesso corrispondente. Il menu **System** è visibile solo ai super amministratori.
 
-![La pagina Configuration in System con i gruppi di impostazioni e i parametri mancanti](/img/manual/admin-panel/01-configuration.webp)
+![La pagina Configuration in System con i gruppi di impostazioni e i parametri mancanti](/img/manual/it/admin-panel/01-configuration.webp)
 
 ## Menu Admin {/* #admin-menu */}
 

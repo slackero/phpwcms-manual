@@ -14,7 +14,7 @@ Użyj części treści **HTML5/Flash media player**, aby dodać odtwarzacz multi
 3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
 4. Wypełnij formularz i kliknij **Save & close**.
 
-![Formularz części treści HTML5/Flash media player ze źródłami formatów i ustawieniami odtwarzacza](/img/manual/flashplayer/01-editor.webp)
+![Formularz części treści HTML5/Flash media player ze źródłami formatów i ustawieniami odtwarzacza](/img/manual/pl/flashplayer/01-editor.webp)
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |

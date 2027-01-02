@@ -8,7 +8,7 @@ sidebar_position: 5
 
 Usa la parte de contenido **List** para añadir una lista de viñetas plana. Introduces una entrada por línea y phpwcms renderiza cada línea como un elemento de lista mediante la plantilla elegida; la lista no tiene niveles de anidamiento ni enlaces.
 
-![El formulario de la parte de contenido List con el área de texto List](/img/manual/list/01-editor.webp)
+![El formulario de la parte de contenido List con el área de texto List](/img/manual/es/list/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 

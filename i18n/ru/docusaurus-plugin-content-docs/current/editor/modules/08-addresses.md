@@ -8,7 +8,7 @@ sidebar_position: 8
 
 Модуль адресов управляет записями компаний и контактов в backend. Публичные активные записи отображаются в фильтруемом локаторе адресов на frontend. Откройте **Modules** в главном меню и выберите **phpwcms Addresses**.
 
-![Управление адресами phpwcms с кнопкой Add entry, фильтром стран и списком адресов](/img/manual/addresses/01-addresses.webp)
+![Управление адресами phpwcms с кнопкой Add entry, фильтром стран и списком адресов](/img/manual/ru/addresses/01-addresses.webp)
 
 ## Добавление адреса {/* #add-an-address */}
 1. Откройте **Modules** > **phpwcms Addresses**.

@@ -12,7 +12,7 @@ Las listas de suscripción agrupan destinatarios de newsletter, por ejemplo una 
 Solo los usuarios superadministradores pueden abrir la página. El menú **Communication** también requiere permisos de newsletter en tu grupo de usuarios.
 :::
 
-![Vista general de Newsletter subscriptions con lista vacía y botones Create new mailing list](/img/manual/communication-subscriptions/01-subscriptions.webp)
+![Vista general de Newsletter subscriptions con lista vacía y botones Create new mailing list](/img/manual/es/communication-subscriptions/01-subscriptions.webp)
 
 ## Lista de suscripciones {/* #subscription-list */}
 

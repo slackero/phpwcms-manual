@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Melden Sie sich über die Anmeldeseite am phpwcms-Backend an. Nach der Anmeldung sehen Sie das Backend-Dashboard.
 
-![phpwcms-Backend-Anmeldeseite](/img/manual/login/01-login.webp)
+![phpwcms-Backend-Anmeldeseite](/img/manual/de/login/01-login.webp)
 
 1. Öffnen Sie `http://<your-site>/login.php` in einem Browser.
 2. Geben Sie Ihren **Username** und Ihr **Password** ein.

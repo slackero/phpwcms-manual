@@ -8,7 +8,7 @@ sidebar_position: 3
 
 Backend to miejsce, w którym tworzysz treść, przesyłasz pliki i zarządzasz witryną. Menu główne po lewej grupuje każde zadanie; pulpit pokazuje ostatnie artykuły i części treści.
 
-![Pulpit backendu phpwcms po zalogowaniu](/img/manual/backend-tour/01-dashboard.webp)
+![Pulpit backendu phpwcms po zalogowaniu](/img/manual/pl/backend-tour/01-dashboard.webp)
 
 ## Menu główne {/* #main-menu */}
 | Menu | Użycie |

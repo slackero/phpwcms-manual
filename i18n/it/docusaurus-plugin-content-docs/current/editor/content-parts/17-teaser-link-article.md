@@ -15,7 +15,7 @@ Usa il content part **Teaser/link article** per elencare articoli come teaser. P
 3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
 4. Compila il modulo e fai clic su **Save & close**.
 
-![Modulo del content part Teaser/link article con elenchi di selezione e opzioni di ordinamento](/img/manual/teaser-link-article/01-editor.webp)
+![Modulo del content part Teaser/link article con elenchi di selezione e opzioni di ordinamento](/img/manual/it/teaser-link-article/01-editor.webp)
 
 ## Campi {/* #fields */}
 

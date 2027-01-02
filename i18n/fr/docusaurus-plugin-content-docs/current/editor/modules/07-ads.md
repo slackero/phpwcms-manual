@@ -8,7 +8,7 @@ sidebar_position: 7
 
 Le module Banner ads gère les campagnes de bannières et les emplacements publicitaires. Un emplacement publicitaire est l'espace sur une page. Une campagne fournit le média de bannière et l'URL cible. Ouvrez **Modules** dans le menu principal et choisissez **Banner ads**.
 
-![Backend Banner ads avec Create new campaign, Create ad place et les onglets Campaign et Banner ads format](/img/manual/ads/01-ads.webp)
+![Backend Banner ads avec Create new campaign, Create ad place et les onglets Campaign et Banner ads format](/img/manual/fr/ads/01-ads.webp)
 
 ## Créer un emplacement publicitaire {/* #create-an-ad-place */}
 1. Ouvrez **Modules** > **Banner ads**.

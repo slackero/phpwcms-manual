@@ -10,7 +10,7 @@ sidebar_position: 19
 
 Сами записи создаются и редактируются на странице бэкенда **Articles → News**. Поля записей, теги, даты и переключатели статуса описаны в разделе [Управление записями новостей](../news/01-manage-news.md).
 
-![Форма типа контента News](/img/manual/news/01-editor.webp)
+![Форма типа контента News](/img/manual/ru/news/01-editor.webp)
 
 ## Добавление этого типа контента {/* #add-this-content-part */}
 1. Откройте **Articles** в главном меню и выберите **Article center**.

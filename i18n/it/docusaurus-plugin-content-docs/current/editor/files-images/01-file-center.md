@@ -12,7 +12,7 @@ Il file center contiene ogni file e cartella caricati dal tuo sito web. Apri **F
 
 - Hai effettuato l'accesso al backend con accesso a **Files** nel menu principale. Vedi [Accedere al backend](../../getting-started/02-login.md).
 
-![File center con le schede Private files, Public files, Search e Trash can](/img/manual/file-center/01-file-center.webp)
+![File center con le schede Private files, Public files, Search e Trash can](/img/manual/it/file-center/01-file-center.webp)
 
 ## Schede {/* #tabs */}
 

@@ -11,7 +11,7 @@ sidebar_position: 1
 ## Перед началом {/* #before-you-start */}
 - Вы вошли в backend и имеете доступ к **Articles** в главном меню. См. [Вход в backend](../../getting-started/02-login.md).
 
-![Центр статей с раскрытым деревом структуры](/img/manual/structure-tree/01-structure-tree.webp)
+![Центр статей с раскрытым деревом структуры](/img/manual/ru/structure-tree/01-structure-tree.webp)
 
 1. Откройте **Articles** в главном меню и выберите **Article center**.
 2. Панель **Site structure and article list** перечисляет каждый уровень строкой папки. Верхняя строка — домашняя страница.

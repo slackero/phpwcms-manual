@@ -21,7 +21,7 @@ phpwcms может скрывать части сайта от анонимны�
 
 Все три переключателя по умолчанию выключены. Анонимные посетители не видят защищённое содержимое; вошедшие пользователи frontend видят его.
 
-![Форма части контента с переключателем Only visible for logged-in frontend users](/img/manual/protect-content/01-content-part-switch.webp)
+![Форма части контента с переключателем Only visible for logged-in frontend users](/img/manual/ru/protect-content/01-content-part-switch.webp)
 
 ## Защита уровня структуры и его дочерних уровней {/* #protect-a-structure-level-and-its-children */}
 1. Откройте **Articles** в главном меню и выберите уровень структуры.

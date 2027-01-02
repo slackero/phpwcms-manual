@@ -8,7 +8,7 @@ sidebar_position: 13
 
 El módulo Glossary almacena definiciones de términos y convierte etiquetas de glosario explícitas en el contenido del frontend en informaciones sobre herramientas. También ofrece una parte de contenido **Plug-in** que enumera términos de glosario con un filtro alfabético. Abre **Modules** en el menú principal y elige **Glossary**.
 
-![Backend de Glossary con el botón Create glossary entry, búsqueda y columnas Title, Keyword, Tag y Actions](/img/manual/glossary/01-glossary.webp)
+![Backend de Glossary con el botón Create glossary entry, búsqueda y columnas Title, Keyword, Tag y Actions](/img/manual/es/glossary/01-glossary.webp)
 
 ## Crear una entrada de glosario {/* #create-a-glossary-entry */}
 

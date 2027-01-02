@@ -8,7 +8,7 @@ sidebar_position: 36
 
 Użyj części treści **Custom CP**, aby wyświetlać rekordy danych na podstawie definicji z obszaru administracyjnego **Custom Content Parts**. Administrator ustawia pola, tryb i layout; redaktorzy wypełniają wartości dla każdego artykułu.
 
-![Ustawienia Custom CP w edytorze artykułu](/img/manual/custom-cp/01-editor.webp)
+![Ustawienia Custom CP w edytorze artykułu](/img/manual/pl/custom-cp/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

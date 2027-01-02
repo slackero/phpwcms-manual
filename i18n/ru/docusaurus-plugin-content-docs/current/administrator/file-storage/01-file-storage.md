@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Все загруженные файлы хранятся в одном каталоге хранилища файлов на сервере. База данных сопоставляет каждый файл с его сохранённым именем. Параметры хранилища файлов относятся к конфигурации. Редактируйте их в **System → Configuration** в группах **Paths**, **Content**, **Content defaults** и **Images & media**.
 
-![Группа параметров Paths на странице Configuration](/img/manual/file-storage/01-paths.webp)
+![Группа параметров Paths на странице Configuration](/img/manual/ru/file-storage/01-paths.webp)
 
 ## Параметры хранилища {/* #storage-settings */}
 Откройте **System → Configuration** и разверните **Paths**, чтобы увидеть эти параметры:

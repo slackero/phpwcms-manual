@@ -26,7 +26,7 @@ Ce tutoriel vous guide dans le parcours complet de l'éditeur à partir d'un pet
 
 Le nouveau niveau apparaît dans l'arborescence de structure sous la page d'accueil.
 
-![Arborescence de structure avec le nouveau niveau News sous Home](/img/manual/structure-tree/01-structure-tree.webp)
+![Arborescence de structure avec le nouveau niveau News sous Home](/img/manual/fr/structure-tree/01-structure-tree.webp)
 
 ## 2. Créer un article {/* #2-create-an-article */}
 1. Cliquez sur **Actions** sur la ligne **News** et choisissez **Create new article**.
@@ -35,7 +35,7 @@ Le nouveau niveau apparaît dans l'arborescence de structure sous la page d'accu
 4. Facultatif : renseignez **Subtitle** et **Article alias**.
 5. Cliquez sur **Create** pour enregistrer l'article et rester sur le formulaire.
 
-![Formulaire de nouvel article sur l'onglet Content avec le niveau News présélectionné](/img/manual/create-article/01-article-basis.webp)
+![Formulaire de nouvel article sur l'onglet Content avec le niveau News présélectionné](/img/manual/fr/create-article/01-article-basis.webp)
 
 ## 3. Ajouter du contenu {/* #3-add-content */}
 1. Fermez le formulaire de l'article avec **Save & close**, puis rouvrez l'article depuis le **Article center** avec le bouton crayon de sa ligne.
@@ -45,7 +45,7 @@ Le nouveau niveau apparaît dans l'arborescence de structure sous la page d'accu
 
 La partie de contenu apparaît maintenant dans la pile de parties de contenu de l'article.
 
-![Article avec une partie de contenu dans le bloc Main column](/img/manual/edit-and-publish/01-article-stack.webp)
+![Article avec une partie de contenu dans le bloc Main column](/img/manual/fr/edit-and-publish/01-article-stack.webp)
 
 ## 4. Prévisualiser et publier {/* #4-preview-and-publish */}
 1. Cliquez sur **Preview** dans l'en-tête de l'article pour ouvrir l'article dans le frontend.

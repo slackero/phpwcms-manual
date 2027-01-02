@@ -8,7 +8,7 @@ sidebar_position: 23
 
 Usa il content part **Ext. content** per richiamare il contenuto di un file o di un indirizzo web nell'articolo. Puoi scegliere un file dai file di pagina oppure inserire un percorso o un URL personalizzato.
 
-![Modulo del content part Ext. content](/img/manual/ext-content/01-editor.webp)
+![Modulo del content part Ext. content](/img/manual/it/ext-content/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

@@ -15,7 +15,7 @@ Usa il content part **Images special** per mostrare una galleria in cui ogni imm
 3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
 4. Compila il modulo e fai clic su **Save & close**.
 
-![Modulo del content part Images special con opzioni globali e voci delle immagini](/img/manual/images-special/01-editor.webp)
+![Modulo del content part Images special con opzioni globali e voci delle immagini](/img/manual/it/images-special/01-editor.webp)
 
 ## Campi {/* #fields */}
 

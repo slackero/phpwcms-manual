@@ -8,7 +8,7 @@ sidebar_position: 3
 
 Moduł Statistics raportuje dane, które inne części phpwcms już przechowują. Użyj go do sprawdzania statusu artykułów, ruchu pobrań, subskrypcji newslettera, polecających stron wyszukiwarek, głosów w ankietach, wpisów księgi gości i logowań do backendu. Moduł sam nie rejestruje statystyk.
 
-![Przegląd modułu Statistics z zakładkami i liczbami statusów artykułów](/img/manual/statistic/01-statistics.webp)
+![Przegląd modułu Statistics z zakładkami i liczbami statusów artykułów](/img/manual/pl/statistic/01-statistics.webp)
 
 ## Otwieranie raportu {/* #open-a-report */}
 1. Otwórz **Modules** w menu głównym i wybierz **Statistics**.

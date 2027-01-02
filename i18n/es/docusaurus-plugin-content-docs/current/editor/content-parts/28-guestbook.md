@@ -8,7 +8,7 @@ sidebar_position: 28
 
 Usa la parte de contenido **Guestbook/comment** para añadir un formulario de firma y una lista de entradas de visitantes para una página de libro de visitas o para comentarios en un artículo. Las entradas se almacenan aparte del texto del artículo, así que editar el artículo no las elimina.
 
-![Ajustes de libro de visitas y comentarios en el editor de artículos](/img/manual/guestbook/01-editor.webp)
+![Ajustes de libro de visitas y comentarios en el editor de artículos](/img/manual/es/guestbook/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 

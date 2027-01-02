@@ -11,7 +11,7 @@ Użyj formularza przesyłania, aby dodać pojedynczy plik do folderu centrum pli
 ## Zanim zaczniesz {/* #before-you-start */}
 - Jesteś zalogowany do backendu i masz dostęp do **Files** w menu głównym. Zobacz [Logowanie do backendu](../../getting-started/02-login.md).
 
-![Formularz przesyłania z katalogiem, wyborem pliku, polami metadanych i przełącznikami statusu](/img/manual/upload-files/01-upload-form.webp)
+![Formularz przesyłania z katalogiem, wyborem pliku, polami metadanych i przełącznikami statusu](/img/manual/pl/upload-files/01-upload-form.webp)
 
 1. Otwórz **Files** w menu głównym i wybierz **File center**.
 2. Kliknij przycisk przesyłania na pasku narzędzi **Private files**, aby przesłać plik do katalogu głównego, albo otwórz menu akcji folderu i wybierz **Upload file**.

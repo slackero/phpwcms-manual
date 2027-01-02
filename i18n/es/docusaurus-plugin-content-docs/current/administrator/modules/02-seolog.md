@@ -8,7 +8,7 @@ sidebar_position: 2
 
 El módulo Registro SEO enumera los visitantes que llegaron desde resultados de motores de búsqueda. Cada fila combina las visitas repetidas de un dominio y una consulta, de modo que puedes ver qué motores de búsqueda remiten visitantes y qué términos de búsqueda usan. El registro se completa automáticamente cuando los visitantes hacen clic en un resultado de búsqueda.
 
-![Listado del módulo SEO Log con filtro de búsqueda y tabla de resultados vacía](/img/manual/seolog/01-seolog.webp)
+![Listado del módulo SEO Log con filtro de búsqueda y tabla de resultados vacía](/img/manual/es/seolog/01-seolog.webp)
 
 ## Ver el registro {/* #view-the-log */}
 

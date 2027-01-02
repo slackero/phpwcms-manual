@@ -8,7 +8,7 @@ sidebar_position: 31
 
 Utilisez la partie de contenu **Poll** pour ajouter un vote à choix unique. Les visiteurs sélectionnent un choix et le soumettent, puis voient les résultats sous forme de barres de pourcentage ; chaque visiteur peut voter une fois par adresse IP.
 
-![Paramètres du sondage dans l'éditeur d'article](/img/manual/poll/01-editor.webp)
+![Paramètres du sondage dans l'éditeur d'article](/img/manual/fr/poll/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.

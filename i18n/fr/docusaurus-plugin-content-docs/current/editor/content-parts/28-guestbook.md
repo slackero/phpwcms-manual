@@ -8,7 +8,7 @@ sidebar_position: 28
 
 Utilisez la partie de contenu **Guestbook/comment** pour ajouter un formulaire de signature et une liste d'entrées de visiteurs pour une page de livre d'or ou pour des commentaires sur un article. Les entrées sont stockées séparément du texte de l'article, modifier l'article ne les supprime donc pas.
 
-![Paramètres du livre d'or et des commentaires dans l'éditeur d'article](/img/manual/guestbook/01-editor.webp)
+![Paramètres du livre d'or et des commentaires dans l'éditeur d'article](/img/manual/fr/guestbook/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.

@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms trennt Seitenlayout und Inhalt. Jede Frontend-Seite wird aus einem Layout-Template, einem Seitenlayout und den Templates der Content Parts auf der Seite zusammengesetzt.
 
-![Template-Übersicht im phpwcms-Backend](/img/manual/template-system/01-templates.webp)
+![Template-Übersicht im phpwcms-Backend](/img/manual/de/template-system/01-templates.webp)
 
 ## Bausteine {/* #building-blocks */}
 | Baustein | Zweck | Verwaltet in |

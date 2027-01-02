@@ -8,7 +8,7 @@ sidebar_position: 7
 
 Usa la parte de contenido **Link & email** para generar un enlace en la página. El enlace puede ser una URL externa o una dirección de correo, y el texto del enlace y el destino del enlace son el mismo valor, así que una URL externa se muestra como su propia dirección.
 
-![El formulario de la parte de contenido Link & email con los campos Direct link y Target](/img/manual/link-email/01-editor.webp)
+![El formulario de la parte de contenido Link & email con los campos Direct link y Target](/img/manual/es/link-email/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 

@@ -14,7 +14,7 @@ Utilisez la partie de contenu **Rollover images** pour afficher une grande image
 3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
 4. Remplissez le formulaire et cliquez sur **Save & close**.
 
-![Formulaire de la partie de contenu Rollover images avec la liste d'images et les tailles d'image de référence](/img/manual/rollover-images/01-editor.webp)
+![Formulaire de la partie de contenu Rollover images avec la liste d'images et les tailles d'image de référence](/img/manual/fr/rollover-images/01-editor.webp)
 
 ## Champs {/* #fields */}
 | Champ | Rôle |

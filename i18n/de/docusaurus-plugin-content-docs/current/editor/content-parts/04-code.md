@@ -8,7 +8,7 @@ sidebar_position: 4
 
 Verwenden Sie den Content Part **Code**, um Quellcode als Quellcode anzuzeigen: phpwcms maskiert den Text und zeigt ihn in einem Codeblock an. Der Ausschnitt wird nie ausgeführt, und Marker wie Replacement Tags werden wörtlich angezeigt.
 
-![Das Formular des Content Parts Code mit dem Quell-Editor für Code](/img/manual/code/01-editor.webp)
+![Das Formular des Content Parts Code mit dem Quell-Editor für Code](/img/manual/de/code/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

@@ -8,7 +8,7 @@ sidebar_position: 18
 
 Utilisez la partie de contenu **Article menu** pour lister les articles d'un niveau de structure comme un menu simple. Vous pouvez afficher un texte de résumé facultatif sous chaque entrée et marquer l'article actuellement ouvert.
 
-![Formulaire de la partie de contenu Article menu](/img/manual/article-menu/01-editor.webp)
+![Formulaire de la partie de contenu Article menu](/img/manual/fr/article-menu/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.

@@ -12,7 +12,7 @@ La lista de suscriptores contiene cada dirección de correo que se suscribe a tu
 Solo los usuarios superadministradores pueden abrir la página. El menú **Communication** también requiere permisos de newsletter en tu grupo de usuarios.
 :::
 
-![Vista general de Newsletter subscribers con botones de acción, filtros y tabla de suscriptores](/img/manual/communication-subscribers/01-subscribers.webp)
+![Vista general de Newsletter subscribers con botones de acción, filtros y tabla de suscriptores](/img/manual/es/communication-subscribers/01-subscribers.webp)
 
 ## Lista de suscriptores {/* #subscriber-list */}
 

@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms envía correos transaccionales como restablecimientos de contraseña, notificaciones de cuenta y alertas de seguridad. **Admin → Email Templates** (plantillas de correo electrónico) enumera cada correo del sistema por idioma y permite sobrescribir el asunto, el contenido HTML y el texto plano alternativo.
 
-![La lista de Email Templates con filas de plantilla, asunto y estado](/img/manual/email-templates/01-list.webp)
+![La lista de Email Templates con filas de plantilla, asunto y estado](/img/manual/es/email-templates/01-list.webp)
 
 ## Antes de empezar {/* #before-you-start */}
 
@@ -42,7 +42,7 @@ Usa la lista desplegable **Backend language** sobre la lista para elegir el idio
 
 ## Editar una plantilla {/* #edit-a-template */}
 
-![Edición de la plantilla Password Reset Request con marcadores de posición y la pestaña HTML](/img/manual/email-templates/02-edit.webp)
+![Edición de la plantilla Password Reset Request con marcadores de posición y la pestaña HTML](/img/manual/es/email-templates/02-edit.webp)
 
 1. Haz clic en el botón de lápiz de una fila de plantilla.
 2. Cambia el **Subject** (asunto).

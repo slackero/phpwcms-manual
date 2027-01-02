@@ -8,7 +8,7 @@ sidebar_position: 30
 
 Verwenden Sie den Content Part **PHP variables**, um benutzerdefinierte Werte für die Seite zu speichern. Er zeigt nichts auf der Seite an; Website-Skripte und Replacement Tags lesen die Werte, sodass Sie Optionen für jeden Artikel festlegen können, ohne Code zu ändern.
 
-![PHP-Variablen-Block im Artikelersteller](/img/manual/php-variables/01-editor.webp)
+![PHP-Variablen-Block im Artikelersteller](/img/manual/de/php-variables/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

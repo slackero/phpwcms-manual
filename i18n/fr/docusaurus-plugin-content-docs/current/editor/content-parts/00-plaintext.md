@@ -8,7 +8,7 @@ sidebar_position: 0
 
 Utilisez la partie de contenu **Plain text** pour ajouter un bloc de texte sans éditeur de texte enrichi. Vous saisissez du texte brut et phpwcms le convertit en HTML formaté selon l'option **Format** lorsque la page est affichée.
 
-![Le formulaire de la partie de contenu Plain text avec l'option Format et la zone de texte](/img/manual/plaintext/01-editor.webp)
+![Le formulaire de la partie de contenu Plain text avec l'option Format et la zone de texte](/img/manual/fr/plaintext/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.

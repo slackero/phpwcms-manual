@@ -15,7 +15,7 @@ Usa il content part **Map** per mostrare una mappa di località su un'immagine m
 3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
 4. Compila il modulo e fai clic su **Save & close**.
 
-![Modulo del content part Map con selettore dell'immagine mappa ed elenco delle località](/img/manual/map/01-editor.webp)
+![Modulo del content part Map con selettore dell'immagine mappa ed elenco delle località](/img/manual/it/map/01-editor.webp)
 
 ## Campi {/* #fields */}
 

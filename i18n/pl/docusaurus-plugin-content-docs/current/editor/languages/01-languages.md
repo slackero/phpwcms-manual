@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Witryna phpwcms może udostępniać treść w kilku językach. Przypisujesz język do poziomów struktury i artykułów, tworzysz treść dla konkretnego języka za pomocą bloków językowych i tłumaczysz powtarzający się tekst za pomocą tokenów tłumaczeń.
 
-![Ustawienie języka w formularzu poziomu struktury](/img/manual/languages/01-language-setting.webp)
+![Ustawienie języka w formularzu poziomu struktury](/img/manual/pl/languages/01-language-setting.webp)
 
 ## Język poziomów struktury i artykułów {/* #language-of-structure-levels-and-articles */}
 1. Otwórz poziom struktury lub artykuł do edycji.

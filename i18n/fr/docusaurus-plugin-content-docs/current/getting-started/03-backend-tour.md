@@ -8,7 +8,7 @@ sidebar_position: 3
 
 Le backend est l'endroit où vous créez du contenu, téléversez des fichiers et gérez votre site. Le menu principal à gauche regroupe chaque tâche ; le tableau de bord affiche les articles et parties de contenu récents.
 
-![Tableau de bord du backend phpwcms après connexion](/img/manual/backend-tour/01-dashboard.webp)
+![Tableau de bord du backend phpwcms après connexion](/img/manual/fr/backend-tour/01-dashboard.webp)
 
 ## Menu principal {/* #main-menu */}
 | Menu | Utilisation |

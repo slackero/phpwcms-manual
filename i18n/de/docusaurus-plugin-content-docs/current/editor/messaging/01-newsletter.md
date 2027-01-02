@@ -12,7 +12,7 @@ Das Menü **Communication** enthält drei Einträge: **Newsletter**, **Newslette
 Nur Super-Admin-Benutzer können die Newsletter-Seiten öffnen. Das Menü **Communication** benötigt außerdem Newsletter-Berechtigungen in Ihrer Benutzergruppe und zeigt nur die Einträge, die diese Berechtigungen zulassen.
 :::
 
-![Newsletter-Übersichtsseite mit Menü Communication, leerer Ausgabenliste und Schaltflächen Create new](/img/manual/communication-newsletter/01-newsletter.webp)
+![Newsletter-Übersichtsseite mit Menü Communication, leerer Ausgabenliste und Schaltflächen Create new](/img/manual/de/communication-newsletter/01-newsletter.webp)
 
 ## Newsletter-Übersicht {/* #newsletter-overview */}
 Öffnen Sie **Communication** im Hauptmenü und wählen Sie **Newsletter**. Die Karte **Overview Newsletter** listet alle Ausgaben mit diesen Spalten:

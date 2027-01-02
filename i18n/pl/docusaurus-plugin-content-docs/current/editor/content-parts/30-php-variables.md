@@ -8,7 +8,7 @@ sidebar_position: 30
 
 Użyj części treści **PHP variables**, aby przechowywać własne wartości dla strony. Nie wyświetla ona niczego na stronie; skrypty witryny i tagi zastępcze odczytują wartości, więc możesz ustawiać opcje dla każdego artykułu bez zmiany kodu.
 
-![Blok PHP variables w edytorze artykułu](/img/manual/php-variables/01-editor.webp)
+![Blok PHP variables w edytorze artykułu](/img/manual/pl/php-variables/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

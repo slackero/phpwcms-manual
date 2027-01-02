@@ -8,7 +8,7 @@ sidebar_position: 24
 
 Verwenden Sie den Content Part **E-card**, um ein Grußkarten-Formular zum Auswählen und Versenden anzuzeigen. Ein Besucher wählt ein Bild aus, gibt Absender- und Empfängerdaten sowie eine optionale Nachricht ein, und die Website mailt die Karte an den Empfänger.
 
-![Das Formular des Content Parts E-card](/img/manual/ecard/01-editor.webp)
+![Das Formular des Content Parts E-card](/img/manual/de/ecard/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

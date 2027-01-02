@@ -15,12 +15,24 @@ const WEBP_HEADER = Buffer.concat([
   Buffer.from([0x56, 0x50, 0x38, 0x20]),
 ]);
 
-function makeRepo({docs = {}, images = {}} = {}) {
+function makeRepo({docs = {}, images = {}, i18n = {}} = {}) {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'check-images-'));
   fs.mkdirSync(path.join(root, 'docs'), {recursive: true});
   fs.mkdirSync(path.join(root, 'static', 'img', 'manual'), {recursive: true});
   for (const [rel, content] of Object.entries(docs)) {
     const p = path.join(root, 'docs', rel);
+    fs.mkdirSync(path.dirname(p), {recursive: true});
+    fs.writeFileSync(p, content);
+  }
+  for (const [rel, content] of Object.entries(i18n)) {
+    const p = path.join(
+      root,
+      'i18n',
+      rel.split('/')[0],
+      'docusaurus-plugin-content-docs',
+      'current',
+      rel.split('/').slice(1).join('/')
+    );
     fs.mkdirSync(path.dirname(p), {recursive: true});
     fs.writeFileSync(p, content);
   }
@@ -185,4 +197,49 @@ test('fails with usage error when --root has no value', () => {
   const res = spawnSync(process.execPath, [scriptPath, '--root'], {encoding: 'utf8'});
   assert.equal(res.status, 2);
   assert.match(res.stderr, /--root requires/i);
+});
+
+test('passes on localized image reference in i18n docs', () => {
+  const root = makeRepo({
+    docs: {'guide.md': '![Shot](/img/manual/guide/01-shot.webp)\n'},
+    images: {
+      'guide/01-shot.webp': WEBP_HEADER,
+      'de/guide/01-shot.webp': WEBP_HEADER,
+    },
+    i18n: {'de/guide.md': '![Aufnahme](/img/manual/de/guide/01-shot.webp)\n'},
+  });
+  const res = runCli(root);
+  assert.equal(res.status, 0, res.stdout + res.stderr);
+});
+
+test('passes on shared install image reference in i18n docs', () => {
+  const root = makeRepo({
+    docs: {'guide.md': '![Shot](/img/manual/install/01-shot.webp)\n'},
+    images: {'install/01-shot.webp': WEBP_HEADER},
+    i18n: {'de/guide.md': '![Aufnahme](/img/manual/install/01-shot.webp)\n'},
+  });
+  const res = runCli(root);
+  assert.equal(res.status, 0, res.stdout + res.stderr);
+});
+
+test('fails when translated page references unlocalized image', () => {
+  const root = makeRepo({
+    docs: {'guide.md': '![Shot](/img/manual/guide/01-shot.webp)\n'},
+    images: {'guide/01-shot.webp': WEBP_HEADER},
+    i18n: {'de/guide.md': '![Aufnahme](/img/manual/guide/01-shot.webp)\n'},
+  });
+  const res = runCli(root);
+  assert.equal(res.status, 1);
+  assert.match(res.stdout, /translated page must use/i);
+});
+
+test('fails when localized image file is missing', () => {
+  const root = makeRepo({
+    docs: {'guide.md': '![Shot](/img/manual/guide/01-shot.webp)\n'},
+    images: {'guide/01-shot.webp': WEBP_HEADER},
+    i18n: {'de/guide.md': '![Aufnahme](/img/manual/de/guide/01-shot.webp)\n'},
+  });
+  const res = runCli(root);
+  assert.equal(res.status, 1);
+  assert.match(res.stdout, /missing/i);
 });

@@ -14,7 +14,7 @@ Utilisez la partie de contenu **Map** pour afficher une carte de localisation su
 3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
 4. Remplissez le formulaire et cliquez sur **Save & close**.
 
-![Formulaire de la partie de contenu Map avec le sélecteur d'image de carte et la liste de lieux](/img/manual/map/01-editor.webp)
+![Formulaire de la partie de contenu Map avec le sélecteur d'image de carte et la liste de lieux](/img/manual/fr/map/01-editor.webp)
 
 ## Champs {/* #fields */}
 | Champ | Rôle |

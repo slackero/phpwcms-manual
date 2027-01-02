@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Tu perfil contiene los ajustes de tu propia cuenta y se aplica solo a tu sesión de backend. Ábrelo desde el icono de usuario de la cabecera del backend.
 
-![Página Profile con la tarjeta de información de inicio de sesión y la selección de partes de contenido](/img/manual/profile/01-profile.webp)
+![Página Profile con la tarjeta de información de inicio de sesión y la selección de partes de contenido](/img/manual/es/profile/01-profile.webp)
 
 ## Ajustes de cuenta {/* #account-settings */}
 

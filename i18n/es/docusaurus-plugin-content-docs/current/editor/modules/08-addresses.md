@@ -8,7 +8,7 @@ sidebar_position: 8
 
 El módulo Addresses gestiona registros de empresas y contactos en el backend. Los registros públicos y activos aparecen en un localizador de direcciones filtrable en el frontend. Abre **Modules** en el menú principal y elige **phpwcms Addresses**.
 
-![Gestión de direcciones de phpwcms con el botón Add entry, filtro de país y lista de direcciones](/img/manual/addresses/01-addresses.webp)
+![Gestión de direcciones de phpwcms con el botón Add entry, filtro de país y lista de direcciones](/img/manual/es/addresses/01-addresses.webp)
 
 ## Añadir una dirección {/* #add-an-address */}
 

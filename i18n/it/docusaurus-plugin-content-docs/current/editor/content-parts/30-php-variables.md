@@ -8,7 +8,7 @@ sidebar_position: 30
 
 Usa il content part **PHP variables** per memorizzare valori personalizzati per la pagina. Non mostra nulla nella pagina; script del sito e tag di sostituzione leggono i valori, così puoi impostare opzioni per ogni articolo senza cambiare codice.
 
-![Blocco PHP variables nell'editor degli articoli](/img/manual/php-variables/01-editor.webp)
+![Blocco PHP variables nell'editor degli articoli](/img/manual/it/php-variables/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

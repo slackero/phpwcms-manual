@@ -8,7 +8,7 @@ sidebar_position: 5
 
 Utilisez la partie de contenu **List** pour ajouter une liste à puces plane. Vous saisissez une entrée par ligne et phpwcms rend chaque ligne comme un élément de liste via le modèle choisi ; la liste n'a ni niveaux d'imbrication ni liens.
 
-![Le formulaire de la partie de contenu List avec la zone de texte List](/img/manual/list/01-editor.webp)
+![Le formulaire de la partie de contenu List avec la zone de texte List](/img/manual/fr/list/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.

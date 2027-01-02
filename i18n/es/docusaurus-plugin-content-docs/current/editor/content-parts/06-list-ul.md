@@ -8,7 +8,7 @@ sidebar_position: 6
 
 Usa la parte de contenido **List (HTML list)** para crear una lista anidada a partir de texto plano. Introduces una entrada por línea y las virgulillas iniciales marcan la profundidad de anidamiento; también eliges si la lista es desordenada, numerada o una lista de definición.
 
-![El formulario de la parte de contenido List (HTML list) con las opciones de tipo de lista y el área de texto](/img/manual/list-ul/01-editor.webp)
+![El formulario de la parte de contenido List (HTML list) con las opciones de tipo de lista y el área de texto](/img/manual/es/list-ul/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 

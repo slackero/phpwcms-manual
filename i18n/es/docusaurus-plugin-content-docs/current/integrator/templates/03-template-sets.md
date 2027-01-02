@@ -10,7 +10,7 @@ Un conjunto de plantillas empaqueta plantillas alternativas, valores predetermin
 
 Los conjuntos de plantillas son la forma en que phpwcms 2.x incluye frontends listos para usar. Un conjunto contiene plantillas alternativas completas para cada parte de contenido, los archivos CSS y JavaScript del framework con sus licencias y preajustes de layout de página opcionales. En una instalación nueva, el asistente de configuración crea las plantillas de layout a partir de los preajustes de los conjuntos seleccionados, así que un sitio nuevo renderiza páginas con estilo sin editar ninguna plantilla. Tus propias plantillas siempre prevalecen sobre los archivos del conjunto, lo que mantiene las personalizaciones separadas de los archivos incluidos y a salvo entre actualizaciones.
 
-![Selector de conjunto de plantillas en el editor de plantillas](/img/manual/template-sets/01-template-sets.webp)
+![Selector de conjunto de plantillas en el editor de plantillas](/img/manual/es/template-sets/01-template-sets.webp)
 
 ## Conjuntos de plantillas integrados {/* #built-in-template-sets */}
 

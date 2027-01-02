@@ -14,7 +14,7 @@ sidebar_position: 11
 3. Выберите тип контента в раскрывающемся списке и нажмите **Add new content part**.
 4. Заполните форму и нажмите **Save & close**.
 
-![Форма части контента Images special с глобальными параметрами и записями изображений](/img/manual/images-special/01-editor.webp)
+![Форма части контента Images special с глобальными параметрами и записями изображений](/img/manual/ru/images-special/01-editor.webp)
 
 ## Поля {/* #fields */}
 | Поле | Назначение |

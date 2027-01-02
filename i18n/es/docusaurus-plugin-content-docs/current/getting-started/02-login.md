@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Usa la página de inicio de sesión para entrar en el backend de phpwcms. Después de iniciar sesión verás el panel del backend.
 
-![Página de inicio de sesión del backend de phpwcms](/img/manual/login/01-login.webp)
+![Página de inicio de sesión del backend de phpwcms](/img/manual/es/login/01-login.webp)
 
 1. Abre `http://<your-site>/login.php` en un navegador.
 2. Introduce tu **Username** y tu **Password**.

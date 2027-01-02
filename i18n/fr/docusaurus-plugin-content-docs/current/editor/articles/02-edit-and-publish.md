@@ -17,7 +17,7 @@ Un article comporte deux parties : ses informations de base et une pile de parti
 3. Cliquez sur le bouton crayon de la ligne de l'article pour ouvrir **Edit article**. Le lien du titre de l'article ouvre, lui, l'aperçu dans le frontend.
    Dans l'en-tête **Edit article**, cliquez sur le titre de l'article ou sur le bouton crayon pour ouvrir les informations de base.
 
-![Article avec une partie de contenu en texte brut](/img/manual/edit-and-publish/01-article-stack.webp)
+![Article avec une partie de contenu en texte brut](/img/manual/fr/edit-and-publish/01-article-stack.webp)
 
 La page **Edit article** affiche en haut les informations de l'article : alias, catégorie, badges de statut, auteur, dates, valeur de tri et priorisation.
 
@@ -38,7 +38,7 @@ Cliquez sur le titre de l'article ou sur le bouton crayon voisin pour rouvrir le
 
 Le champ **Keywords** de l'onglet **Meta data** est une liste séparée par des virgules, avec suggestions. Les tags existants du pool des catégories (articles, fichiers, actualités, calendrier) sont proposés pendant la saisie ; validez chaque terme avec la touche tabulation. Les mots-clés d'un article alimentent le filtre de tags de la partie de contenu **Teaser/link article**. Voir [Teaser/link article](../content-parts/17-teaser-link-article.md) et [Téléverser des fichiers](../files-images/02-upload-files.md#keywords-versus-tags).
 
-![Onglet Settings d'un article](/img/manual/edit-and-publish/02-settings-tab.webp)
+![Onglet Settings d'un article](/img/manual/fr/edit-and-publish/02-settings-tab.webp)
 
 Dans l'onglet **Settings** :
 

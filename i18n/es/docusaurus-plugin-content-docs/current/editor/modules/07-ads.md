@@ -8,7 +8,7 @@ sidebar_position: 7
 
 El módulo Banner ads gestiona campañas de banner y espacios publicitarios. Un espacio publicitario es el hueco de una página. Una campaña proporciona el medio del banner y la URL de destino. Abre **Modules** en el menú principal y elige **Banner ads**.
 
-![Backend de Banner ads con Create new campaign, Create ad place y las pestañas Campaign y Banner ads format](/img/manual/ads/01-ads.webp)
+![Backend de Banner ads con Create new campaign, Create ad place y las pestañas Campaign y Banner ads format](/img/manual/es/ads/01-ads.webp)
 
 ## Crear un espacio publicitario {/* #create-an-ad-place */}
 

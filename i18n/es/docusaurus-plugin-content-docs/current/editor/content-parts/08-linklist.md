@@ -8,7 +8,7 @@ sidebar_position: 8
 
 Usa la parte de contenido **Link list** para añadir una lista de enlaces. Introduces una entrada por línea en texto plano, con un nombre, una URL y un título de información sobre herramientas opcional; la plantilla elegida define cómo se renderiza cada enlace.
 
-![El formulario de la parte de contenido Link list con el área de texto Link list](/img/manual/linklist/01-editor.webp)
+![El formulario de la parte de contenido Link list con el área de texto Link list](/img/manual/es/linklist/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 

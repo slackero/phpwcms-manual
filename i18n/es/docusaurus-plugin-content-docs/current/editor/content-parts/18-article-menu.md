@@ -8,7 +8,7 @@ sidebar_position: 18
 
 Usa la parte de contenido **Article menu** para enumerar los artículos de un nivel de estructura como un menú simple. Puedes mostrar texto de resumen opcional debajo de cada entrada y marcar el artículo que está abierto en ese momento.
 
-![Formulario de la parte de contenido Article menu](/img/manual/article-menu/01-editor.webp)
+![Formulario de la parte de contenido Article menu](/img/manual/es/article-menu/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 

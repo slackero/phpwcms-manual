@@ -8,7 +8,7 @@ sidebar_position: 5
 
 Le module calendrier stocke des événements avec date, heure, lieu, description et image. Le backend affiche les événements en vue mensuelle. Ouvrez **Modules** dans le menu principal et choisissez **calendar/events**.
 
-![Vue d'ensemble du calendrier avec navigation par mois, numéros de semaine, lignes de jours et boutons d'ajout par jour](/img/manual/calendar/01-calendar.webp)
+![Vue d'ensemble du calendrier avec navigation par mois, numéros de semaine, lignes de jours et boutons d'ajout par jour](/img/manual/fr/calendar/01-calendar.webp)
 
 ## Vue d'ensemble du backend {/* #backend-overview */}
 Le titre de la page est **calendar** et le panneau principal est **calendar overview**. Il affiche le mois courant avec une ligne par jour et les numéros de semaine dans la colonne de gauche.

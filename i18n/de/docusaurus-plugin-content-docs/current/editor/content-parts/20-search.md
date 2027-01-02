@@ -8,7 +8,7 @@ sidebar_position: 20
 
 Verwenden Sie den Content Part **Search**, um ein Suchformular und die passende Ergebnisliste anzuzeigen. Derselbe Content Part bedient beide Zustände: Er zeigt zuerst das Formular und nach dem Absenden einer Suche die Ergebnisse.
 
-![Das Formular des Content Parts Search](/img/manual/search/01-editor.webp)
+![Das Formular des Content Parts Search](/img/manual/de/search/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

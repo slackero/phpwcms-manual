@@ -8,7 +8,7 @@ sidebar_position: 5
 
 Moduł kalendarza przechowuje wydarzenia z datą, godziną, miejscem, opisem i obrazem. Backend wyświetla wydarzenia w widoku miesięcznym. Otwórz **Modules** w menu głównym i wybierz **calendar/events**.
 
-![Przegląd kalendarza z nawigacją miesięczną, numerami tygodni, wierszami dni i przyciskami dodawania na każdy dzień](/img/manual/calendar/01-calendar.webp)
+![Przegląd kalendarza z nawigacją miesięczną, numerami tygodni, wierszami dni i przyciskami dodawania na każdy dzień](/img/manual/pl/calendar/01-calendar.webp)
 
 ## Przegląd backendu {/* #backend-overview */}
 Nagłówek strony to **calendar**, a główny panel to **calendar overview**. Pokazuje bieżący miesiąc z jednym wierszem na dzień i numerami tygodni w lewej kolumnie.

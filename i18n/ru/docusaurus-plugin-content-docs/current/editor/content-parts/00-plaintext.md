@@ -8,7 +8,7 @@ sidebar_position: 0
 
 Используйте часть контента **Plain text**, чтобы добавить текстовый блок без визуального редактора. Вы вводите обычный текст, а phpwcms при показе страницы преобразует его в форматированный HTML согласно параметру **Format**.
 
-![Форма части контента Plain text с параметром Format и текстовым полем](/img/manual/plaintext/01-editor.webp)
+![Форма части контента Plain text с параметром Format и текстовым полем](/img/manual/ru/plaintext/01-editor.webp)
 
 ## Добавление части контента {/* #add-this-content-part */}
 1. Откройте **Articles** в главном меню и выберите **Article center**.

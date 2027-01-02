@@ -8,7 +8,7 @@ sidebar_position: 5
 
 Usa il content part **List** per aggiungere un elenco puntato piatto. Inserisci una voce per riga e phpwcms renderizza ogni riga come elemento di elenco tramite il template scelto; l'elenco non ha livelli di annidamento né link.
 
-![Modulo del content part List con l'area di testo List](/img/manual/list/01-editor.webp)
+![Modulo del content part List con l'area di testo List](/img/manual/it/list/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

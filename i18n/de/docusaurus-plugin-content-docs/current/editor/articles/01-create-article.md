@@ -12,7 +12,7 @@ Artikel enthalten die Inhalte einer Seite. Jeder Artikel gehört zu einer Strukt
 - Sie sind im Backend angemeldet und haben Zugriff auf **Articles** im Hauptmenü. Siehe [Am Backend anmelden](../../getting-started/02-login.md).
 - Sie kennen die Strukturebene, zu der der Artikel gehören soll. Siehe [Strukturbaum](../structure/01-structure-tree.md).
 
-![Tab Content des Formulars Article basis information für einen neuen Artikel](/img/manual/create-article/01-article-basis.webp)
+![Tab Content des Formulars Article basis information für einen neuen Artikel](/img/manual/de/create-article/01-article-basis.webp)
 
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.
 2. Klicken Sie auf **Actions** in der Ebene, in der der Artikel erscheinen soll, und wählen Sie **Create new article**.

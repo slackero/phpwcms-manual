@@ -8,7 +8,7 @@ sidebar_position: 4
 
 Der Tab **Preferences** enthält alle gemeinsamen Einstellungen des Moduls Shop/Produkte: Währung, Mehrwertsteuersätze, E-Mail-Adressen, Versandstufen, Zuschläge, Rabatte, Zahlungsmethoden, Bedingungen und API-Zugriff. Öffnen Sie **Modules** > **Shop/Products** und wählen Sie den Tab **Preferences**.
 
-![Tab Preferences mit Einstellungen für Währung, Mehrwertsteuer, Versand, Rabatte, Zahlungsmethoden und Bedingungen](/img/manual/shop-options/01-preferences.webp)
+![Tab Preferences mit Einstellungen für Währung, Mehrwertsteuer, Versand, Rabatte, Zahlungsmethoden und Bedingungen](/img/manual/de/shop-options/01-preferences.webp)
 
 ## Einstellungen bearbeiten {/* #edit-preferences */}
 1. Öffnen Sie **Modules** > **Shop/Products** und wählen Sie **Preferences**.

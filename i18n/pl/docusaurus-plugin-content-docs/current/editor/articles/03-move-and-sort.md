@@ -12,7 +12,7 @@ Możesz przenosić artykuły i poziomy bez edytowania ich treści. Sortowanie zm
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.
 2. Kliknij **Actions** w wierszu artykułu.
 
-![Menu Actions artykułu](/img/manual/move-and-sort/01-article-actions.webp)
+![Menu Actions artykułu](/img/manual/pl/move-and-sort/01-article-actions.webp)
 
 3. Wybierz **Cut article**, aby przenieść artykuł, lub **Copy article**, aby pozostawić go na obecnym poziomie i dodać kopię na poziomie docelowym.
 4. Po wybraniu **Cut article** lub **Copy article** przycisk wklejania pojawia się w wierszu każdego poziomu. Kliknij przycisk wklejania w wierszu poziomu docelowego. Jego podpowiedź brzmi **Paste article in structure level**.

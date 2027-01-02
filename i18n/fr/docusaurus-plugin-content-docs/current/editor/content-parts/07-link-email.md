@@ -8,7 +8,7 @@ sidebar_position: 7
 
 Utilisez la partie de contenu **Link & email** pour afficher un lien sur la page. Le lien peut être une URL externe ou une adresse e-mail, et le texte du lien et sa cible sont la même valeur, une URL externe est donc affichée comme sa propre adresse.
 
-![Le formulaire de la partie de contenu Link & email avec les champs Direct link et Target](/img/manual/link-email/01-editor.webp)
+![Le formulaire de la partie de contenu Link & email avec les champs Direct link et Target](/img/manual/fr/link-email/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.

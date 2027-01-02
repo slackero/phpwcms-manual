@@ -8,7 +8,7 @@ sidebar_position: 23
 
 Użyj części treści **Ext. content**, aby wciągnąć do artykułu zawartość pliku lub adresu internetowego. Możesz wybrać plik z plików strony albo wpisać własną ścieżkę lub adres URL.
 
-![Formularz części treści Ext. content](/img/manual/ext-content/01-editor.webp)
+![Formularz części treści Ext. content](/img/manual/pl/ext-content/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

@@ -8,7 +8,7 @@ sidebar_position: 3
 
 Verwenden Sie den Content Part **WYSIWYG HTML**, um formatierten Text mit dem für Ihr Konto konfigurierten Rich-Text-Editor hinzuzufügen. Der Editor erzeugt HTML, das phpwcms speichert und so ausgibt, wie es eingegeben wurde; je nach gewähltem Template kann das Formular zusätzliche benutzerdefinierte Felder für strukturierte Inhalte anzeigen.
 
-![Das Formular des Content Parts WYSIWYG HTML mit dem Rich-Text-Editor und optionalen benutzerdefinierten Feldern](/img/manual/wysiwyg-html/01-editor.webp)
+![Das Formular des Content Parts WYSIWYG HTML mit dem Rich-Text-Editor und optionalen benutzerdefinierten Feldern](/img/manual/de/wysiwyg-html/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

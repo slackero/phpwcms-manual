@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms formatea texto con reglas de texto plano, MarkDown o Textile. El texto plano admite etiquetas BBCode básicas. Los campos personalizados eligen su propio modo de renderizado, y el análisis de idioma maneja texto multilingüe.
 
-![Editor de la parte de contenido de texto plano en el backend de phpwcms](/img/manual/text-formatting/01-plaintext-editor.webp)
+![Editor de la parte de contenido de texto plano en el backend de phpwcms](/img/manual/es/text-formatting/01-plaintext-editor.webp)
 
 ## Parte de contenido de texto plano {/* #plain-text-content-part */}
 

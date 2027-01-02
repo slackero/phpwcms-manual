@@ -8,7 +8,7 @@ sidebar_position: 20
 
 Utilisez la partie de contenu **Search** pour afficher un formulaire de recherche et la liste des résultats correspondants. La même partie de contenu sert aux deux états : elle affiche d'abord le formulaire, puis les résultats lorsqu'un visiteur soumet une recherche.
 
-![Formulaire de la partie de contenu Search](/img/manual/search/01-editor.webp)
+![Formulaire de la partie de contenu Search](/img/manual/fr/search/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.

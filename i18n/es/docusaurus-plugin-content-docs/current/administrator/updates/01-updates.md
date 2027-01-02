@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Usa **System → System Update** para buscar una nueva versión de phpwcms y aplicarla. La página muestra la versión instalada, la última versión disponible, las notas de versión, el historial de actualizaciones y las acciones de restauración.
 
-![La página System Update con las versiones instalada y disponible](/img/manual/updates/01-system-update.webp)
+![La página System Update con las versiones instalada y disponible](/img/manual/es/updates/01-system-update.webp)
 
 ## Antes de actualizar {/* #before-you-update */}
 

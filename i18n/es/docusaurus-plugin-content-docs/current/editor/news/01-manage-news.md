@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Las entradas de noticias son registros que viven aparte de los artículos. Los creas y editas en la página del backend **News**, y una parte de contenido **News** en un artículo los enumera y los abre como páginas de detalle. Los mismos registros alimentan la búsqueda, los filtros de etiquetas de teasers y los feeds RSS.
 
-![La página News con la lista de entradas, los filtros y el botón Create news entry](/img/manual/news-backend/01-news-list.webp)
+![La página News con la lista de entradas, los filtros y el botón Create news entry](/img/manual/es/news-backend/01-news-list.webp)
 
 ## Antes de empezar {/* #before-you-start */}
 
@@ -31,7 +31,7 @@ La página enumera cada entrada de noticias con su título, fecha de inicio, fec
 | Lista desplegable de elementos por página | Número de entradas por página de la lista |
 | **Create news entry** | Abre el formulario de noticias vacío |
 
-![Formulario de entrada de noticias con título, formato de texto, fechas, etiquetas e interruptores de estado](/img/manual/news-backend/02-news-form.webp)
+![Formulario de entrada de noticias con título, formato de texto, fechas, etiquetas e interruptores de estado](/img/manual/es/news-backend/02-news-form.webp)
 
 ## Crear o editar una entrada de noticias {/* #create-or-edit-a-news-entry */}
 

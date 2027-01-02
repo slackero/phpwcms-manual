@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms formatiert Text mit Klartextregeln, MarkDown oder Textile. Klartext unterstützt einfache BBCode-Tags. Eigene Felder wählen ihren eigenen Render-Modus, und die Sprachverarbeitung behandelt mehrsprachige Texte.
 
-![Klartext-Content-Part-Editor im phpwcms-Backend](/img/manual/text-formatting/01-plaintext-editor.webp)
+![Klartext-Content-Part-Editor im phpwcms-Backend](/img/manual/de/text-formatting/01-plaintext-editor.webp)
 
 ## Klartext-Content-Part {/* #plain-text-content-part */}
 1. Fügen Sie einem Artikel einen **Plain text**-Content-Part hinzu.

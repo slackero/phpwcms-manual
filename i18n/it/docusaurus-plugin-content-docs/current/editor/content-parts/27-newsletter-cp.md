@@ -8,7 +8,7 @@ sidebar_position: 27
 
 Usa il content part **Newsletter** per aggiungere un modulo di iscrizione. I visitatori inseriscono il proprio indirizzo email e un nome facoltativo, scelgono uno o più elenchi e confermano l'iscrizione tramite una mail di verifica; il modulo newsletter usa gli indirizzi confermati per l'invio.
 
-![Impostazioni del modulo di iscrizione alla newsletter nell'editor degli articoli](/img/manual/newsletter-cp/01-editor.webp)
+![Impostazioni del modulo di iscrizione alla newsletter nell'editor degli articoli](/img/manual/it/newsletter-cp/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

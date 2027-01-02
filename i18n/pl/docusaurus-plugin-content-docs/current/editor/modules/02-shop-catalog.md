@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Karta **Products** wyświetla wszystkie produkty sklepu, a karta **Categories** buduje drzewo kategorii. Obie karty znajdują się w **Modules** > **Shop/Products**.
 
-![Karta Products z przyciskiem Add product, filtrami, wyszukiwaniem i listą produktów](/img/manual/shop-catalog/01-products.webp)
+![Karta Products z przyciskiem Add product, filtrami, wyszukiwaniem i listą produktów](/img/manual/pl/shop-catalog/01-products.webp)
 
 ## Dodawanie produktu {/* #add-a-product */}
 1. Otwórz **Modules** > **Shop/Products** i wybierz kartę **Products**.

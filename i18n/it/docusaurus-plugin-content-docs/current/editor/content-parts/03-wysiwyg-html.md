@@ -8,7 +8,7 @@ sidebar_position: 3
 
 Usa il content part **WYSIWYG HTML** per aggiungere testo formattato con l'editor di testo formattato configurato per il tuo account. L'editor produce HTML, che phpwcms memorizza e produce come inserito; a seconda del template scelto, il modulo può mostrare campi personalizzati aggiuntivi per contenuti strutturati.
 
-![Modulo del content part WYSIWYG HTML con l'editor di testo formattato e campi personalizzati facoltativi](/img/manual/wysiwyg-html/01-editor.webp)
+![Modulo del content part WYSIWYG HTML con l'editor di testo formattato e campi personalizzati facoltativi](/img/manual/it/wysiwyg-html/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

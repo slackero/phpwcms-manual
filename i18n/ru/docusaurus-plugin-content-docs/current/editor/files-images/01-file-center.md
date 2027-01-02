@@ -11,7 +11,7 @@ sidebar_position: 1
 ## Перед началом {/* #before-you-start */}
 - Вы вошли в бэкенд и имеете доступ к **Files** в главном меню. См. [Вход в бэкенд](../../getting-started/02-login.md).
 
-![Центр файлов с вкладками Private files, Public files, Search и Trash can](/img/manual/file-center/01-file-center.webp)
+![Центр файлов с вкладками Private files, Public files, Search и Trash can](/img/manual/ru/file-center/01-file-center.webp)
 
 ## Вкладки {/* #tabs */}
 | Вкладка | Назначение |

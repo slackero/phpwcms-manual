@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Utilisez la partie de contenu **HTML** pour placer votre propre balisage HTML sur une page. Vous modifiez le balisage dans un éditeur de code source, et le frontend l'affiche tel quel sans nettoyage, reformatage ni échappement.
 
-![Le formulaire de la partie de contenu HTML avec l'éditeur de source Plain html](/img/manual/html/01-editor.webp)
+![Le formulaire de la partie de contenu HTML avec l'éditeur de source Plain html](/img/manual/fr/html/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.

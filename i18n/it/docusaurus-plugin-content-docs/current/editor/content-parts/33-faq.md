@@ -8,7 +8,7 @@ sidebar_position: 33
 
 Usa il content part **FAQ** per mostrare una domanda con la sua risposta e aggiungi un content part FAQ per domanda per costruire un elenco. I layout forniti possono mostrare le voci come schede o come fisarmoniche comprimibili.
 
-![Impostazioni FAQ nell'editor degli articoli](/img/manual/faq/01-editor.webp)
+![Impostazioni FAQ nell'editor degli articoli](/img/manual/it/faq/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

@@ -8,7 +8,7 @@ sidebar_position: 28
 
 Użyj części treści **Guestbook/comment**, aby dodać formularz wpisu i listę wpisów odwiedzających do strony księgi gości lub do komentarzy pod artykułem. Wpisy są zapisywane osobno od tekstu artykułu, więc edycja artykułu ich nie usuwa.
 
-![Ustawienia księgi gości i komentarzy w edytorze artykułu](/img/manual/guestbook/01-editor.webp)
+![Ustawienia księgi gości i komentarzy w edytorze artykułu](/img/manual/pl/guestbook/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

@@ -8,7 +8,7 @@ sidebar_position: 8
 
 Verwenden Sie den Content Part **Link list**, um eine Liste von Links hinzuzufügen. Sie geben einen Eintrag pro Zeile in einfachem Text ein, mit einem Namen, einer URL und einem optionalen Tooltip-Titel; das gewählte Template definiert, wie jeder Link gerendert wird.
 
-![Das Formular des Content Parts Link list mit dem Textbereich Link list](/img/manual/linklist/01-editor.webp)
+![Das Formular des Content Parts Link list mit dem Textbereich Link list](/img/manual/de/linklist/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

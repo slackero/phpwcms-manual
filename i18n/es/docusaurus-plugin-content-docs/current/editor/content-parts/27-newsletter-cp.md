@@ -8,7 +8,7 @@ sidebar_position: 27
 
 Usa la parte de contenido **Newsletter** para añadir un formulario de suscripción. Los visitantes introducen su dirección de correo y nombre opcional, eligen una o más listas y confirman la suscripción mediante un correo de verificación; el módulo de newsletter usa las direcciones confirmadas para enviar.
 
-![Ajustes del formulario de suscripción a newsletter en el editor de artículos](/img/manual/newsletter-cp/01-editor.webp)
+![Ajustes del formulario de suscripción a newsletter en el editor de artículos](/img/manual/es/newsletter-cp/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 

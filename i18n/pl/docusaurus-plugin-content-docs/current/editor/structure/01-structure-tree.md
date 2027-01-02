@@ -11,7 +11,7 @@ Drzewo struktury pokazuje, jak zorganizowana jest Twoja witryna: strona główna
 ## Zanim zaczniesz {/* #before-you-start */}
 - Jesteś zalogowany do backendu i masz dostęp do **Articles** w menu głównym. Zobacz [Logowanie do backendu](../../getting-started/02-login.md).
 
-![Article center z rozwiniętym drzewem struktury](/img/manual/structure-tree/01-structure-tree.webp)
+![Article center z rozwiniętym drzewem struktury](/img/manual/pl/structure-tree/01-structure-tree.webp)
 
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.
 2. Panel **Site structure and article list** wyświetla każdy poziom jako wiersz folderu. Wiersz u góry to strona główna.

@@ -8,7 +8,7 @@ sidebar_position: 35
 
 Użyj części treści **Tabs**, aby wyświetlić kilka zatytułowanych sekcji przełączanych bez przeładowania strony, na przykład dla szczegółów produktu, instrukcji lub pytań. Możesz także zgrupować osobne części treści w bloku kart lub akordeonu.
 
-![Ustawienia części treści Tabs w edytorze artykułu](/img/manual/tabs/01-editor.webp)
+![Ustawienia części treści Tabs w edytorze artykułu](/img/manual/pl/tabs/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

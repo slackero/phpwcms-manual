@@ -8,7 +8,7 @@ sidebar_position: 7
 
 Moduł Banery reklamowe zarządza kampaniami banerowymi i miejscami reklamowymi. Miejsce reklamowe to slot na stronie. Kampania dostarcza media banera i docelowy adres URL. Otwórz **Modules** w menu głównym i wybierz **Banner ads**.
 
-![Backend modułu Banery reklamowe z przyciskami Create new campaign, Create ad place oraz kartami Campaign i Banner ads format](/img/manual/ads/01-ads.webp)
+![Backend modułu Banery reklamowe z przyciskami Create new campaign, Create ad place oraz kartami Campaign i Banner ads format](/img/manual/pl/ads/01-ads.webp)
 
 ## Tworzenie miejsca reklamowego {/* #create-an-ad-place */}
 1. Otwórz **Modules** > **Banner ads**.

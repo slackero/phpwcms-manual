@@ -23,7 +23,7 @@ phpwcms puede ocultar partes del sitio web a visitantes anónimos. La protecció
 
 Los tres interruptores están desactivados de forma predeterminada. Los visitantes anónimos omiten el contenido protegido; los usuarios del frontend autenticados lo ven.
 
-![Formulario de parte de contenido con el interruptor Only visible for logged-in frontend users](/img/manual/protect-content/01-content-part-switch.webp)
+![Formulario de parte de contenido con el interruptor Only visible for logged-in frontend users](/img/manual/es/protect-content/01-content-part-switch.webp)
 
 ## Proteger un nivel de estructura y sus hijos {/* #protect-a-structure-level-and-its-children */}
 

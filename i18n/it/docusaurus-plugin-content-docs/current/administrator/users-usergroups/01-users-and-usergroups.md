@@ -10,9 +10,9 @@ Un account utente contiene le credenziali di accesso e appartiene al frontend, a
 
 Apri **Admin → User administration** per gestire gli account e **Admin → User groups** per gestire i gruppi.
 
-![Panoramica utenti con gli account del backend e del frontend](/img/manual/users-and-usergroups/01-users.webp)
+![Panoramica utenti con gli account del backend e del frontend](/img/manual/it/users-and-usergroups/01-users.webp)
 
-![Pagina User groups con l'elenco dei gruppi](/img/manual/users-and-usergroups/02-usergroups.webp)
+![Pagina User groups con l'elenco dei gruppi](/img/manual/it/users-and-usergroups/02-usergroups.webp)
 
 ## Utenti del backend e del frontend {/* #backend-and-frontend-users */}
 
@@ -59,9 +59,9 @@ Il modulo di modifica di un utente esistente ha quattro schede. Il modulo di cre
 | User groups | Un'etichetta per ogni gruppo attivo. Verde significa che l'utente è membro, rosso significa che non lo è. Fai clic su un'etichetta verde per aprire l'editor del gruppo (quando sei membro di quel gruppo) |
 | Users online | Ultimi 30 orari di accesso di questo account, dal più recente |
 
-![Modulo di modifica utente con la scheda User groups e le etichette verdi di appartenenza](/img/manual/users-and-usergroups/03-edit-user-groups-tab.webp)
+![Modulo di modifica utente con la scheda User groups e le etichette verdi di appartenenza](/img/manual/it/users-and-usergroups/03-edit-user-groups-tab.webp)
 
-![Modulo di modifica utente con la scheda Users online che elenca gli accessi recenti](/img/manual/users-and-usergroups/04-edit-user-log-tab.webp)
+![Modulo di modifica utente con la scheda Users online che elenca gli accessi recenti](/img/manual/it/users-and-usergroups/04-edit-user-log-tab.webp)
 
 La scheda **User groups** è una panoramica rapida; aggiungi o rimuovi membri in **Admin → User groups** come descritto di seguito.
 

@@ -8,7 +8,7 @@ sidebar_position: 34
 
 Utilisez la partie de contenu **Frontend login** pour ajouter la connexion, la déconnexion, le rappel de mot de passe, l'inscription et la gestion de profil pour les visiteurs. Utilisez-la pour protéger des articles et des niveaux de structure pour les utilisateurs enregistrés du frontend.
 
-![Paramètres de connexion frontend dans l'éditeur d'article](/img/manual/frontend-login/01-editor.webp)
+![Paramètres de connexion frontend dans l'éditeur d'article](/img/manual/fr/frontend-login/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.

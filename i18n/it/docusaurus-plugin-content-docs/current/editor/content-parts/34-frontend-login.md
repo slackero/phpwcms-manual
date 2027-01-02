@@ -8,7 +8,7 @@ sidebar_position: 34
 
 Usa il content part **Frontend login** per aggiungere accesso, disconnessione, promemoria password, registrazione e gestione del profilo per i visitatori. Usalo per proteggere articoli e livelli della struttura per gli utenti registrati del frontend.
 
-![Impostazioni Frontend login nell'editor degli articoli](/img/manual/frontend-login/01-editor.webp)
+![Impostazioni Frontend login nell'editor degli articoli](/img/manual/it/frontend-login/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

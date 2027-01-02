@@ -8,7 +8,7 @@ sidebar_position: 5
 
 Il modulo calendario memorizza eventi con data, ora, luogo, descrizione e immagine. Il backend mostra gli eventi in una vista mensile. Apri **Modules** nel menu principale e scegli **calendar/events**.
 
-![Panoramica del calendario con navigazione mensile, numeri delle settimane, righe dei giorni e pulsanti di aggiunta per giorno](/img/manual/calendar/01-calendar.webp)
+![Panoramica del calendario con navigazione mensile, numeri delle settimane, righe dei giorni e pulsanti di aggiunta per giorno](/img/manual/it/calendar/01-calendar.webp)
 
 ## Panoramica del backend {/* #backend-overview */}
 

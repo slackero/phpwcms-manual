@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Il tuo profilo contiene le impostazioni del tuo account e si applica solo alla tua sessione del backend. Aprilo dall'icona utente nell'intestazione del backend.
 
-![Pagina Profilo con la scheda delle informazioni di accesso e la selezione dei content part](/img/manual/profile/01-profile.webp)
+![Pagina Profilo con la scheda delle informazioni di accesso e la selezione dei content part](/img/manual/it/profile/01-profile.webp)
 
 ## Impostazioni dell'account {/* #account-settings */}
 

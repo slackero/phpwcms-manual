@@ -14,7 +14,7 @@ Użyj części treści **Images `<div>`**, aby wyświetlić galerię obrazów zb
 3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
 4. Wypełnij formularz i kliknij **Save & close**.
 
-![Formularz części treści Images div z opcjami galerii i listą obrazów](/img/manual/images-div/01-editor.webp)
+![Formularz części treści Images div z opcjami galerii i listą obrazów](/img/manual/pl/images-div/01-editor.webp)
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |

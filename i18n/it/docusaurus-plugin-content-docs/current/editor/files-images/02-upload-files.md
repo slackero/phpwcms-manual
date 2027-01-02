@@ -12,7 +12,7 @@ Usa il modulo di caricamento per aggiungere un singolo file a una cartella del f
 
 - Hai effettuato l'accesso al backend con accesso a **Files** nel menu principale. Vedi [Accedere al backend](../../getting-started/02-login.md).
 
-![Modulo di caricamento con directory, selezione del file, campi dei metadati e interruttori di stato](/img/manual/upload-files/01-upload-form.webp)
+![Modulo di caricamento con directory, selezione del file, campi dei metadati e interruttori di stato](/img/manual/it/upload-files/01-upload-form.webp)
 
 1. Apri **Files** nel menu principale e scegli **File center**.
 2. Fai clic sul pulsante di caricamento nella barra strumenti di **Private files** per caricare nella directory principale, oppure apri il menu delle azioni di una cartella e scegli **Upload file**.

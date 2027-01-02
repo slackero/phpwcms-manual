@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms форматирует текст по правилам обычного текста, с помощью MarkDown или Textile. Обычный текст поддерживает базовые теги BBCode. Пользовательские поля выбирают собственный режим рендеринга, а разбор языков обрабатывает многоязычный текст.
 
-![Редактор части контента Plain text в бэкенде phpwcms](/img/manual/text-formatting/01-plaintext-editor.webp)
+![Редактор части контента Plain text в бэкенде phpwcms](/img/manual/ru/text-formatting/01-plaintext-editor.webp)
 
 ## Часть контента Plain text {/* #plain-text-content-part */}
 1. Добавьте в статью часть контента **Plain text**.

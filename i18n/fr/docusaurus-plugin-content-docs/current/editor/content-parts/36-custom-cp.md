@@ -8,7 +8,7 @@ sidebar_position: 36
 
 Utilisez la partie de contenu **Custom CP** pour afficher des enregistrements de données basés sur une définition de la zone d'administration **Custom Content Parts**. Un administrateur définit les champs, le mode et la mise en page ; les éditeurs saisissent les valeurs pour chaque article.
 
-![Paramètres de Custom CP dans l'éditeur d'article](/img/manual/custom-cp/01-editor.webp)
+![Paramètres de Custom CP dans l'éditeur d'article](/img/manual/fr/custom-cp/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.

@@ -11,7 +11,7 @@ Verwenden Sie das Upload-Formular, um eine einzelne Datei zu einem Ordner im Dat
 ## Bevor Sie beginnen {/* #before-you-start */}
 - Sie sind im Backend angemeldet und haben Zugriff auf **Files** im Hauptmenü. Siehe [Am Backend anmelden](../../getting-started/02-login.md).
 
-![Upload-Formular mit Verzeichnis, Dateiauswahl, Metadatenfeldern und Status-Schaltern](/img/manual/upload-files/01-upload-form.webp)
+![Upload-Formular mit Verzeichnis, Dateiauswahl, Metadatenfeldern und Status-Schaltern](/img/manual/de/upload-files/01-upload-form.webp)
 
 1. Öffnen Sie **Files** im Hauptmenü und wählen Sie **File center**.
 2. Klicken Sie auf die Upload-Schaltfläche in der Symbolleiste von **Private files**, um in das Wurzelverzeichnis hochzuladen, oder öffnen Sie das Aktionsmenü eines Ordners und wählen Sie **Upload file**.

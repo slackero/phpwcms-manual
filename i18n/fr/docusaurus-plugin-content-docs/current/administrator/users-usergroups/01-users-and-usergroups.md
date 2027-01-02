@@ -10,9 +10,9 @@ Un compte utilisateur contient des identifiants de connexion et appartient au fr
 
 Ouvrez **Admin → User administration** pour gérer les comptes et **Admin → User groups** pour gérer les groupes.
 
-![Vue d'ensemble des utilisateurs listant les comptes backend et frontend](/img/manual/users-and-usergroups/01-users.webp)
+![Vue d'ensemble des utilisateurs listant les comptes backend et frontend](/img/manual/fr/users-and-usergroups/01-users.webp)
 
-![Page User groups avec la liste de vue d'ensemble des groupes](/img/manual/users-and-usergroups/02-usergroups.webp)
+![Page User groups avec la liste de vue d'ensemble des groupes](/img/manual/fr/users-and-usergroups/02-usergroups.webp)
 
 ## Utilisateurs backend et frontend {/* #backend-and-frontend-users */}
 Utilisez **Login section** dans le formulaire utilisateur pour choisir où le compte peut se connecter :
@@ -55,9 +55,9 @@ Le formulaire de modification d'un utilisateur existant comporte quatre onglets.
 | User groups | Un badge par groupe actif. Vert signifie que l'utilisateur est membre, rouge signifie qu'il ne l'est pas. Cliquez sur un badge vert pour ouvrir l'éditeur de groupe (lorsque vous êtes membre de ce groupe) |
 | Users online | Les 30 dernières connexions de ce compte, de la plus récente à la plus ancienne |
 
-![Formulaire de modification d'utilisateur avec l'onglet User groups affichant des badges d'appartenance verts](/img/manual/users-and-usergroups/03-edit-user-groups-tab.webp)
+![Formulaire de modification d'utilisateur avec l'onglet User groups affichant des badges d'appartenance verts](/img/manual/fr/users-and-usergroups/03-edit-user-groups-tab.webp)
 
-![Formulaire de modification d'utilisateur avec l'onglet Users online listant les connexions récentes](/img/manual/users-and-usergroups/04-edit-user-log-tab.webp)
+![Formulaire de modification d'utilisateur avec l'onglet Users online listant les connexions récentes](/img/manual/fr/users-and-usergroups/04-edit-user-log-tab.webp)
 
 L'onglet **User groups** est une vue d'ensemble rapide ; vous ajoutez ou retirez des membres dans **Admin → User groups** comme décrit ci-dessous.
 

@@ -10,7 +10,7 @@ Usa la parte de contenido **News** para enumerar registros de noticias en el fro
 
 Los registros en sí se crean y editan en la página del backend **Articles → News**. Consulta [Gestionar entradas de noticias](../news/01-manage-news.md) para los campos de entrada, etiquetas, fechas e interruptores de estado.
 
-![Formulario de la parte de contenido News](/img/manual/news/01-editor.webp)
+![Formulario de la parte de contenido News](/img/manual/es/news/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 

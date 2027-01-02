@@ -8,7 +8,7 @@ sidebar_position: 7
 
 Usa il content part **Link & email** per produrre un link nella pagina. Il link può essere un URL esterno o un indirizzo email, e il testo del link e la destinazione del link sono lo stesso valore, quindi un URL esterno viene mostrato come il proprio indirizzo.
 
-![Modulo del content part Link & email con i campi Direct link e Target](/img/manual/link-email/01-editor.webp)
+![Modulo del content part Link & email con i campi Direct link e Target](/img/manual/it/link-email/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

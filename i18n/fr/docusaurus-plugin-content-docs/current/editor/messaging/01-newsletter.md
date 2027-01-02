@@ -12,7 +12,7 @@ Le menu **Communication** contient trois entrées : **Newsletter**, **Newsletter
 Seuls les super administrateurs peuvent ouvrir les pages de newsletter. Le menu **Communication** exige aussi des permissions de newsletter dans votre groupe d'utilisateurs et n'affiche que les entrées autorisées par ces permissions.
 :::
 
-![Page de vue d'ensemble de la newsletter avec le menu Communication, la liste de numéros vide et les boutons Create new](/img/manual/communication-newsletter/01-newsletter.webp)
+![Page de vue d'ensemble de la newsletter avec le menu Communication, la liste de numéros vide et les boutons Create new](/img/manual/fr/communication-newsletter/01-newsletter.webp)
 
 ## Vue d'ensemble de la newsletter {/* #newsletter-overview */}
 Ouvrez **Communication** dans le menu principal et choisissez **Newsletter**. La carte **Overview Newsletter** liste tous les numéros avec ces colonnes :

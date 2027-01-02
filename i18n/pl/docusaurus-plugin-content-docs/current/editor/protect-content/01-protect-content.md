@@ -21,7 +21,7 @@ phpwcms może ukrywać części witryny przed anonimowymi odwiedzającymi. Ochro
 
 Wszystkie trzy przełączniki są domyślnie wyłączone. Anonimowi odwiedzający pomijają chronioną treść; zalogowani użytkownicy frontendu ją widzą.
 
-![Formularz części treści z przełącznikiem Only visible for logged-in frontend users](/img/manual/protect-content/01-content-part-switch.webp)
+![Formularz części treści z przełącznikiem Only visible for logged-in frontend users](/img/manual/pl/protect-content/01-content-part-switch.webp)
 
 ## Chroń poziom struktury i jego dzieci {/* #protect-a-structure-level-and-its-children */}
 1. Otwórz **Articles** w menu głównym i wybierz poziom struktury.

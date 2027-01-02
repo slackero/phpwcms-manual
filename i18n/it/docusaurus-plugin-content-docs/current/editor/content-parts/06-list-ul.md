@@ -8,7 +8,7 @@ sidebar_position: 6
 
 Usa il content part **List (HTML list)** per costruire un elenco annidato da testo semplice. Inserisci una voce per riga e le tilde iniziali indicano la profondità di annidamento; scegli anche se l'elenco è non ordinato, numerato o un elenco di definizioni.
 
-![Modulo del content part List (HTML list) con le opzioni del tipo di elenco e l'area di testo](/img/manual/list-ul/01-editor.webp)
+![Modulo del content part List (HTML list) con le opzioni del tipo di elenco e l'area di testo](/img/manual/it/list-ul/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

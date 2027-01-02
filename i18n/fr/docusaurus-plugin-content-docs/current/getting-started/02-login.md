@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Utilisez la page de connexion pour vous connecter au backend de phpwcms. Après la connexion, vous voyez le tableau de bord du backend.
 
-![Page de connexion au backend phpwcms](/img/manual/login/01-login.webp)
+![Page de connexion au backend phpwcms](/img/manual/fr/login/01-login.webp)
 
 1. Ouvrez `http://<your-site>/login.php` dans un navigateur.
 2. Saisissez votre **Username** et votre **Password**.

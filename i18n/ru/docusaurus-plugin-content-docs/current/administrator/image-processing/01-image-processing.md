@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms создаёт изображения с изменённым размером и обрезкой по запросу из загруженных оригиналов. Графический движок и качество вывода являются параметрами конфигурации. Редактируйте их в **System → Configuration** в группе **Images & media**.
 
-![Группа параметров Images & media на странице Configuration](/img/manual/image-processing/01-images-media.webp)
+![Группа параметров Images & media на странице Configuration](/img/manual/ru/image-processing/01-images-media.webp)
 
 ## Основные параметры {/* #core-settings */}
 Откройте **System → Configuration** и разверните **Images & media**:

@@ -8,7 +8,7 @@ sidebar_position: 34
 
 Usa la parte de contenido **Frontend login** para añadir inicio de sesión, cierre de sesión, recordatorio de contraseña, registro y gestión de perfil para los visitantes. Úsala para proteger artículos y niveles de estructura para usuarios registrados del frontend.
 
-![Ajustes de Frontend login en el editor de artículos](/img/manual/frontend-login/01-editor.webp)
+![Ajustes de Frontend login en el editor de artículos](/img/manual/es/frontend-login/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 

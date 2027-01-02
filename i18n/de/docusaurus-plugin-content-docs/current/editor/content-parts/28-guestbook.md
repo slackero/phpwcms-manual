@@ -8,7 +8,7 @@ sidebar_position: 28
 
 Verwenden Sie den Content Part **Guestbook/comment**, um ein Eintragsformular und eine Liste von Besuchereinträgen für eine Gästebuchseite oder für Kommentare zu einem Artikel hinzuzufügen. Einträge werden getrennt vom Artikeltext gespeichert, sodass das Bearbeiten des Artikels sie nicht löscht.
 
-![Gästebuch- und Kommentareinstellungen im Artikelersteller](/img/manual/guestbook/01-editor.webp)
+![Gästebuch- und Kommentareinstellungen im Artikelersteller](/img/manual/de/guestbook/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

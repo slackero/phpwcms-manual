@@ -8,7 +8,7 @@ sidebar_position: 3
 
 Użyj części treści **WYSIWYG HTML**, aby dodać sformatowany tekst za pomocą edytora sformatowanego tekstu skonfigurowanego dla twojego konta. Edytor tworzy HTML, który phpwcms przechowuje i wyświetla tak, jak został wpisany; w zależności od wybranego szablonu formularz może pokazywać dodatkowe pola własne dla treści strukturalnej.
 
-![Formularz części treści WYSIWYG HTML z edytorem sformatowanego tekstu i opcjonalnymi polami własnymi](/img/manual/wysiwyg-html/01-editor.webp)
+![Formularz części treści WYSIWYG HTML z edytorem sformatowanego tekstu i opcjonalnymi polami własnymi](/img/manual/pl/wysiwyg-html/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

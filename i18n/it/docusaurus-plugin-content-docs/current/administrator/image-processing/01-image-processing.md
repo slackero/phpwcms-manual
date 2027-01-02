@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms genera immagini ridimensionate e ritagliate su richiesta dagli originali caricati. Il motore grafico e la qualità di output sono impostazioni di configurazione. Modificali in **System → Configuration** nel gruppo **Images & media**.
 
-![Il gruppo di impostazioni Images & media nella pagina Configuration](/img/manual/image-processing/01-images-media.webp)
+![Il gruppo di impostazioni Images & media nella pagina Configuration](/img/manual/it/image-processing/01-images-media.webp)
 
 ## Impostazioni principali {/* #core-settings */}
 

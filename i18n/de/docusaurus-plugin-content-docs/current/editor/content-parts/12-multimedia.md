@@ -14,7 +14,7 @@ Verwenden Sie den Content Part **Multimedia**, um eine Video- oder Audiodatei au
 3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
 4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
 
-![Das Formular des Content Parts Multimedia mit Medientyp-, Player- und Quelloptionen](/img/manual/multimedia/01-editor.webp)
+![Das Formular des Content Parts Multimedia mit Medientyp-, Player- und Quelloptionen](/img/manual/de/multimedia/01-editor.webp)
 
 ## Felder {/* #fields */}
 | Feld | Zweck |

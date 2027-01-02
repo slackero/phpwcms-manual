@@ -14,7 +14,7 @@ sidebar_position: 10
 3. Выберите тип контента в раскрывающемся списке и нажмите **Add new content part**.
 4. Заполните форму и нажмите **Save & close**.
 
-![Форма части контента Images div с параметрами галереи и списком изображений](/img/manual/images-div/01-editor.webp)
+![Форма части контента Images div с параметрами галереи и списком изображений](/img/manual/ru/images-div/01-editor.webp)
 
 ## Поля {/* #fields */}
 | Поле | Назначение |

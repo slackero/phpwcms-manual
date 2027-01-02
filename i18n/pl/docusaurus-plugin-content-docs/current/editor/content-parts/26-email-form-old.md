@@ -12,7 +12,7 @@ Użyj części treści **Email form generator [old]**, aby zbudować prosty form
 Ta część treści jest przestarzała. Użyj [Formularza](25-form.md) dla nowych formularzy.
 :::
 
-![Formularz części treści Email form generator (old)](/img/manual/email-form-old/01-editor.webp)
+![Formularz części treści Email form generator (old)](/img/manual/pl/email-form-old/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

@@ -14,7 +14,7 @@ Utilisez la partie de contenu **Teaser/link article** pour lister des articles c
 3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
 4. Remplissez le formulaire et cliquez sur **Save & close**.
 
-![Formulaire de la partie de contenu Teaser/link article avec les listes de sélection et les options de tri](/img/manual/teaser-link-article/01-editor.webp)
+![Formulaire de la partie de contenu Teaser/link article avec les listes de sélection et les options de tri](/img/manual/fr/teaser-link-article/01-editor.webp)
 
 ## Champs {/* #fields */}
 | Champ | Rôle |

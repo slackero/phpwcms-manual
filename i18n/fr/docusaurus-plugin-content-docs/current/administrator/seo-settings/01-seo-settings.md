@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Les paramètres de moteurs de recherche combinent des valeurs de configuration à l'échelle du site et des champs par page sur les niveaux de structure et les articles. Modifiez les valeurs à l'échelle du site dans **System → Configuration**, dans le groupe **URLs & aliases**. Modifiez les valeurs par page dans le formulaire du niveau de structure et dans le formulaire d'article.
 
-![Le groupe de paramètres URLs & aliases sur la page Configuration](/img/manual/seo-settings/01-urls-aliases.webp)
+![Le groupe de paramètres URLs & aliases sur la page Configuration](/img/manual/fr/seo-settings/01-urls-aliases.webp)
 
 ## URLs et alias {/* #urls-and-aliases */}
 Ouvrez **System → Configuration** et développez **URLs & aliases** :

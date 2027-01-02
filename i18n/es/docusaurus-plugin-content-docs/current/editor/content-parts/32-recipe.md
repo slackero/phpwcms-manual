@@ -8,7 +8,7 @@ sidebar_position: 32
 
 Usa la parte de contenido **Recipe** para almacenar una receta con ingredientes, tiempos, nutrición, dificultad y pasos de preparación. Usa las palabras clave y los campos para filtrar o enumerar recetas.
 
-![Ajustes de receta en el editor de artículos](/img/manual/recipe/01-editor.webp)
+![Ajustes de receta en el editor de artículos](/img/manual/es/recipe/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 

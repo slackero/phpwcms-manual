@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Usa il content part **HTML** per inserire il tuo markup HTML in una pagina. Modifichi il markup in un editor sorgente e il frontend lo produce invariato senza pulizia, riformattazione o escaping.
 
-![Modulo del content part HTML con l'editor sorgente Plain html](/img/manual/html/01-editor.webp)
+![Modulo del content part HTML con l'editor sorgente Plain html](/img/manual/it/html/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

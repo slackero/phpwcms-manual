@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Usa la parte de contenido **Text w/image** para combinar un bloque de texto enriquecido con una imagen del centro de archivos. Eliges dónde se sitúa la imagen respecto al texto, su tamaño y cómo se comporta el pie de foto; sin imagen, la parte de contenido muestra solo el texto.
 
-![El formulario de la parte de contenido Text w/image con el editor de texto, el selector de imagen y las opciones de posición](/img/manual/text-with-image/01-editor.webp)
+![El formulario de la parte de contenido Text w/image con el editor de texto, el selector de imagen y las opciones de posición](/img/manual/es/text-with-image/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 

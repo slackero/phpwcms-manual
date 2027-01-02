@@ -12,7 +12,7 @@ sidebar_position: 26
 Эта часть контента устарела. Для новых форм используйте [Form](25-form.md).
 :::
 
-![Форма части контента Email form generator (old)](/img/manual/email-form-old/01-editor.webp)
+![Форма части контента Email form generator (old)](/img/manual/ru/email-form-old/01-editor.webp)
 
 ## Добавление части контента {/* #add-this-content-part */}
 1. Откройте **Articles** в главном меню и выберите **Article center**.

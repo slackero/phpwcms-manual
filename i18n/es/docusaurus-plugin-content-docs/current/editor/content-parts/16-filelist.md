@@ -15,7 +15,7 @@ Usa la parte de contenido **File list** para publicar archivos del centro de arc
 3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
 4. Rellena el formulario y haz clic en **Save & close**.
 
-![Formulario de la parte de contenido File list con plantilla, selección de archivos y campo de descripción](/img/manual/filelist/01-editor.webp)
+![Formulario de la parte de contenido File list con plantilla, selección de archivos y campo de descripción](/img/manual/es/filelist/01-editor.webp)
 
 ## Campos {/* #fields */}
 

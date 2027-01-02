@@ -8,7 +8,7 @@ sidebar_position: 6
 
 Utilisez la partie de contenu **List (HTML list)** pour construire une liste imbriquée à partir de texte brut. Vous saisissez une entrée par ligne et des tildes placés en début de ligne marquent la profondeur d'imbrication ; vous choisissez aussi si la liste est non ordonnée, numérotée ou une liste de définitions.
 
-![Le formulaire de la partie de contenu List (HTML list) avec les options de type de liste et la zone de texte](/img/manual/list-ul/01-editor.webp)
+![Le formulaire de la partie de contenu List (HTML list) avec les options de type de liste et la zone de texte](/img/manual/fr/list-ul/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.

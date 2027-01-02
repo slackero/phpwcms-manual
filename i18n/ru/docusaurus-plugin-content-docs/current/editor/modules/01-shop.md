@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Модуль **Shop/Products** добавляет в phpwcms небольшой интернет-магазин. В нём хранятся товары и категории, корзина и оформление заказа, письма о заказах и backend заказов. Откройте **Modules** в главном меню и выберите **Shop/Products**. Модуль доступен, если ваша группа пользователей имеет доступ к магазину.
 
-![Backend Shop/Products с вкладками Orders, Products, Categories и Preferences](/img/manual/shop/01-shop.webp)
+![Backend Shop/Products с вкладками Orders, Products, Categories и Preferences](/img/manual/ru/shop/01-shop.webp)
 
 ## Вкладки backend {/* #backend-tabs */}
 Страница модуля называется **Shop/Products** и содержит четыре вкладки. Первой открывается вкладка **Orders**.

@@ -8,7 +8,7 @@ sidebar_position: 8
 
 Il modulo Addresses gestisce record di aziende e contatti nel backend. I record pubblici e attivi compaiono in un localizzatore di indirizzi filtrabile nel frontend. Apri **Modules** nel menu principale e scegli **phpwcms Addresses**.
 
-![Gestione indirizzi di phpwcms con il pulsante Add entry, il filtro per paese e l'elenco degli indirizzi](/img/manual/addresses/01-addresses.webp)
+![Gestione indirizzi di phpwcms con il pulsante Add entry, il filtro per paese e l'elenco degli indirizzi](/img/manual/it/addresses/01-addresses.webp)
 
 ## Aggiungere un indirizzo {/* #add-an-address */}
 

@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Użyj części treści **HTML**, aby umieścić na stronie własne znaczniki HTML. Edytujesz znaczniki w edytorze źródłowym, a frontend wyświetla je bez zmian, bez czyszczenia, formatowania i escapowania.
 
-![Formularz części treści HTML z edytorem źródłowym Plain html](/img/manual/html/01-editor.webp)
+![Formularz części treści HTML z edytorem źródłowym Plain html](/img/manual/pl/html/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

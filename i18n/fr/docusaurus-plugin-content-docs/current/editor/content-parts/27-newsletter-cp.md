@@ -8,7 +8,7 @@ sidebar_position: 27
 
 Utilisez la partie de contenu **Newsletter** pour ajouter un formulaire d'abonnement. Les visiteurs saisissent leur adresse e-mail et un nom facultatif, choisissent une ou plusieurs listes et confirment l'abonnement par un e-mail de vérification ; le module newsletter utilise les adresses confirmées pour l'envoi.
 
-![Paramètres du formulaire d'abonnement à la newsletter dans l'éditeur d'article](/img/manual/newsletter-cp/01-editor.webp)
+![Paramètres du formulaire d'abonnement à la newsletter dans l'éditeur d'article](/img/manual/fr/newsletter-cp/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.

@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms rozdziela layout strony od treści. Każda strona frontendu jest składana z szablonu layoutu, layoutu strony i szablonów części treści na stronie.
 
-![Przegląd szablonów w backendzie phpwcms](/img/manual/template-system/01-templates.webp)
+![Przegląd szablonów w backendzie phpwcms](/img/manual/pl/template-system/01-templates.webp)
 
 ## Elementy składowe {/* #building-blocks */}
 | Element | Przeznaczenie | Zarządzany w |

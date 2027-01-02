@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Tryb whitelabel zastępuje nazwę i tożsamość phpwcms w backendzie własną marką. Wymaga prawidłowego, podpisanego klucza licencyjnego. Bez prawidłowego klucza instalacja zachowuje standardowy branding phpwcms.
 
-![Grupa ustawień White Label Branding na stronie Configuration](/img/manual/whitelabel/01-whitelabel.webp)
+![Grupa ustawień White Label Branding na stronie Configuration](/img/manual/pl/whitelabel/01-whitelabel.webp)
 
 ## Wymagania {/* #requirements */}
 - Klucz licencyjny whitelabel wydany dla twojej instalacji.

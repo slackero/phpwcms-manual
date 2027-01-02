@@ -12,7 +12,7 @@ La liste des abonnés contient chaque adresse e-mail abonnée à vos newsletters
 Seuls les super administrateurs peuvent ouvrir la page. Le menu **Communication** exige aussi des permissions de newsletter dans votre groupe d'utilisateurs.
 :::
 
-![Vue d'ensemble des abonnés à la newsletter avec les boutons d'action, les filtres et le tableau des abonnés](/img/manual/communication-subscribers/01-subscribers.webp)
+![Vue d'ensemble des abonnés à la newsletter avec les boutons d'action, les filtres et le tableau des abonnés](/img/manual/fr/communication-subscribers/01-subscribers.webp)
 
 ## Liste des abonnés {/* #subscriber-list */}
 La carte **Overview Subscribers** liste tous les abonnés avec les colonnes **Email** et **Name**. Les commandes de pagination se trouvent dans la barre d'outils de filtre au-dessus du tableau et apparaissent lorsque la liste compte plus d'une page.

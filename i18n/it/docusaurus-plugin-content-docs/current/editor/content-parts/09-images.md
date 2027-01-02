@@ -15,7 +15,7 @@ Usa il content part **Images** per mostrare una galleria di immagini dal file ce
 3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
 4. Compila il modulo e fai clic su **Save & close**.
 
-![Modulo del content part Images con elenco delle immagini e opzioni della galleria](/img/manual/images/01-editor.webp)
+![Modulo del content part Images con elenco delle immagini e opzioni della galleria](/img/manual/it/images/01-editor.webp)
 
 ## Campi {/* #fields */}
 

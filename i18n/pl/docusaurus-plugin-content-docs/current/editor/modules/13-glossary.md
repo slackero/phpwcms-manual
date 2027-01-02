@@ -8,7 +8,7 @@ sidebar_position: 13
 
 Moduł Słownik przechowuje definicje terminów i zamienia jawne tagi słownika w treści frontendu na dymki podpowiedzi. Udostępnia też część treści **Plug-in**, która wyświetla terminy słownika z filtrem alfabetycznym. Otwórz **Modules** w menu głównym i wybierz **Glossary**.
 
-![Backend słownika z przyciskiem Create glossary entry, wyszukiwaniem i kolumnami Title, Keyword, Tag oraz Actions](/img/manual/glossary/01-glossary.webp)
+![Backend słownika z przyciskiem Create glossary entry, wyszukiwaniem i kolumnami Title, Keyword, Tag oraz Actions](/img/manual/pl/glossary/01-glossary.webp)
 
 ## Tworzenie wpisu słownika {/* #create-a-glossary-entry */}
 1. Otwórz **Modules** > **Glossary**.

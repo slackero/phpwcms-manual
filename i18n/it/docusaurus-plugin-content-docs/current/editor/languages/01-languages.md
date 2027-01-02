@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Un sito web phpwcms può servire contenuti in più lingue. Assegni una lingua ai livelli della struttura e agli articoli, scrivi contenuti specifici per lingua con i blocchi di lingua e traduci testo ripetuto con i token di traduzione.
 
-![Impostazione della lingua nel modulo del livello della struttura](/img/manual/languages/01-language-setting.webp)
+![Impostazione della lingua nel modulo del livello della struttura](/img/manual/it/languages/01-language-setting.webp)
 
 ## Lingua di livelli della struttura e articoli {/* #language-of-structure-levels-and-articles */}
 

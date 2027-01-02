@@ -8,7 +8,7 @@ sidebar_position: 3
 
 El módulo Estadísticas informa sobre datos que otras partes de phpwcms ya almacenan. Úsalo para comprobar el estado de los artículos, el tráfico de descargas, las suscripciones a boletines, los referentes de motores de búsqueda, los votos de encuestas, las entradas del libro de visitas y los inicios de sesión del backend. El módulo no registra estadísticas por sí mismo.
 
-![Vista general del módulo Statistics con pestañas y recuentos de estado de artículos](/img/manual/statistic/01-statistics.webp)
+![Vista general del módulo Statistics con pestañas y recuentos de estado de artículos](/img/manual/es/statistic/01-statistics.webp)
 
 ## Abrir un informe {/* #open-a-report */}
 

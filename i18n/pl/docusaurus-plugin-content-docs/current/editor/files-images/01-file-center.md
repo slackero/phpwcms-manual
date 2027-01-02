@@ -11,7 +11,7 @@ Centrum plików zawiera wszystkie pliki i foldery przesyłane przez Twoją witry
 ## Zanim zaczniesz {/* #before-you-start */}
 - Jesteś zalogowany do backendu i masz dostęp do **Files** w menu głównym. Zobacz [Logowanie do backendu](../../getting-started/02-login.md).
 
-![Centrum plików z kartami Private files, Public files, Search i Trash can](/img/manual/file-center/01-file-center.webp)
+![Centrum plików z kartami Private files, Public files, Search i Trash can](/img/manual/pl/file-center/01-file-center.webp)
 
 ## Karty {/* #tabs */}
 | Karta | Przeznaczenie |

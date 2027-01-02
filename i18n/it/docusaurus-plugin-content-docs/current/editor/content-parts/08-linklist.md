@@ -8,7 +8,7 @@ sidebar_position: 8
 
 Usa il content part **Link list** per aggiungere un elenco di link. Inserisci una voce per riga in testo semplice, con un nome, un URL e un titolo di suggerimento facoltativo; il template scelto definisce come viene renderizzato ogni link.
 
-![Modulo del content part Link list con l'area di testo Link list](/img/manual/linklist/01-editor.webp)
+![Modulo del content part Link list con l'area di testo Link list](/img/manual/it/linklist/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

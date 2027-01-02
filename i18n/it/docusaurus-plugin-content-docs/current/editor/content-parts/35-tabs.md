@@ -8,7 +8,7 @@ sidebar_position: 35
 
 Usa il content part **Tabs** per mostrare più sezioni con titolo che cambiano senza ricaricare la pagina, per dettagli di prodotto, istruzioni o domande. Puoi anche raggruppare content part separati in un blocco a schede o a fisarmonica.
 
-![Impostazioni del content part Tabs nell'editor degli articoli](/img/manual/tabs/01-editor.webp)
+![Impostazioni del content part Tabs nell'editor degli articoli](/img/manual/it/tabs/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

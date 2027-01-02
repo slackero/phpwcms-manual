@@ -8,7 +8,7 @@ sidebar_position: 32
 
 Użyj części treści **Recipe**, aby zapisać jeden przepis ze składnikami, czasami, wartościami odżywczymi, poziomem trudności i krokami przygotowania. Użyj słów kluczowych i pól do filtrowania lub listowania przepisów.
 
-![Ustawienia przepisu w edytorze artykułu](/img/manual/recipe/01-editor.webp)
+![Ustawienia przepisu w edytorze artykułu](/img/manual/pl/recipe/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

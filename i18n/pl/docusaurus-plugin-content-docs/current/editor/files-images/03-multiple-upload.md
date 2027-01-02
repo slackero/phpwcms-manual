@@ -8,7 +8,7 @@ sidebar_position: 3
 
 Strona przesyłania wielu plików trafia wiele plików do centrum plików naraz. Przeciągnij pliki do strefy upuszczania lub skopiuj pliki na serwer przez FTP. Następnie zaznacz pliki na liście i przejmij je do centrum plików.
 
-![Strona przesyłania wielu plików ze strefą upuszczania i listą przejmowania plików z FTP](/img/manual/multiple-upload/01-multiple-upload.webp)
+![Strona przesyłania wielu plików ze strefą upuszczania i listą przejmowania plików z FTP](/img/manual/pl/multiple-upload/01-multiple-upload.webp)
 
 Otwórz **Files** w menu głównym i wybierz **Multiple file upload**. Strona zawiera dwie karty: **Multiple file upload** i **Select previously uploaded files**.
 

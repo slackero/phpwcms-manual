@@ -17,7 +17,7 @@ Ein Artikel besteht aus zwei Teilen: seinen Basisdaten und einem Stapel von Cont
 3. Klicken Sie auf die Stift-Schaltfläche in der Artikelzeile, um **Edit article** zu öffnen. Der Link mit dem Artikeltitel öffnet stattdessen die Frontend-Vorschau.
    Klicken Sie in der Kopfzeile von **Edit article** auf den Artikeltitel oder die Stift-Schaltfläche, um die Basisdaten zu öffnen.
 
-![Artikel mit einem Content Part des Typs Plain text](/img/manual/edit-and-publish/01-article-stack.webp)
+![Artikel mit einem Content Part des Typs Plain text](/img/manual/de/edit-and-publish/01-article-stack.webp)
 
 Die Seite **Edit article** zeigt oben die Artikeldaten: Alias, Kategorie, Status-Abzeichen, Autor, Datum, Sortierwert und Priorisierung.
 
@@ -38,7 +38,7 @@ Klicken Sie auf den Artikeltitel oder die Stift-Schaltfläche daneben, um die Ba
 
 Das Feld **Keywords** im Tab **Meta data** ist eine kommagetrennte Liste mit Vorschlägen. Vorhandene Tags aus dem Kategorienpool (Artikel, Dateien, News, Kalender) werden bei der Eingabe angeboten; bestätigen Sie jeden Begriff mit der Tabulatortaste. Artikel-Schlüsselwörter speisen den Tag-Filter des Content Parts **Teaser/link article**. Siehe [Teaser/Link-Artikel](../content-parts/17-teaser-link-article.md) und [Dateien hochladen](../files-images/02-upload-files.md#keywords-versus-tags).
 
-![Tab Settings eines Artikels](/img/manual/edit-and-publish/02-settings-tab.webp)
+![Tab Settings eines Artikels](/img/manual/de/edit-and-publish/02-settings-tab.webp)
 
 Im Tab **Settings**:
 

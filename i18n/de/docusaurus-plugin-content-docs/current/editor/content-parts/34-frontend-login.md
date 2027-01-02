@@ -8,7 +8,7 @@ sidebar_position: 34
 
 Verwenden Sie den Content Part **Frontend login**, um Anmeldung, Abmeldung, Passworterinnerung, Registrierung und Profilverwaltung für Besucher hinzuzufügen. Verwenden Sie ihn, um Artikel und Strukturebenen für registrierte Frontend-Benutzer zu schützen.
 
-![Frontend-Login-Einstellungen im Artikelersteller](/img/manual/frontend-login/01-editor.webp)
+![Frontend-Login-Einstellungen im Artikelersteller](/img/manual/de/frontend-login/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

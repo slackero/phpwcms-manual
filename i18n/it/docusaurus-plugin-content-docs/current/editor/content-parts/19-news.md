@@ -10,7 +10,7 @@ Usa il content part **News** per elencare i record di news nel frontend. Funzion
 
 I record stessi vengono creati e modificati nella pagina del backend **Articles → News**. Vedi [Gestire le voci di news](../news/01-manage-news.md) per i campi della voce, i tag, le date e gli interruttori di stato.
 
-![Modulo del content part News](/img/manual/news/01-editor.webp)
+![Modulo del content part News](/img/manual/it/news/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

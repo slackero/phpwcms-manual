@@ -8,7 +8,7 @@ sidebar_position: 23
 
 Используйте тип контента **Ext. content**, чтобы подтянуть содержимое файла или веб-адреса в статью. Вы можете выбрать файл из файлов страницы или ввести пользовательский путь либо URL.
 
-![Форма типа контента Ext. content](/img/manual/ext-content/01-editor.webp)
+![Форма типа контента Ext. content](/img/manual/ru/ext-content/01-editor.webp)
 
 ## Добавление этого типа контента {/* #add-this-content-part */}
 1. Откройте **Articles** в главном меню и выберите **Article center**.

@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms 2.x rend chaque page à la requête. Il n'existe pas de table de cache de pages complètes dans la base de données, ni de table `phpwcms_cache`. Les paramètres de cache de **System → Configuration** pilotent les en-têtes HTTP et les délais d'expiration, pas des copies de pages stockées.
 
-![Le groupe de paramètres Cache sur la page Configuration](/img/manual/cache-performance/01-cache.webp)
+![Le groupe de paramètres Cache sur la page Configuration](/img/manual/fr/cache-performance/01-cache.webp)
 
 ## Paramètres de cache {/* #cache-settings */}
 Ouvrez **System → Configuration** et développez **Cache** :

@@ -8,7 +8,7 @@ sidebar_position: 34
 
 Użyj części treści **Frontend login**, aby dodać logowanie, wylogowywanie, przypomnienie hasła, rejestrację i zarządzanie profilem dla odwiedzających. Użyj jej do ochrony artykułów i poziomów struktury dla zarejestrowanych użytkowników frontendu.
 
-![Ustawienia logowania frontendu w edytorze artykułu](/img/manual/frontend-login/01-editor.webp)
+![Ustawienia logowania frontendu w edytorze artykułu](/img/manual/pl/frontend-login/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

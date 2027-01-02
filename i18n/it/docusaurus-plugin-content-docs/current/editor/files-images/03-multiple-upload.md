@@ -8,7 +8,7 @@ sidebar_position: 3
 
 La pagina di caricamento di più file porta molti file nel file center contemporaneamente. Trascina i file nella dropzone oppure copia i file sul server via FTP. Poi contrassegna i file nell'elenco e acquisiscili nel file center.
 
-![Pagina di caricamento di più file con dropzone ed elenco di acquisizione dei file FTP](/img/manual/multiple-upload/01-multiple-upload.webp)
+![Pagina di caricamento di più file con dropzone ed elenco di acquisizione dei file FTP](/img/manual/it/multiple-upload/01-multiple-upload.webp)
 
 Apri **Files** nel menu principale e scegli **Multiple file upload**. La pagina contiene due schede: **Multiple file upload** e **Select previously uploaded files**.
 

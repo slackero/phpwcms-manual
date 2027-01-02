@@ -14,7 +14,7 @@ Verwenden Sie den Content Part **Teaser/link article**, um Artikel als Teaser au
 3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
 4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
 
-![Das Formular des Content Parts Teaser/link article mit Auswahllisten und Sortieroptionen](/img/manual/teaser-link-article/01-editor.webp)
+![Das Formular des Content Parts Teaser/link article mit Auswahllisten und Sortieroptionen](/img/manual/de/teaser-link-article/01-editor.webp)
 
 ## Felder {/* #fields */}
 | Feld | Zweck |

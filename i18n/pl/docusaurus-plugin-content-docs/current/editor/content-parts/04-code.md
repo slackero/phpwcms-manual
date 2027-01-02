@@ -8,7 +8,7 @@ sidebar_position: 4
 
 Użyj części treści **Code**, aby pokazać kod źródłowy jako kod źródłowy: phpwcms escapuje tekst i wyświetla go wewnątrz bloku kodu. Fragment nigdy nie jest wykonywany, a znaczniki, takie jak tagi zastępcze, są pokazywane dosłownie.
 
-![Formularz części treści Code z edytorem źródłowym kodu](/img/manual/code/01-editor.webp)
+![Formularz części treści Code z edytorem źródłowym kodu](/img/manual/pl/code/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

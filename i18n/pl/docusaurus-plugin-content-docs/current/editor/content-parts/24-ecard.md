@@ -8,7 +8,7 @@ sidebar_position: 24
 
 Użyj części treści **E-card**, aby wyświetlić formularz kartki okolicznościowej z wyborem i wysyłką. Odwiedzający wybiera obraz, wpisuje dane nadawcy i odbiorcy oraz opcjonalną wiadomość, a strona wysyła kartkę odbiorcy e-mailem.
 
-![Formularz części treści E-card](/img/manual/ecard/01-editor.webp)
+![Formularz części treści E-card](/img/manual/pl/ecard/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

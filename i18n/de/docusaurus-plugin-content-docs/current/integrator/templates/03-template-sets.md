@@ -10,7 +10,7 @@ Ein Template-Set bündelt Fallback-Templates, Template-Standardwerte und Framewo
 
 Template-Sets sind der Weg, auf dem phpwcms 2.x fertige Frontends ausliefert. Ein Set enthält vollständige Fallback-Templates für jeden Content Part, die CSS- und JavaScript-Dateien des Frameworks mit ihren Lizenzen sowie optionale Seitenlayout-Presets. Bei einer Neuinstallation erstellt der Einrichtungsassistent die Layout-Templates aus den Presets der ausgewählten Sets, sodass eine neue Website gestaltete Seiten ohne Bearbeitung eines Templates rendert. Ihre eigenen Templates haben immer Vorrang vor Set-Dateien, was Anpassungen von mitgelieferten Dateien trennt und über Updates hinweg absichert.
 
-![Template-Set-Auswahl im Template-Editor](/img/manual/template-sets/01-template-sets.webp)
+![Template-Set-Auswahl im Template-Editor](/img/manual/de/template-sets/01-template-sets.webp)
 
 ## Eingebaute Template-Sets {/* #built-in-template-sets */}
 | Set | Gebündeltes Framework | Hinweise |

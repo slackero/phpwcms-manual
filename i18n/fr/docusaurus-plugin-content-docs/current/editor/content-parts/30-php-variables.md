@@ -8,7 +8,7 @@ sidebar_position: 30
 
 Utilisez la partie de contenu **PHP variables** pour stocker des valeurs personnalisées pour la page. Elle n'affiche rien sur la page ; les scripts du site et les balises de remplacement lisent les valeurs, ce qui permet de définir des options pour chaque article sans modifier le code.
 
-![Bloc PHP variables dans l'éditeur d'article](/img/manual/php-variables/01-editor.webp)
+![Bloc PHP variables dans l'éditeur d'article](/img/manual/fr/php-variables/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.

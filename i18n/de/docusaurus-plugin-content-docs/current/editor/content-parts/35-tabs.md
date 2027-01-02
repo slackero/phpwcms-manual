@@ -8,7 +8,7 @@ sidebar_position: 35
 
 Verwenden Sie den Content Part **Tabs**, um mehrere benannte Abschnitte anzuzeigen, die ohne Neuladen der Seite wechseln, etwa für Produktdetails, Anleitungen oder Fragen. Sie können auch separate Content Parts zu einem Registerkarten- oder Akkordeon-Block gruppieren.
 
-![Tabs-Einstellungen des Content Parts im Artikelersteller](/img/manual/tabs/01-editor.webp)
+![Tabs-Einstellungen des Content Parts im Artikelersteller](/img/manual/de/tabs/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

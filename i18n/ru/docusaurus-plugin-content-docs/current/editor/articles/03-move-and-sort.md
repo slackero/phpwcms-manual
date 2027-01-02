@@ -12,7 +12,7 @@ sidebar_position: 3
 1. Откройте **Articles** в главном меню и выберите **Article center**.
 2. Нажмите **Actions** в строке статьи.
 
-![Меню Actions статьи](/img/manual/move-and-sort/01-article-actions.webp)
+![Меню Actions статьи](/img/manual/ru/move-and-sort/01-article-actions.webp)
 
 3. Выберите **Cut article**, чтобы переместить статью, или **Copy article**, чтобы оставить её на текущем уровне и добавить копию на целевой уровень.
 4. После **Cut article** или **Copy article** на каждой строке уровня появляется кнопка вставки. Нажмите кнопку вставки в строке целевого уровня. Подсказка к ней — **Paste article in structure level**.

@@ -8,7 +8,7 @@ sidebar_position: 22
 
 Użyj części treści **RSS feed**, aby wczytać zewnętrzny kanał RSS lub Atom i wyświetlić tytuł kanału, opis oraz jego elementy. Część treści pozostaje pusta, gdy kanału nie można odczytać.
 
-![Formularz części treści RSS feed](/img/manual/rss-feed/01-editor.webp)
+![Formularz części treści RSS feed](/img/manual/pl/rss-feed/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

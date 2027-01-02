@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Tous les fichiers téléversés sont stockés dans un répertoire de stockage de fichiers sur le serveur. La base de données associe chaque fichier à son nom de stockage. Les valeurs du stockage des fichiers sont des paramètres de configuration. Modifiez-les dans **System → Configuration**, dans les groupes **Paths**, **Content**, **Content defaults** et **Images & media**.
 
-![Le groupe de paramètres Paths sur la page Configuration](/img/manual/file-storage/01-paths.webp)
+![Le groupe de paramètres Paths sur la page Configuration](/img/manual/fr/file-storage/01-paths.webp)
 
 ## Paramètres de stockage {/* #storage-settings */}
 Ouvrez **System → Configuration** et développez **Paths** pour afficher ces paramètres :

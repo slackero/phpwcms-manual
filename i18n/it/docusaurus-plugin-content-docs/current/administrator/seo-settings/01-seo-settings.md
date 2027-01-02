@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Le impostazioni per i motori di ricerca combinano valori di configurazione a livello di sito con campi per pagina su livelli della struttura e articoli. Modifica i valori a livello di sito in **System → Configuration** nel gruppo **URLs & aliases**. Modifica i valori per pagina nel modulo del livello della struttura e nel modulo dell'articolo.
 
-![Il gruppo di impostazioni URLs & aliases nella pagina Configuration](/img/manual/seo-settings/01-urls-aliases.webp)
+![Il gruppo di impostazioni URLs & aliases nella pagina Configuration](/img/manual/it/seo-settings/01-urls-aliases.webp)
 
 ## URL e alias {/* #urls-and-aliases */}
 

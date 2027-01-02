@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Wpisy aktualności to rekordy istniejące niezależnie od artykułów. Tworzysz je i edytujesz na backendowej stronie **News**, a część treści **News** w artykule wyświetla je na liście i otwiera jako strony szczegółów. Te same rekordy zasilają wyszukiwanie, filtry tagów zajawki i kanały RSS.
 
-![Strona News z listą wpisów, filtrami i przyciskiem Create news entry](/img/manual/news-backend/01-news-list.webp)
+![Strona News z listą wpisów, filtrami i przyciskiem Create news entry](/img/manual/pl/news-backend/01-news-list.webp)
 
 ## Zanim zaczniesz {/* #before-you-start */}
 - Twoje konto ma uprawnienie **News**. Zapytaj administratora, gdy wpisu brakuje w menu **Articles**. Zobacz [Użytkownicy i grupy użytkowników](../../administrator/users-usergroups/01-users-and-usergroups.md).
@@ -29,7 +29,7 @@ Strona wyświetla każdy wpis aktualności z tytułem, datą początkową, datą
 | Lista rozwijana liczby elementów na stronę | Liczba wpisów na stronę listy |
 | **Create news entry** | Otwiera pusty formularz aktualności |
 
-![Formularz wpisu aktualności z tytułem, formatem tekstu, datami, tagami i przełącznikami statusu](/img/manual/news-backend/02-news-form.webp)
+![Formularz wpisu aktualności z tytułem, formatem tekstu, datami, tagami i przełącznikami statusu](/img/manual/pl/news-backend/02-news-form.webp)
 
 ## Utwórz lub edytuj wpis aktualności {/* #create-or-edit-a-news-entry */}
 1. Kliknij **Create news entry** lub przycisk edycji w wierszu listy.

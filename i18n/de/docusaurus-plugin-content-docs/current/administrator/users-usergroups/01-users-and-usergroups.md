@@ -10,9 +10,9 @@ Ein Benutzerkonto enthält Zugangsdaten zur Anmeldung und gehört entweder zum F
 
 Öffnen Sie **Admin → User administration**, um Konten zu verwalten, und **Admin → User groups**, um Gruppen zu verwalten.
 
-![Benutzerübersicht mit Backend- und Frontend-Konten](/img/manual/users-and-usergroups/01-users.webp)
+![Benutzerübersicht mit Backend- und Frontend-Konten](/img/manual/de/users-and-usergroups/01-users.webp)
 
-![Die Seite User groups mit der Gruppenübersichtsliste](/img/manual/users-and-usergroups/02-usergroups.webp)
+![Die Seite User groups mit der Gruppenübersichtsliste](/img/manual/de/users-and-usergroups/02-usergroups.webp)
 
 ## Backend- und Frontend-Benutzer {/* #backend-and-frontend-users */}
 Wählen Sie mit **Login section** im Benutzerformular, wo sich das Konto anmelden kann:
@@ -55,9 +55,9 @@ Das Bearbeitungsformular eines bestehenden Benutzers hat vier Tabs. Das Erstellu
 | User groups | Eine Kennzeichnung pro aktiver Gruppe. Grün bedeutet, der Benutzer ist Mitglied, Rot bedeutet nein. Klicken Sie auf eine grüne Kennzeichnung, um den Gruppen-Editor zu öffnen (wenn Sie Mitglied dieser Gruppe sind) |
 | Users online | Die letzten 30 Anmeldezeiten dieses Kontos, die neueste zuerst |
 
-![Benutzer-Bearbeitungsformular mit dem Tab User groups und grünen Mitgliedschaftskennzeichnungen](/img/manual/users-and-usergroups/03-edit-user-groups-tab.webp)
+![Benutzer-Bearbeitungsformular mit dem Tab User groups und grünen Mitgliedschaftskennzeichnungen](/img/manual/de/users-and-usergroups/03-edit-user-groups-tab.webp)
 
-![Benutzer-Bearbeitungsformular mit dem Tab Users online und den letzten Anmeldungen](/img/manual/users-and-usergroups/04-edit-user-log-tab.webp)
+![Benutzer-Bearbeitungsformular mit dem Tab Users online und den letzten Anmeldungen](/img/manual/de/users-and-usergroups/04-edit-user-log-tab.webp)
 
 Der Tab **User groups** ist eine schnelle Übersicht; Mitglieder fügen Sie wie unten beschrieben in **Admin → User groups** hinzu oder entfernen sie.
 

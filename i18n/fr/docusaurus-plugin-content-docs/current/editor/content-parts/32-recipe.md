@@ -8,7 +8,7 @@ sidebar_position: 32
 
 Utilisez la partie de contenu **Recipe** pour stocker une recette avec ingrédients, temps, valeurs nutritionnelles, difficulté et étapes de préparation. Utilisez les mots-clés et les champs pour filtrer ou lister les recettes.
 
-![Paramètres de recette dans l'éditeur d'article](/img/manual/recipe/01-editor.webp)
+![Paramètres de recette dans l'éditeur d'article](/img/manual/fr/recipe/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.

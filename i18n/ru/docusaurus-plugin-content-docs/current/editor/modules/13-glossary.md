@@ -8,7 +8,7 @@ sidebar_position: 13
 
 Модуль глоссария хранит определения терминов и превращает явные теги глоссария в содержимом frontend во всплывающие подсказки. Он также предоставляет часть контента **Plug-in**, которая перечисляет термины глоссария с фильтром по алфавиту. Откройте **Modules** в главном меню и выберите **Glossary**.
 
-![Backend глоссария с кнопкой Create glossary entry, поиском и столбцами Title, Keyword, Tag и Actions](/img/manual/glossary/01-glossary.webp)
+![Backend глоссария с кнопкой Create glossary entry, поиском и столбцами Title, Keyword, Tag и Actions](/img/manual/ru/glossary/01-glossary.webp)
 
 ## Создание записи глоссария {/* #create-a-glossary-entry */}
 1. Откройте **Modules** > **Glossary**.

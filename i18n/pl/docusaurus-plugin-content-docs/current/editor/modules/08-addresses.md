@@ -8,7 +8,7 @@ sidebar_position: 8
 
 Moduł Adresy zarządza rekordami firm i kontaktów w backendzie. Publiczne, aktywne rekordy pojawiają się w filtrowanym lokalizatorze adresów na frontendzie. Otwórz **Modules** w menu głównym i wybierz **phpwcms Addresses**.
 
-![Zarządzanie adresami phpwcms z przyciskiem Add entry, filtrem kraju i listą adresów](/img/manual/addresses/01-addresses.webp)
+![Zarządzanie adresami phpwcms z przyciskiem Add entry, filtrem kraju i listą adresów](/img/manual/pl/addresses/01-addresses.webp)
 
 ## Dodawanie adresu {/* #add-an-address */}
 1. Otwórz **Modules** > **phpwcms Addresses**.

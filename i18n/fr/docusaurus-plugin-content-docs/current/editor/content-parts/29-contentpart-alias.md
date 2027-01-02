@@ -8,7 +8,7 @@ sidebar_position: 29
 
 Utilisez la partie de contenu **Contentpart alias** pour afficher une partie de contenu existante sur un autre article. Elle utilise le même contenu, les modifications de la partie de contenu d'origine apparaissent donc partout où l'alias est utilisé.
 
-![Paramètres de Contentpart alias dans l'éditeur d'article](/img/manual/contentpart-alias/01-editor.webp)
+![Paramètres de Contentpart alias dans l'éditeur d'article](/img/manual/fr/contentpart-alias/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.

@@ -12,7 +12,7 @@ Il menu **Communication** contiene tre voci: **Newsletter**, **Newsletter subscr
 Solo gli utenti super amministratori possono aprire le pagine della newsletter. Il menu **Communication** richiede anche permessi per la newsletter nel tuo gruppo di utenti e mostra solo le voci consentite da quei permessi.
 :::
 
-![Pagina di panoramica della newsletter con il menu Communication, l'elenco vuoto dei numeri e i pulsanti Create new](/img/manual/communication-newsletter/01-newsletter.webp)
+![Pagina di panoramica della newsletter con il menu Communication, l'elenco vuoto dei numeri e i pulsanti Create new](/img/manual/it/communication-newsletter/01-newsletter.webp)
 
 ## Panoramica della newsletter {/* #newsletter-overview */}
 

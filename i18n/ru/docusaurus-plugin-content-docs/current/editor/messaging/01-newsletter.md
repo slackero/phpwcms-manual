@@ -12,7 +12,7 @@ sidebar_position: 1
 Страницы новостной рассылки могут открывать только супер-администраторы. Меню **Communication** также требует прав на новостную рассылку в вашей группе пользователей и показывает только те пункты, которые разрешены этими правами.
 :::
 
-![Обзор новостной рассылки с меню Communication, пустым списком выпусков и кнопками Create new](/img/manual/communication-newsletter/01-newsletter.webp)
+![Обзор новостной рассылки с меню Communication, пустым списком выпусков и кнопками Create new](/img/manual/ru/communication-newsletter/01-newsletter.webp)
 
 ## Обзор новостной рассылки {/* #newsletter-overview */}
 Откройте **Communication** в главном меню и выберите **Newsletter**. Карточка **Overview Newsletter** перечисляет все выпуски в следующих столбцах:

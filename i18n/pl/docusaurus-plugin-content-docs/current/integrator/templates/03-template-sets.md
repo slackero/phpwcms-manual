@@ -10,7 +10,7 @@ Zestaw szablonów pakuje szablony zapasowe, wartości domyślne szablonów i zas
 
 Zestawy szablonów to sposób, w jaki phpwcms 2.x dostarcza gotowe frontendy. Zestaw zawiera kompletne szablony zapasowe dla każdej części treści, pliki CSS i JavaScript frameworka z licencjami oraz opcjonalne ustawienia wstępne layoutu strony. W świeżej instalacji kreator instalacji tworzy szablony layoutu z ustawień wstępnych wybranych zestawów, więc nowa witryna renderuje ostylowane strony bez edycji szablonu. Twoje własne szablony zawsze mają pierwszeństwo przed plikami zestawu, co oddziela dostosowania od dostarczanych plików i chroni je przed aktualizacjami.
 
-![Selektor zestawu szablonów w edytorze szablonów](/img/manual/template-sets/01-template-sets.webp)
+![Selektor zestawu szablonów w edytorze szablonów](/img/manual/pl/template-sets/01-template-sets.webp)
 
 ## Wbudowane zestawy szablonów {/* #built-in-template-sets */}
 | Zestaw | Dołączony framework | Uwagi |

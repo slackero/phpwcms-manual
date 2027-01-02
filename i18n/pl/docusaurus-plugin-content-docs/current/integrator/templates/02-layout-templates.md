@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Layout strony kontroluje, jak frontend składa bloki strony. Przechowuje tryb renderowania, styl kolumn oraz szerokość, kolor, tło i klasę każdego bloku.
 
-![Lista layoutów stron w backendzie phpwcms](/img/manual/layout-templates/01-page-layout.webp)
+![Lista layoutów stron w backendzie phpwcms](/img/manual/pl/layout-templates/01-page-layout.webp)
 
 ## Otwarcie listy layoutów stron {/* #open-the-page-layout-list */}
 1. W backendzie otwórz **Design** → **Page layout**.

@@ -15,7 +15,7 @@ Usa la parte de contenido **Multimedia** para insertar un archivo de vídeo o au
 3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
 4. Rellena el formulario y haz clic en **Save & close**.
 
-![Formulario de la parte de contenido Multimedia con opciones de tipo de medio, reproductor y origen](/img/manual/multimedia/01-editor.webp)
+![Formulario de la parte de contenido Multimedia con opciones de tipo de medio, reproductor y origen](/img/manual/es/multimedia/01-editor.webp)
 
 ## Campos {/* #fields */}
 

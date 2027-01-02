@@ -8,7 +8,7 @@ sidebar_position: 3
 
 Вкладка **Orders** перечисляет все открытые заказы модуля **Shop/Products**. Откройте заказ, чтобы увидеть адрес клиента, заказанные товары, суммы, выбранный способ оплаты и оба сохранённых письма о заказе. Эта вкладка открывается первой при выборе **Modules** > **Shop/Products**.
 
-![Страница Shop/Products с открытой вкладкой Orders и пустым списком заказов](/img/manual/shop-ordering/01-orders.webp)
+![Страница Shop/Products с открытой вкладкой Orders и пустым списком заказов](/img/manual/ru/shop-ordering/01-orders.webp)
 
 ## Просмотр и обработка заказов {/* #view-and-handle-orders */}
 1. Откройте **Modules** > **Shop/Products**. Активна вкладка **Orders**.

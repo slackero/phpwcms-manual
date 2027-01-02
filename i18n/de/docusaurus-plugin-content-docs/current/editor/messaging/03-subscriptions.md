@@ -12,7 +12,7 @@ Abonnement-Listen gruppieren Newsletter-Empfänger, zum Beispiel eine Liste pro 
 Nur Super-Admin-Benutzer können die Seite öffnen. Das Menü **Communication** benötigt außerdem Newsletter-Berechtigungen in Ihrer Benutzergruppe.
 :::
 
-![Übersicht der Newsletter-Abonnements mit leerer Liste und Schaltflächen Create new mailing list](/img/manual/communication-subscriptions/01-subscriptions.webp)
+![Übersicht der Newsletter-Abonnements mit leerer Liste und Schaltflächen Create new mailing list](/img/manual/de/communication-subscriptions/01-subscriptions.webp)
 
 ## Abonnement-Liste {/* #subscription-list */}
 Die Karte **Overview Newsletter subscriptions** listet jede Liste. Wenn noch keine Abonnement-Liste existiert, bleibt die Karte leer.

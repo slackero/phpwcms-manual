@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Jede Ebenenzeile im Strukturbaum hat ein Menü **Actions**. Verwenden Sie es, um Ebenen und Artikel hinzuzufügen, Ebenen neu anzuordnen oder zu kopieren und sie zu löschen.
 
-![Menü Actions einer Strukturebene](/img/manual/level-actions/01-actions-menu.webp)
+![Menü Actions einer Strukturebene](/img/manual/de/level-actions/01-actions-menu.webp)
 
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.
 2. Klicken Sie auf **Actions** in der Zeile der Ebene, mit der Sie arbeiten möchten.
@@ -31,7 +31,7 @@ Sortierbefehle funktionieren nur, wenn die Ebene einen Nachbarn in dieser Richtu
 ## Strukturebene bearbeiten {/* #edit-a-structure-level */}
 Klicken Sie auf die Stift-Schaltfläche, um das Ebenenformular zu öffnen.
 
-![Formular der Strukturebene](/img/manual/level-actions/02-level-form.webp)
+![Formular der Strukturebene](/img/manual/de/level-actions/02-level-form.webp)
 
 Die Kopfzeile des Formulars zeigt die übergeordnete Ebene, zum Beispiel **Site structure (Child of): Home**. Die häufigsten Felder:
 

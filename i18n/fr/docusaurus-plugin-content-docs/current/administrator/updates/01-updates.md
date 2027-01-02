@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Utilisez **System → System Update** pour rechercher une nouvelle version de phpwcms et l'appliquer. La page affiche la version installée, la dernière version disponible, les notes de version, l'historique des mises à jour et les actions de restauration.
 
-![La page System Update avec les versions installée et disponible](/img/manual/updates/01-system-update.webp)
+![La page System Update avec les versions installée et disponible](/img/manual/fr/updates/01-system-update.webp)
 
 ## Avant de mettre à jour {/* #before-you-update */}
 Sauvegardez votre base de données et vos fichiers avant chaque mise à jour. Conservez les deux sauvegardes en dehors du serveur web.

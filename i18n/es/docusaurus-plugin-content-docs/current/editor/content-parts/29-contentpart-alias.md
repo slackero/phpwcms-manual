@@ -8,7 +8,7 @@ sidebar_position: 29
 
 Usa la parte de contenido **Contentpart alias** para mostrar una parte de contenido existente en otro artículo. Usa el mismo contenido, así que los cambios en la parte de contenido original aparecen en todos los lugares donde se usa el alias.
 
-![Ajustes de Contentpart alias en el editor de artículos](/img/manual/contentpart-alias/01-editor.webp)
+![Ajustes de Contentpart alias en el editor de artículos](/img/manual/es/contentpart-alias/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 

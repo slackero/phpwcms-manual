@@ -8,7 +8,7 @@ sidebar_position: 1
 
 **Admin → File categories** definisce le categorie di parole chiave e le chiavi che compaiono come elenchi **Keywords** nel modulo di caricamento file, nel modulo di modifica file e nel modulo di acquisizione FTP. Ogni categoria contiene un numero qualsiasi di chiavi; gli editori scelgono una chiave per categoria per ogni file.
 
-![La pagina File categories con l'albero delle categorie e un modulo di categoria](/img/manual/file-categories/01-file-categories.webp)
+![La pagina File categories con l'albero delle categorie e un modulo di categoria](/img/manual/it/file-categories/01-file-categories.webp)
 
 ## Prima di iniziare {/* #before-you-start */}
 

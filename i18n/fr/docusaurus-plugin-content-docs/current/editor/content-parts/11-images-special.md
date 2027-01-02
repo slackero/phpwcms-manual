@@ -14,7 +14,7 @@ Utilisez la partie de contenu **Images special** pour afficher une galerie où c
 3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
 4. Remplissez le formulaire et cliquez sur **Save & close**.
 
-![Formulaire de la partie de contenu Images special avec les options globales et les entrées d'image](/img/manual/images-special/01-editor.webp)
+![Formulaire de la partie de contenu Images special avec les options globales et les entrées d'image](/img/manual/fr/images-special/01-editor.webp)
 
 ## Champs {/* #fields */}
 | Champ | Rôle |

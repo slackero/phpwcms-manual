@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms formatuje tekst za pomocą reguł zwykłego tekstu, MarkDown lub Textile. Zwykły tekst obsługuje podstawowe tagi BBCode. Własne pola wybierają własny tryb renderowania, a analiza języka obsługuje tekst wielojęzyczny.
 
-![Edytor części treści zwykłego tekstu w backendzie phpwcms](/img/manual/text-formatting/01-plaintext-editor.webp)
+![Edytor części treści zwykłego tekstu w backendzie phpwcms](/img/manual/pl/text-formatting/01-plaintext-editor.webp)
 
 ## Część treści zwykłego tekstu {/* #plain-text-content-part */}
 1. Dodaj część treści **Plain text** do artykułu.

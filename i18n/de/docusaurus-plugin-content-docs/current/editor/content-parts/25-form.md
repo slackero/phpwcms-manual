@@ -8,7 +8,7 @@ sidebar_position: 25
 
 Verwenden Sie den Content Part **Form**, um ein Formular aus konfigurierbaren Feldern zu erstellen. phpwcms prüft die Eingaben, mailt die Werte an einen oder mehrere Empfänger und kann jede Übermittlung zum Download speichern.
 
-![Das Formular des Content Parts Form](/img/manual/form/01-editor.webp)
+![Das Formular des Content Parts Form](/img/manual/de/form/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

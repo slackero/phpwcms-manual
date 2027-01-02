@@ -10,7 +10,7 @@ Verwenden Sie den Content Part **News**, um News-Datensätze im Frontend aufzuli
 
 Die Datensätze selbst werden auf der Backend-Seite **Articles → News** erstellt und bearbeitet. Siehe [News-Einträge verwalten](../news/01-manage-news.md) für Eintragsfelder, Tags, Daten und Statusschalter.
 
-![Das Formular des Content Parts News](/img/manual/news/01-editor.webp)
+![Das Formular des Content Parts News](/img/manual/de/news/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

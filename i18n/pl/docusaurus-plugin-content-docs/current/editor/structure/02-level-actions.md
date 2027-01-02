@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Każdy wiersz poziomu w drzewie struktury ma menu **Actions**. Użyj go, aby dodawać poziomy i artykuły, zmieniać kolejność lub kopiować poziomy oraz je usuwać.
 
-![Menu Actions poziomu struktury](/img/manual/level-actions/01-actions-menu.webp)
+![Menu Actions poziomu struktury](/img/manual/pl/level-actions/01-actions-menu.webp)
 
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.
 2. Kliknij **Actions** w wierszu poziomu, z którym chcesz pracować.
@@ -31,7 +31,7 @@ Polecenia sortowania działają tylko wtedy, gdy poziom ma sąsiada w danym kier
 ## Edytuj poziom struktury {/* #edit-a-structure-level */}
 Kliknij przycisk ołówka, aby otworzyć formularz poziomu.
 
-![Formularz poziomu struktury](/img/manual/level-actions/02-level-form.webp)
+![Formularz poziomu struktury](/img/manual/pl/level-actions/02-level-form.webp)
 
 Nagłówek formularza pokazuje poziom nadrzędny, na przykład **Site structure (Child of): Home**. Najczęstsze pola:
 

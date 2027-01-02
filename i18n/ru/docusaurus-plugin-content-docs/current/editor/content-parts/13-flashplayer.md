@@ -14,7 +14,7 @@ sidebar_position: 13
 3. Выберите тип контента в раскрывающемся списке и нажмите **Add new content part**.
 4. Заполните форму и нажмите **Save & close**.
 
-![Форма типа контента HTML5/Flash media player с источниками форматов и настройками плеера](/img/manual/flashplayer/01-editor.webp)
+![Форма типа контента HTML5/Flash media player с источниками форматов и настройками плеера](/img/manual/ru/flashplayer/01-editor.webp)
 
 ## Поля {/* #fields */}
 | Поле | Назначение |

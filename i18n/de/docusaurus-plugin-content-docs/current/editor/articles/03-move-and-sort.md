@@ -12,7 +12,7 @@ Sie können Artikel und Ebenen verschieben, ohne deren Inhalt zu bearbeiten. Sor
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.
 2. Klicken Sie auf **Actions** in der Artikelzeile.
 
-![Menü Actions eines Artikels](/img/manual/move-and-sort/01-article-actions.webp)
+![Menü Actions eines Artikels](/img/manual/de/move-and-sort/01-article-actions.webp)
 
 3. Wählen Sie **Cut article**, um den Artikel zu verschieben, oder **Copy article**, um ihn in seiner aktuellen Ebene zu belassen und eine Kopie in der Zielebene hinzuzufügen.
 4. Nach **Cut article** oder **Copy article** erscheint in jeder Ebenenzeile eine Einfügen-Schaltfläche. Klicken Sie auf die Einfügen-Schaltfläche in der Zeile der Zielebene. Ihr Tooltip lautet **Paste article in structure level**.

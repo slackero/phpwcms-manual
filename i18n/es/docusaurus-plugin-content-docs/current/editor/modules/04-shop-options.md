@@ -8,7 +8,7 @@ sidebar_position: 4
 
 La pestaña **Preferences** contiene todos los ajustes compartidos del módulo Shop/Products: moneda, tipos de IVA, direcciones de correo, tramos de envío, recargos, descuentos, métodos de pago, condiciones y acceso API. Abre **Modules** > **Shop/Products** y elige la pestaña **Preferences**.
 
-![Pestaña Preferences con ajustes de moneda, IVA, envío, descuentos, métodos de pago y condiciones](/img/manual/shop-options/01-preferences.webp)
+![Pestaña Preferences con ajustes de moneda, IVA, envío, descuentos, métodos de pago y condiciones](/img/manual/es/shop-options/01-preferences.webp)
 
 ## Editar preferencias {/* #edit-preferences */}
 

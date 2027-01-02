@@ -8,7 +8,7 @@ sidebar_position: 3
 
 Страница множественной загрузки файлов загружает много файлов в центр файлов за один раз. Перетащите файлы в dropzone или скопируйте их на сервер по FTP. Затем отметьте файлы в списке и примите их в центр файлов.
 
-![Страница множественной загрузки с dropzone и списком приёма файлов по FTP](/img/manual/multiple-upload/01-multiple-upload.webp)
+![Страница множественной загрузки с dropzone и списком приёма файлов по FTP](/img/manual/ru/multiple-upload/01-multiple-upload.webp)
 
 Откройте **Files** в главном меню и выберите **Multiple file upload**. Страница содержит две карточки: **Multiple file upload** и **Select previously uploaded files**.
 

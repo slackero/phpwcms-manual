@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Ihr Profil enthält Ihre eigenen Kontoeinstellungen und gilt nur für Ihre Backend-Sitzung. Öffnen Sie es über das Benutzersymbol in der Backend-Kopfzeile.
 
-![Profilseite mit Karte für Anmeldedaten und Content-Part-Auswahl](/img/manual/profile/01-profile.webp)
+![Profilseite mit Karte für Anmeldedaten und Content-Part-Auswahl](/img/manual/de/profile/01-profile.webp)
 
 ## Kontoeinstellungen {/* #account-settings */}
 1. Öffnen Sie **Profile** über das Benutzersymbol in der Kopfzeile.

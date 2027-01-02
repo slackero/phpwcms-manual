@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Макет страницы определяет, как фронтенд собирает блоки страницы. Он хранит режим рендеринга, стиль колонок, а также ширину, цвет, фон и класс каждого блока.
 
-![Список макетов страниц в бэкенде phpwcms](/img/manual/layout-templates/01-page-layout.webp)
+![Список макетов страниц в бэкенде phpwcms](/img/manual/ru/layout-templates/01-page-layout.webp)
 
 ## Открытие списка макетов страниц {/* #open-the-page-layout-list */}
 1. В бэкенде откройте **Design** → **Page layout**.

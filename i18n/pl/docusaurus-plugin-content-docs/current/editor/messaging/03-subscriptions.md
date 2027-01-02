@@ -12,7 +12,7 @@ Listy subskrypcji grupują odbiorców newslettera, na przykład po jednej liści
 Tylko użytkownicy z uprawnieniami superadministratora mogą otworzyć stronę. Menu **Communication** również wymaga uprawnień do newslettera w Twojej grupie użytkowników.
 :::
 
-![Przegląd subskrypcji newslettera z pustą listą i przyciskami Create new mailing list](/img/manual/communication-subscriptions/01-subscriptions.webp)
+![Przegląd subskrypcji newslettera z pustą listą i przyciskami Create new mailing list](/img/manual/pl/communication-subscriptions/01-subscriptions.webp)
 
 ## Lista subskrypcji {/* #subscription-list */}
 Karta **Overview Newsletter subscriptions** wyświetla każdą listę. Gdy nie istnieje jeszcze żadna lista subskrypcji, karta pozostaje pusta.

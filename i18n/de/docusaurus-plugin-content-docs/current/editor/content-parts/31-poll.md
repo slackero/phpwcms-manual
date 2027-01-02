@@ -8,7 +8,7 @@ sidebar_position: 31
 
 Verwenden Sie den Content Part **Poll**, um eine Einfachauswahl-Abstimmung hinzuzufügen. Besucher wählen eine Option aus und senden sie ab, dann sehen sie die Ergebnisse als Prozentbalken; jeder Besucher kann einmal pro IP-Adresse abstimmen.
 
-![Umfrageeinstellungen im Artikelersteller](/img/manual/poll/01-editor.webp)
+![Umfrageeinstellungen im Artikelersteller](/img/manual/de/poll/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

@@ -8,7 +8,7 @@ sidebar_position: 7
 
 Используйте часть контента **Link & email**, чтобы вывести одну ссылку на странице. Ссылка может быть внешним URL или адресом электронной почты, причём текст ссылки и её целевой адрес совпадают, поэтому внешний URL отображается как собственный адрес.
 
-![Форма части контента Link & email с полями Direct link и Target](/img/manual/link-email/01-editor.webp)
+![Форма части контента Link & email с полями Direct link и Target](/img/manual/ru/link-email/01-editor.webp)
 
 ## Добавление части контента {/* #add-this-content-part */}
 1. Откройте **Articles** в главном меню и выберите **Article center**.

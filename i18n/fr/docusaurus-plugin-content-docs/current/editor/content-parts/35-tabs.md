@@ -8,7 +8,7 @@ sidebar_position: 35
 
 Utilisez la partie de contenu **Tabs** pour afficher plusieurs sections titrées qui changent sans recharger la page, pour des détails de produit, des instructions ou des questions. Vous pouvez aussi regrouper des parties de contenu distinctes dans un bloc d'onglets ou d'accordéon.
 
-![Paramètres de la partie de contenu Tabs dans l'éditeur d'article](/img/manual/tabs/01-editor.webp)
+![Paramètres de la partie de contenu Tabs dans l'éditeur d'article](/img/manual/fr/tabs/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.

@@ -8,7 +8,7 @@ sidebar_position: 21
 
 Verwenden Sie den Content Part **Sitemap**, um die Strukturebenen unterhalb einer Startebene zu durchlaufen und als verschachtelte Liste auszugeben. Sie können die für die Sitemap markierten Artikel jeder Ebene hinzufügen.
 
-![Das Formular des Content Parts Sitemap](/img/manual/sitemap/01-editor.webp)
+![Das Formular des Content Parts Sitemap](/img/manual/de/sitemap/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

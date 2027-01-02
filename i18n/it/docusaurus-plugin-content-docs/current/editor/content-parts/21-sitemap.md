@@ -8,7 +8,7 @@ sidebar_position: 21
 
 Usa il content part **Sitemap** per percorrere i livelli della struttura sotto un livello iniziale e stamparli come elenco annidato. Puoi aggiungere gli articoli contrassegnati per la sitemap di ogni livello.
 
-![Modulo del content part Sitemap](/img/manual/sitemap/01-editor.webp)
+![Modulo del content part Sitemap](/img/manual/it/sitemap/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Własna część treści (Custom Content Part) to wielokrotnego użytku struktura danych, którą redaktorzy wypełniają przez część treści **Custom CP**. Jako administrator tworzysz definicję w **Design → Custom Content Parts**: nadajesz jej nazwę, wybierasz, czy pokazuje jeden rekord czy listę, i definiujesz pola. Jako integrator projektujesz wyjście w pliku szablonu albo zaczynasz od wygenerowanego szablonu startowego.
 
-![Lista Custom Content Parts w menu Design](/img/manual/custom-content-parts/01-list.webp)
+![Lista Custom Content Parts w menu Design](/img/manual/pl/custom-content-parts/01-list.webp)
 
 ## Zanim zaczniesz {/* #before-you-start */}
 - Jesteś zalogowany na konto z uprawnieniem **Custom Content Parts**. Zobacz [Użytkownicy i grupy użytkowników](../users-usergroups/01-users-and-usergroups.md).
@@ -29,7 +29,7 @@ Lista pokazuje też definicje pochodzące z innych źródeł, których nie możn
 Wpisy tylko do odczytu pokazują **Read-only (File)** zamiast przycisków działań.
 
 ## Ustawienia definicji {/* #definition-settings */}
-![Edycja definicji Team Members z tabelą pól i przełącznikiem szablonu startowego](/img/manual/custom-content-parts/02-edit.webp)
+![Edycja definicji Team Members z tabelą pól i przełącznikiem szablonu startowego](/img/manual/pl/custom-content-parts/02-edit.webp)
 
 | Pole | Przeznaczenie |
 | --- | --- |

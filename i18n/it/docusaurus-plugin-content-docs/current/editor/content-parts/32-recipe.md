@@ -8,7 +8,7 @@ sidebar_position: 32
 
 Usa il content part **Recipe** per memorizzare una ricetta con ingredienti, tempi, valori nutrizionali, difficoltà e passaggi di preparazione. Usa le parole chiave e i campi per filtrare o elencare ricette.
 
-![Impostazioni Recipe nell'editor degli articoli](/img/manual/recipe/01-editor.webp)
+![Impostazioni Recipe nell'editor degli articoli](/img/manual/it/recipe/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

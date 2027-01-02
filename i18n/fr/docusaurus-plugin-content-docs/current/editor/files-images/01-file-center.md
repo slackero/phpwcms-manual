@@ -11,7 +11,7 @@ Le centre de fichiers contient chaque fichier et dossier téléversé sur votre 
 ## Avant de commencer {/* #before-you-start */}
 - Vous êtes connecté au backend avec accès à **Files** dans le menu principal. Voir [Se connecter au backend](../../getting-started/02-login.md).
 
-![Centre de fichiers avec les onglets Private files, Public files, Search et Trash can](/img/manual/file-center/01-file-center.webp)
+![Centre de fichiers avec les onglets Private files, Public files, Search et Trash can](/img/manual/fr/file-center/01-file-center.webp)
 
 ## Onglets {/* #tabs */}
 | Onglet | Rôle |

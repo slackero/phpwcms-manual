@@ -14,7 +14,7 @@ Utilisez la partie de contenu **Images** pour afficher une galerie d'images du c
 3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
 4. Remplissez le formulaire et cliquez sur **Save & close**.
 
-![Formulaire de la partie de contenu Images avec la liste d'images et les options de galerie](/img/manual/images/01-editor.webp)
+![Formulaire de la partie de contenu Images avec la liste d'images et les options de galerie](/img/manual/fr/images/01-editor.webp)
 
 ## Champs {/* #fields */}
 | Champ | Rôle |

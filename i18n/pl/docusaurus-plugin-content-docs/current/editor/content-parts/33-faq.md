@@ -8,7 +8,7 @@ sidebar_position: 33
 
 Użyj części treści **FAQ**, aby wyświetlić jedno pytanie z odpowiedzią, i dodaj po jednej części treści FAQ na pytanie, aby zbudować listę. Dostępne layouty mogą wyświetlać wpisy jako karty albo jako zwijane akordeony.
 
-![Ustawienia FAQ w edytorze artykułu](/img/manual/faq/01-editor.webp)
+![Ustawienia FAQ w edytorze artykułu](/img/manual/pl/faq/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms generuje przeskalowane i przycięte obrazy na żądanie z przesłanych oryginałów. Silnik grafiki i jakość wyjścia są ustawieniami konfiguracji. Edytuj je w **System → Configuration** w grupie **Images & media**.
 
-![Grupa ustawień Images & media na stronie Configuration](/img/manual/image-processing/01-images-media.webp)
+![Grupa ustawień Images & media na stronie Configuration](/img/manual/pl/image-processing/01-images-media.webp)
 
 ## Ustawienia główne {/* #core-settings */}
 Otwórz **System → Configuration** i rozwiń **Images & media**:

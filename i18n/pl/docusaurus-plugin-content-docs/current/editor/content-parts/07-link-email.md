@@ -8,7 +8,7 @@ sidebar_position: 7
 
 Użyj części treści **Link & email**, aby wyświetlić na stronie jedno łącze. Łącze może być zewnętrznym adresem URL lub adresem e-mail, a tekst łącza i jego cel mają tę samą wartość, więc zewnętrzny adres URL jest pokazywany jako własny adres.
 
-![Formularz części treści Link & email z polami Direct link i Target](/img/manual/link-email/01-editor.webp)
+![Formularz części treści Link & email z polami Direct link i Target](/img/manual/pl/link-email/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

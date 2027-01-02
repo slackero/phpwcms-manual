@@ -12,7 +12,7 @@ Usa la parte de contenido **Email form generator [old]** para crear un formulari
 Esta parte de contenido está obsoleta. Usa [Form](25-form.md) para formularios nuevos.
 :::
 
-![Formulario de la parte de contenido Email form generator (old)](/img/manual/email-form-old/01-editor.webp)
+![Formulario de la parte de contenido Email form generator (old)](/img/manual/es/email-form-old/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 

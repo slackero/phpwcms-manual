@@ -11,7 +11,7 @@ L'arborescence de structure montre comment votre site web est organisé : la pag
 ## Avant de commencer {/* #before-you-start */}
 - Vous êtes connecté au backend et avez accès à **Articles** dans le menu principal. Voir [Se connecter au backend](../../getting-started/02-login.md).
 
-![Centre d'articles avec l'arborescence de structure développée](/img/manual/structure-tree/01-structure-tree.webp)
+![Centre d'articles avec l'arborescence de structure développée](/img/manual/fr/structure-tree/01-structure-tree.webp)
 
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.
 2. Le panneau **Site structure and article list** liste chaque niveau sous forme de ligne de dossier. La ligne du haut est la page d'accueil.

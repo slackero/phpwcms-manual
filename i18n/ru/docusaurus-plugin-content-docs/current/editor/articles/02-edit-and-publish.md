@@ -17,7 +17,7 @@ sidebar_position: 2
 3. Нажмите кнопку с карандашом в строке статьи, чтобы открыть **Edit article**. Ссылка с заголовком статьи открывает предварительный просмотр во внешнем интерфейсе.
    В заголовке **Edit article** нажмите заголовок статьи или кнопку с карандашом, чтобы открыть основные сведения.
 
-![Статья с одной частью контента Plain text](/img/manual/edit-and-publish/01-article-stack.webp)
+![Статья с одной частью контента Plain text](/img/manual/ru/edit-and-publish/01-article-stack.webp)
 
 Страница **Edit article** в верхней части показывает информацию о статье: псевдоним, категорию, значки состояния, автора, даты, значение сортировки и приоритет.
 
@@ -38,7 +38,7 @@ sidebar_position: 2
 
 Поле **Keywords** на вкладке **Meta data** — это список через запятую с подсказками. При вводе предлагаются существующие теги из общего пула категорий (статьи, файлы, новости, календарь); каждый термин подтверждайте клавишей табуляции. Ключевые слова статьи используются в фильтре тегов части контента **Teaser/link article**. См. [Teaser/link article](../content-parts/17-teaser-link-article.md) и [Загрузка файлов](../files-images/02-upload-files.md#keywords-versus-tags).
 
-![Вкладка Settings статьи](/img/manual/edit-and-publish/02-settings-tab.webp)
+![Вкладка Settings статьи](/img/manual/ru/edit-and-publish/02-settings-tab.webp)
 
 На вкладке **Settings**:
 

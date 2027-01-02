@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Используйте страницу входа, чтобы войти в бэкенд phpwcms. После входа вы увидите панель управления бэкенда.
 
-![Страница входа в бэкенд phpwcms](/img/manual/login/01-login.webp)
+![Страница входа в бэкенд phpwcms](/img/manual/ru/login/01-login.webp)
 
 1. Откройте `http://<your-site>/login.php` в браузере.
 2. Введите **Username** и **Password**.

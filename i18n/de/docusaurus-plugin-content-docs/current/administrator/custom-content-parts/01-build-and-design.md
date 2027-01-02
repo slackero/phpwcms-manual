@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Ein Custom Content Part ist eine wiederverwendbare Datenstruktur, die Redakteure über den Content Part **Custom CP** ausfüllen. Als Administrator erstellen Sie die Definition in **Design → Custom Content Parts**: Sie benennen sie, wählen, ob sie einen Datensatz oder eine Liste anzeigt, und definieren die Felder. Als Integrator gestalten Sie die Ausgabe in einer Template-Datei oder beginnen mit dem generierten Boilerplate.
 
-![Die Liste der Custom Content Parts im Menü Design](/img/manual/custom-content-parts/01-list.webp)
+![Die Liste der Custom Content Parts im Menü Design](/img/manual/de/custom-content-parts/01-list.webp)
 
 ## Bevor Sie beginnen {/* #before-you-start */}
 - Sie sind mit einem Konto angemeldet, das die Berechtigung **Custom Content Parts** besitzt. Siehe [Benutzer und Benutzergruppen](../users-usergroups/01-users-and-usergroups.md).
@@ -29,7 +29,7 @@ Die Liste zeigt außerdem Definitionen, die von anderer Stelle stammen und im Ba
 Schreibgeschützte Einträge zeigen **Read-only (File)** statt Aktionsschaltflächen.
 
 ## Einstellungen der Definition {/* #definition-settings */}
-![Bearbeiten der Definition Team Members mit Feldtabelle und Schalter für Starter-Template](/img/manual/custom-content-parts/02-edit.webp)
+![Bearbeiten der Definition Team Members mit Feldtabelle und Schalter für Starter-Template](/img/manual/de/custom-content-parts/02-edit.webp)
 
 | Feld | Zweck |
 | --- | --- |

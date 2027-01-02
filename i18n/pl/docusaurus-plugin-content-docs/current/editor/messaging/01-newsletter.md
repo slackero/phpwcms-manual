@@ -12,7 +12,7 @@ Menu **Communication** zawiera trzy pozycje: **Newsletter**, **Newsletter subscr
 Tylko użytkownicy z uprawnieniami superadministratora mogą otwierać strony newslettera. Menu **Communication** również wymaga uprawnień do newslettera w Twojej grupie użytkowników i pokazuje tylko pozycje dozwolone przez te uprawnienia.
 :::
 
-![Strona przeglądu newslettera z menu Communication, pustą listą wydań i przyciskami Create new](/img/manual/communication-newsletter/01-newsletter.webp)
+![Strona przeglądu newslettera z menu Communication, pustą listą wydań i przyciskami Create new](/img/manual/pl/communication-newsletter/01-newsletter.webp)
 
 ## Przegląd newslettera {/* #newsletter-overview */}
 Otwórz **Communication** w menu głównym i wybierz **Newsletter**. Karta **Overview Newsletter** wyświetla wszystkie wydania z tymi kolumnami:

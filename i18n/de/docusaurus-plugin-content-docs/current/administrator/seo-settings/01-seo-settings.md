@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Die Suchmaschineneinstellungen verbinden websiteweite Konfigurationswerte mit Seitenfeldern auf Strukturebenen und Artikeln. Bearbeiten Sie websiteweite Werte in **System → Configuration** in der Gruppe **URLs & aliases**. Bearbeiten Sie Werte pro Seite im Formular der Strukturebene und im Artikelformular.
 
-![Die Einstellungsgruppe URLs & aliases auf der Seite Configuration](/img/manual/seo-settings/01-urls-aliases.webp)
+![Die Einstellungsgruppe URLs & aliases auf der Seite Configuration](/img/manual/de/seo-settings/01-urls-aliases.webp)
 
 ## URLs und Aliasse {/* #urls-and-aliases */}
 Öffnen Sie **System → Configuration** und klappen Sie **URLs & aliases** auf:

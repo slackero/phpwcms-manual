@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms formatta il testo con regole di testo semplice, MarkDown o Textile. Il testo semplice supporta i tag BBCode di base. I campi personalizzati scelgono la propria modalità di rendering e l'analisi delle lingue gestisce il testo multilingue.
 
-![Editor del content part Plain text nel backend di phpwcms](/img/manual/text-formatting/01-plaintext-editor.webp)
+![Editor del content part Plain text nel backend di phpwcms](/img/manual/it/text-formatting/01-plaintext-editor.webp)
 
 ## Content part Plain text {/* #plain-text-content-part */}
 

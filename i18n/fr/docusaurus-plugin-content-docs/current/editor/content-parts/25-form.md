@@ -8,7 +8,7 @@ sidebar_position: 25
 
 Utilisez la partie de contenu **Form** pour construire un formulaire à partir de champs configurables. phpwcms vérifie la saisie, envoie les valeurs par e-mail à un ou plusieurs destinataires et peut stocker chaque soumission pour téléchargement.
 
-![Formulaire de la partie de contenu Form](/img/manual/form/01-editor.webp)
+![Formulaire de la partie de contenu Form](/img/manual/fr/form/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.

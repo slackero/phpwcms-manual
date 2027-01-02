@@ -8,7 +8,7 @@ sidebar_position: 1
 
 El modo whitelabel sustituye el nombre y la identidad de phpwcms en el backend por tu propia marca. Requiere una clave de licencia válida y firmada. Sin una clave válida, la instalación mantiene la marca estándar de phpwcms.
 
-![El grupo de ajustes White Label Branding en la página Configuration](/img/manual/whitelabel/01-whitelabel.webp)
+![El grupo de ajustes White Label Branding en la página Configuration](/img/manual/es/whitelabel/01-whitelabel.webp)
 
 ## Requisitos {/* #requirements */}
 

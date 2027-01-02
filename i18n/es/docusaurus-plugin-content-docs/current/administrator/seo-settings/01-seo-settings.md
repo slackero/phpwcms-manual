@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Los ajustes de motores de búsqueda combinan valores de configuración del sitio con campos por página en niveles de estructura y artículos. Edita los valores del sitio en **System → Configuration**, en el grupo **URLs & aliases**. Edita los valores por página en el formulario del nivel de estructura y en el formulario del artículo.
 
-![El grupo de ajustes URLs & aliases en la página Configuration](/img/manual/seo-settings/01-urls-aliases.webp)
+![El grupo de ajustes URLs & aliases en la página Configuration](/img/manual/es/seo-settings/01-urls-aliases.webp)
 
 ## URL y alias {/* #urls-and-aliases */}
 

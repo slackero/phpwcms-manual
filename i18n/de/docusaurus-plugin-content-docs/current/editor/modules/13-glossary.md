@@ -8,7 +8,7 @@ sidebar_position: 13
 
 Das Modul Glossar speichert Begriffserklärungen und verwandelt explizite Glossar-Tags in Frontend-Inhalten in Tooltips. Es stellt außerdem einen Content Part **Plug-in** bereit, der Glossarbegriffe mit einem Alphabet-Filter auflistet. Öffnen Sie **Modules** im Hauptmenü und wählen Sie **Glossary**.
 
-![Backend von Glossar mit der Schaltfläche Create glossary entry, Suche und den Spalten Title, Keyword, Tag und Actions](/img/manual/glossary/01-glossary.webp)
+![Backend von Glossar mit der Schaltfläche Create glossary entry, Suche und den Spalten Title, Keyword, Tag und Actions](/img/manual/de/glossary/01-glossary.webp)
 
 ## Glossareintrag erstellen {/* #create-a-glossary-entry */}
 1. Öffnen Sie **Modules** > **Glossary**.

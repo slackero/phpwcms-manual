@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms 2.x renderiza cada página en cada petición. No hay ninguna tabla de caché de página completa en la base de datos ni ninguna tabla `phpwcms_cache`. Los ajustes de caché de **System → Configuration** controlan las cabeceras HTTP y los tiempos de espera, no copias almacenadas de páginas.
 
-![El grupo de ajustes Cache en la página Configuration](/img/manual/cache-performance/01-cache.webp)
+![El grupo de ajustes Cache en la página Configuration](/img/manual/es/cache-performance/01-cache.webp)
 
 ## Ajustes de caché {/* #cache-settings */}
 Abre **System → Configuration** y despliega **Cache**:

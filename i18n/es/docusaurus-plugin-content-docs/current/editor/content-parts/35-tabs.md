@@ -8,7 +8,7 @@ sidebar_position: 35
 
 Usa la parte de contenido **Tabs** para mostrar varias secciones con título que cambian sin recargar la página, para detalles de productos, instrucciones o preguntas. También puedes agrupar partes de contenido separadas en un bloque de pestañas o acordeón.
 
-![Ajustes de la parte de contenido Tabs en el editor de artículos](/img/manual/tabs/01-editor.webp)
+![Ajustes de la parte de contenido Tabs en el editor de artículos](/img/manual/es/tabs/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 

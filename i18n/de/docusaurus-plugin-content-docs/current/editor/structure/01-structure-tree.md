@@ -11,7 +11,7 @@ Der Strukturbaum zeigt, wie Ihre Website organisiert ist: die Startseite oben, I
 ## Bevor Sie beginnen {/* #before-you-start */}
 - Sie sind im Backend angemeldet und haben Zugriff auf **Articles** im Hauptmenü. Siehe [Am Backend anmelden](../../getting-started/02-login.md).
 
-![Artikelzentrum mit aufgeklapptem Strukturbaum](/img/manual/structure-tree/01-structure-tree.webp)
+![Artikelzentrum mit aufgeklapptem Strukturbaum](/img/manual/de/structure-tree/01-structure-tree.webp)
 
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.
 2. Das Panel **Site structure and article list** listet jede Ebene als Ordnerzeile auf. Die Zeile oben ist die Startseite.

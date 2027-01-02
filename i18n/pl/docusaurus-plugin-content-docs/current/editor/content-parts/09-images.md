@@ -14,7 +14,7 @@ Użyj części treści **Images**, aby wyświetlić galerię obrazów z centrum 
 3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
 4. Wypełnij formularz i kliknij **Save & close**.
 
-![Formularz części treści Images z listą obrazów i opcjami galerii](/img/manual/images/01-editor.webp)
+![Formularz części treści Images z listą obrazów i opcjami galerii](/img/manual/pl/images/01-editor.webp)
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |

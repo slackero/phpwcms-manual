@@ -23,7 +23,7 @@ phpwcms può nascondere parti del sito web ai visitatori anonimi. La protezione 
 
 Tutti e tre gli interruttori sono disattivati per impostazione predefinita. I visitatori anonimi saltano i contenuti protetti; gli utenti del frontend connessi li vedono.
 
-![Modulo del content part con l'interruttore Only visible for logged-in frontend users](/img/manual/protect-content/01-content-part-switch.webp)
+![Modulo del content part con l'interruttore Only visible for logged-in frontend users](/img/manual/it/protect-content/01-content-part-switch.webp)
 
 ## Proteggere un livello della struttura e i suoi figli {/* #protect-a-structure-level-and-its-children */}
 

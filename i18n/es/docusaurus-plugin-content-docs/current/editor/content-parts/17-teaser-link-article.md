@@ -15,7 +15,7 @@ Usa la parte de contenido **Teaser/link article** para enumerar artículos como 
 3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
 4. Rellena el formulario y haz clic en **Save & close**.
 
-![Formulario de la parte de contenido Teaser/link article con listas de selección y opciones de ordenación](/img/manual/teaser-link-article/01-editor.webp)
+![Formulario de la parte de contenido Teaser/link article con listas de selección y opciones de ordenación](/img/manual/es/teaser-link-article/01-editor.webp)
 
 ## Campos {/* #fields */}
 

@@ -8,7 +8,7 @@ sidebar_position: 33
 
 Utilisez la partie de contenu **FAQ** pour afficher une question avec sa réponse, et ajoutez une partie de contenu FAQ par question pour construire une liste. Les mises en page fournies peuvent afficher les entrées sous forme de cartes ou d'accordéons repliables.
 
-![Paramètres FAQ dans l'éditeur d'article](/img/manual/faq/01-editor.webp)
+![Paramètres FAQ dans l'éditeur d'article](/img/manual/fr/faq/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.

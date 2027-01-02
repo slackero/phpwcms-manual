@@ -8,7 +8,7 @@ sidebar_position: 7
 
 Il modulo Banner ads gestisce campagne di banner e spazi pubblicitari. Uno spazio pubblicitario è la posizione in una pagina. Una campagna fornisce il contenuto multimediale del banner e l'URL di destinazione. Apri **Modules** nel menu principale e scegli **Banner ads**.
 
-![Backend Banner ads con Create new campaign, Create ad place e le schede Campaign e Banner ads format](/img/manual/ads/01-ads.webp)
+![Backend Banner ads con Create new campaign, Create ad place e le schede Campaign e Banner ads format](/img/manual/it/ads/01-ads.webp)
 
 ## Creare uno spazio pubblicitario {/* #create-an-ad-place */}
 

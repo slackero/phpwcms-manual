@@ -8,7 +8,7 @@ sidebar_position: 1
 
 **Admin → File categories** определяет категории и ключи ключевых слов, которые отображаются как выпадающие списки **Keywords** в форме загрузки файла, форме редактирования файла и форме переноса по FTP. Каждая категория содержит любое количество ключей; редакторы выбирают для файла один ключ из каждой категории.
 
-![Страница File categories с деревом категорий и формой категории](/img/manual/file-categories/01-file-categories.webp)
+![Страница File categories с деревом категорий и формой категории](/img/manual/ru/file-categories/01-file-categories.webp)
 
 ## Прежде чем начать {/* #before-you-start */}
 - Вы вошли с учётной записью, имеющей разрешение **File categories**. См. [Пользователи и группы пользователей](../users-usergroups/01-users-and-usergroups.md).

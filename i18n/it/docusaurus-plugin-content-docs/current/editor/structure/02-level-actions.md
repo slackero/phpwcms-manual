@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Ogni riga di livello nell'albero della struttura ha un menu **Actions**. Usalo per aggiungere livelli e articoli, riordinare o copiare livelli ed eliminarli.
 
-![Menu Actions di un livello della struttura](/img/manual/level-actions/01-actions-menu.webp)
+![Menu Actions di un livello della struttura](/img/manual/it/level-actions/01-actions-menu.webp)
 
 1. Apri **Articles** nel menu principale e scegli **Article center**.
 2. Fai clic su **Actions** nella riga del livello con cui vuoi lavorare.
@@ -32,7 +32,7 @@ I comandi di ordinamento funzionano solo quando il livello ha un vicino in quell
 
 Fai clic sul pulsante matita per aprire il modulo del livello.
 
-![Modulo di un livello della struttura](/img/manual/level-actions/02-level-form.webp)
+![Modulo di un livello della struttura](/img/manual/it/level-actions/02-level-form.webp)
 
 L'intestazione del modulo mostra il livello superiore, ad esempio **Site structure (Child of): Home**. I campi più comuni:
 

@@ -14,7 +14,7 @@ Użyj części treści **Teaser/link article**, aby wyświetlić artykuły jako 
 3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
 4. Wypełnij formularz i kliknij **Save & close**.
 
-![Formularz części treści Teaser/link article z listami wyboru i opcjami sortowania](/img/manual/teaser-link-article/01-editor.webp)
+![Formularz części treści Teaser/link article z listami wyboru i opcjami sortowania](/img/manual/pl/teaser-link-article/01-editor.webp)
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |

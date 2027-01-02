@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms separa il layout della pagina dal contenuto. Ogni pagina del frontend viene composta da un template di layout, un page layout e i template dei content part nella pagina.
 
-![Panoramica dei template nel backend di phpwcms](/img/manual/template-system/01-templates.webp)
+![Panoramica dei template nel backend di phpwcms](/img/manual/it/template-system/01-templates.webp)
 
 ## Componenti di base {/* #building-blocks */}
 

@@ -8,7 +8,7 @@ sidebar_position: 7
 
 Verwenden Sie den Content Part **Link & email**, um einen Link auf der Seite auszugeben. Der Link kann eine externe URL oder eine E-Mail-Adresse sein, und Linktext und Linkziel sind derselbe Wert, sodass eine externe URL als ihre eigene Adresse angezeigt wird.
 
-![Das Formular des Content Parts Link & email mit den Feldern Direct link und Target](/img/manual/link-email/01-editor.webp)
+![Das Formular des Content Parts Link & email mit den Feldern Direct link und Target](/img/manual/de/link-email/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

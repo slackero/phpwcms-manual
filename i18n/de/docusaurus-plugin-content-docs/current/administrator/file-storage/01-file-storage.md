@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Alle hochgeladenen Dateien werden in einem Dateispeicherverzeichnis auf dem Server gespeichert. Die Datenbank ordnet jede Datei ihrem gespeicherten Namen zu. Die Werte des Dateispeichers sind Konfigurationseinstellungen. Bearbeiten Sie sie in **System → Configuration** in den Gruppen **Paths**, **Content**, **Content defaults** und **Images & media**.
 
-![Die Einstellungsgruppe Paths auf der Seite Configuration](/img/manual/file-storage/01-paths.webp)
+![Die Einstellungsgruppe Paths auf der Seite Configuration](/img/manual/de/file-storage/01-paths.webp)
 
 ## Speichereinstellungen {/* #storage-settings */}
 Öffnen Sie **System → Configuration** und klappen Sie **Paths** auf, um diese Einstellungen anzuzeigen:

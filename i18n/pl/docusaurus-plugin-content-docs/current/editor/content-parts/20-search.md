@@ -8,7 +8,7 @@ sidebar_position: 20
 
 Użyj części treści **Search**, aby wyświetlić formularz wyszukiwania i pasującą listę wyników. Ta sama część treści obsługuje oba stany: najpierw pokazuje formularz, a po wysłaniu wyszukiwania przez odwiedzającego — wyniki.
 
-![Formularz części treści Search](/img/manual/search/01-editor.webp)
+![Formularz części treści Search](/img/manual/pl/search/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

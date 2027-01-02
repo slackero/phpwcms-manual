@@ -10,7 +10,7 @@ El panel de administración es el área de administración del backend de phpwcm
 
 Cada entrada del menú aparece solo cuando tu cuenta tiene el permiso correspondiente. El menú **System** solo es visible para superadministradores.
 
-![La página Configuration en System con grupos de ajustes y parámetros faltantes](/img/manual/admin-panel/01-configuration.webp)
+![La página Configuration en System con grupos de ajustes y parámetros faltantes](/img/manual/es/admin-panel/01-configuration.webp)
 
 ## Menú Admin {/* #admin-menu */}
 | Entrada | Finalidad |

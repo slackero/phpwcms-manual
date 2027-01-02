@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms sépare la mise en page du contenu. Chaque page du frontend est assemblée à partir d'un modèle de mise en page, d'une mise en page et des modèles des parties de contenu de la page.
 
-![Vue d'ensemble des modèles dans le backend phpwcms](/img/manual/template-system/01-templates.webp)
+![Vue d'ensemble des modèles dans le backend phpwcms](/img/manual/fr/template-system/01-templates.webp)
 
 ## Éléments constitutifs {/* #building-blocks */}
 

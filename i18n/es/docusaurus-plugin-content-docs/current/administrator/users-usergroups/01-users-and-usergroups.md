@@ -10,9 +10,9 @@ Una cuenta de usuario contiene credenciales de acceso y pertenece al frontend, a
 
 Abre **Admin → User administration** para gestionar cuentas y **Admin → User groups** para gestionar grupos.
 
-![Vista general de usuarios con cuentas del backend y del frontend](/img/manual/users-and-usergroups/01-users.webp)
+![Vista general de usuarios con cuentas del backend y del frontend](/img/manual/es/users-and-usergroups/01-users.webp)
 
-![Página User groups con la lista general de grupos](/img/manual/users-and-usergroups/02-usergroups.webp)
+![Página User groups con la lista general de grupos](/img/manual/es/users-and-usergroups/02-usergroups.webp)
 
 ## Usuarios del backend y del frontend {/* #backend-and-frontend-users */}
 
@@ -59,9 +59,9 @@ El formulario de edición de un usuario existente tiene cuatro pestañas. El for
 | User groups | Una insignia por grupo activo. Verde significa que el usuario es miembro, rojo que no lo es. Haz clic en una insignia verde para abrir el editor de grupos (cuando eres miembro de ese grupo) |
 | Users online | Las últimas 30 horas de inicio de sesión de esta cuenta, las más recientes primero |
 
-![Formulario de edición de usuario con la pestaña User groups mostrando insignias verdes de membresía](/img/manual/users-and-usergroups/03-edit-user-groups-tab.webp)
+![Formulario de edición de usuario con la pestaña User groups mostrando insignias verdes de membresía](/img/manual/es/users-and-usergroups/03-edit-user-groups-tab.webp)
 
-![Formulario de edición de usuario con la pestaña Users online enumerando inicios de sesión recientes](/img/manual/users-and-usergroups/04-edit-user-log-tab.webp)
+![Formulario de edición de usuario con la pestaña Users online enumerando inicios de sesión recientes](/img/manual/es/users-and-usergroups/04-edit-user-log-tab.webp)
 
 La pestaña **User groups** es una vista general rápida; añades o quitas miembros en **Admin → User groups** como se describe abajo.
 

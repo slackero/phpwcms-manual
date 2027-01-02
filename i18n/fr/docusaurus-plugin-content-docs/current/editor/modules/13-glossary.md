@@ -8,7 +8,7 @@ sidebar_position: 13
 
 Le module Glossary stocke des définitions de termes et transforme les balises de glossaire explicites dans le contenu du frontend en infobulles. Il fournit aussi une partie de contenu **Plug-in** qui liste les termes du glossaire avec un filtre alphabétique. Ouvrez **Modules** dans le menu principal et choisissez **Glossary**.
 
-![Backend Glossary avec le bouton Create glossary entry, la recherche et les colonnes Title, Keyword, Tag et Actions](/img/manual/glossary/01-glossary.webp)
+![Backend Glossary avec le bouton Create glossary entry, la recherche et les colonnes Title, Keyword, Tag et Actions](/img/manual/fr/glossary/01-glossary.webp)
 
 ## Créer une entrée de glossaire {/* #create-a-glossary-entry */}
 1. Ouvrez **Modules** > **Glossary**.

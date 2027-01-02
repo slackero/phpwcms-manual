@@ -12,7 +12,7 @@ Die Abonnentenliste enthält jede E-Mail-Adresse, die Ihre Newsletter abonniert.
 Nur Super-Admin-Benutzer können die Seite öffnen. Das Menü **Communication** benötigt außerdem Newsletter-Berechtigungen in Ihrer Benutzergruppe.
 :::
 
-![Übersicht der Newsletter-Abonnenten mit Aktionsschaltflächen, Filtern und Abonnententabelle](/img/manual/communication-subscribers/01-subscribers.webp)
+![Übersicht der Newsletter-Abonnenten mit Aktionsschaltflächen, Filtern und Abonnententabelle](/img/manual/de/communication-subscribers/01-subscribers.webp)
 
 ## Abonnentenliste {/* #subscriber-list */}
 Die Karte **Overview Subscribers** listet alle Abonnenten mit den Spalten **Email** und **Name**. Seitenwechsel-Steuerelemente befinden sich in der Filter-Symbolleiste über der Tabelle und erscheinen, wenn die Liste mehr als eine Seite hat.

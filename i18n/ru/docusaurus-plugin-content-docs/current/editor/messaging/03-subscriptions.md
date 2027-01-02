@@ -12,7 +12,7 @@ sidebar_position: 3
 Страницу могут открывать только супер-администраторы. Меню **Communication** также требует прав на новостную рассылку в вашей группе пользователей.
 :::
 
-![Обзор подписок на новостную рассылку с пустым списком и кнопкой Create new mailing list](/img/manual/communication-subscriptions/01-subscriptions.webp)
+![Обзор подписок на новостную рассылку с пустым списком и кнопкой Create new mailing list](/img/manual/ru/communication-subscriptions/01-subscriptions.webp)
 
 ## Список подписок {/* #subscription-list */}
 Карточка **Overview Newsletter subscriptions** перечисляет все списки. Если списков подписок ещё нет, карточка остаётся пустой.

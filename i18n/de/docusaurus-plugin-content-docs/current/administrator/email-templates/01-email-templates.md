@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms sendet transaktionale E-Mails wie Passwortzurücksetzungen, Kontobenachrichtigungen und Sicherheitswarnungen. **Admin → Email Templates** listet jede System-E-Mail pro Sprache auf und ermöglicht Ihnen, Betreff, HTML-Inhalt und Klartext-Rückfall zu überschreiben.
 
-![Die Liste Email Templates mit Template-Zeilen, Betreff und Status](/img/manual/email-templates/01-list.webp)
+![Die Liste Email Templates mit Template-Zeilen, Betreff und Status](/img/manual/de/email-templates/01-list.webp)
 
 ## Bevor Sie beginnen {/* #before-you-start */}
 - Sie sind mit einem Konto angemeldet, das die Berechtigung **Email Templates** besitzt. Siehe [Benutzer und Benutzergruppen](../users-usergroups/01-users-and-usergroups.md).
@@ -38,7 +38,7 @@ Wählen Sie mit dem Drop-down **Backend language** oberhalb der Liste die Sprach
 | Email Footer Component | Wird an `{FOOTER}` in das Master-Layout gerendert |
 
 ## Template bearbeiten {/* #edit-a-template */}
-![Bearbeiten des Templates Password Reset Request mit Platzhaltern und HTML-Tab](/img/manual/email-templates/02-edit.webp)
+![Bearbeiten des Templates Password Reset Request mit Platzhaltern und HTML-Tab](/img/manual/de/email-templates/02-edit.webp)
 
 1. Klicken Sie auf die Stift-Schaltfläche in einer Template-Zeile.
 2. Ändern Sie den **Subject**.

@@ -8,7 +8,7 @@ sidebar_position: 5
 
 Das Kalendermodul speichert Termine mit Datum, Uhrzeit, Ort, Beschreibung und Bild. Das Backend zeigt Termine in einer Monatsansicht. Öffnen Sie **Modules** im Hauptmenü und wählen Sie **calendar/events**.
 
-![Kalenderübersicht mit Monatsnavigation, Kalenderwochen, Tageszeilen und Hinzufügen-Schaltflächen pro Tag](/img/manual/calendar/01-calendar.webp)
+![Kalenderübersicht mit Monatsnavigation, Kalenderwochen, Tageszeilen und Hinzufügen-Schaltflächen pro Tag](/img/manual/de/calendar/01-calendar.webp)
 
 ## Backend-Übersicht {/* #backend-overview */}
 Die Seitenüberschrift lautet **calendar** und das Hauptpanel heißt **calendar overview**. Es zeigt den aktuellen Monat mit einer Zeile pro Tag und Kalenderwochen in der linken Spalte.

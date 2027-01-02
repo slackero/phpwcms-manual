@@ -8,7 +8,7 @@ sidebar_position: 5
 
 Użyj części treści **List**, aby dodać płaską listę punktowaną. Wpisujesz jeden wpis na linię, a phpwcms renderuje każdą linię jako element listy przez wybrany szablon; lista nie ma poziomów zagnieżdżenia i nie zawiera łączy.
 
-![Formularz części treści List z polem tekstowym List](/img/manual/list/01-editor.webp)
+![Formularz części treści List z polem tekstowym List](/img/manual/pl/list/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

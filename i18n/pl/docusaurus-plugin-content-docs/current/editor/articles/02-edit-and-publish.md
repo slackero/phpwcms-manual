@@ -17,7 +17,7 @@ Artykuł składa się z dwóch części: podstawowych danych i stosu części tr
 3. Kliknij przycisk ołówka w wierszu artykułu, aby otworzyć **Edit article**. Link z tytułem artykułu otwiera zamiast tego podgląd frontendu.
    W nagłówku **Edit article** kliknij tytuł artykułu lub przycisk ołówka, aby otworzyć podstawowe dane.
 
-![Artykuł z jedną częścią treści typu zwykły tekst](/img/manual/edit-and-publish/01-article-stack.webp)
+![Artykuł z jedną częścią treści typu zwykły tekst](/img/manual/pl/edit-and-publish/01-article-stack.webp)
 
 Strona **Edit article** pokazuje u góry informacje o artykule: alias, kategorię, odznaki statusu, autora, daty, wartość sortowania i priorytet.
 
@@ -38,7 +38,7 @@ Kliknij tytuł artykułu lub przycisk ołówka obok niego, aby ponownie otworzy�
 
 Pole **Keywords** na karcie **Meta data** to lista rozdzielana przecinkami z podpowiedziami. Podczas pisania proponowane są istniejące tagi z puli kategorii (artykuły, pliki, aktualności, kalendarz); potwierdź każdy termin klawiszem tabulatora. Słowa kluczowe artykułu zasilają filtr tagów części treści **Teaser/link article**. Zobacz [Teaser/link article](../content-parts/17-teaser-link-article.md) i [Przesyłanie plików](../files-images/02-upload-files.md#keywords-versus-tags).
 
-![Karta Settings artykułu](/img/manual/edit-and-publish/02-settings-tab.webp)
+![Karta Settings artykułu](/img/manual/pl/edit-and-publish/02-settings-tab.webp)
 
 Na karcie **Settings**:
 

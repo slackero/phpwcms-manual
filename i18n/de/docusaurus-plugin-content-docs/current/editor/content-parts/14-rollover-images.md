@@ -14,7 +14,7 @@ Verwenden Sie den Content Part **Rollover images**, um ein großes Bild mit eine
 3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
 4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
 
-![Das Formular des Content Parts Rollover images mit Bildliste und Referenzbildgrößen](/img/manual/rollover-images/01-editor.webp)
+![Das Formular des Content Parts Rollover images mit Bildliste und Referenzbildgrößen](/img/manual/de/rollover-images/01-editor.webp)
 
 ## Felder {/* #fields */}
 | Feld | Zweck |

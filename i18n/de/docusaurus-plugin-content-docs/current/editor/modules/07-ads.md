@@ -8,7 +8,7 @@ sidebar_position: 7
 
 Das Modul Banner-Anzeigen verwaltet Banner-Kampagnen und Anzeigenplätze. Ein Anzeigenplatz ist der Slot auf einer Seite. Eine Kampagne liefert die Banner-Medien und die Ziel-URL. Öffnen Sie **Modules** im Hauptmenü und wählen Sie **Banner ads**.
 
-![Backend von Banner-Anzeigen mit Create new campaign, Create ad place und den Tabs Campaign und Banner ads format](/img/manual/ads/01-ads.webp)
+![Backend von Banner-Anzeigen mit Create new campaign, Create ad place und den Tabs Campaign und Banner ads format](/img/manual/de/ads/01-ads.webp)
 
 ## Anzeigenplatz erstellen {/* #create-an-ad-place */}
 1. Öffnen Sie **Modules** > **Banner ads**.

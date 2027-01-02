@@ -21,7 +21,7 @@ phpwcms peut masquer des parties du site web aux visiteurs anonymes. La protecti
 
 Les trois interrupteurs sont désactivés par défaut. Les visiteurs anonymes ignorent le contenu protégé ; les utilisateurs connectés du frontend le voient.
 
-![Formulaire de partie de contenu avec l'interrupteur Only visible for logged-in frontend users](/img/manual/protect-content/01-content-part-switch.webp)
+![Formulaire de partie de contenu avec l'interrupteur Only visible for logged-in frontend users](/img/manual/fr/protect-content/01-content-part-switch.webp)
 
 ## Protéger un niveau de structure et ses enfants {/* #protect-a-structure-level-and-its-children */}
 1. Ouvrez **Articles** dans le menu principal et choisissez le niveau de structure.

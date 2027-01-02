@@ -8,7 +8,7 @@ sidebar_position: 13
 
 Il modulo Glossary memorizza definizioni di termini e trasforma tag di glossario espliciti nei contenuti del frontend in suggerimenti. Fornisce anche un content part **Plug-in** che elenca i termini del glossario con un filtro alfabetico. Apri **Modules** nel menu principale e scegli **Glossary**.
 
-![Backend Glossary con il pulsante Create glossary entry, ricerca e colonne Title, Keyword, Tag e Actions](/img/manual/glossary/01-glossary.webp)
+![Backend Glossary con il pulsante Create glossary entry, ricerca e colonne Title, Keyword, Tag e Actions](/img/manual/it/glossary/01-glossary.webp)
 
 ## Creare una voce di glossario {/* #create-a-glossary-entry */}
 

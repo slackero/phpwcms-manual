@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Cada fila de nivel del árbol de estructura tiene un menú **Actions**. Úsalo para añadir niveles y artículos, reordenar o copiar niveles y eliminarlos.
 
-![Menú Actions de un nivel de estructura](/img/manual/level-actions/01-actions-menu.webp)
+![Menú Actions de un nivel de estructura](/img/manual/es/level-actions/01-actions-menu.webp)
 
 1. Abre **Articles** en el menú principal y elige **Article center**.
 2. Haz clic en **Actions** en la fila del nivel con el que quieres trabajar.
@@ -32,7 +32,7 @@ Los comandos de ordenación solo funcionan cuando el nivel tiene un vecino en es
 
 Haz clic en el botón de lápiz para abrir el formulario del nivel.
 
-![Formulario de nivel de estructura](/img/manual/level-actions/02-level-form.webp)
+![Formulario de nivel de estructura](/img/manual/es/level-actions/02-level-form.webp)
 
 La cabecera del formulario muestra el nivel padre, por ejemplo **Site structure (Child of): Home**. Los campos más comunes:
 

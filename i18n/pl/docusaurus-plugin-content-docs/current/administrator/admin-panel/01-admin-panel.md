@@ -10,7 +10,7 @@ Panel administracyjny to obszar administracji w backendzie phpwcms. Dzieli się 
 
 Każda pozycja menu pojawia się tylko wtedy, gdy twoje konto ma odpowiednie uprawnienie. Menu **System** jest widoczne tylko dla superadministratorów.
 
-![Strona Configuration w menu System z grupami ustawień i brakującymi parametrami](/img/manual/admin-panel/01-configuration.webp)
+![Strona Configuration w menu System z grupami ustawień i brakującymi parametrami](/img/manual/pl/admin-panel/01-configuration.webp)
 
 ## Menu Admin {/* #admin-menu */}
 | Pozycja | Przeznaczenie |

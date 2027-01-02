@@ -8,7 +8,7 @@ sidebar_position: 22
 
 Usa la parte de contenido **RSS feed** para cargar un feed RSS o Atom externo y mostrar el título, la descripción y los elementos del feed. La parte de contenido permanece vacía cuando no se puede leer el feed.
 
-![Formulario de la parte de contenido RSS feed](/img/manual/rss-feed/01-editor.webp)
+![Formulario de la parte de contenido RSS feed](/img/manual/es/rss-feed/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 

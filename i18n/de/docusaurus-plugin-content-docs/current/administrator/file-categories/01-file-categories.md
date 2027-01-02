@@ -8,7 +8,7 @@ sidebar_position: 1
 
 **Admin → File categories** definiert die Schlüsselwortkategorien und Schlüssel, die im Datei-Uploadformular, im Formular zum Bearbeiten von Dateien und im Formular für die FTP-Übernahme als Auswahlfelder **Keywords** erscheinen. Jede Kategorie enthält beliebig viele Schlüssel; Redakteure wählen pro Kategorie einen Schlüssel für eine Datei.
 
-![Die Seite File categories mit Kategoriebaum und einem Kategorieformular](/img/manual/file-categories/01-file-categories.webp)
+![Die Seite File categories mit Kategoriebaum und einem Kategorieformular](/img/manual/de/file-categories/01-file-categories.webp)
 
 ## Bevor Sie beginnen {/* #before-you-start */}
 - Sie sind mit einem Konto angemeldet, das die Berechtigung **File categories** besitzt. Siehe [Benutzer und Benutzergruppen](../users-usergroups/01-users-and-usergroups.md).

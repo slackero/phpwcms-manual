@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Ein Seitenlayout steuert, wie das Frontend die Blöcke einer Seite zusammensetzt. Es speichert den Render-Modus, den Spaltenstil sowie Breite, Farbe, Hintergrund und Klasse jedes Blocks.
 
-![Seitenlayout-Liste im phpwcms-Backend](/img/manual/layout-templates/01-page-layout.webp)
+![Seitenlayout-Liste im phpwcms-Backend](/img/manual/de/layout-templates/01-page-layout.webp)
 
 ## Liste der Seitenlayouts öffnen {/* #open-the-page-layout-list */}
 1. Öffnen Sie im Backend **Design** → **Page layout**.

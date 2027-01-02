@@ -10,7 +10,7 @@ Utilisez la partie de contenu **News** pour lister des enregistrements de news d
 
 Les enregistrements eux-mêmes sont créés et modifiés dans la page du backend **Articles → News**. Voir [Gérer les entrées de news](../news/01-manage-news.md) pour les champs d'entrée, les tags, les dates et les interrupteurs de statut.
 
-![Formulaire de la partie de contenu News](/img/manual/news/01-editor.webp)
+![Formulaire de la partie de contenu News](/img/manual/fr/news/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.

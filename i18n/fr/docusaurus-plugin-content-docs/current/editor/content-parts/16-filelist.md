@@ -14,7 +14,7 @@ Utilisez la partie de contenu **File list** pour publier des fichiers du centre 
 3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
 4. Remplissez le formulaire et cliquez sur **Save & close**.
 
-![Formulaire de la partie de contenu File list avec le modèle, la sélection de fichiers et le champ de description](/img/manual/filelist/01-editor.webp)
+![Formulaire de la partie de contenu File list avec le modèle, la sélection de fichiers et le champ de description](/img/manual/fr/filelist/01-editor.webp)
 
 ## Champs {/* #fields */}
 | Champ | Rôle |

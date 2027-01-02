@@ -12,7 +12,7 @@ Gli elenchi di iscrizione raggruppano i destinatari della newsletter, ad esempio
 Solo gli utenti super amministratori possono aprire la pagina. Il menu **Communication** richiede anche permessi per la newsletter nel tuo gruppo di utenti.
 :::
 
-![Panoramica delle iscrizioni alla newsletter con elenco vuoto e pulsanti Create new mailing list](/img/manual/communication-subscriptions/01-subscriptions.webp)
+![Panoramica delle iscrizioni alla newsletter con elenco vuoto e pulsanti Create new mailing list](/img/manual/it/communication-subscriptions/01-subscriptions.webp)
 
 ## Elenco delle iscrizioni {/* #subscription-list */}
 

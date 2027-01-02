@@ -8,7 +8,7 @@ sidebar_position: 21
 
 Użyj części treści **Sitemap**, aby przejść poziomy struktury poniżej poziomu początkowego i wyświetlić je jako zagnieżdżoną listę. Możesz dodać artykuły oznaczone flagą mapy strony z każdego poziomu.
 
-![Formularz części treści Sitemap](/img/manual/sitemap/01-editor.webp)
+![Formularz części treści Sitemap](/img/manual/pl/sitemap/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

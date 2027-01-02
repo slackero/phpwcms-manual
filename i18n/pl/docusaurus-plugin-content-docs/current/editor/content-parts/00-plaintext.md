@@ -8,7 +8,7 @@ sidebar_position: 0
 
 Użyj części treści **Plain text**, aby dodać blok tekstu bez edytora sformatowanego tekstu. Wpisujesz zwykły tekst, a phpwcms konwertuje go na sformatowany HTML zgodnie z opcją **Format** podczas wyświetlania strony.
 
-![Formularz części treści Plain text z opcją Format i polem tekstowym](/img/manual/plaintext/01-editor.webp)
+![Formularz części treści Plain text z opcją Format i polem tekstowym](/img/manual/pl/plaintext/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

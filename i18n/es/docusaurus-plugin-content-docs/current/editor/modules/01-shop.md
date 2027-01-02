@@ -8,7 +8,7 @@ sidebar_position: 1
 
 El módulo Shop/Products añade una pequeña tienda en línea a phpwcms. Contiene productos y categorías, un carrito y una caja, correos de pedido y un backend de pedidos. Abre **Modules** en el menú principal y elige **Shop/Products**. El módulo está disponible cuando tu grupo de usuarios tiene acceso a la tienda.
 
-![Backend de Shop/Products con las pestañas Orders, Products, Categories y Preferences](/img/manual/shop/01-shop.webp)
+![Backend de Shop/Products con las pestañas Orders, Products, Categories y Preferences](/img/manual/es/shop/01-shop.webp)
 
 ## Pestañas del backend {/* #backend-tabs */}
 

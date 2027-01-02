@@ -8,7 +8,7 @@ sidebar_position: 24
 
 Usa il content part **E-card** per mostrare un modulo per scegliere e inviare una cartolina di auguri. Un visitatore sceglie un'immagine, inserisce i dati di mittente e destinatario e un messaggio facoltativo, e il sito invia la cartolina al destinatario via email.
 
-![Modulo del content part E-card](/img/manual/ecard/01-editor.webp)
+![Modulo del content part E-card](/img/manual/it/ecard/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

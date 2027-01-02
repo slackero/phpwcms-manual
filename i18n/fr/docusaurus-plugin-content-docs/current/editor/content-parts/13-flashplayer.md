@@ -14,7 +14,7 @@ Utilisez la partie de contenu **HTML5/Flash media player** pour ajouter un lecte
 3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
 4. Remplissez le formulaire et cliquez sur **Save & close**.
 
-![Formulaire de la partie de contenu HTML5/Flash media player avec les sources de formats et les paramètres du lecteur](/img/manual/flashplayer/01-editor.webp)
+![Formulaire de la partie de contenu HTML5/Flash media player avec les sources de formats et les paramètres du lecteur](/img/manual/fr/flashplayer/01-editor.webp)
 
 ## Champs {/* #fields */}
 | Champ | Rôle |

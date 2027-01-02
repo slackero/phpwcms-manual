@@ -8,7 +8,7 @@ sidebar_position: 1
 
 **Admin → File categories** definiuje kategorie słów kluczowych i klucze, które pojawiają się jako listy wyboru **Keywords** w formularzu przesyłania pliku, formularzu edycji pliku i formularzu przejmowania przez FTP. Każda kategoria zawiera dowolną liczbę kluczy; redaktorzy wybierają jeden klucz na kategorię dla pliku.
 
-![Strona File categories z drzewem kategorii i formularzem kategorii](/img/manual/file-categories/01-file-categories.webp)
+![Strona File categories z drzewem kategorii i formularzem kategorii](/img/manual/pl/file-categories/01-file-categories.webp)
 
 ## Zanim zaczniesz {/* #before-you-start */}
 - Jesteś zalogowany na konto z uprawnieniem **File categories**. Zobacz [Użytkownicy i grupy użytkowników](../users-usergroups/01-users-and-usergroups.md).

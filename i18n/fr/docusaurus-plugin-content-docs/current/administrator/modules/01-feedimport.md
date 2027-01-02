@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Le module Flux vers article importe les éléments d'un flux RSS ou Atom sous forme d'articles. Vous créez une source de flux, choisissez le niveau de structure cible et les modèles, puis lancez les imports en demandant l'URL de déclenchement de l'import. Le module ne planifie pas lui-même les imports.
 
-![Liste du module Feed to article (résultat de recherche vide)](/img/manual/feedimport/01-feedimport.webp)
+![Liste du module Feed to article (résultat de recherche vide)](/img/manual/fr/feedimport/01-feedimport.webp)
 
 ## Avant de commencer {/* #before-you-start */}
 - Une URL de flux RSS ou Atom valide et joignable.

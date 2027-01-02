@@ -19,7 +19,7 @@ Un articolo ha due parti: i suoi dettagli di base e una pila di content part. I 
 3. Fai clic sul pulsante matita nella riga dell'articolo per aprire **Edit article**. Il link al titolo dell'articolo apre invece l'anteprima nel frontend.
    Nell'intestazione di **Edit article**, fai clic sul titolo dell'articolo o sul pulsante matita per aprire i dettagli di base.
 
-![Articolo con un content part di testo semplice](/img/manual/edit-and-publish/01-article-stack.webp)
+![Articolo con un content part di testo semplice](/img/manual/it/edit-and-publish/01-article-stack.webp)
 
 La pagina **Edit article** mostra in alto le informazioni sull'articolo: alias, categoria, etichette di stato, autore, date, valore di ordinamento e priorità.
 
@@ -42,7 +42,7 @@ Fai clic sul titolo dell'articolo o sul pulsante matita accanto per aprire di nu
 
 Il campo **Keywords** nella scheda **Meta data** è un elenco separato da virgole con suggerimenti. Mentre digiti vengono offerti i tag esistenti dall'insieme delle categorie (articoli, file, news, calendario); conferma ogni termine con il tasto tab. Le parole chiave degli articoli alimentano il filtro per tag del content part **Teaser/link article**. Vedi [Teaser/link articolo](../content-parts/17-teaser-link-article.md) e [Caricare file](../files-images/02-upload-files.md#keywords-versus-tags).
 
-![Scheda Settings di un articolo](/img/manual/edit-and-publish/02-settings-tab.webp)
+![Scheda Settings di un articolo](/img/manual/it/edit-and-publish/02-settings-tab.webp)
 
 Nella scheda **Settings**:
 

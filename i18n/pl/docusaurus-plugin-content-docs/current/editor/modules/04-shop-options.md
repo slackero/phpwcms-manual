@@ -8,7 +8,7 @@ sidebar_position: 4
 
 Karta **Preferences** zawiera wszystkie wspólne ustawienia modułu Shop/Products: walutę, stawki VAT, adresy e-mail, progi wysyłki, dopłaty, rabaty, metody płatności, warunki i dostęp do API. Otwórz **Modules** > **Shop/Products** i wybierz kartę **Preferences**.
 
-![Karta Preferences z ustawieniami waluty, VAT, wysyłki, rabatów, metod płatności i warunków](/img/manual/shop-options/01-preferences.webp)
+![Karta Preferences z ustawieniami waluty, VAT, wysyłki, rabatów, metod płatności i warunków](/img/manual/pl/shop-options/01-preferences.webp)
 
 ## Edytowanie preferencji {/* #edit-preferences */}
 1. Otwórz **Modules** > **Shop/Products** i wybierz **Preferences**.

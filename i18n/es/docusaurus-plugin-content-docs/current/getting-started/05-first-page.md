@@ -26,7 +26,7 @@ Este tutorial te guía por el flujo de trabajo completo del editor con un ejempl
 
 El nuevo nivel aparece en el árbol de estructura debajo de la página de inicio.
 
-![Árbol de estructura con el nuevo nivel News debajo de Home](/img/manual/structure-tree/01-structure-tree.webp)
+![Árbol de estructura con el nuevo nivel News debajo de Home](/img/manual/es/structure-tree/01-structure-tree.webp)
 
 ## 2. Crear un artículo {/* #2-create-an-article */}
 1. Haz clic en **Actions** en la fila **News** y elige **Create new article**.
@@ -35,7 +35,7 @@ El nuevo nivel aparece en el árbol de estructura debajo de la página de inicio
 4. Opcional: rellena **Subtitle** y **Article alias**.
 5. Haz clic en **Create** para guardar el artículo y quedarte en el formulario.
 
-![Formulario de nuevo artículo en la pestaña Content con el nivel News preseleccionado](/img/manual/create-article/01-article-basis.webp)
+![Formulario de nuevo artículo en la pestaña Content con el nivel News preseleccionado](/img/manual/es/create-article/01-article-basis.webp)
 
 ## 3. Añadir contenido {/* #3-add-content */}
 1. Cierra el formulario del artículo con **Save & close** y vuelve a abrir el artículo desde **Article center** con el botón del lápiz de su fila.
@@ -45,7 +45,7 @@ El nuevo nivel aparece en el árbol de estructura debajo de la página de inicio
 
 La parte de contenido aparece ahora en la pila de partes de contenido del artículo.
 
-![Artículo con una parte de contenido en el bloque Main column](/img/manual/edit-and-publish/01-article-stack.webp)
+![Artículo con una parte de contenido en el bloque Main column](/img/manual/es/edit-and-publish/01-article-stack.webp)
 
 ## 4. Previsualizar y publicar {/* #4-preview-and-publish */}
 1. Haz clic en **Preview** en la cabecera del artículo para abrir el artículo en el frontend.

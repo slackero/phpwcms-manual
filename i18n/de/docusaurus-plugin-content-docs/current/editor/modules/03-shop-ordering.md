@@ -8,7 +8,7 @@ sidebar_position: 3
 
 Der Tab **Orders** listet alle offenen Bestellungen des Moduls Shop/Produkte auf. Öffnen Sie eine Bestellung, um die Kundenadresse, die bestellten Produkte, die Summen, die ausgewählte Zahlungsmethode und beide gespeicherten Bestell-E-Mails zu sehen. Der Tab öffnet sich zuerst, wenn Sie **Modules** > **Shop/Products** auswählen.
 
-![Seite Shop/Produkte mit geöffnetem Tab Orders und leerer Bestellliste](/img/manual/shop-ordering/01-orders.webp)
+![Seite Shop/Produkte mit geöffnetem Tab Orders und leerer Bestellliste](/img/manual/de/shop-ordering/01-orders.webp)
 
 ## Bestellungen anzeigen und bearbeiten {/* #view-and-handle-orders */}
 1. Öffnen Sie **Modules** > **Shop/Products**. Der Tab **Orders** ist aktiv.

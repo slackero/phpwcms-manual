@@ -8,7 +8,7 @@ sidebar_position: 3
 
 Karta **Orders** wyświetla wszystkie otwarte zamówienia modułu Shop/Products. Otwórz zamówienie, aby zobaczyć adres klienta, zamówione produkty, sumy, wybraną metodę płatności i oba zapisane e-maile zamówienia. Karta otwiera się jako pierwsza po wybraniu **Modules** > **Shop/Products**.
 
-![Strona Shop/Products z otwartą kartą Orders i pustą listą zamówień](/img/manual/shop-ordering/01-orders.webp)
+![Strona Shop/Products z otwartą kartą Orders i pustą listą zamówień](/img/manual/pl/shop-ordering/01-orders.webp)
 
 ## Przeglądanie i obsługa zamówień {/* #view-and-handle-orders */}
 1. Otwórz **Modules** > **Shop/Products**. Karta **Orders** jest aktywna.

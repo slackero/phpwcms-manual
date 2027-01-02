@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Un site web phpwcms peut servir du contenu en plusieurs langues. Vous attribuez une langue aux niveaux de structure et aux articles, rédigez du contenu propre à une langue avec des blocs de langue et traduisez le texte répété avec des jetons de traduction.
 
-![Paramètre de langue dans le formulaire du niveau de structure](/img/manual/languages/01-language-setting.webp)
+![Paramètre de langue dans le formulaire du niveau de structure](/img/manual/fr/languages/01-language-setting.webp)
 
 ## Langue des niveaux de structure et des articles {/* #language-of-structure-levels-and-articles */}
 1. Ouvrez un niveau de structure ou un article pour le modifier.

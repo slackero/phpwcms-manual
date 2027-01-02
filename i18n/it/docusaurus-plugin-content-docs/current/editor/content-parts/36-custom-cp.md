@@ -8,7 +8,7 @@ sidebar_position: 36
 
 Usa il content part **Custom CP** per mostrare record di dati basati su una definizione dell'area di amministrazione **Custom Content Parts**. Un amministratore imposta campi, modalità e layout; gli editori compilano i valori per ogni articolo.
 
-![Impostazioni Custom CP nell'editor degli articoli](/img/manual/custom-cp/01-editor.webp)
+![Impostazioni Custom CP nell'editor degli articoli](/img/manual/it/custom-cp/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

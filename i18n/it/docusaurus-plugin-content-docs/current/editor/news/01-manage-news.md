@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Le voci di news sono record che esistono separatamente dagli articoli. Le crei e modifichi nella pagina **News** del backend, e un content part **News** su un articolo le elenca e le apre come pagine di dettaglio. Gli stessi record alimentano ricerca, filtri per tag dei teaser e feed RSS.
 
-![La pagina News con l'elenco delle voci, i filtri e il pulsante Create news entry](/img/manual/news-backend/01-news-list.webp)
+![La pagina News con l'elenco delle voci, i filtri e il pulsante Create news entry](/img/manual/it/news-backend/01-news-list.webp)
 
 ## Prima di iniziare {/* #before-you-start */}
 
@@ -31,7 +31,7 @@ La pagina elenca ogni voce di news con titolo, data di inizio, data di fine, dat
 | Elenco a discesa degli elementi per pagina | Numero di voci per pagina dell'elenco |
 | **Create news entry** | Apre il modulo vuoto della voce di news |
 
-![Modulo della voce di news con titolo, formato del testo, date, tag e interruttori di stato](/img/manual/news-backend/02-news-form.webp)
+![Modulo della voce di news con titolo, formato del testo, date, tag e interruttori di stato](/img/manual/it/news-backend/02-news-form.webp)
 
 ## Creare o modificare una voce di news {/* #create-or-edit-a-news-entry */}
 

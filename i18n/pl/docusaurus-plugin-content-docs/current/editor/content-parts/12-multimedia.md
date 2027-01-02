@@ -14,7 +14,7 @@ Użyj części treści **Multimedia**, aby wstawić do artykułu jeden plik wide
 3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
 4. Wypełnij formularz i kliknij **Save & close**.
 
-![Formularz części treści Multimedia z typem mediów, odtwarzaczem i opcjami źródła](/img/manual/multimedia/01-editor.webp)
+![Formularz części treści Multimedia z typem mediów, odtwarzaczem i opcjami źródła](/img/manual/pl/multimedia/01-editor.webp)
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |

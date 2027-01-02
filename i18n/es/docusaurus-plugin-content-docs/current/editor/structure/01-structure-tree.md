@@ -12,7 +12,7 @@ El árbol de estructura muestra cómo está organizado tu sitio web: la página 
 
 - Has iniciado sesión en el backend con acceso a **Articles** en el menú principal. Consulta [Iniciar sesión en el backend](../../getting-started/02-login.md).
 
-![Centro de artículos con el árbol de estructura expandido](/img/manual/structure-tree/01-structure-tree.webp)
+![Centro de artículos con el árbol de estructura expandido](/img/manual/es/structure-tree/01-structure-tree.webp)
 
 1. Abre **Articles** en el menú principal y elige **Article center**.
 2. El panel **Site structure and article list** enumera cada nivel como una fila de carpeta. La fila superior es la página de inicio.

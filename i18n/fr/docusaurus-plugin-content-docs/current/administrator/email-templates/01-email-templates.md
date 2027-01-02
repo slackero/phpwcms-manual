@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms envoie des e-mails transactionnels tels que les réinitialisations de mot de passe, les notifications de compte et les alertes de sécurité. **Admin → Email Templates** liste chaque e-mail système par langue et permet de remplacer le sujet, le contenu HTML et la version texte brut de secours.
 
-![La liste Email Templates avec les lignes de modèle, le sujet et le statut](/img/manual/email-templates/01-list.webp)
+![La liste Email Templates avec les lignes de modèle, le sujet et le statut](/img/manual/fr/email-templates/01-list.webp)
 
 ## Avant de commencer {/* #before-you-start */}
 - Vous êtes connecté avec un compte disposant de l'autorisation **Email Templates**. Voir [Utilisateurs et groupes d'utilisateurs](../users-usergroups/01-users-and-usergroups.md).
@@ -38,7 +38,7 @@ Utilisez la liste déroulante **Backend language** au-dessus de la liste pour ch
 | Email Footer Component | Rendu dans le modèle maître à l'emplacement `{FOOTER}` |
 
 ## Modifier un modèle {/* #edit-a-template */}
-![Modification du modèle Password Reset Request avec les espaces réservés et l'onglet HTML](/img/manual/email-templates/02-edit.webp)
+![Modification du modèle Password Reset Request avec les espaces réservés et l'onglet HTML](/img/manual/fr/email-templates/02-edit.webp)
 
 1. Cliquez sur le bouton crayon d'une ligne de modèle.
 2. Modifiez le champ **Subject**.

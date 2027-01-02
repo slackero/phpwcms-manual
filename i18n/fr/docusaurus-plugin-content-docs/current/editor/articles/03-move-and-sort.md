@@ -12,7 +12,7 @@ Vous pouvez déplacer des articles et des niveaux sans modifier leur contenu. Le
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.
 2. Cliquez sur **Actions** sur la ligne de l'article.
 
-![Menu Actions d'un article](/img/manual/move-and-sort/01-article-actions.webp)
+![Menu Actions d'un article](/img/manual/fr/move-and-sort/01-article-actions.webp)
 
 3. Choisissez **Cut article** pour déplacer l'article, ou **Copy article** pour le conserver dans son niveau actuel et ajouter une copie au niveau cible.
 4. Après **Cut article** ou **Copy article**, un bouton de collage apparaît sur chaque ligne de niveau. Cliquez sur le bouton de collage de la ligne du niveau cible. Son infobulle indique **Paste article in structure level**.

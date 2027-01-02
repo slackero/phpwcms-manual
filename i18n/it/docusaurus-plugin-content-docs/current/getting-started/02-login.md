@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Usa la pagina di accesso per entrare nel backend di phpwcms. Dopo il login visualizzi la dashboard del backend.
 
-![Pagina di accesso al backend di phpwcms](/img/manual/login/01-login.webp)
+![Pagina di accesso al backend di phpwcms](/img/manual/it/login/01-login.webp)
 
 1. Apri `http://<your-site>/login.php` in un browser.
 2. Inserisci **Username** e **Password**.

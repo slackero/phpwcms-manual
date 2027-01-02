@@ -8,7 +8,7 @@ sidebar_position: 8
 
 Użyj części treści **Link list**, aby dodać listę łączy. Wpisujesz jeden wpis na linię zwykłego tekstu, z nazwą, adresem URL i opcjonalnym tytułem podpowiedzi; wybrany szablon definiuje, jak renderowane jest każde łącze.
 
-![Formularz części treści Link list z polem tekstowym Link list](/img/manual/linklist/01-editor.webp)
+![Formularz części treści Link list z polem tekstowym Link list](/img/manual/pl/linklist/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

@@ -8,7 +8,7 @@ sidebar_position: 3
 
 La page de téléversement multiple amène plusieurs fichiers à la fois dans le centre de fichiers. Glissez-déposez des fichiers dans la zone de dépôt, ou copiez des fichiers sur le serveur par FTP. Marquez ensuite les fichiers dans la liste et reprenez-les dans le centre de fichiers.
 
-![Page de téléversement multiple avec la zone de dépôt et la liste de reprise des fichiers FTP](/img/manual/multiple-upload/01-multiple-upload.webp)
+![Page de téléversement multiple avec la zone de dépôt et la liste de reprise des fichiers FTP](/img/manual/fr/multiple-upload/01-multiple-upload.webp)
 
 Ouvrez **Files** dans le menu principal et choisissez **Multiple file upload**. La page contient deux cartes : **Multiple file upload** et **Select previously uploaded files**.
 

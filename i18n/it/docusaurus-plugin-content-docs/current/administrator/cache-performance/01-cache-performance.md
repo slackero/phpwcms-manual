@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms 2.x esegue il rendering di ogni pagina su richiesta. Non esiste alcuna tabella di cache a pagina intera nel database né una tabella `phpwcms_cache`. Le impostazioni di cache in **System → Configuration** controllano intestazioni HTTP e timeout, non copie delle pagine memorizzate.
 
-![Il gruppo di impostazioni Cache nella pagina Configuration](/img/manual/cache-performance/01-cache.webp)
+![Il gruppo di impostazioni Cache nella pagina Configuration](/img/manual/it/cache-performance/01-cache.webp)
 
 ## Impostazioni di cache {/* #cache-settings */}
 

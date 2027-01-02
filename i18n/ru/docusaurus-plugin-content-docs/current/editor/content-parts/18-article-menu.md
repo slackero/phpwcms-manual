@@ -8,7 +8,7 @@ sidebar_position: 18
 
 Используйте тип контента **Article menu**, чтобы выводить статьи одного уровня структуры в виде простого меню. Вы можете показывать необязательный текст анонса под каждой записью и отмечать статью, которая сейчас открыта.
 
-![Форма типа контента Article menu](/img/manual/article-menu/01-editor.webp)
+![Форма типа контента Article menu](/img/manual/ru/article-menu/01-editor.webp)
 
 ## Добавление этого типа контента {/* #add-this-content-part */}
 1. Откройте **Articles** в главном меню и выберите **Article center**.

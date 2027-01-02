@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Une mise en page contrôle la façon dont le frontend assemble les blocs d'une page. Elle stocke le mode de rendu, le style de colonnes et la largeur, la couleur, l'arrière-plan et la classe de chaque bloc.
 
-![Liste des mises en page dans le backend phpwcms](/img/manual/layout-templates/01-page-layout.webp)
+![Liste des mises en page dans le backend phpwcms](/img/manual/fr/layout-templates/01-page-layout.webp)
 
 ## Ouvrir la liste des mises en page {/* #open-the-page-layout-list */}
 

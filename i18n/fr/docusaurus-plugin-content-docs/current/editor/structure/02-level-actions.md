@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Chaque ligne de niveau de l'arborescence de structure possède un menu **Actions**. Servez-vous-en pour ajouter des niveaux et des articles, réordonner ou copier des niveaux et les supprimer.
 
-![Menu Actions d'un niveau de structure](/img/manual/level-actions/01-actions-menu.webp)
+![Menu Actions d'un niveau de structure](/img/manual/fr/level-actions/01-actions-menu.webp)
 
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.
 2. Cliquez sur **Actions** sur la ligne du niveau que vous souhaitez traiter.
@@ -31,7 +31,7 @@ Les commandes de tri ne fonctionnent que lorsqu'un niveau possède un voisin dan
 ## Modifier un niveau de structure {/* #edit-a-structure-level */}
 Cliquez sur le bouton crayon pour ouvrir le formulaire de niveau.
 
-![Formulaire d'un niveau de structure](/img/manual/level-actions/02-level-form.webp)
+![Formulaire d'un niveau de structure](/img/manual/fr/level-actions/02-level-form.webp)
 
 L'en-tête du formulaire indique le niveau parent, par exemple **Site structure (Child of): Home**. Les champs les plus courants :
 

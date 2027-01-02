@@ -14,7 +14,7 @@ sidebar_position: 16
 3. Выберите тип контента в раскрывающемся списке и нажмите **Add new content part**.
 4. Заполните форму и нажмите **Save & close**.
 
-![Форма типа контента File list с шаблоном, выбором файлов и полем описания](/img/manual/filelist/01-editor.webp)
+![Форма типа контента File list с шаблоном, выбором файлов и полем описания](/img/manual/ru/filelist/01-editor.webp)
 
 ## Поля {/* #fields */}
 | Поле | Назначение |

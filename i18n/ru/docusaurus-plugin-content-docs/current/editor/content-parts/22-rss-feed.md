@@ -8,7 +8,7 @@ sidebar_position: 22
 
 Используйте тип контента **RSS feed**, чтобы загрузить внешнюю RSS- или Atom-ленту и показать заголовок ленты, описание и её элементы. Тип контента остаётся пустым, если ленту не удаётся прочитать.
 
-![Форма типа контента RSS feed](/img/manual/rss-feed/01-editor.webp)
+![Форма типа контента RSS feed](/img/manual/ru/rss-feed/01-editor.webp)
 
 ## Добавление этого типа контента {/* #add-this-content-part */}
 1. Откройте **Articles** в главном меню и выберите **Article center**.

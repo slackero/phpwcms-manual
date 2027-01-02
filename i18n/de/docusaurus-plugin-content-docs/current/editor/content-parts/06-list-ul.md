@@ -8,7 +8,7 @@ sidebar_position: 6
 
 Verwenden Sie den Content Part **List (HTML list)**, um eine verschachtelte Liste aus einfachem Text zu erstellen. Sie geben einen Eintrag pro Zeile ein, und führende Tilden markieren die Verschachtelungstiefe; außerdem wählen Sie, ob die Liste ungeordnet, nummeriert oder eine Definitionsliste ist.
 
-![Das Formular des Content Parts List (HTML list) mit Listentyp-Optionen und Textbereich](/img/manual/list-ul/01-editor.webp)
+![Das Formular des Content Parts List (HTML list) mit Listentyp-Optionen und Textbereich](/img/manual/de/list-ul/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

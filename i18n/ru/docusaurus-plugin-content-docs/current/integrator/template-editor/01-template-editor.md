@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Редактор шаблонов редактирует шаблон макета. Шаблон макета содержит HTML-скелет и тексты блоков, которые обрамляют все страницы, использующие его.
 
-![Редактор шаблонов в бэкенде phpwcms](/img/manual/template-editor/01-editor.webp)
+![Редактор шаблонов в бэкенде phpwcms](/img/manual/ru/template-editor/01-editor.webp)
 
 ## Открытие редактора шаблонов {/* #open-the-template-editor */}
 1. В бэкенде откройте **Design** → **Templates**.

@@ -26,7 +26,7 @@ Dieses Tutorial führt Sie am kleinen Beispiel durch den vollständigen Redakteu
 
 Die neue Strukturebene erscheint im Strukturbaum unterhalb der Startseite.
 
-![Strukturbaum mit der neuen Strukturebene News unter Home](/img/manual/structure-tree/01-structure-tree.webp)
+![Strukturbaum mit der neuen Strukturebene News unter Home](/img/manual/de/structure-tree/01-structure-tree.webp)
 
 ## 2. Artikel erstellen {/* #2-create-an-article */}
 1. Klicken Sie in der Zeile **News** auf **Actions** und wählen Sie **Create new article**.
@@ -35,7 +35,7 @@ Die neue Strukturebene erscheint im Strukturbaum unterhalb der Startseite.
 4. Optional: Tragen Sie **Subtitle** und **Article alias** ein.
 5. Klicken Sie auf **Create**, um den Artikel zu speichern und im Formular zu bleiben.
 
-![Neues Artikelformular auf dem Tab Content mit vorausgewählter Strukturebene News](/img/manual/create-article/01-article-basis.webp)
+![Neues Artikelformular auf dem Tab Content mit vorausgewählter Strukturebene News](/img/manual/de/create-article/01-article-basis.webp)
 
 ## 3. Inhalte hinzufügen {/* #3-add-content */}
 1. Schließen Sie das Artikelformular mit **Save & close** und öffnen Sie den Artikel im **Article center** erneut über die Stift-Schaltfläche in seiner Zeile.
@@ -45,7 +45,7 @@ Die neue Strukturebene erscheint im Strukturbaum unterhalb der Startseite.
 
 Der Content Part erscheint nun im Content-Part-Stapel des Artikels.
 
-![Artikel mit einem Content Part im Block Main column](/img/manual/edit-and-publish/01-article-stack.webp)
+![Artikel mit einem Content Part im Block Main column](/img/manual/de/edit-and-publish/01-article-stack.webp)
 
 ## 4. Vorschau und Veröffentlichen {/* #4-preview-and-publish */}
 1. Klicken Sie in der Artikel-Kopfzeile auf **Preview**, um den Artikel im Frontend zu öffnen.

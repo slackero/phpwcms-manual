@@ -8,7 +8,7 @@ sidebar_position: 1
 
 **Admin → File categories** définit les catégories de mots-clés et les clés qui apparaissent comme sélecteurs **Keywords** dans le formulaire de téléversement de fichiers, le formulaire de modification de fichier et le formulaire de reprise FTP. Chaque catégorie contient un nombre quelconque de clés ; les éditeurs choisissent une clé par catégorie pour un fichier.
 
-![La page File categories avec l'arborescence des catégories et un formulaire de catégorie](/img/manual/file-categories/01-file-categories.webp)
+![La page File categories avec l'arborescence des catégories et un formulaire de catégorie](/img/manual/fr/file-categories/01-file-categories.webp)
 
 ## Avant de commencer {/* #before-you-start */}
 - Vous êtes connecté avec un compte disposant de l'autorisation **File categories**. Voir [Utilisateurs et groupes d'utilisateurs](../users-usergroups/01-users-and-usergroups.md).

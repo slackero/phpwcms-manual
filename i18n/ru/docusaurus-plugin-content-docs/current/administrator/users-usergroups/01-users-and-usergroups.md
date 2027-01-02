@@ -10,9 +10,9 @@ sidebar_position: 1
 
 Откройте **Admin → User administration** для управления учётными записями и **Admin → User groups** для управления группами.
 
-![Обзор пользователей со списком учётных записей бэкенда и фронтенда](/img/manual/users-and-usergroups/01-users.webp)
+![Обзор пользователей со списком учётных записей бэкенда и фронтенда](/img/manual/ru/users-and-usergroups/01-users.webp)
 
-![Страница User groups с обзорным списком групп](/img/manual/users-and-usergroups/02-usergroups.webp)
+![Страница User groups с обзорным списком групп](/img/manual/ru/users-and-usergroups/02-usergroups.webp)
 
 ## Пользователи бэкенда и фронтенда {/* #backend-and-frontend-users */}
 Используйте **Login section** в форме пользователя, чтобы выбрать, где учётная запись может входить в систему:
@@ -55,9 +55,9 @@ sidebar_position: 1
 | User groups | Один значок на каждую активную группу. Зелёный означает, что пользователь является участником, красный — нет. Нажмите на зелёный значок, чтобы открыть редактор группы (если вы являетесь участником этой группы) |
 | Users online | Последние 30 входов этой учётной записи, сначала новые |
 
-![Форма редактирования пользователя с вкладкой User groups и зелёными значками членства](/img/manual/users-and-usergroups/03-edit-user-groups-tab.webp)
+![Форма редактирования пользователя с вкладкой User groups и зелёными значками членства](/img/manual/ru/users-and-usergroups/03-edit-user-groups-tab.webp)
 
-![Форма редактирования пользователя с вкладкой Users online и списком последних входов](/img/manual/users-and-usergroups/04-edit-user-log-tab.webp)
+![Форма редактирования пользователя с вкладкой Users online и списком последних входов](/img/manual/ru/users-and-usergroups/04-edit-user-log-tab.webp)
 
 Вкладка **User groups** — краткий обзор; добавляйте и удаляйте участников в **Admin → User groups**, как описано ниже.
 

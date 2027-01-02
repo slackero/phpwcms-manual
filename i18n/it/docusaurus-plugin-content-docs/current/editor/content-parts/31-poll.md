@@ -8,7 +8,7 @@ sidebar_position: 31
 
 Usa il content part **Poll** per aggiungere un voto a scelta singola. I visitatori selezionano una scelta e la inviano, poi vedono i risultati come barre percentuali; ogni visitatore può votare una volta per indirizzo IP.
 
-![Impostazioni Poll nell'editor degli articoli](/img/manual/poll/01-editor.webp)
+![Impostazioni Poll nell'editor degli articoli](/img/manual/it/poll/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

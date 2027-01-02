@@ -15,7 +15,7 @@ Usa il content part **Images `<div>`** per mostrare una galleria di immagini cos
 3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
 4. Compila il modulo e fai clic su **Save & close**.
 
-![Modulo del content part Images div con opzioni della galleria ed elenco delle immagini](/img/manual/images-div/01-editor.webp)
+![Modulo del content part Images div con opzioni della galleria ed elenco delle immagini](/img/manual/it/images-div/01-editor.webp)
 
 ## Campi {/* #fields */}
 

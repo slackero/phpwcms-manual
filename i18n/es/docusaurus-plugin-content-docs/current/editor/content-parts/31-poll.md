@@ -8,7 +8,7 @@ sidebar_position: 31
 
 Usa la parte de contenido **Poll** para añadir un voto de opción única. Los visitantes seleccionan una opción y la envían, después ven los resultados como barras de porcentaje; cada visitante puede votar una vez por dirección IP.
 
-![Ajustes de encuesta en el editor de artículos](/img/manual/poll/01-editor.webp)
+![Ajustes de encuesta en el editor de artículos](/img/manual/es/poll/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 

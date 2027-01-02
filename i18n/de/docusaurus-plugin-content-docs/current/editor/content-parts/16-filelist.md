@@ -14,7 +14,7 @@ Verwenden Sie den Content Part **File list**, um Dateien aus dem Dateizentrum al
 3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
 4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
 
-![Das Formular des Content Parts File list mit Template, Dateiauswahl und Beschreibungsfeld](/img/manual/filelist/01-editor.webp)
+![Das Formular des Content Parts File list mit Template, Dateiauswahl und Beschreibungsfeld](/img/manual/de/filelist/01-editor.webp)
 
 ## Felder {/* #fields */}
 | Feld | Zweck |

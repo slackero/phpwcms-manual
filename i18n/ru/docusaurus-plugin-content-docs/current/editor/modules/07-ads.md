@@ -8,7 +8,7 @@ sidebar_position: 7
 
 Модуль баннерных объявлений управляет баннерными кампаниями и местами размещения. Место размещения — это слот на странице. Кампания предоставляет медиафайлы баннера и целевой URL. Откройте **Modules** в главном меню и выберите **Banner ads**.
 
-![Backend Banner ads с кнопками Create new campaign, Create ad place и вкладками Campaign и Banner ads format](/img/manual/ads/01-ads.webp)
+![Backend Banner ads с кнопками Create new campaign, Create ad place и вкладками Campaign и Banner ads format](/img/manual/ru/ads/01-ads.webp)
 
 ## Создание места размещения {/* #create-an-ad-place */}
 1. Откройте **Modules** > **Banner ads**.

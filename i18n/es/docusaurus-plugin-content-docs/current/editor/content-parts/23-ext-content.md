@@ -8,7 +8,7 @@ sidebar_position: 23
 
 Usa la parte de contenido **Ext. content** para incorporar al artículo el contenido de un archivo o de una dirección web. Puedes elegir un archivo de los archivos de página o introducir una ruta o URL personalizada.
 
-![Formulario de la parte de contenido Ext. content](/img/manual/ext-content/01-editor.webp)
+![Formulario de la parte de contenido Ext. content](/img/manual/es/ext-content/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 

@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Użyj części treści **Text w/image**, aby połączyć blok sformatowanego tekstu z jednym obrazem z centrum plików. Wybierasz, gdzie obraz znajduje się względem tekstu, jego rozmiar i zachowanie podpisu; bez obrazu część treści pokazuje sam tekst.
 
-![Formularz części treści Text w/image z edytorem tekstu, wyborem obrazu i opcjami położenia](/img/manual/text-with-image/01-editor.webp)
+![Formularz części treści Text w/image z edytorem tekstu, wyborem obrazu i opcjami położenia](/img/manual/pl/text-with-image/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

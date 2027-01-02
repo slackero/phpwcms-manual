@@ -8,7 +8,7 @@ sidebar_position: 2
 
 L'onglet **Products** liste tous les produits de la boutique, et l'onglet **Categories** construit l'arborescence des catégories. Les deux onglets se trouvent dans **Modules** > **Shop/Products**.
 
-![Onglet Products avec le bouton Add product, les filtres, la recherche et la liste de produits](/img/manual/shop-catalog/01-products.webp)
+![Onglet Products avec le bouton Add product, les filtres, la recherche et la liste de produits](/img/manual/fr/shop-catalog/01-products.webp)
 
 ## Ajouter un produit {/* #add-a-product */}
 1. Ouvrez **Modules** > **Shop/Products** et choisissez l'onglet **Products**.

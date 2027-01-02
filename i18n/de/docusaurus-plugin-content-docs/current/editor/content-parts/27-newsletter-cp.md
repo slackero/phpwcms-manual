@@ -8,7 +8,7 @@ sidebar_position: 27
 
 Verwenden Sie den Content Part **Newsletter**, um ein Anmeldeformular hinzuzufügen. Besucher geben ihre E-Mail-Adresse und optional ihren Namen ein, wählen eine oder mehrere Listen aus und bestätigen das Abonnement über eine Bestätigungsmail; das Newsletter-Modul verwendet bestätigte Adressen für den Versand.
 
-![Die Einstellungen des Newsletter-Anmeldeformulars im Artikelersteller](/img/manual/newsletter-cp/01-editor.webp)
+![Die Einstellungen des Newsletter-Anmeldeformulars im Artikelersteller](/img/manual/de/newsletter-cp/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

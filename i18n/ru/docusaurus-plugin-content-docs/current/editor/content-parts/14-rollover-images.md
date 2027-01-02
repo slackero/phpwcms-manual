@@ -14,7 +14,7 @@ sidebar_position: 14
 3. Выберите тип контента в раскрывающемся списке и нажмите **Add new content part**.
 4. Заполните форму и нажмите **Save & close**.
 
-![Форма типа контента Rollover images со списком изображений и размерами эталонных изображений](/img/manual/rollover-images/01-editor.webp)
+![Форма типа контента Rollover images со списком изображений и размерами эталонных изображений](/img/manual/ru/rollover-images/01-editor.webp)
 
 ## Поля {/* #fields */}
 | Поле | Назначение |

@@ -8,7 +8,7 @@ sidebar_position: 33
 
 Usa la parte de contenido **FAQ** para mostrar una pregunta con su respuesta, y añade una parte de contenido FAQ por pregunta para crear una lista. Los layouts incluidos pueden mostrar las entradas como tarjetas o como acordeones plegables.
 
-![Ajustes de FAQ en el editor de artículos](/img/manual/faq/01-editor.webp)
+![Ajustes de FAQ en el editor de artículos](/img/manual/es/faq/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 

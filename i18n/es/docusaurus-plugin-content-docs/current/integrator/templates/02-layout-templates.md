@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Un layout de página controla cómo ensambla el frontend los bloques de una página. Almacena el modo de renderizado, el estilo de columna y el ancho, color, fondo y clase de cada bloque.
 
-![Lista de layouts de página en el backend de phpwcms](/img/manual/layout-templates/01-page-layout.webp)
+![Lista de layouts de página en el backend de phpwcms](/img/manual/es/layout-templates/01-page-layout.webp)
 
 ## Abrir la lista de layouts de página {/* #open-the-page-layout-list */}
 

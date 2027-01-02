@@ -14,7 +14,7 @@ sidebar_position: 12
 3. Выберите тип контента в раскрывающемся списке и нажмите **Add new content part**.
 4. Заполните форму и нажмите **Save & close**.
 
-![Форма части контента Multimedia с параметрами типа медиа, плеера и источника](/img/manual/multimedia/01-editor.webp)
+![Форма части контента Multimedia с параметрами типа медиа, плеера и источника](/img/manual/ru/multimedia/01-editor.webp)
 
 ## Поля {/* #fields */}
 | Поле | Назначение |

@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Moduł Kanał do artykułu importuje wpisy z kanału RSS lub Atom jako artykuły. Tworzysz źródło kanału, wybierasz docelowy poziom struktury i szablony, a importy uruchamiasz, żądając adresu URL wyzwalacza importu. Moduł sam nie planuje importów.
 
-![Lista modułu Feed to article (pusty wynik wyszukiwania)](/img/manual/feedimport/01-feedimport.webp)
+![Lista modułu Feed to article (pusty wynik wyszukiwania)](/img/manual/pl/feedimport/01-feedimport.webp)
 
 ## Zanim zaczniesz {/* #before-you-start */}
 - Prawidłowy i osiągalny adres URL kanału RSS lub Atom.

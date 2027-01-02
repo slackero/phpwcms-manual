@@ -10,9 +10,9 @@ Konto użytkownika przechowuje dane logowania i należy do frontendu, backendu l
 
 Otwórz **Admin → User administration**, aby zarządzać kontami, oraz **Admin → User groups**, aby zarządzać grupami.
 
-![Przegląd użytkowników z kontami backendu i frontendu](/img/manual/users-and-usergroups/01-users.webp)
+![Przegląd użytkowników z kontami backendu i frontendu](/img/manual/pl/users-and-usergroups/01-users.webp)
 
-![Strona User groups z listą przeglądu grup](/img/manual/users-and-usergroups/02-usergroups.webp)
+![Strona User groups z listą przeglądu grup](/img/manual/pl/users-and-usergroups/02-usergroups.webp)
 
 ## Użytkownicy backendu i frontendu {/* #backend-and-frontend-users */}
 Użyj **Login section** w formularzu użytkownika, aby wybrać, gdzie konto może się logować:
@@ -55,9 +55,9 @@ Formularz edycji istniejącego użytkownika ma cztery zakładki. Formularz tworz
 | User groups | Jedna plakietka na aktywną grupę. Zielona oznacza członkostwo użytkownika, czerwona brak. Kliknij zieloną plakietkę, aby otworzyć edytor grupy (gdy jesteś członkiem tej grupy) |
 | Users online | Ostatnie 30 haseł logowania tego konta, najnowsze pierwsze |
 
-![Formularz edycji użytkownika z zakładką User groups i zielonymi plakietkami członkostwa](/img/manual/users-and-usergroups/03-edit-user-groups-tab.webp)
+![Formularz edycji użytkownika z zakładką User groups i zielonymi plakietkami członkostwa](/img/manual/pl/users-and-usergroups/03-edit-user-groups-tab.webp)
 
-![Formularz edycji użytkownika z zakładką Users online i listą ostatnich logowań](/img/manual/users-and-usergroups/04-edit-user-log-tab.webp)
+![Formularz edycji użytkownika z zakładką Users online i listą ostatnich logowań](/img/manual/pl/users-and-usergroups/04-edit-user-log-tab.webp)
 
 Zakładka **User groups** to szybki przegląd; członków dodajesz i usuwasz w **Admin → User groups**, jak opisano poniżej.
 

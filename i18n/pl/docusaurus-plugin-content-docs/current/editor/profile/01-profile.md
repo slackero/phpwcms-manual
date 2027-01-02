@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Twój profil zawiera własne ustawienia konta i dotyczy tylko Twojej sesji backendu. Otwórz go ikoną użytkownika w nagłówku backendu.
 
-![Strona profilu z kartą informacji o logowaniu i wyborem części treści](/img/manual/profile/01-profile.webp)
+![Strona profilu z kartą informacji o logowaniu i wyborem części treści](/img/manual/pl/profile/01-profile.webp)
 
 ## Ustawienia konta {/* #account-settings */}
 1. Otwórz **Profile** ikoną użytkownika w nagłówku.

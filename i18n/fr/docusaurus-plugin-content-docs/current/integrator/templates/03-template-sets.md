@@ -10,7 +10,7 @@ Un jeu de modèles regroupe des modèles de repli, des valeurs par défaut de mo
 
 Les jeux de modèles sont le moyen par lequel phpwcms 2.x fournit des frontends prêts à l'emploi. Un jeu contient des modèles de repli complets pour chaque partie de contenu, les fichiers CSS et JavaScript du framework avec leurs licences, et des préréglages de mise en page facultatifs. Sur une installation neuve, l'assistant d'installation crée les modèles de mise en page à partir des préréglages des jeux sélectionnés, un nouveau site rend donc des pages stylées sans modifier de modèle. Vos propres modèles l'emportent toujours sur les fichiers de jeu, ce qui garde les personnalisations séparées des fichiers fournis et à l'abri lors des mises à jour.
 
-![Sélecteur de jeu de modèles dans l'éditeur de modèles](/img/manual/template-sets/01-template-sets.webp)
+![Sélecteur de jeu de modèles dans l'éditeur de modèles](/img/manual/fr/template-sets/01-template-sets.webp)
 
 ## Jeux de modèles intégrés {/* #built-in-template-sets */}
 

@@ -12,7 +12,7 @@ L'elenco degli iscritti contiene ogni indirizzo email che si iscrive alle tue ne
 Solo gli utenti super amministratori possono aprire la pagina. Il menu **Communication** richiede anche permessi per la newsletter nel tuo gruppo di utenti.
 :::
 
-![Panoramica degli iscritti alla newsletter con pulsanti di azione, filtri e tabella degli iscritti](/img/manual/communication-subscribers/01-subscribers.webp)
+![Panoramica degli iscritti alla newsletter con pulsanti di azione, filtri e tabella degli iscritti](/img/manual/it/communication-subscribers/01-subscribers.webp)
 
 ## Elenco degli iscritti {/* #subscriber-list */}
 

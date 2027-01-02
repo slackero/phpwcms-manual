@@ -8,7 +8,7 @@ sidebar_position: 18
 
 Użyj części treści **Article menu**, aby wyświetlić artykuły jednego poziomu struktury jako proste menu. Możesz pokazać opcjonalny tekst podsumowania pod każdym wpisem i oznaczyć aktualnie otwarty artykuł.
 
-![Formularz części treści Article menu](/img/manual/article-menu/01-editor.webp)
+![Formularz części treści Article menu](/img/manual/pl/article-menu/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

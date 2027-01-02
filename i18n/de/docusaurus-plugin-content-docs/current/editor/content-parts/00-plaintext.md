@@ -8,7 +8,7 @@ sidebar_position: 0
 
 Verwenden Sie den Content Part **Plain text**, um einen Textblock ohne Rich-Text-Editor hinzuzufügen. Sie geben unformatierten Text ein, und phpwcms wandelt ihn beim Anzeigen der Seite gemäß der Option **Format** in formatiertes HTML um.
 
-![Das Formular des Content Parts Plain text mit der Option Format und dem Textbereich](/img/manual/plaintext/01-editor.webp)
+![Das Formular des Content Parts Plain text mit der Option Format und dem Textbereich](/img/manual/de/plaintext/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

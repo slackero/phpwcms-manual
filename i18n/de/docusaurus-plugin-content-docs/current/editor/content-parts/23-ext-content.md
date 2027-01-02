@@ -8,7 +8,7 @@ sidebar_position: 23
 
 Verwenden Sie den Content Part **Ext. content**, um den Inhalt einer Datei oder einer Webadresse in den Artikel zu holen. Sie können eine Datei aus den Seitendateien auswählen oder einen eigenen Pfad oder eine URL eingeben.
 
-![Das Formular des Content Parts Ext. content](/img/manual/ext-content/01-editor.webp)
+![Das Formular des Content Parts Ext. content](/img/manual/de/ext-content/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

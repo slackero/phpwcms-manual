@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Un page layout controlla come il frontend compone i blocchi di una pagina. Memorizza la modalità di rendering, lo stile delle colonne e larghezza, colore, sfondo e classe di ogni blocco.
 
-![Elenco dei page layout nel backend di phpwcms](/img/manual/layout-templates/01-page-layout.webp)
+![Elenco dei page layout nel backend di phpwcms](/img/manual/it/layout-templates/01-page-layout.webp)
 
 ## Aprire l'elenco dei page layout {/* #open-the-page-layout-list */}
 

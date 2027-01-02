@@ -26,7 +26,7 @@ Questo tutorial illustra l'intero flusso di lavoro del redattore su un piccolo e
 
 Il nuovo livello compare nella struttura ad albero sotto la home page.
 
-![Struttura ad albero con il nuovo livello News sotto Home](/img/manual/structure-tree/01-structure-tree.webp)
+![Struttura ad albero con il nuovo livello News sotto Home](/img/manual/it/structure-tree/01-structure-tree.webp)
 
 ## 2. Creare un articolo {/* #2-create-an-article */}
 1. Fai clic su **Actions** nella riga **News** e scegli **Create new article**.
@@ -35,7 +35,7 @@ Il nuovo livello compare nella struttura ad albero sotto la home page.
 4. Facoltativo: compila **Subtitle** e **Article alias**.
 5. Fai clic su **Create** per salvare l'articolo e rimanere nel modulo.
 
-![Nuovo modulo articolo nella scheda Content con il livello News preselezionato](/img/manual/create-article/01-article-basis.webp)
+![Nuovo modulo articolo nella scheda Content con il livello News preselezionato](/img/manual/it/create-article/01-article-basis.webp)
 
 ## 3. Aggiungere contenuti {/* #3-add-content */}
 1. Chiudi il modulo dell'articolo con **Save & close**, poi riapri l'articolo dal **Article center** con il pulsante a matita nella sua riga.
@@ -45,7 +45,7 @@ Il nuovo livello compare nella struttura ad albero sotto la home page.
 
 Il content part compare ora nella pila dei content part dell'articolo.
 
-![Articolo con un content part nel blocco Main column](/img/manual/edit-and-publish/01-article-stack.webp)
+![Articolo con un content part nel blocco Main column](/img/manual/it/edit-and-publish/01-article-stack.webp)
 
 ## 4. Visualizzare in anteprima e pubblicare {/* #4-preview-and-publish */}
 1. Fai clic su **Preview** nell'intestazione dell'articolo per aprirlo nel frontend.

@@ -8,7 +8,7 @@ sidebar_position: 20
 
 Usa il content part **Search** per mostrare un modulo di ricerca e l'elenco dei risultati corrispondenti. Lo stesso content part serve entrambi gli stati: mostra prima il modulo e poi i risultati dopo che un visitatore invia una ricerca.
 
-![Modulo del content part Search](/img/manual/search/01-editor.webp)
+![Modulo del content part Search](/img/manual/it/search/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

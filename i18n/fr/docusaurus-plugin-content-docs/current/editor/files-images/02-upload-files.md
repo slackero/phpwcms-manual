@@ -11,7 +11,7 @@ Utilisez le formulaire de téléversement pour ajouter un seul fichier dans un d
 ## Avant de commencer {/* #before-you-start */}
 - Vous êtes connecté au backend avec accès à **Files** dans le menu principal. Voir [Se connecter au backend](../../getting-started/02-login.md).
 
-![Formulaire de téléversement avec le répertoire, la sélection de fichier, les champs de métadonnées et les interrupteurs de statut](/img/manual/upload-files/01-upload-form.webp)
+![Formulaire de téléversement avec le répertoire, la sélection de fichier, les champs de métadonnées et les interrupteurs de statut](/img/manual/fr/upload-files/01-upload-form.webp)
 
 1. Ouvrez **Files** dans le menu principal et choisissez **File center**.
 2. Cliquez sur le bouton de téléversement de la barre d'outils de **Private files** pour téléverser à la racine, ou ouvrez le menu d'action d'un dossier et choisissez **Upload file**.

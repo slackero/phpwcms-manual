@@ -8,7 +8,7 @@ sidebar_position: 3
 
 La página de subida de varios archivos lleva muchos archivos al centro de archivos a la vez. Arrastra y suelta archivos en la zona de arrastre o copia archivos al servidor por FTP. Después marca los archivos en la lista y adóptalos en el centro de archivos.
 
-![Página Multiple file upload con zona de arrastre y lista de adopción de archivos FTP](/img/manual/multiple-upload/01-multiple-upload.webp)
+![Página Multiple file upload con zona de arrastre y lista de adopción de archivos FTP](/img/manual/es/multiple-upload/01-multiple-upload.webp)
 
 Abre **Files** en el menú principal y elige **Multiple file upload**. La página contiene dos tarjetas: **Multiple file upload** y **Select previously uploaded files**.
 

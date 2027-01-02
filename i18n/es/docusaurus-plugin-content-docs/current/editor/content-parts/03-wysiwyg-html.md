@@ -8,7 +8,7 @@ sidebar_position: 3
 
 Usa la parte de contenido **WYSIWYG HTML** para añadir texto con formato usando el editor de texto enriquecido configurado para tu cuenta. El editor produce HTML, que phpwcms almacena y genera tal como se introdujo; según la plantilla elegida, el formulario puede mostrar campos personalizados adicionales para contenido estructurado.
 
-![El formulario de la parte de contenido WYSIWYG HTML con el editor de texto enriquecido y campos personalizados opcionales](/img/manual/wysiwyg-html/01-editor.webp)
+![El formulario de la parte de contenido WYSIWYG HTML con el editor de texto enriquecido y campos personalizados opcionales](/img/manual/es/wysiwyg-html/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 

@@ -8,7 +8,7 @@ sidebar_position: 22
 
 Verwenden Sie den Content Part **RSS feed**, um einen externen RSS- oder Atom-Feed zu laden und Feed-Titel, Beschreibung und seine Einträge anzuzeigen. Der Content Part bleibt leer, wenn der Feed nicht gelesen werden kann.
 
-![Das Formular des Content Parts RSS feed](/img/manual/rss-feed/01-editor.webp)
+![Das Formular des Content Parts RSS feed](/img/manual/de/rss-feed/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

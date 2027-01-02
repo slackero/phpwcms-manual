@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms génère à la demande des images redimensionnées et recadrées à partir des originaux téléversés. Le moteur graphique et la qualité de sortie sont des paramètres de configuration. Modifiez-les dans **System → Configuration**, dans le groupe **Images & media**.
 
-![Le groupe de paramètres Images & media sur la page Configuration](/img/manual/image-processing/01-images-media.webp)
+![Le groupe de paramètres Images & media sur la page Configuration](/img/manual/fr/image-processing/01-images-media.webp)
 
 ## Paramètres principaux {/* #core-settings */}
 Ouvrez **System → Configuration** et développez **Images & media** :

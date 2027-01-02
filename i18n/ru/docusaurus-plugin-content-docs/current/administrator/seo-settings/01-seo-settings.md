@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Настройки поисковых систем объединяют общесайтовые значения конфигурации с полями на уровне структуры и статьи. Общесайтовые значения редактируются в **System → Configuration** в группе **URLs & aliases**. Значения для отдельных страниц редактируются в форме уровня структуры и в форме статьи.
 
-![Группа настроек URLs & aliases на странице Configuration](/img/manual/seo-settings/01-urls-aliases.webp)
+![Группа настроек URLs & aliases на странице Configuration](/img/manual/ru/seo-settings/01-urls-aliases.webp)
 
 ## URLs и псевдонимы {/* #urls-and-aliases */}
 Откройте **System → Configuration** и разверните **URLs & aliases**:

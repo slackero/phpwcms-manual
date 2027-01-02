@@ -8,7 +8,7 @@ sidebar_position: 25
 
 Użyj części treści **Form**, aby zbudować formularz z konfigurowalnych pól. phpwcms sprawdza dane wejściowe, wysyła wartości e-mailem do jednego lub więcej odbiorców i może zapisywać każde przesłanie do pobrania.
 
-![Formularz części treści Form](/img/manual/form/01-editor.webp)
+![Formularz części treści Form](/img/manual/pl/form/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

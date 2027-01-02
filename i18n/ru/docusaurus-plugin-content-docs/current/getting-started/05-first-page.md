@@ -26,7 +26,7 @@ sidebar_position: 5
 
 Новый уровень появится в дереве структуры под домашней страницей.
 
-![Дерево структуры с новым уровнем News под Home](/img/manual/structure-tree/01-structure-tree.webp)
+![Дерево структуры с новым уровнем News под Home](/img/manual/ru/structure-tree/01-structure-tree.webp)
 
 ## 2. Создание статьи {/* #2-create-an-article */}
 1. Нажмите **Actions** в строке **News** и выберите **Create new article**.
@@ -35,7 +35,7 @@ sidebar_position: 5
 4. При необходимости заполните **Subtitle** и **Article alias**.
 5. Нажмите **Create**, чтобы сохранить статью и остаться в форме.
 
-![Форма новой статьи на вкладке Content с предварительно выбранным уровнем News](/img/manual/create-article/01-article-basis.webp)
+![Форма новой статьи на вкладке Content с предварительно выбранным уровнем News](/img/manual/ru/create-article/01-article-basis.webp)
 
 ## 3. Добавление содержимого {/* #3-add-content */}
 1. Закройте форму статьи кнопкой **Save & close**, затем снова откройте статью в **Article center** кнопкой с карандашом в её строке.
@@ -45,7 +45,7 @@ sidebar_position: 5
 
 Часть контента теперь появится в стеке частей контента статьи.
 
-![Статья с одной частью контента в блоке Main column](/img/manual/edit-and-publish/01-article-stack.webp)
+![Статья с одной частью контента в блоке Main column](/img/manual/ru/edit-and-publish/01-article-stack.webp)
 
 ## 4. Просмотр и публикация {/* #4-preview-and-publish */}
 1. Нажмите **Preview** в заголовке статьи, чтобы открыть статью во фронтенде.

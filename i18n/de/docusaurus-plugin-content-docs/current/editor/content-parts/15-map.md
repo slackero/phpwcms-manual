@@ -14,7 +14,7 @@ Verwenden Sie den Content Part **Map**, um eine Standortkarte auf einem statisch
 3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
 4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
 
-![Das Formular des Content Parts Map mit Kartenbildauswahl und Standortliste](/img/manual/map/01-editor.webp)
+![Das Formular des Content Parts Map mit Kartenbildauswahl und Standortliste](/img/manual/de/map/01-editor.webp)
 
 ## Felder {/* #fields */}
 | Feld | Zweck |

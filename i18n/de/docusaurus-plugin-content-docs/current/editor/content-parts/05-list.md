@@ -8,7 +8,7 @@ sidebar_position: 5
 
 Verwenden Sie den Content Part **List**, um eine flache Aufzählungsliste hinzuzufügen. Sie geben einen Eintrag pro Zeile ein, und phpwcms rendert jede Zeile über das gewählte Template als Listeneintrag; die Liste hat keine Verschachtelungsebenen und keine Links.
 
-![Das Formular des Content Parts List mit dem Textbereich List](/img/manual/list/01-editor.webp)
+![Das Formular des Content Parts List mit dem Textbereich List](/img/manual/de/list/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

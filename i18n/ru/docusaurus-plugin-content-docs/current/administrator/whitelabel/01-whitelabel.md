@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Режим whitelabel заменяет название и идентичность phpwcms в бэкенде вашим брендом. Для него требуется действительный подписанный лицензионный ключ. Без действительного ключа установка сохраняет стандартный брендинг phpwcms.
 
-![Группа настроек White Label Branding на странице Configuration](/img/manual/whitelabel/01-whitelabel.webp)
+![Группа настроек White Label Branding на странице Configuration](/img/manual/ru/whitelabel/01-whitelabel.webp)
 
 ## Требования {/* #requirements */}
 - Лицензионный ключ whitelabel, выданный для вашей установки.

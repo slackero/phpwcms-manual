@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Der Tab **Products** listet alle Shop-Produkte auf, und der Tab **Categories** baut den Kategorienbaum auf. Beide Tabs befinden sich unter **Modules** > **Shop/Products**.
 
-![Tab Products mit der Schaltfläche Add product, Filtern, Suche und Produktliste](/img/manual/shop-catalog/01-products.webp)
+![Tab Products mit der Schaltfläche Add product, Filtern, Suche und Produktliste](/img/manual/de/shop-catalog/01-products.webp)
 
 ## Produkt hinzufügen {/* #add-a-product */}
 1. Öffnen Sie **Modules** > **Shop/Products** und wählen Sie den Tab **Products**.

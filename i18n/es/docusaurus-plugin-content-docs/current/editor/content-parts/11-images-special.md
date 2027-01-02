@@ -15,7 +15,7 @@ Usa la parte de contenido **Images special** para mostrar una galería donde cad
 3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
 4. Rellena el formulario y haz clic en **Save & close**.
 
-![Formulario de la parte de contenido Images special con opciones globales y entradas de imagen](/img/manual/images-special/01-editor.webp)
+![Formulario de la parte de contenido Images special con opciones globales y entradas de imagen](/img/manual/es/images-special/01-editor.webp)
 
 ## Campos {/* #fields */}
 

@@ -57,8 +57,27 @@ export function checkRepo(root) {
   const problems = [];
   const referenced = new Set();
 
-  const mdFiles = walk(docsDir, (name) => name.endsWith('.md'));
-  for (const mdFile of mdFiles) {
+  const mdFiles = walk(docsDir, (name) => name.endsWith('.md')).map((file) => ({
+    file,
+    locale: null,
+  }));
+  const i18nRoot = path.join(root, 'i18n');
+  if (fs.existsSync(i18nRoot)) {
+    for (const locale of fs.readdirSync(i18nRoot, {withFileTypes: true})) {
+      if (!locale.isDirectory()) continue;
+      const localeDocs = path.join(
+        i18nRoot,
+        locale.name,
+        'docusaurus-plugin-content-docs',
+        'current'
+      );
+      for (const file of walk(localeDocs, (name) => name.endsWith('.md'))) {
+        mdFiles.push({file, locale: locale.name});
+      }
+    }
+  }
+
+  for (const {file: mdFile, locale} of mdFiles) {
     const rel = path.relative(root, mdFile);
     const text = stripCodeFences(fs.readFileSync(mdFile, 'utf8'));
 
@@ -73,6 +92,17 @@ export function checkRepo(root) {
         problems.push(`${rel}: image missing alt text: ${ref.path}`);
       }
       const relToManual = ref.path.replace(/^\/img\/manual\//, '');
+      const normalizedRel = path.posix.normalize('/' + relToManual).slice(1);
+      if (
+        locale &&
+        !normalizedRel.startsWith(`${locale}/`) &&
+        !normalizedRel.startsWith('install/')
+      ) {
+        problems.push(
+          `${rel}: translated page must use /img/manual/${locale}/… (or shared /img/manual/install/…): ${ref.path}`
+        );
+        continue;
+      }
       const resolved = path.resolve(imagesRoot, relToManual);
       const inside = resolved === imagesRoot || resolved.startsWith(imagesRoot + path.sep);
       if (!inside) {

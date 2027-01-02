@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Un content part personalizzato è una struttura dati riutilizzabile che gli editori compilano tramite il content part **Custom CP**. Come amministratore crei la definizione in **Design → Custom Content Parts**: le assegni un nome, scegli se mostra un record o un elenco e definisci i campi. Come integratore progetti l'output in un file template oppure parti dal boilerplate generato.
 
-![L'elenco Custom Content Parts nel menu Design](/img/manual/custom-content-parts/01-list.webp)
+![L'elenco Custom Content Parts nel menu Design](/img/manual/it/custom-content-parts/01-list.webp)
 
 ## Prima di iniziare {/* #before-you-start */}
 
@@ -32,7 +32,7 @@ Le voci in sola lettura mostrano **Read-only (File)** invece dei pulsanti di azi
 
 ## Impostazioni della definizione {/* #definition-settings */}
 
-![Modifica della definizione Team Members con tabella dei campi e interruttore del template iniziale](/img/manual/custom-content-parts/02-edit.webp)
+![Modifica della definizione Team Members con tabella dei campi e interruttore del template iniziale](/img/manual/it/custom-content-parts/02-edit.webp)
 
 | Campo | Scopo |
 | --- | --- |

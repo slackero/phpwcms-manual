@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms 2.x рендерит каждую страницу по запросу. В базе данных нет таблицы полностраничного кэша и нет таблицы `phpwcms_cache`. Параметры кэша в **System → Configuration** управляют HTTP-заголовками и тайм-аутами, а не хранимыми копиями страниц.
 
-![Группа параметров Cache на странице Configuration](/img/manual/cache-performance/01-cache.webp)
+![Группа параметров Cache на странице Configuration](/img/manual/ru/cache-performance/01-cache.webp)
 
 ## Настройки кэша {/* #cache-settings */}
 Откройте **System → Configuration** и разверните **Cache**:

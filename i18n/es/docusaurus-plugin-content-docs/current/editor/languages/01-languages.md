@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Un sitio web de phpwcms puede servir contenido en varios idiomas. Asignas un idioma a niveles de estructura y artículos, escribes contenido específico de cada idioma con bloques de idioma y traduces texto repetido con tokens de traducción.
 
-![Ajuste de idioma en el formulario de nivel de estructura](/img/manual/languages/01-language-setting.webp)
+![Ajuste de idioma en el formulario de nivel de estructura](/img/manual/es/languages/01-language-setting.webp)
 
 ## Idioma de niveles de estructura y artículos {/* #language-of-structure-levels-and-articles */}
 

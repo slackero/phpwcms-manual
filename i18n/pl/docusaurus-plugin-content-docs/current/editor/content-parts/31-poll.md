@@ -8,7 +8,7 @@ sidebar_position: 31
 
 Użyj części treści **Poll**, aby dodać głosowanie z jednym wyborem. Odwiedzający wybiera jedną odpowiedź i wysyła ją, a następnie widzi wyniki jako słupki procentowe; każdy odwiedzający może zagłosować raz na adres IP.
 
-![Ustawienia ankiety w edytorze artykułu](/img/manual/poll/01-editor.webp)
+![Ustawienia ankiety w edytorze artykułu](/img/manual/pl/poll/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

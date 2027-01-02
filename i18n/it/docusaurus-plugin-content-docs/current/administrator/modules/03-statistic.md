@@ -8,7 +8,7 @@ sidebar_position: 3
 
 Il modulo Statistiche riporta dati già memorizzati da altre parti di phpwcms. Usalo per controllare lo stato degli articoli, il traffico di download, le iscrizioni alla newsletter, i referrer dei motori di ricerca, i voti dei sondaggi, le voci del guestbook e gli accessi al backend. Il modulo non registra statistiche proprie.
 
-![Panoramica del modulo Statistiche con schede e conteggi dello stato degli articoli](/img/manual/statistic/01-statistics.webp)
+![Panoramica del modulo Statistiche con schede e conteggi dello stato degli articoli](/img/manual/it/statistic/01-statistics.webp)
 
 ## Aprire un report {/* #open-a-report */}
 

@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Moduł SEO Log wyświetla odwiedzających, którzy przyszli z wyników wyszukiwarek. Każdy wiersz łączy powtarzające się trafienia dla jednej domeny i zapytania, więc widać, które wyszukiwarki kierują odwiedzających i jakich terminów wyszukiwania używają. Dziennik wypełnia się automatycznie, gdy odwiedzający klikną wynik wyszukiwania.
 
-![Lista modułu SEO Log z filtrem wyszukiwania i pustą tabelą wyników](/img/manual/seolog/01-seolog.webp)
+![Lista modułu SEO Log z filtrem wyszukiwania i pustą tabelą wyników](/img/manual/pl/seolog/01-seolog.webp)
 
 ## Wyświetlanie dziennika {/* #view-the-log */}
 1. Otwórz **Modules** w menu głównym i wybierz **SEO Log**.

@@ -8,7 +8,7 @@ sidebar_position: 25
 
 Usa il content part **Form** per costruire un modulo da campi configurabili. phpwcms controlla l'input, invia i valori via email a uno o più destinatari e può memorizzare ogni invio per il download.
 
-![Modulo del content part Form](/img/manual/form/01-editor.webp)
+![Modulo del content part Form](/img/manual/it/form/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

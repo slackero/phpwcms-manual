@@ -8,7 +8,7 @@ sidebar_position: 24
 
 Utilisez la partie de contenu **E-card** pour afficher un formulaire de carte de vœux à choisir et à envoyer. Un visiteur choisit une image, saisit les détails de l'expéditeur et du destinataire et un message facultatif, et le site envoie la carte par e-mail au destinataire.
 
-![Formulaire de la partie de contenu E-card](/img/manual/ecard/01-editor.webp)
+![Formulaire de la partie de contenu E-card](/img/manual/fr/ecard/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.

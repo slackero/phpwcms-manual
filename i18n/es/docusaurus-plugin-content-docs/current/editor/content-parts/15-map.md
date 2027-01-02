@@ -15,7 +15,7 @@ Usa la parte de contenido **Map** para mostrar un mapa de ubicaciones sobre una 
 3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
 4. Rellena el formulario y haz clic en **Save & close**.
 
-![Formulario de la parte de contenido Map con el selector de imagen de mapa y la lista de ubicaciones](/img/manual/map/01-editor.webp)
+![Formulario de la parte de contenido Map con el selector de imagen de mapa y la lista de ubicaciones](/img/manual/es/map/01-editor.webp)
 
 ## Campos {/* #fields */}
 

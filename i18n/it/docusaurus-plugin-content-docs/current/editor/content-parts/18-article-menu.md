@@ -8,7 +8,7 @@ sidebar_position: 18
 
 Usa il content part **Article menu** per elencare gli articoli di un livello della struttura come menu semplice. Puoi mostrare un testo di riepilogo facoltativo sotto ogni voce e contrassegnare l'articolo attualmente aperto.
 
-![Modulo del content part Article menu](/img/manual/article-menu/01-editor.webp)
+![Modulo del content part Article menu](/img/manual/it/article-menu/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

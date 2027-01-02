@@ -10,7 +10,7 @@ Użyj części treści **News**, aby wyświetlać wpisy aktualności w frontendz
 
 Same wpisy tworzy się i edytuje na stronie backendu **Articles → News**. Pola wpisu, tagi, daty i przełączniki statusu opisuje strona [Zarządzanie wpisami aktualności](../news/01-manage-news.md).
 
-![Formularz części treści News](/img/manual/news/01-editor.webp)
+![Formularz części treści News](/img/manual/pl/news/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

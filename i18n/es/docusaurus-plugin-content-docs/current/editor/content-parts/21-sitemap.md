@@ -8,7 +8,7 @@ sidebar_position: 21
 
 Usa la parte de contenido **Sitemap** para recorrer los niveles de estructura bajo un nivel inicial e imprimirlos como una lista anidada. Puedes añadir los artículos marcados para sitemap de cada nivel.
 
-![Formulario de la parte de contenido Sitemap](/img/manual/sitemap/01-editor.webp)
+![Formulario de la parte de contenido Sitemap](/img/manual/es/sitemap/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 

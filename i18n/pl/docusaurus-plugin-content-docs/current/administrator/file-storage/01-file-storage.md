@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Wszystkie przesłane pliki są przechowywane w jednym katalogu przechowywania plików na serwerze. Baza danych mapuje każdy plik na jego zapisaną nazwę. Wartości przechowywania plików są ustawieniami konfiguracji. Edytuj je w **System → Configuration** w grupach **Paths**, **Content**, **Content defaults** i **Images & media**.
 
-![Grupa ustawień Paths na stronie Configuration](/img/manual/file-storage/01-paths.webp)
+![Grupa ustawień Paths na stronie Configuration](/img/manual/pl/file-storage/01-paths.webp)
 
 ## Ustawienia przechowywania {/* #storage-settings */}
 Otwórz **System → Configuration** i rozwiń **Paths**, aby wyświetlić te ustawienia:

@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms wysyła e-maile transakcyjne, takie jak reset hasła, powiadomienia o kontach i alerty bezpieczeństwa. **Admin → Email Templates** wyświetla każdy systemowy e-mail dla każdego języka i pozwala nadpisać temat, treść HTML oraz wersję tekstową zastępczą.
 
-![Lista Email Templates z wierszami szablonów, tematem i statusem](/img/manual/email-templates/01-list.webp)
+![Lista Email Templates z wierszami szablonów, tematem i statusem](/img/manual/pl/email-templates/01-list.webp)
 
 ## Zanim zaczniesz {/* #before-you-start */}
 - Jesteś zalogowany na konto z uprawnieniem **Email Templates**. Zobacz [Użytkownicy i grupy użytkowników](../users-usergroups/01-users-and-usergroups.md).
@@ -38,7 +38,7 @@ Użyj listy rozwijanej **Backend language** nad listą, aby wybrać język, któ
 | Email Footer Component | Renderowany w głównym layoucie w miejscu `{FOOTER}` |
 
 ## Edycja szablonu {/* #edit-a-template */}
-![Edycja szablonu Password Reset Request z symbolami zastępczymi i zakładką HTML](/img/manual/email-templates/02-edit.webp)
+![Edycja szablonu Password Reset Request z symbolami zastępczymi i zakładką HTML](/img/manual/pl/email-templates/02-edit.webp)
 
 1. Kliknij przycisk ołówka w wierszu szablonu.
 2. Zmień **Subject**.

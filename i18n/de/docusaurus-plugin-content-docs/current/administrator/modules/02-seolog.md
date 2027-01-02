@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Das Modul SEO-Log listet Besucher auf, die über Suchergebnisse von Suchmaschinen kamen. Jede Zeile fasst wiederholte Treffer für eine Domain und eine Suchanfrage zusammen, sodass Sie sehen können, welche Suchmaschinen Besucher verweisen und welche Suchbegriffe sie verwenden. Das Protokoll wird automatisch gefüllt, wenn Besucher auf ein Suchergebnis klicken.
 
-![Auflistung des Moduls SEO-Log mit Suchfilter und leerer Ergebnistabelle](/img/manual/seolog/01-seolog.webp)
+![Auflistung des Moduls SEO-Log mit Suchfilter und leerer Ergebnistabelle](/img/manual/de/seolog/01-seolog.webp)
 
 ## Protokoll anzeigen {/* #view-the-log */}
 1. Öffnen Sie **Modules** im Hauptmenü und wählen Sie **SEO Log**.

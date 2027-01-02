@@ -8,7 +8,7 @@ sidebar_position: 1
 
 L'éditeur de modèles modifie un modèle de mise en page. Un modèle de mise en page contient le squelette HTML et les textes de bloc qui enveloppent toutes les pages qui l'utilisent.
 
-![Éditeur de modèles dans le backend phpwcms](/img/manual/template-editor/01-editor.webp)
+![Éditeur de modèles dans le backend phpwcms](/img/manual/fr/template-editor/01-editor.webp)
 
 ## Ouvrir l'éditeur de modèles {/* #open-the-template-editor */}
 

@@ -8,7 +8,7 @@ sidebar_position: 3
 
 Il backend è il luogo in cui crei contenuti, carichi file e gestisci il sito. Il menu principale a sinistra raggruppa tutte le attività; la dashboard mostra gli articoli e i content part recenti.
 
-![Dashboard del backend di phpwcms dopo il login](/img/manual/backend-tour/01-dashboard.webp)
+![Dashboard del backend di phpwcms dopo il login](/img/manual/it/backend-tour/01-dashboard.webp)
 
 ## Menu principale {/* #main-menu */}
 | Menu | Utilizzo |

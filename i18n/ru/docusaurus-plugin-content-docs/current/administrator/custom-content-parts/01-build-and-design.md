@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Пользовательская часть контента — это переиспользуемая структура данных, которую редакторы заполняют через часть контента **Custom CP**. Как администратор вы создаёте определение в **Design → Custom Content Parts**: задаёте имя, выбираете, показывать одну запись или список, и определяете поля. Как интегратор вы проектируете вывод в файле шаблона или начинаете с сгенерированной заготовки.
 
-![Список Custom Content Parts в меню Design](/img/manual/custom-content-parts/01-list.webp)
+![Список Custom Content Parts в меню Design](/img/manual/ru/custom-content-parts/01-list.webp)
 
 ## Прежде чем начать {/* #before-you-start */}
 - Вы вошли с учётной записью, имеющей разрешение **Custom Content Parts**. См. [Пользователи и группы пользователей](../users-usergroups/01-users-and-usergroups.md).
@@ -29,7 +29,7 @@ sidebar_position: 1
 У записей только для чтения вместо кнопок действий отображается **Read-only (File)**.
 
 ## Параметры определения {/* #definition-settings */}
-![Редактирование определения Team Members с таблицей полей и переключателем стартового шаблона](/img/manual/custom-content-parts/02-edit.webp)
+![Редактирование определения Team Members с таблицей полей и переключателем стартового шаблона](/img/manual/ru/custom-content-parts/02-edit.webp)
 
 | Поле | Назначение |
 | --- | --- |

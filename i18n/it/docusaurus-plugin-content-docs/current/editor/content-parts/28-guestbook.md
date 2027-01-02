@@ -8,7 +8,7 @@ sidebar_position: 28
 
 Usa il content part **Guestbook/comment** per aggiungere un modulo di iscrizione e un elenco di voci dei visitatori per una pagina di guestbook o per commenti su un articolo. Le voci sono memorizzate separatamente dal testo dell'articolo, quindi modificare l'articolo non le elimina.
 
-![Impostazioni guestbook e commenti nell'editor degli articoli](/img/manual/guestbook/01-editor.webp)
+![Impostazioni guestbook e commenti nell'editor degli articoli](/img/manual/it/guestbook/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

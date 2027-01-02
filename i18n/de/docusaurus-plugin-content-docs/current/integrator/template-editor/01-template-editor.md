@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Der Template-Editor bearbeitet ein Layout-Template. Ein Layout-Template enthält das HTML-Gerüst und die Blocktexte, die alle Seiten umschließen, die es verwenden.
 
-![Template-Editor im phpwcms-Backend](/img/manual/template-editor/01-editor.webp)
+![Template-Editor im phpwcms-Backend](/img/manual/de/template-editor/01-editor.webp)
 
 ## Template-Editor öffnen {/* #open-the-template-editor */}
 1. Öffnen Sie im Backend **Design** → **Templates**.

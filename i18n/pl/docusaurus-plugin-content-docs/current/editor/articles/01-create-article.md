@@ -12,7 +12,7 @@ Artykuły przechowują treść strony. Każdy artykuł należy do jednego poziom
 - Jesteś zalogowany do backendu i masz dostęp do **Articles** w menu głównym. Zobacz [Logowanie do backendu](../../getting-started/02-login.md).
 - Znasz poziom struktury, do którego ma należeć artykuł. Zobacz [Drzewo struktury](../structure/01-structure-tree.md).
 
-![Karta Content formularza Article basis information nowego artykułu](/img/manual/create-article/01-article-basis.webp)
+![Karta Content formularza Article basis information nowego artykułu](/img/manual/pl/create-article/01-article-basis.webp)
 
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.
 2. Kliknij **Actions** przy poziomie, na którym artykuł ma się pojawić, i wybierz **Create new article**.

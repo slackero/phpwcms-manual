@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Une partie de contenu personnalisée est une structure de données réutilisable que les éditeurs remplissent via la partie de contenu **Custom CP**. En tant qu'administrateur, vous créez la définition dans **Design → Custom Content Parts** : vous la nommez, choisissez si elle affiche un enregistrement ou une liste et définissez les champs. En tant qu'intégrateur, vous concevez la sortie dans un fichier de modèle ou partez du squelette généré.
 
-![La liste Custom Content Parts dans le menu Design](/img/manual/custom-content-parts/01-list.webp)
+![La liste Custom Content Parts dans le menu Design](/img/manual/fr/custom-content-parts/01-list.webp)
 
 ## Avant de commencer {/* #before-you-start */}
 - Vous êtes connecté avec un compte disposant de l'autorisation **Custom Content Parts**. Voir [Utilisateurs et groupes d'utilisateurs](../users-usergroups/01-users-and-usergroups.md).
@@ -29,7 +29,7 @@ La liste affiche aussi les définitions provenant d'ailleurs et non modifiables 
 Les entrées en lecture seule affichent **Read-only (File)** au lieu des boutons d'action.
 
 ## Paramètres de la définition {/* #definition-settings */}
-![Modification de la définition Team Members avec le tableau des champs et l'interrupteur de modèle de départ](/img/manual/custom-content-parts/02-edit.webp)
+![Modification de la définition Team Members avec le tableau des champs et l'interrupteur de modèle de départ](/img/manual/fr/custom-content-parts/02-edit.webp)
 
 | Champ | Rôle |
 | --- | --- |

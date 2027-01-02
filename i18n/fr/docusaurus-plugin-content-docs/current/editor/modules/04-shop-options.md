@@ -8,7 +8,7 @@ sidebar_position: 4
 
 L'onglet **Preferences** contient tous les paramètres partagés du module Shop/Products : devise, taux de TVA, adresses e-mail, paliers de livraison, suppléments, remises, méthodes de paiement, conditions et accès API. Ouvrez **Modules** > **Shop/Products** et choisissez l'onglet **Preferences**.
 
-![Onglet Preferences avec les paramètres de devise, TVA, livraison, remises, méthodes de paiement et conditions](/img/manual/shop-options/01-preferences.webp)
+![Onglet Preferences avec les paramètres de devise, TVA, livraison, remises, méthodes de paiement et conditions](/img/manual/fr/shop-options/01-preferences.webp)
 
 ## Modifier les préférences {/* #edit-preferences */}
 1. Ouvrez **Modules** > **Shop/Products** et choisissez **Preferences**.

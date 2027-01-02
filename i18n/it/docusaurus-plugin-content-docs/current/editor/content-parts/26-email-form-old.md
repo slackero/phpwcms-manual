@@ -12,7 +12,7 @@ Usa il content part **Email form generator [old]** per costruire un semplice mod
 Questo content part è deprecato. Usa [Modulo](25-form.md) per i nuovi moduli.
 :::
 
-![Modulo del content part Email form generator (old)](/img/manual/email-form-old/01-editor.webp)
+![Modulo del content part Email form generator (old)](/img/manual/it/email-form-old/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

@@ -8,7 +8,7 @@ sidebar_position: 2
 
 У каждой строки уровня в дереве структуры есть меню **Actions**. Используйте его для добавления уровней и статей, изменения порядка и копирования уровней, а также для их удаления.
 
-![Меню Actions уровня структуры](/img/manual/level-actions/01-actions-menu.webp)
+![Меню Actions уровня структуры](/img/manual/ru/level-actions/01-actions-menu.webp)
 
 1. Откройте **Articles** в главном меню и выберите **Article center**.
 2. Нажмите **Actions** в строке уровня, с которым хотите работать.
@@ -31,7 +31,7 @@ sidebar_position: 2
 ## Редактирование уровня структуры {/* #edit-a-structure-level */}
 Нажмите кнопку с карандашом, чтобы открыть форму уровня.
 
-![Форма уровня структуры](/img/manual/level-actions/02-level-form.webp)
+![Форма уровня структуры](/img/manual/ru/level-actions/02-level-form.webp)
 
 В заголовке формы указан родительский уровень, например **Site structure (Child of): Home**. Наиболее важные поля:
 

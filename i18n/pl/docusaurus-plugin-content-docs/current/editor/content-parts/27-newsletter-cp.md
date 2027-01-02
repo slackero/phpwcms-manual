@@ -8,7 +8,7 @@ sidebar_position: 27
 
 Użyj części treści **Newsletter**, aby dodać formularz zapisu. Odwiedzający wpisuje adres e-mail i opcjonalne imię, wybiera jedną lub więcej list i potwierdza zapis przez e-mail weryfikacyjny; moduł newslettera używa potwierdzonych adresów do wysyłki.
 
-![Ustawienia formularza zapisu do newslettera w edytorze artykułu](/img/manual/newsletter-cp/01-editor.webp)
+![Ustawienia formularza zapisu do newslettera w edytorze artykułu](/img/manual/pl/newsletter-cp/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

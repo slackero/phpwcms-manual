@@ -8,7 +8,7 @@ sidebar_position: 8
 
 Das Modul Adressen verwaltet Firmen- und Kontaktdatensätze im Backend. Öffentliche, aktive Datensätze erscheinen in einem filterbaren Adress-Finder im Frontend. Öffnen Sie **Modules** im Hauptmenü und wählen Sie **phpwcms Addresses**.
 
-![phpwcms-Adressverwaltung mit der Schaltfläche Add entry, Länderfilter und Adressliste](/img/manual/addresses/01-addresses.webp)
+![phpwcms-Adressverwaltung mit der Schaltfläche Add entry, Länderfilter und Adressliste](/img/manual/de/addresses/01-addresses.webp)
 
 ## Adresse hinzufügen {/* #add-an-address */}
 1. Öffnen Sie **Modules** > **phpwcms Addresses**.

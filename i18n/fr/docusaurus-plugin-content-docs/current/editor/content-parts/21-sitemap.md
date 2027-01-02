@@ -8,7 +8,7 @@ sidebar_position: 21
 
 Utilisez la partie de contenu **Sitemap** pour parcourir les niveaux de structure sous un niveau de départ et les afficher comme une liste imbriquée. Vous pouvez ajouter les articles marqués pour le sitemap de chaque niveau.
 
-![Formulaire de la partie de contenu Sitemap](/img/manual/sitemap/01-editor.webp)
+![Formulaire de la partie de contenu Sitemap](/img/manual/fr/sitemap/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.

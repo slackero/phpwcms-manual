@@ -8,7 +8,7 @@ sidebar_position: 1
 
 El editor de plantillas edita una plantilla de layout. Una plantilla de layout contiene el esqueleto HTML y los textos de bloque que envuelven todas las páginas que la usan.
 
-![Editor de plantillas en el backend de phpwcms](/img/manual/template-editor/01-editor.webp)
+![Editor de plantillas en el backend de phpwcms](/img/manual/es/template-editor/01-editor.webp)
 
 ## Abrir el editor de plantillas {/* #open-the-template-editor */}
 

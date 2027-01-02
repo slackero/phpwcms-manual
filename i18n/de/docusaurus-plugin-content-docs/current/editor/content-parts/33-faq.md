@@ -8,7 +8,7 @@ sidebar_position: 33
 
 Verwenden Sie den Content Part **FAQ**, um eine Frage mit ihrer Antwort anzuzeigen, und fügen Sie einen FAQ-Content-Part pro Frage hinzu, um eine Liste aufzubauen. Mitgelieferte Layouts können Einträge als Karten oder als aufklappbare Akkordeons anzeigen.
 
-![FAQ-Einstellungen im Artikelersteller](/img/manual/faq/01-editor.webp)
+![FAQ-Einstellungen im Artikelersteller](/img/manual/de/faq/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

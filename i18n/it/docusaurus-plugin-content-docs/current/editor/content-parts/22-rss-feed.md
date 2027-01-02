@@ -8,7 +8,7 @@ sidebar_position: 22
 
 Usa il content part **RSS feed** per caricare un feed RSS o Atom esterno e mostrare titolo, descrizione e voci del feed. Il content part resta vuoto quando il feed non può essere letto.
 
-![Modulo del content part RSS feed](/img/manual/rss-feed/01-editor.webp)
+![Modulo del content part RSS feed](/img/manual/it/rss-feed/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

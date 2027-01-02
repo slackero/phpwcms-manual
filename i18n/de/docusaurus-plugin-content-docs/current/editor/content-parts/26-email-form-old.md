@@ -12,7 +12,7 @@ Verwenden Sie den Content Part **Email form generator [old]**, um ein einfaches 
 Dieser Content Part ist veraltet. Verwenden Sie für neue Formulare [Formular](25-form.md).
 :::
 
-![Das Formular des Content Parts Email form generator (old)](/img/manual/email-form-old/01-editor.webp)
+![Das Formular des Content Parts Email form generator (old)](/img/manual/de/email-form-old/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

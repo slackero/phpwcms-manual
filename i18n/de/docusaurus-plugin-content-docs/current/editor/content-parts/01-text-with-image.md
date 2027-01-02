@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Verwenden Sie den Content Part **Text w/image**, um einen formatierten Textblock mit einem Bild aus dem Dateizentrum zu kombinieren. Sie wählen, wo das Bild relativ zum Text sitzt, wie groß es ist und wie sich die Bildunterschrift verhält; ohne Bild zeigt der Content Part nur den Text.
 
-![Das Formular des Content Parts Text w/image mit Texteditor, Bildauswahl und Positionsoptionen](/img/manual/text-with-image/01-editor.webp)
+![Das Formular des Content Parts Text w/image mit Texteditor, Bildauswahl und Positionsoptionen](/img/manual/de/text-with-image/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

@@ -8,7 +8,7 @@ sidebar_position: 3
 
 Le module Statistiques présente des rapports sur des données que d'autres parties de phpwcms stockent déjà. Utilisez-le pour vérifier l'état des articles, le trafic de téléchargement, les abonnements à la newsletter, les référents de moteurs de recherche, les votes de sondage, les entrées du livre d'or et les connexions au backend. Le module n'enregistre pas lui-même de statistiques.
 
-![Vue d'ensemble du module Statistics avec les onglets et les compteurs d'état des articles](/img/manual/statistic/01-statistics.webp)
+![Vue d'ensemble du module Statistics avec les onglets et les compteurs d'état des articles](/img/manual/fr/statistic/01-statistics.webp)
 
 ## Ouvrir un rapport {/* #open-a-report */}
 1. Ouvrez **Modules** dans le menu principal et choisissez **Statistics**.

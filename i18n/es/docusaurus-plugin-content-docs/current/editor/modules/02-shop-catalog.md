@@ -8,7 +8,7 @@ sidebar_position: 2
 
 La pestaña **Products** enumera todos los productos de la tienda, y la pestaña **Categories** crea el árbol de categorías. Ambas pestañas están dentro de **Modules** > **Shop/Products**.
 
-![Pestaña Products con el botón Add product, filtros, búsqueda y lista de productos](/img/manual/shop-catalog/01-products.webp)
+![Pestaña Products con el botón Add product, filtros, búsqueda y lista de productos](/img/manual/es/shop-catalog/01-products.webp)
 
 ## Añadir un producto {/* #add-a-product */}
 

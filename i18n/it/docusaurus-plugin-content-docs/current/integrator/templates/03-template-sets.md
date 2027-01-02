@@ -10,7 +10,7 @@ Un set di template raggruppa template di ripiego, valori predefiniti dei templat
 
 I set di template sono il modo in cui phpwcms 2.x fornisce frontend pronti all'uso. Un set contiene template di ripiego completi per ogni content part, i file CSS e JavaScript del framework con le rispettive licenze e preset facoltativi del page layout. Su una nuova installazione la procedura guidata di installazione crea i template di layout dai preset dei set selezionati, così un nuovo sito renderizza pagine stilizzate senza modificare alcun template. I tuoi template prevalgono sempre sui file del set, il che mantiene le personalizzazioni separate dai file forniti e al sicuro attraverso gli aggiornamenti.
 
-![Selettore del set di template nel template editor](/img/manual/template-sets/01-template-sets.webp)
+![Selettore del set di template nel template editor](/img/manual/it/template-sets/01-template-sets.webp)
 
 ## Set di template integrati {/* #built-in-template-sets */}
 

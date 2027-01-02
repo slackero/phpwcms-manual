@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms formate le texte avec les règles de texte brut, MarkDown ou Textile. Le texte brut prend en charge les balises BBCode de base. Les champs personnalisés choisissent leur propre mode de rendu, et l'analyse de langue gère le texte multilingue.
 
-![Éditeur de la partie de contenu Plain text dans le backend phpwcms](/img/manual/text-formatting/01-plaintext-editor.webp)
+![Éditeur de la partie de contenu Plain text dans le backend phpwcms](/img/manual/fr/text-formatting/01-plaintext-editor.webp)
 
 ## Partie de contenu Texte brut {/* #plain-text-content-part */}
 

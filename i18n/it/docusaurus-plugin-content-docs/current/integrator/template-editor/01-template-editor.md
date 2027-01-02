@@ -8,7 +8,7 @@ sidebar_position: 1
 
 L'editor di template modifica un template di layout. Un template di layout contiene lo scheletro HTML e i testi dei blocchi che racchiudono tutte le pagine che lo usano.
 
-![Editor di template nel backend di phpwcms](/img/manual/template-editor/01-editor.webp)
+![Editor di template nel backend di phpwcms](/img/manual/it/template-editor/01-editor.webp)
 
 ## Aprire l'editor di template {/* #open-the-template-editor */}
 

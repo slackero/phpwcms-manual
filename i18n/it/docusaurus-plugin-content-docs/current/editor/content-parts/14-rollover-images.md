@@ -15,7 +15,7 @@ Usa il content part **Rollover images** per mostrare un'immagine grande con una 
 3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
 4. Compila il modulo e fai clic su **Save & close**.
 
-![Modulo del content part Rollover images con elenco immagini e dimensioni di riferimento delle immagini](/img/manual/rollover-images/01-editor.webp)
+![Modulo del content part Rollover images con elenco immagini e dimensioni di riferimento delle immagini](/img/manual/it/rollover-images/01-editor.webp)
 
 ## Campi {/* #fields */}
 

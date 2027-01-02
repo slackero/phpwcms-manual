@@ -15,7 +15,7 @@ Usa il content part **File list** per pubblicare file dal file center come elenc
 3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
 4. Compila il modulo e fai clic su **Save & close**.
 
-![Modulo del content part File list con template, selezione dei file e campo Description](/img/manual/filelist/01-editor.webp)
+![Modulo del content part File list con template, selezione dei file e campo Description](/img/manual/it/filelist/01-editor.webp)
 
 ## Campi {/* #fields */}
 

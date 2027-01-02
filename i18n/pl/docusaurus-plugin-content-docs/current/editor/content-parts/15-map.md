@@ -14,7 +14,7 @@ Użyj części treści **Map**, aby wyświetlić mapę lokalizacji na statycznym
 3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
 4. Wypełnij formularz i kliknij **Save & close**.
 
-![Formularz części treści Map z wyborem obrazu mapy i listą lokalizacji](/img/manual/map/01-editor.webp)
+![Formularz części treści Map z wyborem obrazu mapy i listą lokalizacji](/img/manual/pl/map/01-editor.webp)
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |

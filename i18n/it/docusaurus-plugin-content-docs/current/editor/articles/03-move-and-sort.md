@@ -13,7 +13,7 @@ Puoi spostare articoli e livelli senza modificarne il contenuto. L'ordinamento c
 1. Apri **Articles** nel menu principale e scegli **Article center**.
 2. Fai clic su **Actions** nella riga dell'articolo.
 
-![Menu Actions di un articolo](/img/manual/move-and-sort/01-article-actions.webp)
+![Menu Actions di un articolo](/img/manual/it/move-and-sort/01-article-actions.webp)
 
 3. Scegli **Cut article** per spostare l'articolo oppure **Copy article** per mantenerlo nel livello attuale e aggiungere una copia al livello di destinazione.
 4. Dopo **Cut article** o **Copy article**, compare un pulsante di incolla su ogni riga di livello. Fai clic sul pulsante di incolla nella riga del livello di destinazione. Il suo suggerimento è **Paste article in structure level**.

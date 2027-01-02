@@ -8,7 +8,7 @@ sidebar_position: 2
 
 La scheda **Products** elenca tutti i prodotti dello shop e la scheda **Categories** costruisce l'albero delle categorie. Entrambe le schede si trovano in **Modules** > **Shop/Products**.
 
-![Scheda Products con il pulsante Add product, filtri, ricerca ed elenco dei prodotti](/img/manual/shop-catalog/01-products.webp)
+![Scheda Products con il pulsante Add product, filtri, ricerca ed elenco dei prodotti](/img/manual/it/shop-catalog/01-products.webp)
 
 ## Aggiungere un prodotto {/* #add-a-product */}
 

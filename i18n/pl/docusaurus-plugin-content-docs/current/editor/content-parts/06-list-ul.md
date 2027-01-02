@@ -8,7 +8,7 @@ sidebar_position: 6
 
 Użyj części treści **List (HTML list)**, aby zbudować zagnieżdżoną listę ze zwykłego tekstu. Wpisujesz jeden wpis na linię, a początkowe tyldy oznaczają głębokość zagnieżdżenia; wybierasz też, czy lista jest nieuporządkowana, numerowana, czy to lista definicji.
 
-![Formularz części treści List (HTML list) z opcjami typu listy i polem tekstowym](/img/manual/list-ul/01-editor.webp)
+![Formularz części treści List (HTML list) z opcjami typu listy i polem tekstowym](/img/manual/pl/list-ul/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
 1. Otwórz **Articles** w menu głównym i wybierz **Article center**.

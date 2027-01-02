@@ -8,7 +8,7 @@ sidebar_position: 20
 
 Usa la parte de contenido **Search** para mostrar un formulario de búsqueda y la lista de resultados coincidentes. La misma parte de contenido sirve para ambos estados: primero muestra el formulario y los resultados después de que un visitante envía una búsqueda.
 
-![Formulario de la parte de contenido Search](/img/manual/search/01-editor.webp)
+![Formulario de la parte de contenido Search](/img/manual/es/search/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 

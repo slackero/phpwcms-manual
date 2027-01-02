@@ -8,7 +8,7 @@ sidebar_position: 18
 
 Verwenden Sie den Content Part **Article menu**, um die Artikel einer Strukturebene als einfaches Menü aufzulisten. Sie können optionalen Zusammenfassungstext unter jedem Eintrag anzeigen und den gerade geöffneten Artikel markieren.
 
-![Das Formular des Content Parts Article menu](/img/manual/article-menu/01-editor.webp)
+![Das Formular des Content Parts Article menu](/img/manual/de/article-menu/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

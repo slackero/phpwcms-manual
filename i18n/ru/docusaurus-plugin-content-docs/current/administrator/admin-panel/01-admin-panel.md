@@ -10,7 +10,7 @@ sidebar_position: 1
 
 Каждый пункт меню отображается, только если у вашей учётной записи есть соответствующее разрешение. Меню **System** видно только суперадминистраторам.
 
-![Страница Configuration в меню System с группами параметров и отсутствующими параметрами](/img/manual/admin-panel/01-configuration.webp)
+![Страница Configuration в меню System с группами параметров и отсутствующими параметрами](/img/manual/ru/admin-panel/01-configuration.webp)
 
 ## Меню Admin {/* #admin-menu */}
 | Пункт | Назначение |

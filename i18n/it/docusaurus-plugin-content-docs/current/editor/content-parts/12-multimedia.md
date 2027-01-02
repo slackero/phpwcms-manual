@@ -15,7 +15,7 @@ Usa il content part **Multimedia** per inserire un file video o audio in un arti
 3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
 4. Compila il modulo e fai clic su **Save & close**.
 
-![Modulo del content part Multimedia con tipo di contenuto multimediale, player e opzioni della sorgente](/img/manual/multimedia/01-editor.webp)
+![Modulo del content part Multimedia con tipo di contenuto multimediale, player e opzioni della sorgente](/img/manual/it/multimedia/01-editor.webp)
 
 ## Campi {/* #fields */}
 

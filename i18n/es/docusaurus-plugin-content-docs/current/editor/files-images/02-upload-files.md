@@ -12,7 +12,7 @@ Usa el formulario de subida para añadir un archivo individual a una carpeta del
 
 - Has iniciado sesión en el backend con acceso a **Files** en el menú principal. Consulta [Iniciar sesión en el backend](../../getting-started/02-login.md).
 
-![Formulario de subida con directorio, selección de archivo, campos de metadatos e interruptores de estado](/img/manual/upload-files/01-upload-form.webp)
+![Formulario de subida con directorio, selección de archivo, campos de metadatos e interruptores de estado](/img/manual/es/upload-files/01-upload-form.webp)
 
 1. Abre **Files** en el menú principal y elige **File center**.
 2. Haz clic en el botón de subida de la barra de herramientas de **Private files** para subir al directorio raíz, o abre el menú de acciones de una carpeta y elige **Upload file**.

@@ -26,7 +26,7 @@ Ten samouczek prowadzi przez pełny proces pracy redaktora na małym przykładzi
 
 Nowy poziom pojawia się w drzewie struktury pod stroną główną.
 
-![Drzewo struktury z nowym poziomem News pod Home](/img/manual/structure-tree/01-structure-tree.webp)
+![Drzewo struktury z nowym poziomem News pod Home](/img/manual/pl/structure-tree/01-structure-tree.webp)
 
 ## 2. Tworzenie artykułu {/* #2-create-an-article */}
 1. Kliknij **Actions** w wierszu **News** i wybierz **Create new article**.
@@ -35,7 +35,7 @@ Nowy poziom pojawia się w drzewie struktury pod stroną główną.
 4. Opcjonalnie: wypełnij **Subtitle** i **Article alias**.
 5. Kliknij **Create**, aby zapisać artykuł i zostać na formularzu.
 
-![Formularz nowego artykułu na zakładce Content z wstępnie wybranym poziomem News](/img/manual/create-article/01-article-basis.webp)
+![Formularz nowego artykułu na zakładce Content z wstępnie wybranym poziomem News](/img/manual/pl/create-article/01-article-basis.webp)
 
 ## 3. Dodawanie treści {/* #3-add-content */}
 1. Zamknij formularz artykułu przyciskiem **Save & close**, a potem otwórz artykuł ponownie z **Article center** przyciskiem ołówka w jego wierszu.
@@ -45,7 +45,7 @@ Nowy poziom pojawia się w drzewie struktury pod stroną główną.
 
 Część treści pojawia się teraz na stosie części treści artykułu.
 
-![Artykuł z jedną częścią treści w bloku kolumny Main](/img/manual/edit-and-publish/01-article-stack.webp)
+![Artykuł z jedną częścią treści w bloku kolumny Main](/img/manual/pl/edit-and-publish/01-article-stack.webp)
 
 ## 4. Podgląd i publikacja {/* #4-preview-and-publish */}
 1. Kliknij **Preview** w nagłówku artykułu, aby otworzyć artykuł we frontendzie.

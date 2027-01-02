@@ -8,7 +8,7 @@ sidebar_position: 3
 
 L'onglet **Orders** liste toutes les commandes ouvertes du module Shop/Products. Ouvrez une commande pour voir l'adresse du client, les produits commandés, les totaux, la méthode de paiement sélectionnée et les deux e-mails de commande stockés. L'onglet s'ouvre en premier lorsque vous sélectionnez **Modules** > **Shop/Products**.
 
-![Page Shop/Products avec l'onglet Orders ouvert et une liste de commandes vide](/img/manual/shop-ordering/01-orders.webp)
+![Page Shop/Products avec l'onglet Orders ouvert et une liste de commandes vide](/img/manual/fr/shop-ordering/01-orders.webp)
 
 ## Consulter et traiter les commandes {/* #view-and-handle-orders */}
 1. Ouvrez **Modules** > **Shop/Products**. L'onglet **Orders** est actif.

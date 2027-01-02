@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Usa il content part **Text w/image** per combinare un blocco di testo formattato con un'immagine dal file center. Scegli dove si trova l'immagine rispetto al testo, la sua dimensione e come si comporta la didascalia; senza un'immagine il content part mostra solo il testo.
 
-![Modulo del content part Text w/image con editor di testo, selettore di immagine e opzioni di posizione](/img/manual/text-with-image/01-editor.webp)
+![Modulo del content part Text w/image con editor di testo, selettore di immagine e opzioni di posizione](/img/manual/it/text-with-image/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 

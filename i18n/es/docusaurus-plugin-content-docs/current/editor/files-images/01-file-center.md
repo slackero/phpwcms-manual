@@ -12,7 +12,7 @@ El centro de archivos contiene cada archivo y carpeta que sube tu sitio web. Abr
 
 - Has iniciado sesión en el backend con acceso a **Files** en el menú principal. Consulta [Iniciar sesión en el backend](../../getting-started/02-login.md).
 
-![Centro de archivos con las pestañas Private files, Public files, Search y Trash can](/img/manual/file-center/01-file-center.webp)
+![Centro de archivos con las pestañas Private files, Public files, Search y Trash can](/img/manual/es/file-center/01-file-center.webp)
 
 ## Pestañas {/* #tabs */}
 

@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Le module SEO Log liste les visiteurs arrivés depuis les résultats d'un moteur de recherche. Chaque ligne regroupe les visites répétées pour un même domaine et une même requête, ce qui permet de voir quels moteurs de recherche envoient des visiteurs et quels termes ils utilisent. Le journal se remplit automatiquement lorsque des visiteurs cliquent sur un résultat de recherche.
 
-![Liste du module SEO Log avec le filtre de recherche et le tableau de résultats vide](/img/manual/seolog/01-seolog.webp)
+![Liste du module SEO Log avec le filtre de recherche et le tableau de résultats vide](/img/manual/fr/seolog/01-seolog.webp)
 
 ## Consulter le journal {/* #view-the-log */}
 1. Ouvrez **Modules** dans le menu principal et choisissez **SEO Log**.

@@ -11,7 +11,7 @@ Das Dateizentrum enthält alle Dateien und Ordner, die Ihre Website hochlädt. �
 ## Bevor Sie beginnen {/* #before-you-start */}
 - Sie sind im Backend angemeldet und haben Zugriff auf **Files** im Hauptmenü. Siehe [Am Backend anmelden](../../getting-started/02-login.md).
 
-![Dateizentrum mit den Tabs Private files, Public files, Search und Trash can](/img/manual/file-center/01-file-center.webp)
+![Dateizentrum mit den Tabs Private files, Public files, Search und Trash can](/img/manual/de/file-center/01-file-center.webp)
 
 ## Tabs {/* #tabs */}
 | Tab | Zweck |

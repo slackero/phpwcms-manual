@@ -8,7 +8,7 @@ sidebar_position: 5
 
 El módulo de calendario almacena eventos con fecha, hora, ubicación, descripción e imagen. El backend muestra los eventos en una vista mensual. Abre **Modules** en el menú principal y elige **calendar/events**.
 
-![Vista general del calendario con navegación por meses, números de semana, filas de día y botones para añadir por día](/img/manual/calendar/01-calendar.webp)
+![Vista general del calendario con navegación por meses, números de semana, filas de día y botones para añadir por día](/img/manual/es/calendar/01-calendar.webp)
 
 ## Vista general del backend {/* #backend-overview */}
 

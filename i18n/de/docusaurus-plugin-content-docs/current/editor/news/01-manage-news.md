@@ -8,7 +8,7 @@ sidebar_position: 1
 
 News-Einträge sind Datensätze, die getrennt von Artikeln bestehen. Sie erstellen und bearbeiten sie auf der Backend-Seite **News**, und ein **News**-Content-Part auf einem Artikel listet sie auf und öffnet sie als Detailseiten. Dieselben Datensätze speisen die Suche, Teaser-Tag-Filter und RSS-Feeds.
 
-![Die Seite News mit Eintragsliste, Filtern und der Schaltfläche Create news entry](/img/manual/news-backend/01-news-list.webp)
+![Die Seite News mit Eintragsliste, Filtern und der Schaltfläche Create news entry](/img/manual/de/news-backend/01-news-list.webp)
 
 ## Bevor Sie beginnen {/* #before-you-start */}
 - Ihr Konto hat die Berechtigung **News**. Fragen Sie einen Administrator, wenn der Eintrag im Menü **Articles** fehlt. Siehe [Benutzer und Benutzergruppen](../../administrator/users-usergroups/01-users-and-usergroups.md).
@@ -29,7 +29,7 @@ Die Seite listet jeden News-Eintrag mit Titel, Startdatum, Enddatum, Sortierdatu
 | Items-per-page drop-down | Anzahl der Einträge pro Listenseite |
 | **Create news entry** | Öffnet das leere News-Formular |
 
-![Formular für einen News-Eintrag mit Titel, Textformat, Datumsangaben, Tags und Status-Schaltern](/img/manual/news-backend/02-news-form.webp)
+![Formular für einen News-Eintrag mit Titel, Textformat, Datumsangaben, Tags und Status-Schaltern](/img/manual/de/news-backend/02-news-form.webp)
 
 ## News-Eintrag erstellen oder bearbeiten {/* #create-or-edit-a-news-entry */}
 1. Klicken Sie auf **Create news entry** oder auf die Bearbeiten-Schaltfläche einer Listenzeile.

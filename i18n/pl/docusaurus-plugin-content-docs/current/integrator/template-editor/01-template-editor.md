@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Edytor szablonów edytuje szablon layoutu. Szablon layoutu zawiera szkielet HTML i teksty bloków, które otaczają wszystkie strony, które go używają.
 
-![Edytor szablonów w backendzie phpwcms](/img/manual/template-editor/01-editor.webp)
+![Edytor szablonów w backendzie phpwcms](/img/manual/pl/template-editor/01-editor.webp)
 
 ## Otwarcie edytora szablonów {/* #open-the-template-editor */}
 1. W backendzie otwórz **Design** → **Templates**.

@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Вкладка **Products** перечисляет все товары магазина, а вкладка **Categories** служит для построения дерева категорий. Обе вкладки находятся в разделе **Modules** > **Shop/Products**.
 
-![Вкладка Products с кнопкой Add product, фильтрами, поиском и списком товаров](/img/manual/shop-catalog/01-products.webp)
+![Вкладка Products с кнопкой Add product, фильтрами, поиском и списком товаров](/img/manual/ru/shop-catalog/01-products.webp)
 
 ## Добавление товара {/* #add-a-product */}
 1. Откройте **Modules** > **Shop/Products** и выберите вкладку **Products**.

@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Das Modul Feed zu Artikel importiert Einträge aus einem RSS- oder Atom-Feed als Artikel. Sie erstellen eine Feed-Quelle, wählen Ziel-Strukturebene und Templates und führen Importe durch, indem Sie die Import-Trigger-URL aufrufen. Das Modul plant Importe nicht selbst.
 
-![Auflistung des Moduls Feed zu Artikel (leeres Suchergebnis)](/img/manual/feedimport/01-feedimport.webp)
+![Auflistung des Moduls Feed zu Artikel (leeres Suchergebnis)](/img/manual/de/feedimport/01-feedimport.webp)
 
 ## Bevor Sie beginnen {/* #before-you-start */}
 - Eine gültige und erreichbare RSS- oder Atom-Feed-URL.

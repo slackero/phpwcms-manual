@@ -8,7 +8,7 @@ sidebar_position: 3
 
 El backend es donde creas contenido, subes archivos y gestionas tu sitio. El menú principal de la izquierda agrupa todas las tareas; el panel muestra los artículos y las partes de contenido recientes.
 
-![Panel del backend de phpwcms después de iniciar sesión](/img/manual/backend-tour/01-dashboard.webp)
+![Panel del backend de phpwcms después de iniciar sesión](/img/manual/es/backend-tour/01-dashboard.webp)
 
 ## Menú principal {/* #main-menu */}
 | Menú | Uso |

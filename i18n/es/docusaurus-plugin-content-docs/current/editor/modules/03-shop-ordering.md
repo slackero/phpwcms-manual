@@ -8,7 +8,7 @@ sidebar_position: 3
 
 La pestaña **Orders** enumera todos los pedidos abiertos del módulo Shop/Products. Abre un pedido para ver la dirección del cliente, los productos pedidos, los totales, el método de pago seleccionado y ambos correos de pedido almacenados. La pestaña se abre primero cuando seleccionas **Modules** > **Shop/Products**.
 
-![Página Shop/Products con la pestaña Orders abierta y una lista de pedidos vacía](/img/manual/shop-ordering/01-orders.webp)
+![Página Shop/Products con la pestaña Orders abierta y una lista de pedidos vacía](/img/manual/es/shop-ordering/01-orders.webp)
 
 ## Ver y gestionar pedidos {/* #view-and-handle-orders */}
 

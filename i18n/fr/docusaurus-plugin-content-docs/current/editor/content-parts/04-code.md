@@ -8,7 +8,7 @@ sidebar_position: 4
 
 Utilisez la partie de contenu **Code** pour afficher du code source comme du code source : phpwcms échappe le texte et l'affiche dans un bloc de code. L'extrait n'est jamais exécuté, et des marqueurs tels que les balises de remplacement sont affichés littéralement.
 
-![Le formulaire de la partie de contenu Code avec l'éditeur de code source](/img/manual/code/01-editor.webp)
+![Le formulaire de la partie de contenu Code avec l'éditeur de code source](/img/manual/fr/code/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.

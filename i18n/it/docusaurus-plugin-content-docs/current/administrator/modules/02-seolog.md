@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Il modulo SEO Log elenca i visitatori arrivati dai risultati dei motori di ricerca. Ogni riga combina gli accessi ripetuti per uno stesso dominio e una stessa query, così puoi vedere quali motori di ricerca indirizzano visitatori e quali termini di ricerca usano. Il log viene compilato automaticamente quando i visitatori fanno clic su un risultato di ricerca.
 
-![Elenco del modulo SEO Log con filtro di ricerca e tabella dei risultati vuota](/img/manual/seolog/01-seolog.webp)
+![Elenco del modulo SEO Log con filtro di ricerca e tabella dei risultati vuota](/img/manual/it/seolog/01-seolog.webp)
 
 ## Visualizzare il log {/* #view-the-log */}
 

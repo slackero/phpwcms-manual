@@ -8,7 +8,7 @@ sidebar_position: 22
 
 Utilisez la partie de contenu **RSS feed** pour charger un flux RSS ou Atom externe et afficher le titre, la description et les éléments du flux. La partie de contenu reste vide lorsque le flux ne peut pas être lu.
 
-![Formulaire de la partie de contenu RSS feed](/img/manual/rss-feed/01-editor.webp)
+![Formulaire de la partie de contenu RSS feed](/img/manual/fr/rss-feed/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.

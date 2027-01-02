@@ -8,7 +8,7 @@ sidebar_position: 3
 
 Das Backend ist der Ort, an dem Sie Inhalte erstellen, Dateien hochladen und Ihre Website verwalten. Das Hauptmenü links gruppiert jede Aufgabe; das Dashboard zeigt kürzlich bearbeitete Artikel und Content Parts.
 
-![phpwcms-Backend-Dashboard nach der Anmeldung](/img/manual/backend-tour/01-dashboard.webp)
+![phpwcms-Backend-Dashboard nach der Anmeldung](/img/manual/de/backend-tour/01-dashboard.webp)
 
 ## Hauptmenü {/* #main-menu */}
 | Menü | Verwendung |

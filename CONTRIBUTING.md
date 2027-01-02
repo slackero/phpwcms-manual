@@ -200,7 +200,8 @@ a first batch covering Getting started and Editor.
    - backend UI labels written in bold that name a real button or field
      (keep the English label, optionally add the translated label in
      parentheses if the German backend uses a different term)
-   - link targets and image paths
+   - link targets and image paths (except the `/<locale>/` prefix described
+     under Screenshots and languages)
 
 7. Add the language to the local search configuration in
    `docusaurus.config.ts`:
@@ -229,13 +230,21 @@ a first batch covering Getting started and Editor.
 
 ### Screenshots and languages
 
-- Screenshots are shared across locales. The English manual uses the English
-  backend UI.
-- A locale can reuse the shared screenshots. Recapturing with the backend
-  switched to that language is optional and needs its own image folder and a
-  reviewer who checks the labels.
+- English pages reference screenshots under `static/img/manual/<page-slug>/`
+  and show the English backend UI.
+- Translated pages reference localized screenshots under
+  `static/img/manual/<locale>/<page-slug>/`. Recapture them with the backend
+  set to the same language as the page, so that UI labels in the screenshot
+  match the translated interface. Bold UI labels in the Markdown text keep the
+  English source term as described in the translation rules above.
+- Shared `static/img/manual/install/` screenshots stay in English. The setup
+  wizard is not localized, so translated pages reference the shared install
+  images directly.
 - Do not change shared screenshot files for one locale; they are referenced by
-  every language version.
+  the English version and by other locales. Replace only the matching
+  `static/img/manual/<locale>/…` file.
+- `npm run check:images` checks references in `docs/` and in every locale under
+  `i18n/`, and fails on unlocalized references from translated pages.
 
 ### Translation pull request checklist
 

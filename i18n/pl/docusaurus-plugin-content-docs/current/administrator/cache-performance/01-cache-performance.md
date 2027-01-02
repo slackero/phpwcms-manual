@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms 2.x renderuje każdą stronę na żądanie. W bazie danych nie ma tabeli pełnej pamięci podręcznej stron ani tabeli `phpwcms_cache`. Ustawienia pamięci podręcznej w **System → Configuration** sterują nagłówkami HTTP i limitami czasu, a nie przechowywanymi kopiami stron.
 
-![Grupa ustawień Cache na stronie Configuration](/img/manual/cache-performance/01-cache.webp)
+![Grupa ustawień Cache na stronie Configuration](/img/manual/pl/cache-performance/01-cache.webp)
 
 ## Ustawienia pamięci podręcznej {/* #cache-settings */}
 Otwórz **System → Configuration** i rozwiń **Cache**:

@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Una parte de contenido personalizada es una estructura de datos reutilizable que los editores rellenan mediante la parte de contenido **Custom CP**. Como administrador creas la definición en **Design → Custom Content Parts**: le das un nombre, eliges si muestra un registro o una lista y defines los campos. Como integrador diseñas la salida en un archivo de plantilla o empiezas desde el código de plantilla generado.
 
-![La lista de Custom Content Parts en el menú Design](/img/manual/custom-content-parts/01-list.webp)
+![La lista de Custom Content Parts en el menú Design](/img/manual/es/custom-content-parts/01-list.webp)
 
 ## Antes de empezar {/* #before-you-start */}
 
@@ -32,7 +32,7 @@ Las entradas de solo lectura muestran **Read-only (File)** en lugar de botones d
 
 ## Ajustes de la definición {/* #definition-settings */}
 
-![Edición de la definición Team Members con la tabla de campos y el interruptor de plantilla inicial](/img/manual/custom-content-parts/02-edit.webp)
+![Edición de la definición Team Members con la tabla de campos y el interruptor de plantilla inicial](/img/manual/es/custom-content-parts/02-edit.webp)
 
 | Campo | Finalidad |
 | --- | --- |

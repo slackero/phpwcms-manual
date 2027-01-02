@@ -15,7 +15,7 @@ Usa la parte de contenido **HTML5/Flash media player** para añadir un reproduct
 3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
 4. Rellena el formulario y haz clic en **Save & close**.
 
-![Formulario de la parte de contenido HTML5/Flash media player con fuentes de formato y ajustes del reproductor](/img/manual/flashplayer/01-editor.webp)
+![Formulario de la parte de contenido HTML5/Flash media player con fuentes de formato y ajustes del reproductor](/img/manual/es/flashplayer/01-editor.webp)
 
 ## Campos {/* #fields */}
 

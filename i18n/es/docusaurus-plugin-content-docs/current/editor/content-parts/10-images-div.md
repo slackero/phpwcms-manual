@@ -15,7 +15,7 @@ Usa la parte de contenido **Images `<div>`** para mostrar una galería de imáge
 3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
 4. Rellena el formulario y haz clic en **Save & close**.
 
-![Formulario de la parte de contenido Images div con las opciones de galería y la lista de imágenes](/img/manual/images-div/01-editor.webp)
+![Formulario de la parte de contenido Images div con las opciones de galería y la lista de imágenes](/img/manual/es/images-div/01-editor.webp)
 
 ## Campos {/* #fields */}
 

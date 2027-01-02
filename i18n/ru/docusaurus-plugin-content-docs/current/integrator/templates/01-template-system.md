@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms разделяет макет страницы и содержимое. Каждая страница фронтенда собирается из шаблона макета, макета страницы и шаблонов частей контента на странице.
 
-![Обзор шаблонов в бэкенде phpwcms](/img/manual/template-system/01-templates.webp)
+![Обзор шаблонов в бэкенде phpwcms](/img/manual/ru/template-system/01-templates.webp)
 
 ## Составные элементы {/* #building-blocks */}
 | Элемент | Назначение | Где управляется |

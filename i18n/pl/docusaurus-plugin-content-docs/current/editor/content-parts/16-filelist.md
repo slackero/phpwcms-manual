@@ -14,7 +14,7 @@ Użyj części treści **File list**, aby opublikować pliki z centrum plików j
 3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
 4. Wypełnij formularz i kliknij **Save & close**.
 
-![Formularz części treści File list z szablonem, wyborem plików i polem opisu](/img/manual/filelist/01-editor.webp)
+![Formularz części treści File list z szablonem, wyborem plików i polem opisu](/img/manual/pl/filelist/01-editor.webp)
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |

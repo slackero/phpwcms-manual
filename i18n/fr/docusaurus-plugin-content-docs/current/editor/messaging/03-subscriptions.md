@@ -12,7 +12,7 @@ Les listes d'abonnement regroupent les destinataires de la newsletter, par exemp
 Seuls les super administrateurs peuvent ouvrir la page. Le menu **Communication** exige aussi des permissions de newsletter dans votre groupe d'utilisateurs.
 :::
 
-![Vue d'ensemble des abonnements à la newsletter avec la liste vide et les boutons Create new mailing list](/img/manual/communication-subscriptions/01-subscriptions.webp)
+![Vue d'ensemble des abonnements à la newsletter avec la liste vide et les boutons Create new mailing list](/img/manual/fr/communication-subscriptions/01-subscriptions.webp)
 
 ## Liste des abonnements {/* #subscription-list */}
 La carte **Overview Newsletter subscriptions** liste chaque liste. Lorsqu'aucune liste d'abonnement n'existe encore, la carte reste vide.

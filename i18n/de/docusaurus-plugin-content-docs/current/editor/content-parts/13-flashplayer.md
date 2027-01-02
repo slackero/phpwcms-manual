@@ -14,7 +14,7 @@ Verwenden Sie den Content Part **HTML5/Flash media player**, um einen Mediaplaye
 3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
 4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
 
-![Das Formular des Content Parts HTML5/Flash media player mit Formatquellen und Player-Einstellungen](/img/manual/flashplayer/01-editor.webp)
+![Das Formular des Content Parts HTML5/Flash media player mit Formatquellen und Player-Einstellungen](/img/manual/de/flashplayer/01-editor.webp)
 
 ## Felder {/* #fields */}
 | Feld | Zweck |

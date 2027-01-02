@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms 2.x rendert jede Seite bei der Anfrage. In der Datenbank gibt es keine Tabelle für Full-Page-Cache und keine Tabelle `phpwcms_cache`. Die Cache-Einstellungen in **System → Configuration** steuern HTTP-Header und Timeouts, nicht gespeicherte Seitenkopien.
 
-![Die Einstellungsgruppe Cache auf der Seite Configuration](/img/manual/cache-performance/01-cache.webp)
+![Die Einstellungsgruppe Cache auf der Seite Configuration](/img/manual/de/cache-performance/01-cache.webp)
 
 ## Cache-Einstellungen {/* #cache-settings */}
 Öffnen Sie **System → Configuration** und klappen Sie **Cache** auf:

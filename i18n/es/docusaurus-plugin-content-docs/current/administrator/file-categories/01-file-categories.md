@@ -8,7 +8,7 @@ sidebar_position: 1
 
 **Admin → File categories** (categorías de archivos) define las categorías y claves de palabras clave que aparecen como selectores **Keywords** en el formulario de subida de archivos, el formulario de edición de archivos y el formulario de adopción FTP. Cada categoría contiene cualquier número de claves; los editores eligen una clave por categoría para un archivo.
 
-![La página File categories con el árbol de categorías y un formulario de categoría](/img/manual/file-categories/01-file-categories.webp)
+![La página File categories con el árbol de categorías y un formulario de categoría](/img/manual/es/file-categories/01-file-categories.webp)
 
 ## Antes de empezar {/* #before-you-start */}
 

@@ -14,7 +14,7 @@ Użyj części treści **Rollover images**, aby wyświetlić duży obraz z rzęd
 3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
 4. Wypełnij formularz i kliknij **Save & close**.
 
-![Formularz części treści Rollover images z listą obrazów i rozmiarami obrazu referencyjnego](/img/manual/rollover-images/01-editor.webp)
+![Formularz części treści Rollover images z listą obrazów i rozmiarami obrazu referencyjnego](/img/manual/pl/rollover-images/01-editor.webp)
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |

@@ -12,7 +12,7 @@ El menú **Communication** contiene tres entradas: **Newsletter**, **Newsletter 
 Solo los usuarios superadministradores pueden abrir las páginas de newsletter. El menú **Communication** también requiere permisos de newsletter en tu grupo de usuarios y muestra solo las entradas que esos permisos permiten.
 :::
 
-![Página de vista general de Newsletter con el menú Communication, lista de números vacía y botones Create new](/img/manual/communication-newsletter/01-newsletter.webp)
+![Página de vista general de Newsletter con el menú Communication, lista de números vacía y botones Create new](/img/manual/es/communication-newsletter/01-newsletter.webp)
 
 ## Vista general de Newsletter {/* #newsletter-overview */}
 

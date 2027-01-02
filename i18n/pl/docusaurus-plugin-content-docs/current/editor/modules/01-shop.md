@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Moduł Sklep/Produkty dodaje do phpwcms niewielki sklep internetowy. Zawiera produkty i kategorie, koszyk i realizację zamówienia, e-maile zamówień oraz backend zamówień. Otwórz **Modules** w menu głównym i wybierz **Shop/Products**. Moduł jest dostępny, gdy Twoja grupa użytkowników ma dostęp do sklepu.
 
-![Backend modułu Shop/Products z kartami Orders, Products, Categories i Preferences](/img/manual/shop/01-shop.webp)
+![Backend modułu Shop/Products z kartami Orders, Products, Categories i Preferences](/img/manual/pl/shop/01-shop.webp)
 
 ## Karty backendu {/* #backend-tabs */}
 Strona modułu ma tytuł **Shop/Products** i cztery karty. Najpierw otwiera się karta **Orders**.

@@ -8,7 +8,7 @@ sidebar_position: 23
 
 Utilisez la partie de contenu **Ext. content** pour intégrer le contenu d'un fichier ou d'une adresse web dans l'article. Vous pouvez choisir un fichier parmi les fichiers de page ou saisir un chemin ou une URL personnalisée.
 
-![Formulaire de la partie de contenu Ext. content](/img/manual/ext-content/01-editor.webp)
+![Formulaire de la partie de contenu Ext. content](/img/manual/fr/ext-content/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.

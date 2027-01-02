@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms invia email transazionali come reimpostazioni della password, notifiche dell'account e avvisi di sicurezza. **Admin → Email Templates** elenca ogni email di sistema per lingua e permette di sovrascrivere l'oggetto, il contenuto HTML e l'alternativa in testo semplice.
 
-![L'elenco Email Templates con righe dei template, oggetto e stato](/img/manual/email-templates/01-list.webp)
+![L'elenco Email Templates con righe dei template, oggetto e stato](/img/manual/it/email-templates/01-list.webp)
 
 ## Prima di iniziare {/* #before-you-start */}
 
@@ -42,7 +42,7 @@ Usa l'elenco a discesa **Backend language** sopra l'elenco per scegliere la ling
 
 ## Modificare un template {/* #edit-a-template */}
 
-![Modifica del template Password Reset Request con segnaposto e scheda HTML](/img/manual/email-templates/02-edit.webp)
+![Modifica del template Password Reset Request con segnaposto e scheda HTML](/img/manual/it/email-templates/02-edit.webp)
 
 1. Fai clic sul pulsante a matita in una riga del template.
 2. Modifica l'**Subject**.

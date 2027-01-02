@@ -14,7 +14,7 @@ Utilisez la partie de contenu **Multimedia** pour insérer un fichier vidéo ou 
 3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
 4. Remplissez le formulaire et cliquez sur **Save & close**.
 
-![Formulaire de la partie de contenu Multimedia avec les options de type de média, de lecteur et de source](/img/manual/multimedia/01-editor.webp)
+![Formulaire de la partie de contenu Multimedia avec les options de type de média, de lecteur et de source](/img/manual/fr/multimedia/01-editor.webp)
 
 ## Champs {/* #fields */}
 | Champ | Rôle |

@@ -8,7 +8,7 @@ sidebar_position: 4
 
 Вкладка **Preferences** содержит все общие настройки модуля **Shop/Products**: валюту, ставки НДС, адреса электронной почты, тарифы доставки, надбавки, скидки, способы оплаты, условия и доступ к API. Откройте **Modules** > **Shop/Products** и выберите вкладку **Preferences**.
 
-![Вкладка Preferences с настройками валюты, НДС, доставки, скидок, способов оплаты и условий](/img/manual/shop-options/01-preferences.webp)
+![Вкладка Preferences с настройками валюты, НДС, доставки, скидок, способов оплаты и условий](/img/manual/ru/shop-options/01-preferences.webp)
 
 ## Редактирование настроек {/* #edit-preferences */}
 1. Откройте **Modules** > **Shop/Products** и выберите **Preferences**.

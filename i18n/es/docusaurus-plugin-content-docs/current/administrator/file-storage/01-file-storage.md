@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Todos los archivos subidos se almacenan en un directorio de almacenamiento de archivos del servidor. La base de datos asigna cada archivo a su nombre almacenado. Los valores de almacenamiento de archivos son ajustes de configuración. Edítalos en **System → Configuration**, en los grupos **Paths**, **Content**, **Content defaults** e **Images & media**.
 
-![El grupo de ajustes Paths en la página Configuration](/img/manual/file-storage/01-paths.webp)
+![El grupo de ajustes Paths en la página Configuration](/img/manual/es/file-storage/01-paths.webp)
 
 ## Ajustes de almacenamiento {/* #storage-settings */}
 

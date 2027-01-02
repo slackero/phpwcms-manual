@@ -15,7 +15,7 @@ Usa il content part **HTML5/Flash media player** per aggiungere un player multim
 3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
 4. Compila il modulo e fai clic su **Save & close**.
 
-![Modulo del content part HTML5/Flash media player con sorgenti di formato e impostazioni del player](/img/manual/flashplayer/01-editor.webp)
+![Modulo del content part HTML5/Flash media player con sorgenti di formato e impostazioni del player](/img/manual/it/flashplayer/01-editor.webp)
 
 ## Campi {/* #fields */}
 

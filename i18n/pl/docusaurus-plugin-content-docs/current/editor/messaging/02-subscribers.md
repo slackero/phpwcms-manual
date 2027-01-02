@@ -12,7 +12,7 @@ Lista subskrybentów zawiera wszystkie adresy e-mail zapisane na Twoje newslette
 Tylko użytkownicy z uprawnieniami superadministratora mogą otworzyć stronę. Menu **Communication** również wymaga uprawnień do newslettera w Twojej grupie użytkowników.
 :::
 
-![Przegląd subskrybentów newslettera z przyciskami akcji, filtrami i tabelą subskrybentów](/img/manual/communication-subscribers/01-subscribers.webp)
+![Przegląd subskrybentów newslettera z przyciskami akcji, filtrami i tabelą subskrybentów](/img/manual/pl/communication-subscribers/01-subscribers.webp)
 
 ## Lista subskrybentów {/* #subscriber-list */}
 Karta **Overview Subscribers** wyświetla wszystkich subskrybentów z kolumnami **Email** i **Name**. Elementy sterowania paginacją znajdują się na pasku filtrów nad tabelą i pojawiają się, gdy lista ma więcej niż jedną stronę.

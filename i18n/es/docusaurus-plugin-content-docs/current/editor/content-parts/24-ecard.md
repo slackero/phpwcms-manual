@@ -8,7 +8,7 @@ sidebar_position: 24
 
 Usa la parte de contenido **E-card** para mostrar un formulario de tarjeta de felicitación para elegir y enviar. Un visitante elige una imagen, introduce los datos del remitente y del destinatario y un mensaje opcional, y el sitio envía la tarjeta al destinatario por correo.
 
-![Formulario de la parte de contenido E-card](/img/manual/ecard/01-editor.webp)
+![Formulario de la parte de contenido E-card](/img/manual/es/ecard/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 

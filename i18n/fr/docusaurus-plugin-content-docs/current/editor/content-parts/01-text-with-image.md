@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Utilisez la partie de contenu **Text w/image** pour associer un bloc de texte enrichi à une image du centre de fichiers. Vous choisissez la position de l'image par rapport au texte, sa taille et le comportement de la légende ; sans image, la partie de contenu affiche uniquement le texte.
 
-![Le formulaire de la partie de contenu Text w/image avec l'éditeur de texte, le sélecteur d'image et les options de position](/img/manual/text-with-image/01-editor.webp)
+![Le formulaire de la partie de contenu Text w/image avec l'éditeur de texte, le sélecteur d'image et les options de position](/img/manual/fr/text-with-image/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.

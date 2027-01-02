@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Verwenden Sie den Content Part **HTML**, um eigenes HTML-Markup auf einer Seite zu platzieren. Sie bearbeiten das Markup in einem Quell-Editor, und das Frontend gibt es unverändert aus, ohne Bereinigung, Umformatierung oder Maskierung.
 
-![Das Formular des Content Parts HTML mit dem Quell-Editor Plain html](/img/manual/html/01-editor.webp)
+![Das Formular des Content Parts HTML mit dem Quell-Editor Plain html](/img/manual/de/html/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

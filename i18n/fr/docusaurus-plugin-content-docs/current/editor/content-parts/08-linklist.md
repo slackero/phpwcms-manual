@@ -8,7 +8,7 @@ sidebar_position: 8
 
 Utilisez la partie de contenu **Link list** pour ajouter une liste de liens. Vous saisissez une entrée par ligne en texte brut, avec un nom, une URL et un titre d'infobulle facultatif ; le modèle choisi définît le rendu de chaque lien.
 
-![Le formulaire de la partie de contenu Link list avec la zone de texte Link list](/img/manual/linklist/01-editor.webp)
+![Le formulaire de la partie de contenu Link list avec la zone de texte Link list](/img/manual/fr/linklist/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
 1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.

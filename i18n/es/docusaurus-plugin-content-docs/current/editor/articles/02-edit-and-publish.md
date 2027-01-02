@@ -19,7 +19,7 @@ Un artículo tiene dos partes: sus datos básicos y una pila de partes de conten
 3. Haz clic en el botón de lápiz de la fila del artículo para abrir **Edit article**. El enlace del título del artículo abre la vista previa del frontend.
    En la cabecera **Edit article**, haz clic en el título del artículo o en el botón de lápiz para abrir los datos básicos.
 
-![Artículo con una parte de contenido de texto plano](/img/manual/edit-and-publish/01-article-stack.webp)
+![Artículo con una parte de contenido de texto plano](/img/manual/es/edit-and-publish/01-article-stack.webp)
 
 La página **Edit article** muestra la información del artículo arriba: alias, categoría, insignias de estado, autor, fechas, valor de ordenación y priorización.
 
@@ -42,7 +42,7 @@ Haz clic en el título del artículo o en el botón de lápiz junto a él para a
 
 El campo **Keywords** de la pestaña **Meta data** es una lista separada por comas con sugerencias. Las etiquetas existentes del conjunto de categorías (artículos, archivos, noticias, calendario) se ofrecen mientras escribes; confirma cada término con la tecla de tabulación. Las palabras clave de los artículos alimentan el filtro de etiquetas de la parte de contenido **Teaser/link article**. Consulta [Artículo teaser/enlace](../content-parts/17-teaser-link-article.md) y [Subir archivos](../files-images/02-upload-files.md#keywords-versus-tags).
 
-![Pestaña Settings de un artículo](/img/manual/edit-and-publish/02-settings-tab.webp)
+![Pestaña Settings de un artículo](/img/manual/es/edit-and-publish/02-settings-tab.webp)
 
 En la pestaña **Settings**:
 

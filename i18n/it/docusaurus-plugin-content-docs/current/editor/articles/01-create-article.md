@@ -13,7 +13,7 @@ Gli articoli contengono il contenuto di una pagina. Ogni articolo appartiene a u
 - Hai effettuato l'accesso al backend con accesso a **Articles** nel menu principale. Vedi [Accedere al backend](../../getting-started/02-login.md).
 - Conosci il livello della struttura a cui l'articolo deve appartenere. Vedi [Albero della struttura](../structure/01-structure-tree.md).
 
-![Scheda Content del modulo Article basis information per un nuovo articolo](/img/manual/create-article/01-article-basis.webp)
+![Scheda Content del modulo Article basis information per un nuovo articolo](/img/manual/it/create-article/01-article-basis.webp)
 
 1. Apri **Articles** nel menu principale e scegli **Article center**.
 2. Fai clic su **Actions** nel livello in cui l'articolo deve comparire e scegli **Create new article**.

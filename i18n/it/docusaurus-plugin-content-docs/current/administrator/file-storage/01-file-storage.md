@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Tutti i file caricati sono memorizzati in una directory dell'archivio file sul server. Il database associa ogni file al nome con cui è memorizzato. I valori dell'archivio file sono impostazioni di configurazione. Modificali in **System → Configuration** nei gruppi **Paths**, **Content**, **Content defaults** e **Images & media**.
 
-![Il gruppo di impostazioni Paths nella pagina Configuration](/img/manual/file-storage/01-paths.webp)
+![Il gruppo di impostazioni Paths nella pagina Configuration](/img/manual/it/file-storage/01-paths.webp)
 
 ## Impostazioni di archiviazione {/* #storage-settings */}
 

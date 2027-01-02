@@ -8,7 +8,7 @@ sidebar_position: 4
 
 Usa la parte de contenido **Code** para mostrar código fuente como código fuente: phpwcms escapa el texto y lo muestra dentro de un bloque de código. El fragmento nunca se ejecuta, y los marcadores como las etiquetas de reemplazo se muestran literalmente.
 
-![El formulario de la parte de contenido Code con el editor de código fuente](/img/manual/code/01-editor.webp)
+![El formulario de la parte de contenido Code con el editor de código fuente](/img/manual/es/code/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 

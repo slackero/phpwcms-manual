@@ -8,7 +8,7 @@ sidebar_position: 3
 
 Das Modul Statistik berichtet über Daten, die andere Teile von phpwcms bereits speichern. Verwenden Sie es, um Artikelstatus, Download-Verkehr, Newsletter-Abonnements, Suchmaschinen-Referrer, Umfragestimmen, Gästebucheinträge und Backend-Anmeldungen zu prüfen. Das Modul erfasst selbst keine Statistiken.
 
-![Übersicht des Moduls Statistik mit Tabs und Artikelstatus-Zahlen](/img/manual/statistic/01-statistics.webp)
+![Übersicht des Moduls Statistik mit Tabs und Artikelstatus-Zahlen](/img/manual/de/statistic/01-statistics.webp)
 
 ## Bericht öffnen {/* #open-a-report */}
 1. Öffnen Sie **Modules** im Hauptmenü und wählen Sie **Statistics**.

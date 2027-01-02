@@ -8,7 +8,7 @@ sidebar_position: 3
 
 Die Seite zum Hochladen mehrerer Dateien bringt viele Dateien auf einmal ins Dateizentrum. Ziehen Sie Dateien per Drag and Drop in die Dropzone oder kopieren Sie Dateien per FTP auf den Server. Markieren Sie dann die Dateien in der Liste und übernehmen Sie sie in das Dateizentrum.
 
-![Seite Mehrere Dateien hochladen mit Dropzone und Liste zur FTP-Dateiübernahme](/img/manual/multiple-upload/01-multiple-upload.webp)
+![Seite Mehrere Dateien hochladen mit Dropzone und Liste zur FTP-Dateiübernahme](/img/manual/de/multiple-upload/01-multiple-upload.webp)
 
 Öffnen Sie **Files** im Hauptmenü und wählen Sie **Multiple file upload**. Die Seite enthält zwei Karten: **Multiple file upload** und **Select previously uploaded files**.
 

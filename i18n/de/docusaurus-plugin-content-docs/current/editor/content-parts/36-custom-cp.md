@@ -8,7 +8,7 @@ sidebar_position: 36
 
 Verwenden Sie den Content Part **Custom CP**, um Datensätze auf Basis einer Definition aus dem Verwaltungsbereich **Custom Content Parts** anzuzeigen. Ein Administrator legt Felder, Modus und Layout fest; Redakteure füllen die Werte für jeden Artikel aus.
 
-![Custom-CP-Einstellungen im Artikelersteller](/img/manual/custom-cp/01-editor.webp)
+![Custom-CP-Einstellungen im Artikelersteller](/img/manual/de/custom-cp/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.

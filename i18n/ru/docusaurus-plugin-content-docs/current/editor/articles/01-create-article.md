@@ -12,7 +12,7 @@ sidebar_position: 1
 - Вы вошли в бэкенд и имеете доступ к **Articles** в главном меню. См. [Вход в бэкенд](../../getting-started/02-login.md).
 - Вы знаете уровень структуры, к которому должна относиться статья. См. [Дерево структуры](../structure/01-structure-tree.md).
 
-![Вкладка Content формы Article basis information для новой статьи](/img/manual/create-article/01-article-basis.webp)
+![Вкладка Content формы Article basis information для новой статьи](/img/manual/ru/create-article/01-article-basis.webp)
 
 1. Откройте **Articles** в главном меню и выберите **Article center**.
 2. Нажмите **Actions** на уровне, где должна появиться статья, и выберите **Create new article**.

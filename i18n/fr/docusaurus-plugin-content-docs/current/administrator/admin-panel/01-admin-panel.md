@@ -10,7 +10,7 @@ Le panneau d'administration est la zone d'administration du backend de phpwcms. 
 
 Chaque entrée de menu n'apparaît que si votre compte possède l'autorisation correspondante. Le menu **System** n'est visible que par les super administrateurs.
 
-![La page Configuration sous System affichant les groupes de paramètres et les paramètres manquants](/img/manual/admin-panel/01-configuration.webp)
+![La page Configuration sous System affichant les groupes de paramètres et les paramètres manquants](/img/manual/fr/admin-panel/01-configuration.webp)
 
 ## Menu Admin {/* #admin-menu */}
 

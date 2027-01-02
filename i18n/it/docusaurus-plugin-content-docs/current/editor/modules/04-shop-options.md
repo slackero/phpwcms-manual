@@ -8,7 +8,7 @@ sidebar_position: 4
 
 La scheda **Preferences** contiene tutte le impostazioni condivise del modulo Shop/Prodotti: valuta, aliquote IVA, indirizzi email, fasce di spedizione, supplementi, sconti, metodi di pagamento, termini e accesso API. Apri **Modules** > **Shop/Products** e scegli la scheda **Preferences**.
 
-![Scheda Preferences con valuta, IVA, spedizione, sconti, metodi di pagamento e impostazioni dei termini](/img/manual/shop-options/01-preferences.webp)
+![Scheda Preferences con valuta, IVA, spedizione, sconti, metodi di pagamento e impostazioni dei termini](/img/manual/it/shop-options/01-preferences.webp)
 
 ## Modificare le preferenze {/* #edit-preferences */}
 

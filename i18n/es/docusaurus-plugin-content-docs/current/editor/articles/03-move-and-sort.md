@@ -13,7 +13,7 @@ Puedes mover artículos y niveles sin editar su contenido. La ordenación cambia
 1. Abre **Articles** en el menú principal y elige **Article center**.
 2. Haz clic en **Actions** en la fila del artículo.
 
-![Menú Actions de un artículo](/img/manual/move-and-sort/01-article-actions.webp)
+![Menú Actions de un artículo](/img/manual/es/move-and-sort/01-article-actions.webp)
 
 3. Elige **Cut article** para mover el artículo, o **Copy article** para conservarlo en su nivel actual y añadir una copia al nivel de destino.
 4. Después de **Cut article** o **Copy article**, aparece un botón de pegar en cada fila de nivel. Haz clic en el botón de pegar de la fila del nivel de destino. Su información sobre herramientas dice **Paste article in structure level**.

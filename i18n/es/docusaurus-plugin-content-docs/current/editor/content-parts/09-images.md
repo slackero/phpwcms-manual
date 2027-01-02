@@ -15,7 +15,7 @@ Usa la parte de contenido **Images** para mostrar una galería de imágenes del 
 3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
 4. Rellena el formulario y haz clic en **Save & close**.
 
-![Formulario de la parte de contenido Images con la lista de imágenes y las opciones de galería](/img/manual/images/01-editor.webp)
+![Formulario de la parte de contenido Images con la lista de imágenes y las opciones de galería](/img/manual/es/images/01-editor.webp)
 
 ## Campos {/* #fields */}
 

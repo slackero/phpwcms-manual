@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Les entrées de news sont des enregistrements distincts des articles. Vous les créez et les modifiez dans la page du backend **News**, et une partie de contenu **News** sur un article les liste et les ouvre comme pages de détail. Les mêmes enregistrements alimentent la recherche, les filtres de tags des teasers et les flux RSS.
 
-![La page News avec la liste des entrées, les filtres et le bouton Create news entry](/img/manual/news-backend/01-news-list.webp)
+![La page News avec la liste des entrées, les filtres et le bouton Create news entry](/img/manual/fr/news-backend/01-news-list.webp)
 
 ## Avant de commencer {/* #before-you-start */}
 - Votre compte dispose de la permission **News**. Demandez à un administrateur lorsque l'entrée est absente du menu **Articles**. Voir [Utilisateurs et groupes d'utilisateurs](../../administrator/users-usergroups/01-users-and-usergroups.md).
@@ -29,7 +29,7 @@ La page liste chaque entrée de news avec son titre, sa date de début, sa date 
 | Liste déroulante des éléments par page | Nombre d'entrées par page de liste |
 | **Create news entry** | Ouvre le formulaire de news vide |
 
-![Formulaire d'entrée de news avec titre, format de texte, dates, tags et interrupteurs de statut](/img/manual/news-backend/02-news-form.webp)
+![Formulaire d'entrée de news avec titre, format de texte, dates, tags et interrupteurs de statut](/img/manual/fr/news-backend/02-news-form.webp)
 
 ## Créer ou modifier une entrée de news {/* #create-or-edit-a-news-entry */}
 1. Cliquez sur **Create news entry**, ou sur le bouton de modification d'une ligne de liste.

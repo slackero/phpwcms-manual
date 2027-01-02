@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Votre profil contient les paramètres de votre propre compte et s'applique uniquement à votre session du backend. Ouvrez-le depuis l'icône utilisateur dans l'en-tête du backend.
 
-![Page Profil avec la carte des informations de connexion et la sélection des parties de contenu](/img/manual/profile/01-profile.webp)
+![Page Profil avec la carte des informations de connexion et la sélection des parties de contenu](/img/manual/fr/profile/01-profile.webp)
 
 ## Paramètres du compte {/* #account-settings */}
 1. Ouvrez **Profile** depuis l'icône utilisateur de l'en-tête.

@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Użyj strony logowania, aby zalogować się do backendu phpwcms. Po zalogowaniu widzisz pulpit backendu.
 
-![Strona logowania do backendu phpwcms](/img/manual/login/01-login.webp)
+![Strona logowania do backendu phpwcms](/img/manual/pl/login/01-login.webp)
 
 1. Otwórz w przeglądarce `http://<your-site>/login.php`.
 2. Wpisz **Username** i **Password**.

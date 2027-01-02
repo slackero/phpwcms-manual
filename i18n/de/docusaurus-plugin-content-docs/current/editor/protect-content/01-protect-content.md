@@ -21,7 +21,7 @@ phpwcms kann Teile der Website vor anonymen Besuchern verbergen. Der Schutz verw
 
 Alle drei Schalter sind standardmäßig ausgeschaltet. Anonyme Besucher überspringen geschützte Inhalte; angemeldete Frontend-Benutzer sehen sie.
 
-![Content-Part-Formular mit dem Schalter Only visible for logged-in frontend users](/img/manual/protect-content/01-content-part-switch.webp)
+![Content-Part-Formular mit dem Schalter Only visible for logged-in frontend users](/img/manual/de/protect-content/01-content-part-switch.webp)
 
 ## Strukturebene und ihre Kinder schützen {/* #protect-a-structure-level-and-its-children */}
 1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie die Strukturebene.

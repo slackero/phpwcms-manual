@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Il modulo Feed to article importa voci da un feed RSS o Atom come articoli. Crei una sorgente di feed, scegli il livello della struttura di destinazione e i template, ed esegui le importazioni richiamando l'URL di attivazione dell'importazione. Il modulo non pianifica le importazioni autonomamente.
 
-![Elenco del modulo Feed to article (risultato di ricerca vuoto)](/img/manual/feedimport/01-feedimport.webp)
+![Elenco del modulo Feed to article (risultato di ricerca vuoto)](/img/manual/it/feedimport/01-feedimport.webp)
 
 ## Prima di iniziare {/* #before-you-start */}
 

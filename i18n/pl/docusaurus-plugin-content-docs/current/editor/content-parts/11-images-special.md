@@ -14,7 +14,7 @@ Użyj części treści **Images special**, aby wyświetlić galerię, w której 
 3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
 4. Wypełnij formularz i kliknij **Save & close**.
 
-![Formularz części treści Images special z opcjami globalnymi i wpisami obrazów](/img/manual/images-special/01-editor.webp)
+![Formularz części treści Images special z opcjami globalnymi i wpisami obrazów](/img/manual/pl/images-special/01-editor.webp)
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |

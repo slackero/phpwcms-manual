@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Ustawienia wyszukiwarek łączą wartości konfiguracji całej witryny z polami poszczególnych stron na poziomach struktury i artykułach. Edytuj wartości całej witryny w **System → Configuration** w grupie **URLs & aliases**. Edytuj wartości poszczególnych stron w formularzu poziomu struktury i formularzu artykułu.
 
-![Grupa ustawień URLs & aliases na stronie Configuration](/img/manual/seo-settings/01-urls-aliases.webp)
+![Grupa ustawień URLs & aliases na stronie Configuration](/img/manual/pl/seo-settings/01-urls-aliases.webp)
 
 ## Adresy URL i aliasy {/* #urls-and-aliases */}
 Otwórz **System → Configuration** i rozwiń **URLs & aliases**:

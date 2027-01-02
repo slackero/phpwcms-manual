@@ -8,7 +8,7 @@ sidebar_position: 1
 
 phpwcms erzeugt verkleinerte und zugeschnittene Bilder bei Bedarf aus den hochgeladenen Originalen. Grafik-Engine und Ausgabequalität sind Konfigurationseinstellungen. Bearbeiten Sie sie in **System → Configuration** in der Gruppe **Images & media**.
 
-![Die Einstellungsgruppe Images & media auf der Seite Configuration](/img/manual/image-processing/01-images-media.webp)
+![Die Einstellungsgruppe Images & media auf der Seite Configuration](/img/manual/de/image-processing/01-images-media.webp)
 
 ## Grundeinstellungen {/* #core-settings */}
 Öffnen Sie **System → Configuration** und klappen Sie **Images & media** auf:
