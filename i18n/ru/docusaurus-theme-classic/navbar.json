@@ -1,0 +1,34 @@
+{
+  "title": {
+    "message": "Руководство пользователя",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "phpwcms",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Getting started": {
+    "message": "Начало работы",
+    "description": "Navbar item with label Getting started"
+  },
+  "item.label.Editor": {
+    "message": "Редактор",
+    "description": "Navbar item with label Editor"
+  },
+  "item.label.Administrator": {
+    "message": "Администратор",
+    "description": "Navbar item with label Administrator"
+  },
+  "item.label.Integrator": {
+    "message": "Интегратор",
+    "description": "Navbar item with label Integrator"
+  },
+  "item.label.Tips & tricks": {
+    "message": "Советы и приёмы",
+    "description": "Navbar item with label Tips & tricks"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub",
+    "description": "Navbar item with label GitHub"
+  }
+}

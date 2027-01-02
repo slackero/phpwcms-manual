@@ -31,7 +31,7 @@ const config: Config = {
 
   i18n: {
     defaultLocale: 'en',
-    locales: ['en'],
+    locales: ['en', 'de', 'fr', 'it', 'es', 'pl', 'ru'],
   },
 
   presets: [
@@ -67,7 +67,7 @@ const config: Config = {
       '@easyops-cn/docusaurus-search-local',
       {
         hashed: true,
-        language: ['en'],
+        language: ['en', 'de', 'fr', 'it', 'es', 'pl', 'ru'],
         indexDocs: true,
         docsRouteBasePath: '/',
       },

@@ -1,0 +1,38 @@
+{
+  "link.title.Manual": {
+    "message": "Instrukcja",
+    "description": "The title of the footer links column with title=Manual in the footer"
+  },
+  "link.title.phpwcms": {
+    "message": "phpwcms",
+    "description": "The title of the footer links column with title=phpwcms in the footer"
+  },
+  "link.title.Source": {
+    "message": "Źródła",
+    "description": "The title of the footer links column with title=Source in the footer"
+  },
+  "link.item.label.phpwcms User Manual": {
+    "message": "Instrukcja użytkownika phpwcms",
+    "description": "The label of footer link with label=phpwcms User Manual linking to /"
+  },
+  "link.item.label.phpwcms.org": {
+    "message": "phpwcms.org",
+    "description": "The label of footer link with label=phpwcms.org linking to https://www.phpwcms.org/"
+  },
+  "link.item.label.phpwcms source": {
+    "message": "Kod źródłowy phpwcms",
+    "description": "The label of footer link with label=phpwcms source linking to https://github.com/slackero/phpwcms"
+  },
+  "link.item.label.Support forum": {
+    "message": "Forum pomocy",
+    "description": "The label of footer link with label=Support forum linking to https://forum.phpwcms.org/"
+  },
+  "link.item.label.Manual repository": {
+    "message": "Repozytorium instrukcji",
+    "description": "The label of footer link with label=Manual repository linking to https://github.com/slackero/phpwcms-manual"
+  },
+  "copyright": {
+    "message": "Copyright © 2027 Oliver Georgi i współautorzy. Zbudowano przy użyciu Docusaurus.",
+    "description": "The footer copyright"
+  }
+}

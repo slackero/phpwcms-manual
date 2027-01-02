@@ -128,13 +128,17 @@ npm run build
 
 ## Translating the manual
 
-English is the source language. German is the first planned translation:
-phpwcms (cmsGO) is widely used in Germany, Austria and Switzerland, and one
-standard German translation serves all German-speaking readers. Do not add
-separate `de-at` or `de-ch` locales; the backend ships those variants, the
-manual language is the standard written form. Other locales (for example
-French, Spanish, Italian, Polish or Turkish) are added when a translator
-commits to maintain them.
+English is the leading language of the manual and lives in `docs/`. All
+translations under `i18n/<locale>/` are derived from the English pages. Never
+change a translated page as the source of truth: change English first, then
+update the translations.
+
+Current locales: German (`de`), French (`fr`), Italian (`it`), Spanish (`es`),
+Polish (`pl`) and Russian (`ru`). phpwcms (cmsGO) is widely used in Germany,
+Austria and Switzerland; one standard German translation serves all
+German-speaking readers. Do not add separate `de-at` or `de-ch` locales; the
+backend ships those variants, the manual language is the standard written
+form. New locales are added when a translator commits to maintain them.
 
 ### When a locale is enabled
 
@@ -181,7 +185,15 @@ a first batch covering Getting started and Editor.
    Translate front matter `title` and `description`, all prose, tables, alt
    text and admonitions. Keep `sidebar_position` and the file name unchanged.
 
-5. Translate the Markdown copy only. Do not translate:
+5. Keep heading anchors stable: append an explicit id matching the English heading slug to every translated `##` and `###` heading, in MDX comment syntax because the site runs with `future.v4`:
+
+   ```markdown
+   ## Keywords and tags {/* #keywords-versus-tags */}
+   ```
+
+   Links like `02-upload-files.md#keywords-versus-tags` then resolve in every language.
+
+6. Translate the Markdown copy only. Do not translate:
 
    - code blocks, commands, paths and file names
    - inline code such as configuration keys or template tags
@@ -190,14 +202,14 @@ a first batch covering Getting started and Editor.
      parentheses if the German backend uses a different term)
    - link targets and image paths
 
-6. Add the language to the local search configuration in
+7. Add the language to the local search configuration in
    `docusaurus.config.ts`:
 
    ```ts
    language: ['en', 'de'],
    ```
 
-7. Check the result locally:
+8. Check the result locally:
 
    ```bash
    npm run build

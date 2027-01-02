@@ -1,0 +1,130 @@
+{
+  "version.label": {
+    "message": "Następna",
+    "description": "The label for version current"
+  },
+  "sidebar.gettingStarted.category.Getting started": {
+    "message": "Pierwsze kroki",
+    "description": "The label for category 'Getting started' in sidebar 'gettingStarted'"
+  },
+  "sidebar.roleEditor.category.Editor": {
+    "message": "Redaktor",
+    "description": "The label for category 'Editor' in sidebar 'roleEditor'"
+  },
+  "sidebar.roleEditor.category.Content parts": {
+    "message": "Części treści",
+    "description": "The label for category 'Content parts' in sidebar 'roleEditor'"
+  },
+  "sidebar.roleEditor.category.News": {
+    "message": "Aktualności",
+    "description": "The label for category 'News' in sidebar 'roleEditor'"
+  },
+  "sidebar.roleEditor.category.Protect content": {
+    "message": "Ochrona treści",
+    "description": "The label for category 'Protect content' in sidebar 'roleEditor'"
+  },
+  "sidebar.roleEditor.category.Files and images": {
+    "message": "Pliki i obrazy",
+    "description": "The label for category 'Files and images' in sidebar 'roleEditor'"
+  },
+  "sidebar.roleEditor.category.Messaging": {
+    "message": "Komunikacja",
+    "description": "The label for category 'Messaging' in sidebar 'roleEditor'"
+  },
+  "sidebar.roleEditor.category.Profile": {
+    "message": "Profil",
+    "description": "The label for category 'Profile' in sidebar 'roleEditor'"
+  },
+  "sidebar.roleEditor.category.Languages": {
+    "message": "Języki",
+    "description": "The label for category 'Languages' in sidebar 'roleEditor'"
+  },
+  "sidebar.roleEditor.category.Modules": {
+    "message": "Moduły",
+    "description": "The label for category 'Modules' in sidebar 'roleEditor'"
+  },
+  "sidebar.roleAdministrator.category.Administrator": {
+    "message": "Administrator",
+    "description": "The label for category 'Administrator' in sidebar 'roleAdministrator'"
+  },
+  "sidebar.roleAdministrator.category.Admin panel": {
+    "message": "Panel administracyjny",
+    "description": "The label for category 'Admin panel' in sidebar 'roleAdministrator'"
+  },
+  "sidebar.roleAdministrator.category.Custom Content Parts": {
+    "message": "Własne części treści",
+    "description": "The label for category 'Custom Content Parts' in sidebar 'roleAdministrator'"
+  },
+  "sidebar.roleAdministrator.category.Email Templates": {
+    "message": "Szablony e-mail",
+    "description": "The label for category 'Email Templates' in sidebar 'roleAdministrator'"
+  },
+  "sidebar.roleAdministrator.category.File categories": {
+    "message": "Kategorie plików",
+    "description": "The label for category 'File categories' in sidebar 'roleAdministrator'"
+  },
+  "sidebar.roleAdministrator.category.Users and usergroups": {
+    "message": "Użytkownicy i grupy użytkowników",
+    "description": "The label for category 'Users and usergroups' in sidebar 'roleAdministrator'"
+  },
+  "sidebar.roleAdministrator.category.File storage": {
+    "message": "Przechowywanie plików",
+    "description": "The label for category 'File storage' in sidebar 'roleAdministrator'"
+  },
+  "sidebar.roleAdministrator.category.Image processing": {
+    "message": "Przetwarzanie obrazów",
+    "description": "The label for category 'Image processing' in sidebar 'roleAdministrator'"
+  },
+  "sidebar.roleAdministrator.category.SEO settings": {
+    "message": "Ustawienia SEO",
+    "description": "The label for category 'SEO settings' in sidebar 'roleAdministrator'"
+  },
+  "sidebar.roleAdministrator.category.Cache and performance": {
+    "message": "Pamięć podręczna i wydajność",
+    "description": "The label for category 'Cache and performance' in sidebar 'roleAdministrator'"
+  },
+  "sidebar.roleAdministrator.category.Whitelabel": {
+    "message": "Whitelabel",
+    "description": "The label for category 'Whitelabel' in sidebar 'roleAdministrator'"
+  },
+  "sidebar.roleAdministrator.category.Modules": {
+    "message": "Moduły",
+    "description": "The label for category 'Modules' in sidebar 'roleAdministrator'"
+  },
+  "sidebar.roleAdministrator.category.Updates": {
+    "message": "Aktualizacje",
+    "description": "The label for category 'Updates' in sidebar 'roleAdministrator'"
+  },
+  "sidebar.roleIntegrator.category.Integrator": {
+    "message": "Integrator",
+    "description": "The label for category 'Integrator' in sidebar 'roleIntegrator'"
+  },
+  "sidebar.roleIntegrator.category.Templates": {
+    "message": "Szablony",
+    "description": "The label for category 'Templates' in sidebar 'roleIntegrator'"
+  },
+  "sidebar.roleIntegrator.category.Template editor": {
+    "message": "Edytor szablonów",
+    "description": "The label for category 'Template editor' in sidebar 'roleIntegrator'"
+  },
+  "sidebar.roleIntegrator.category.Layout tags": {
+    "message": "Tagi layoutu",
+    "description": "The label for category 'Layout tags' in sidebar 'roleIntegrator'"
+  },
+  "sidebar.roleIntegrator.category.Replacement tags": {
+    "message": "Tagi zastępcze",
+    "description": "The label for category 'Replacement tags' in sidebar 'roleIntegrator'"
+  },
+  "sidebar.roleIntegrator.category.Text formatting": {
+    "message": "Formatowanie tekstu",
+    "description": "The label for category 'Text formatting' in sidebar 'roleIntegrator'"
+  },
+  "sidebar.roleIntegrator.category.Frontend scripts": {
+    "message": "Skrypty frontendu",
+    "description": "The label for category 'Frontend scripts' in sidebar 'roleIntegrator'"
+  },
+  "sidebar.tips.category.Tips and tricks": {
+    "message": "Porady i triki",
+    "description": "The label for category 'Tips and tricks' in sidebar 'tips'"
+  }
+}
