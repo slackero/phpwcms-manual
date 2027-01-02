@@ -69,6 +69,7 @@ const config: Config = {
         hashed: true,
         language: ['en', 'de', 'fr', 'it', 'es', 'pl', 'ru'],
         indexDocs: true,
+        indexBlog: false,
         docsRouteBasePath: '/',
       },
     ],
