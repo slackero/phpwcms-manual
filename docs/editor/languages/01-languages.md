@@ -33,6 +33,76 @@ The active frontend language is determined in this order:
 
 A language that is not in the list of allowed languages falls back to the default language. The two-letter form matches a full form: for example, `en-gb` matches `en`.
 
+## Redirect visitors to their language
+
+Two shipped init scripts redirect visitors to a language home page: `lang.init.php` for one domain with one level per language (`/de/`, `/en/`), and `lang_redirect.php` when you map domains or want explicit home URLs. Both are init scripts in `template/inc_script/frontend_init/disabled/`; move the one you need one level up to activate it. See [Frontend script recipes](../../tips/frontend-scripts.md) for activation basics.
+
+### One domain, one level per language
+
+Use `lang.init.php` when every language is a top-level structure level:
+
+```
+[-] Webroot (ID 0)
+ |--- DE (level 1, structure ID 1, alias de)
+ |--- EN (level 1, structure ID 2, alias en)
+```
+
+1. Create one top-level level per language and set its alias, for example `de` and `en`.
+2. Copy `template/inc_script/frontend_init/disabled/lang.init.php` to `template/inc_script/frontend_init/lang.init.php`.
+3. Edit the `$phpwcms['id_lang']` map in the script so each structure ID points to its language:
+
+   ```php
+   $phpwcms['id_lang'] = [
+       1 => 'de',
+       2 => 'en',
+   ];
+   ```
+
+4. Reload the site root.
+
+When a visitor opens the root or any page outside the language levels, the script reads the browser's `Accept-Language` header, takes the first two letters and redirects with HTTP 301 to the matching language level. A visitor with `de-DE` goes to level 1, `en-US` to level 2. An unknown or missing language falls back to the site default language.
+
+The redirect uses the level alias and the rewrite form set by the configuration: with `rewrite_ext = '/'` the visitor lands on `/de/` or `/en/`; with the default `.html` on `/de.html` or `/en.html`; without URL rewriting on `index.php?de`. A level without an alias is reached through `id=<structure ID>`.
+
+On a language level the script also sets the document language and the default language to the level's language and switches the navigation root to that level. Other levels keep the site default language.
+
+:::note
+The root request always redirects; the site root does not render its own content while `lang.init.php` is active. Link the site root to the language levels and let the script choose the entry.
+:::
+
+:::tip
+Only enable one browser-language redirect at a time. `lang.init.php` and the browser detection in `lang_redirect.php` both act on the root request and both load in alphabetical order.
+:::
+
+### Per-domain redirect with explicit home URLs
+
+Use `lang_redirect.php` when each language has its own domain, or when the language home pages need full URLs that the level alias cannot express:
+
+1. Copy `template/inc_script/frontend_init/disabled/lang_redirect.php` to `template/inc_script/frontend_init/lang_redirect.php`.
+2. Edit `$_DOMAIN_REDIRECT` at the top of the script. Each entry maps a host name to the first-level structure ID, its language and the full home URL:
+
+   ```php
+   $_DOMAIN_REDIRECT = [
+       'example.com'   => ['ID' => 2, 'LANG' => 'EN', 'HOME_URL' => 'https://www.example.com/en/'],
+       'example.de'    => ['ID' => 1, 'LANG' => 'DE', 'HOME_URL' => 'https://www.example.de/de/'],
+   ];
+   ```
+
+3. Leave `$_DOMAIN_DETECT_BROWSER_LANG = true` to redirect root requests by browser language. With `false` the script leaves root requests alone.
+4. Reload the sites.
+
+The script sends HTTP 301 redirects:
+
+- A visitor on a language level whose host does not match the level's entry is redirected to that entry's `HOME_URL`.
+- A visitor on a language level whose structure ID is not listed in `$_DOMAIN_REDIRECT` is redirected to the `HOME_URL` of the first entry, which acts as the default.
+- On the root, with browser detection on, the visitor is redirected to the `HOME_URL` whose `LANG` matches the browser language; an unknown language uses the first entry. With detection off the root renders normally.
+
+The `HOME_URL` values are free: point them at `/de/`, `/en/`, a subdomain or a separate domain. The script only redirects. To also set the site language from the structure tree, pair it with `lang.init.php` (with `$_DOMAIN_DETECT_BROWSER_LANG = false` so only one script decides the root redirect).
+
+### Different domains per language
+
+`domaincheck.php` is the minimal variant: it checks the host of the current first-level level against a hard-coded domain and redirects to that domain while keeping the current page path through `rel_url()`. Copy it to `template/inc_script/frontend_init/domaincheck.php` and adapt the host names and level IDs. It does no browser language detection.
+
 ## Language blocks
 
 Write text for a specific language inside a language block:

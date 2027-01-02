@@ -171,7 +171,7 @@ Do not enable deprecated tags to make old navigation tags like `{NAV_TABLE_COLUM
 - `@@Text@@` tokens resolve through **Design → Template Translations**; see [Languages](../editor/languages/01-languages.md).
 - A level's language sets the `lang` attribute of the page automatically.
 - The frontend language is chosen by `?lang=de`, the content language, the session, a cookie or the browser language.
-- For browser or domain based redirects, activate the shipped samples `lang_redirect.php` and `domaincheck.php`. They map domains or top-level IDs to language home URLs and use 301 redirects.
+- For browser or domain based redirects, activate the shipped samples `lang.init.php`, `lang_redirect.php` and `domaincheck.php`. They map domains or top-level IDs to language home URLs and use 301 redirects. See [Redirect visitors to their language](../editor/languages/01-languages.md#redirect-visitors-to-their-language).
 - When one installation serves several domains, list them in `$phpwcms['trusted_hosts']` so generated links use the canonical host.
 
 ## Device-specific markup

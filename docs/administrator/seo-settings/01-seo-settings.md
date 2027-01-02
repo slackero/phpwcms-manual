@@ -17,7 +17,7 @@ Open **System → Configuration** and expand **URLs & aliases**:
 | Setting | Default | Effect |
 | --- | --- | --- |
 | `rewrite_url` | `1` | Enables rewritten URLs. Requires matching web server rewrite rules. |
-| `rewrite_ext` | `.html` | URL suffix. A value of `/` produces URLs that end with a slash. |
+| `rewrite_ext` | `.html` | URL suffix. A value of `/` produces URLs that end with a slash. Only used while `rewrite_url` is on. |
 | `alias_allow_slash` | `1` | Allows `/` inside structure and article aliases. |
 | `alias_allow_utf8` | `1` | Keeps UTF-8 special characters in aliases. The character set must be UTF-8. |
 | `alias_auto_path` | `0` | Builds aliases from the structure path, for example `folder/folder/article`. Requires `alias_allow_slash`. |
@@ -30,6 +30,57 @@ Open **System → Configuration** and expand **URLs & aliases**:
 Change the values and click **Save values**. URL rewriting needs rewrite rules on the web server. Ask your hosting provider when rewritten URLs do not resolve.
 
 `log_404error` (default `false`) logs 404 hits so you can create redirects from them. It is in the **Content defaults** group, not in **URLs & aliases**. `reserved_alias` (default empty) lists alias names that may never be used and belongs to the **Other settings** group.
+
+## How URL rewriting works
+
+With `rewrite_url = 1` phpwcms builds frontend links from the alias of the structure level or article instead of `index.php?alias`:
+
+| `rewrite_ext` | Generated URL for alias `my/structure/article` |
+| --- | --- |
+| `.html` (default) | `/my/structure/article.html` |
+| `/` | `/my/structure/article/` |
+| another suffix such as `.htm` | `/my/structure/article.htm`; the shipped server rules only rewrite `.html`/`.phtml`, so add a matching rewrite rule for the suffix |
+| empty | Bare `my/structure/article` path without suffix; avoid this value and set `rewrite_url = 0` to turn rewriting off |
+
+With `rewrite_url = 0` phpwcms emits plain `index.php?my/structure/article` links and `rewrite_ext` has no effect. When the `rewrite_ext` key is missing from `conf.inc.php`, phpwcms falls back to `.html` (`default.inc.php:214`).
+
+Only the page identity (the alias) becomes the path. Additional parameters such as pagination or filter values stay as a normal query string behind it, for example `/my/structure/article/?page=2` or `/my/structure/article.html?page=2`.
+
+The web server passes the path back to phpwcms: the catch-all rule `RewriteRule ^(.+)/?$ ./index.php?$1` (Apache), the matching `rewrite ^/(.+)/?$ /index.php?$1` (Nginx) and the catch-all `<rule>` in `web.config` (IIS) turn `/my/structure/article/` into `index.php?my/structure/article`. phpwcms trims leading and trailing slashes and looks the alias up in the structure and article tables. The shipped server configurations already contain the rule, so a correct alias resolves without further server changes.
+
+The path in the URL is the alias. A single alias `article` gives `/article/`; a multi-segment URL such as `/my/structure/article/` needs an alias that contains slashes.
+
+## Directory-style URLs without .html
+
+To turn `/my/structure/article.html` into `/my/structure/article/`:
+
+1. Open **System → Configuration**, expand **URLs & aliases**.
+2. Set `rewrite_ext` to `/`.
+3. Keep `alias_allow_slash` on. The default is `1`.
+4. Make aliases path-like, with one of two options:
+   - Turn `alias_auto_path` on. phpwcms prefixes each alias with its structure path, so the level `my`, the child level `structure` and the article `article` get the alias `my/structure/article`. Run **Admin → Alias** afterwards to rebuild existing aliases; keep **Store 301 redirects from the old aliases** on.
+   - Or enter the full path manually in the **Alias this category** and article **Alias** fields, for example `my/structure/article`.
+5. Save the configuration and reload a page in the frontend.
+
+The frontend then links `/my/structure/article/`. The shipped Apache, Nginx and IIS rules resolve both the `.html` and the slash form without changes. No extra server rule is needed for the trailing slash.
+
+### What changes after switching
+
+- **Old `.html` links:** the generic `.html` rewrite rule strips the suffix and still finds the alias, so old links keep working but show a second URL for the same page. To redirect them with 301, add a server rule before the generic `.html` rule. Apache example:
+
+  ```apache
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteRule ^(.+)\.html$ /$1/ [R=301,L,QSA]
+  ```
+
+  Nginx and IIS need the matching redirect before their generic `.html` rewrite. **Admin → Link & Redirect** only handles requests that do not resolve to a page, so it cannot redirect a still-resolving `.html` URL. The canonical link in the page head already points to the slash URL.
+- **Mixed links:** pages whose alias was not rebuilt keep their single-segment alias, so their links emit `/old-alias/` instead of `/my/structure/article/`. Rebuild aliases in **Admin → Alias** and check the preview before confirming.
+- **Alias with dots:** keep the extension and alias distinct. With `rewrite_ext = '/'` a trailing dot in an alias is part of the alias, not a file extension.
+- **Forced URLs:** `force301_id2alias` and `force301_2struct` redirect to the alias URL in the form set by `rewrite_ext`, so they follow the switch.
+
+:::tip
+Test one page with the new setting first, then run **Admin → Alias** and add the 301 redirects for the old `.html` URLs.
+:::
 
 ## Rebuild aliases
 
