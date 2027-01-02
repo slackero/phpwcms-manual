@@ -40,7 +40,7 @@ Recarga la página, anota el error y elimina las líneas después. El registro d
 El mensaje suele aparecer cuando GD2 redimensiona una imagen de origen grande.
 
 1. Aumenta el `memory_limit` de PHP en el servidor o en tu panel de alojamiento.
-2. Prefiere el motor Imagick en **System → Configuration**, bajo **Images & media**.
+2. Prefiere el motor Imagick en **Sistema → Configuración**, bajo **Imágenes y multimedia**.
 3. Vacía la caché de imágenes después de cambiar de motor.
 4. Define `gd_memcheck_off` solo cuando sepas que el servidor tiene memoria suficiente; omite la comprobación previa de memoria de phpwcms antes de redimensionar.
 
@@ -61,7 +61,7 @@ Comprueba también que el directorio de almacenamiento privado sea escribible y 
 2. Si el inicio de sesión sigue fallando, elimina los archivos de marcador de revisión obsoletos `r*.checked.tmp` en la carpeta `tmp/` del directorio de almacenamiento privado y después inicia sesión de nuevo. Residen en `storage_path`, no en `content/tmp`.
 3. Activa `$phpwcms['db_errorlog'] = true;` y lee el registro en la carpeta privada `log/`.
 4. No importes un volcado de base de datos antiguo en una instalación más nueva; el esquema ya no coincide.
-5. Para problemas mayores, usa la restauración de versión anterior en **System → System Update** o restaura tu propia copia de seguridad. Consulta [Actualizaciones](../administrator/updates/01-updates.md).
+5. Para problemas mayores, usa la restauración de versión anterior en **Sistema → Actualización del sistema** o restaura tu propia copia de seguridad. Consulta [Actualizaciones](../administrator/updates/01-updates.md).
 
 ## Expulsado con "CSRF check failed" {/* #kicked-out-with-csrf-check-failed */}
 
@@ -77,7 +77,7 @@ El token de seguridad no coincidía, normalmente por diferencias de esquema o ho
 
 1. **Fechas del artículo:** abre el artículo y comprueba sus campos de fecha de inicio y fin. Un artículo fuera de la ventana de fechas está oculto; una fecha de fin pasada hace desaparecer la página. Las versiones antiguas de phpwcms 1.x definían una fecha de fin predeterminada diez años después de la creación, lo que causaba exactamente esto. Los artículos nuevos de 2.x no tienen fecha de fin de forma predeterminada.
 2. **Visibilidad:** comprueba que el nivel y el artículo están activos y son públicos en el árbol de estructura.
-3. **Entradas de redirección:** comprueba **Admin → Link & Redirect** en busca de una redirección que coincida con la URL.
+3. **Entradas de redirección:** comprueba **Administración → Enlace & Redirección** en busca de una redirección que coincida con la URL.
 4. **Caché del navegador:** si cambiaste redirecciones o URL, prueba en otro navegador o vacía la caché; los navegadores recuerdan las redirecciones 301.
 5. **Reglas de URL amigables:** comprueba que tus exclusiones de `.htaccess` para directorios reales están intactas.
 
@@ -108,12 +108,12 @@ El token de seguridad no coincidía, normalmente por diferencias de esquema o ho
 phpwcms renderiza cada página de nuevo, así que el contenido antiguo visible normalmente procede de la caché del navegador o de un proxy.
 
 - Comprueba las cabeceras de respuesta: `cache_timeout` envía `Cache-Control: public, max-age=…`.
-- Define `cache_timeout` en `0` en **System → Configuration**, bajo **Cache**, salvo que quieras páginas en caché.
-- Los tamaños de imagen antiguos persisten hasta que ejecutas **System → Flush image cache**.
+- Define `cache_timeout` en `0` en **Sistema → Configuración**, bajo **Caché**, salvo que quieras páginas en caché.
+- Los tamaños de imagen antiguos persisten hasta que ejecutas **Sistema → Vaciar caché de imágenes**.
 
 ## El correo no llega {/* #mail-does-not-arrive */}
 
-Consulta la sección de correo en [Consejos para administradores](administrator-tips.md#mail-delivery-and-smtp): comprueba la dirección From y SPF/DKIM, prueba con **Send Test Email**, prueba primero el puerto 25 sin cifrado, después 587 con STARTTLS o 465 con SSL, y activa `SMTP_DEBUG` para la salida del protocolo.
+Consulta la sección de correo en [Consejos para administradores](administrator-tips.md#mail-delivery-and-smtp): comprueba la dirección From y SPF/DKIM, prueba con **Enviar correo de prueba**, prueba primero el puerto 25 sin cifrado, después 587 con STARTTLS o 465 con SSL, y activa `SMTP_DEBUG` para la salida del protocolo.
 
 ## Sigue atascado {/* #still-stuck */}
 

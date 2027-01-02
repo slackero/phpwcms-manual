@@ -6,16 +6,16 @@ sidebar_position: 5
 
 # Lista
 
-Usa la parte de contenido **List** para añadir una lista de viñetas plana. Introduces una entrada por línea y phpwcms renderiza cada línea como un elemento de lista mediante la plantilla elegida; la lista no tiene niveles de anidamiento ni enlaces.
+Usa la parte de contenido **Lista punteada** para añadir una lista de viñetas plana. Introduces una entrada por línea y phpwcms renderiza cada línea como un elemento de lista mediante la plantilla elegida; la lista no tiene niveles de anidamiento ni enlaces.
 
 ![El formulario de la parte de contenido List con el área de texto List](/img/manual/es/list/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 
-1. Abre **Articles** en el menú principal y elige **Article center**.
+1. Abre **Artículos** en el menú principal y elige **Centro de artículos**.
 2. Despliega el nivel y haz clic en el botón de lápiz de la fila del artículo.
-3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
-4. Rellena el formulario y haz clic en **Save & close**.
+3. Elige el tipo de contenido en la lista desplegable y haz clic en **Añadir nueva parte de contenido**.
+4. Rellena el formulario y haz clic en **Guardar & cerrar**.
 
 ## Campos {/* #fields */}
 
@@ -26,7 +26,7 @@ Usa la parte de contenido **List** para añadir una lista de viñetas plana. Int
 
 ## Ejemplo {/* #example */}
 
-Introduce una entrada por línea en el campo **List (table)**:
+Introduce una entrada por línea en el campo **Lista punteada**:
 
 ```text
 First entry
@@ -51,7 +51,7 @@ La plantilla controla el envoltorio de la lista y el marcado de cada elemento. L
 :::
 
 :::note
-El backend etiqueta tanto esta parte de contenido como **List (HTML list)** como **List**. Comprueba los campos del formulario para distinguirlas.
+El backend etiqueta tanto esta parte de contenido como **Lista** como **Lista punteada**. Comprueba los campos del formulario para distinguirlas.
 :::
 
 :::note

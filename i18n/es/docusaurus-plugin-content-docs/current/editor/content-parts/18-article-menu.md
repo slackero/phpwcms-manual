@@ -6,23 +6,23 @@ sidebar_position: 18
 
 # Menú de artículos
 
-Usa la parte de contenido **Article menu** para enumerar los artículos de un nivel de estructura como un menú simple. Puedes mostrar texto de resumen opcional debajo de cada entrada y marcar el artículo que está abierto en ese momento.
+Usa la parte de contenido **Menú de artículos** para enumerar los artículos de un nivel de estructura como un menú simple. Puedes mostrar texto de resumen opcional debajo de cada entrada y marcar el artículo que está abierto en ese momento.
 
 ![Formulario de la parte de contenido Article menu](/img/manual/es/article-menu/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 
-1. Abre **Articles** en el menú principal y elige **Article center**.
+1. Abre **Artículos** en el menú principal y elige **Centro de artículos**.
 2. Despliega el nivel y haz clic en el botón de lápiz de la fila del artículo.
-3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
-4. Rellena el formulario y haz clic en **Save & close**.
+3. Elige el tipo de contenido en la lista desplegable y haz clic en **Añadir nueva parte de contenido**.
+4. Rellena el formulario y haz clic en **Guardar & cerrar**.
 
 ## Campos {/* #fields */}
 
 | Campo | Finalidad |
 | --- | --- |
-| Site level | Elige **Current site level** para enumerar los artículos del nivel donde se encuentra esta parte de contenido, o selecciona otro nivel de la lista de estructura. |
-| Display | Elige el formato de salida de la lista: `ul`, `div`, `dl`, `span` o **Table**. |
+| Site level | Elige **Nivel actual del sitio** para enumerar los artículos del nivel donde se encuentra esta parte de contenido, o selecciona otro nivel de la lista de estructura. |
+| Display | Elige el formato de salida de la lista: `ul`, `div`, `dl`, `span` o **Tabla**. |
 | CSS class | Nombre de una clase CSS para el envoltorio de la lista. La entrada activa recibe el nombre de clase con `-active` añadido. |
 | Numbered instead of article titles | Muestra el número de posición de cada entrada en lugar de su título. |
 | Label | Texto opcional mostrado una vez dentro de la lista antes de las entradas. |
@@ -35,13 +35,13 @@ Usa la parte de contenido **Article menu** para enumerar los artículos de un ni
 
 ## Configurar el menú {/* #configure-the-menu */}
 
-1. Elige el **Site level**. **Current site level** enumera los artículos del nivel que contiene esta parte de contenido.
-2. Elige el formato **Display**. Selecciona `ul` o `div` para un menú simple, `dl` para listas de definición, `span` para un menú en línea o **Table** para un layout de tabla.
-3. Opcional: introduce una **CSS class** para estilizar la lista y la entrada activa.
-4. Opcional: activa **Summary**, después define **Max. Chars** y el texto **[More…] link** para abreviar resúmenes largos.
-5. Opcional: introduce una **Label** y un texto **Break** para separar entradas.
-6. Opcional: activa **Hide active article in article menu** para mantener el artículo abierto fuera de la lista.
-7. Haz clic en **Save & close**.
+1. Elige el **Nivel del sitio**. **Nivel actual del sitio** enumera los artículos del nivel que contiene esta parte de contenido.
+2. Elige el formato **Mostrar**. Selecciona `ul` o `div` para un menú simple, `dl` para listas de definición, `span` para un menú en línea o **Tabla** para un layout de tabla.
+3. Opcional: introduce una **Clase CSS** para estilizar la lista y la entrada activa.
+4. Opcional: activa **Resumen**, después define **Máx. caracteres** y el texto **[More…] link** para abreviar resúmenes largos.
+5. Opcional: introduce una **Etiqueta** y un texto **Separador** para separar entradas.
+6. Opcional: activa **Ocultar artículo activo en el menú de artículos** para mantener el artículo abierto fuera de la lista.
+7. Haz clic en **Guardar & cerrar**.
 
 ## Notas {/* #notes */}
 

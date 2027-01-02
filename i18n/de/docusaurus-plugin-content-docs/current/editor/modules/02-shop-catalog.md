@@ -6,17 +6,17 @@ sidebar_position: 2
 
 # Produkte und Kategorien
 
-Der Tab **Products** listet alle Shop-Produkte auf, und der Tab **Categories** baut den Kategorienbaum auf. Beide Tabs befinden sich unter **Modules** > **Shop/Products**.
+Der Tab **Produkte** listet alle Shop-Produkte auf, und der Tab **Kategorien** baut den Kategorienbaum auf. Beide Tabs befinden sich unter **Module** > **Shop/Produkte**.
 
 ![Tab Products mit der Schaltfläche Add product, Filtern, Suche und Produktliste](/img/manual/de/shop-catalog/01-products.webp)
 
 ## Produkt hinzufügen {/* #add-a-product */}
-1. Öffnen Sie **Modules** > **Shop/Products** und wählen Sie den Tab **Products**.
-2. Klicken Sie auf **Add product**.
-3. Füllen Sie die Produktfelder aus. **Order number** und **Product** sind erforderlich.
-4. Wählen Sie mindestens eine Kategorie in **Product category** aus.
+1. Öffnen Sie **Module** > **Shop/Produkte** und wählen Sie den Tab **Produkte**.
+2. Klicken Sie auf **Neues Produkt anlegen**.
+3. Füllen Sie die Produktfelder aus. **Bestell-Nr.** und **Produkt** sind erforderlich.
+4. Wählen Sie mindestens eine Kategorie in **Produktkategorie** aus.
 5. Wählen Sie Bilder und Dateien aus dem Dateizentrum.
-6. Klicken Sie auf **Save & close**.
+6. Klicken Sie auf **Sichern**.
 
 ## Produktliste {/* #product-list */}
 - Verwenden Sie die beiden Status-Schaltflächen, um aktive Produkte, inaktive Produkte oder beide anzuzeigen.
@@ -29,10 +29,10 @@ Der Tab **Products** listet alle Shop-Produkte auf, und der Tab **Categories** b
 | --- | --- |
 | Order number | Erforderliche Produktnummer, eindeutig unter Produkten derselben Sprache. |
 | Model/type | Optionaler Modell- oder Typname. |
-| Language | Sprache des Produkts, wenn **Frontend language support** aktiv ist. |
+| Language | Sprache des Produkts, wenn **Frontend Sprachunterstützung** aktiv ist. |
 | Product | Erforderlicher Produktname, der in Listen, Seitentitel und E-Mails angezeigt wird. |
 | Additional | Optionale zweite Namenszeile. |
-| Weight | Produktgewicht in der im Tab **Preferences** festgelegten Einheit. |
+| Weight | Produktgewicht in der im Tab **Einstellungen** festgelegten Einheit. |
 | Inventory | Bestandsmenge. Bestellungen verringern sie, sofern die Bestandsreduzierung in den Einstellungen nicht ausgeschaltet ist. |
 | Unit | Verkaufseinheit, die mit dem Preis angezeigt wird. |
 | Price | Produktpreis. |
@@ -51,19 +51,19 @@ Der Tab **Products** listet alle Shop-Produkte auf, und der Tab **Categories** b
 | Product link | Optionale externe Produkt-URL. |
 | Product category | Eine oder mehrere Shop-Kategorien für das Produkt. |
 | Tag (*,*) | Kommagetrennte Tags. |
-| Order on request | Ersetzt die Warenkorb-Schaltfläche durch einen Anfrage-Link. Geben Sie den Link in **Request URL** ein. |
-| Status | **Activated** schaltet das Produkt ein. |
+| Order on request | Ersetzt die Warenkorb-Schaltfläche durch einen Anfrage-Link. Geben Sie den Link in **Anfrage-URL** ein. |
+| Status | **Aktiviert** schaltet das Produkt ein. |
 | List under "All products" | Zeigt das Produkt ohne aktiven Kategoriefilter an. |
 | Product detail overwrites metadata | Produktdaten ersetzen die Artikel-Metadaten auf der Detailseite. |
 | Allow Social Sharing | Fügt OpenGraph-Produktdaten zur Detailseite hinzu. |
 | Save entry as duplicate | Speichert eine Kopie des Produkts. Wird nur beim Bearbeiten angezeigt. |
 
 ## Kategorie hinzufügen {/* #add-a-category */}
-1. Wählen Sie den Tab **Categories** und klicken Sie auf **Add category**.
-2. Geben Sie den Kategorienamen in **Category** ein.
-3. Wählen Sie das übergeordnete Element in **Sub category of**, oder lassen Sie es leer für eine Kategorie der obersten Ebene.
-4. Füllen Sie **Info text** und **Sorting** aus.
-5. Lassen Sie **Activated** eingeschaltet und klicken Sie auf **Save & close**.
+1. Wählen Sie den Tab **Kategorien** und klicken Sie auf **Neue Kategorie anlegen**.
+2. Geben Sie den Kategorienamen in **Kategorie** ein.
+3. Wählen Sie das übergeordnete Element in **Subkategorie von**, oder lassen Sie es leer für eine Kategorie der obersten Ebene.
+4. Füllen Sie **Infotext** und **Sortierung** aus.
+5. Lassen Sie **Aktiviert** eingeschaltet und klicken Sie auf **Sichern**.
 
 Kategorien unterstützen eine Verschachtelungsebene. Eine Kategorie kann nur Kind einer Kategorie der obersten Ebene sein. Kategorienamen müssen eindeutig sein.
 
@@ -80,7 +80,7 @@ Optionszeilen verwenden das Format `Description|price|suffix`. Siehe [Shop-Einst
 :::
 
 :::note
-Produkte ohne aktive Kategorie werden weiterhin angezeigt, wenn **List under "All products"** eingeschaltet ist.
+Produkte ohne aktive Kategorie werden weiterhin angezeigt, wenn **Unter "Alle Produkte" listen** eingeschaltet ist.
 :::
 
 :::note

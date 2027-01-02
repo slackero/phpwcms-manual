@@ -6,23 +6,23 @@ sidebar_position: 18
 
 # Menu articoli
 
-Usa il content part **Article menu** per elencare gli articoli di un livello della struttura come menu semplice. Puoi mostrare un testo di riepilogo facoltativo sotto ogni voce e contrassegnare l'articolo attualmente aperto.
+Usa il content part **Menu articoli** per elencare gli articoli di un livello della struttura come menu semplice. Puoi mostrare un testo di riepilogo facoltativo sotto ogni voce e contrassegnare l'articolo attualmente aperto.
 
 ![Modulo del content part Article menu](/img/manual/it/article-menu/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 
-1. Apri **Articles** nel menu principale e scegli **Article center**.
+1. Apri **Articoli** nel menu principale e scegli **Amministrazione articoli**.
 2. Espandi il livello e fai clic sul pulsante matita nella riga dell'articolo.
-3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
-4. Compila il modulo e fai clic su **Save & close**.
+3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Aggiungi nuova parte di contenuto**.
+4. Compila il modulo e fai clic su **Salva & chiudi**.
 
 ## Campi {/* #fields */}
 
 | Campo | Scopo |
 | --- | --- |
-| Site level | Scegli **Current site level** per elencare gli articoli del livello in cui si trova questo content part oppure seleziona un altro livello dall'elenco della struttura. |
-| Display | Scegli il formato di output dell'elenco: `ul`, `div`, `dl`, `span` o **Table**. |
+| Site level | Scegli **Livello corrente del sito** per elencare gli articoli del livello in cui si trova questo content part oppure seleziona un altro livello dall'elenco della struttura. |
+| Display | Scegli il formato di output dell'elenco: `ul`, `div`, `dl`, `span` o **Tabella**. |
 | CSS class | Nome di una classe CSS per il contenitore dell'elenco. La voce attiva riceve il nome della classe con `-active` aggiunto. |
 | Numbered instead of article titles | Mostra il numero di posizione di ogni voce invece del titolo. |
 | Label | Testo facoltativo mostrato una volta all'interno dell'elenco prima delle voci. |
@@ -35,13 +35,13 @@ Usa il content part **Article menu** per elencare gli articoli di un livello del
 
 ## Configurare il menu {/* #configure-the-menu */}
 
-1. Scegli il **Site level**. **Current site level** elenca gli articoli del livello che contiene questo content part.
-2. Scegli il formato **Display**. Seleziona `ul` o `div` per un menu semplice, `dl` per elenchi di definizioni, `span` per un menu in linea oppure **Table** per un layout a tabella.
-3. Facoltativo: inserisci una **CSS class** per applicare stili all'elenco e alla voce attiva.
-4. Facoltativo: attiva **Summary**, poi imposta **Max. Chars** e il testo **[More…] link** per accorciare i riepiloghi lunghi.
-5. Facoltativo: inserisci una **Label** e un testo **Break** per separare le voci.
-6. Facoltativo: attiva **Hide active article in article menu** per tenere l'articolo aperto fuori dall'elenco.
-7. Fai clic su **Save & close**.
+1. Scegli il **Livello del sito**. **Livello corrente del sito** elenca gli articoli del livello che contiene questo content part.
+2. Scegli il formato **Visualizzazione**. Seleziona `ul` o `div` per un menu semplice, `dl` per elenchi di definizioni, `span` per un menu in linea oppure **Tabella** per un layout a tabella.
+3. Facoltativo: inserisci una **Classe CSS** per applicare stili all'elenco e alla voce attiva.
+4. Facoltativo: attiva **Testo**, poi imposta **N. max caratteri** e il testo **[More…] link** per accorciare i riepiloghi lunghi.
+5. Facoltativo: inserisci una **Etichetta** e un testo **Interruzione** per separare le voci.
+6. Facoltativo: attiva **Nascondi articolo attivo nel menu degli articoli** per tenere l'articolo aperto fuori dall'elenco.
+7. Fai clic su **Salva & chiudi**.
 
 ## Note {/* #notes */}
 

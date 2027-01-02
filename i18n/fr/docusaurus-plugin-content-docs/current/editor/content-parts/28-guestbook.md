@@ -6,30 +6,30 @@ sidebar_position: 28
 
 # Livre d'or/commentaire
 
-Utilisez la partie de contenu **Guestbook/comment** pour ajouter un formulaire de signature et une liste d'entrées de visiteurs pour une page de livre d'or ou pour des commentaires sur un article. Les entrées sont stockées séparément du texte de l'article, modifier l'article ne les supprime donc pas.
+Utilisez la partie de contenu **Livre de visites/commentaires** pour ajouter un formulaire de signature et une liste d'entrées de visiteurs pour une page de livre d'or ou pour des commentaires sur un article. Les entrées sont stockées séparément du texte de l'article, modifier l'article ne les supprime donc pas.
 
 ![Paramètres du livre d'or et des commentaires dans l'éditeur d'article](/img/manual/fr/guestbook/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
-1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.
+1. Ouvrez **Articles** dans le menu principal et choisissez **Centre d’articles**.
 2. Développez le niveau et cliquez sur le bouton crayon de la ligne de l'article.
-3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
-4. Remplissez le formulaire et cliquez sur **Save & close**.
+3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Ajouter un nouvel élément de contenu**.
+4. Remplissez le formulaire et cliquez sur **Enregistrer & fermer**.
 
 ## Champs {/* #fields */}
 | Champ | Rôle |
 | --- | --- |
 | Template | Mise en page du formulaire, de la liste d'entrées et des messages. |
 | Alias ID | ID d'une autre partie de contenu Guestbook/comment dont cette partie affiche et recueille les entrées. Laissez vide pour un fil séparé. |
-| Listing | **List all entries** affiche toutes les entrées sur une page. **List** pagine et utilise **Per page** pour le nombre d'entrées par page. |
+| Listing | **Lister toutes les entrées** affiche toutes les entrées sur une page. **Liste à bulles** pagine et utilise **Par page** pour le nombre d'entrées par page. |
 | Show for users logged in only | Les visiteurs non connectés voient une indication de connexion au lieu du formulaire et de la liste. |
 | Post for users logged in only | La liste reste publique. Les visiteurs non connectés voient une indication de connexion au lieu du formulaire. |
-| Image upload | Autorise une image avec chaque entrée. Définissez la limite **Filesize** pour les téléversements. |
+| Image upload | Autorise une image avec chaque entrée. Définissez la limite **Taille du fichier** pour les téléversements. |
 | Sorting | **Date/time Descending** affiche les entrées les plus récentes en premier. **Date/time Ascending** affiche les plus anciennes en premier. |
-| Verification | Active le captcha. **Captcha code length** définit le nombre de caractères du code. |
-| URL | **Enable remote URL validation** vérifie une adresse de site web soumise avant d'accepter l'entrée. |
+| Verification | Active le captcha. **Longueur de code du captcha** définit le nombre de caractères du code. |
+| URL | **Activer la validation d’URL distante** vérifie une adresse de site web soumise avant d'accepter l'entrée. |
 | Banned words | Mots filtrés des entrées, séparés par des espaces. |
-| Flooding | Durée minimale en secondes entre deux messages. **Set cookie** définit aussi un cookie pour la vérification. |
+| Flooding | Durée minimale en secondes entre deux messages. **Placer un cookie** définit aussi un cookie pour la vérification. |
 | Notify by email | Envoie une notification pour chaque nouvelle entrée à l'adresse e-mail que vous saisissez. |
 | Edit | Ouvre la liste des entrées existantes pour les modifier ou les mettre à la corbeille. |
 
@@ -51,7 +51,7 @@ Le formulaire d'entrée permet aux visiteurs d'afficher leur adresse e-mail, de 
 :::
 
 :::note
-La valeur **Per page** s'applique uniquement lorsque **Listing** est défini sur **List**.
+La valeur **Par page** s'applique uniquement lorsque **Lister** est défini sur **Liste à bulles**.
 :::
 
 :::note
@@ -59,19 +59,19 @@ Les entrées sont triées par leur date et heure de création.
 :::
 
 :::note
-La liste **Banned words** filtre les nouvelles entrées et les entrées existantes.
+La liste **Mots interdits** filtre les nouvelles entrées et les entrées existantes.
 :::
 
 :::note
-Avec **Image upload** activé, les visiteurs peuvent joindre une image au format JPG, GIF ou PNG.
+Avec **Upload d’image** activé, les visiteurs peuvent joindre une image au format JPG, GIF ou PNG.
 :::
 
 :::tip
-Utilisez le même **Alias ID** dans plusieurs parties de contenu pour partager un même fil d'entrées.
+Utilisez le même **ID alias** dans plusieurs parties de contenu pour partager un même fil d'entrées.
 :::
 
 :::warning
-Marquez une entrée comme corbeille dans la zone **Edit** pour la masquer de la liste.
+Marquez une entrée comme corbeille dans la zone **Éditer** pour la masquer de la liste.
 :::
 
 :::warning

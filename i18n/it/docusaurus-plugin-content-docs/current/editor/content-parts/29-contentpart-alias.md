@@ -6,16 +6,16 @@ sidebar_position: 29
 
 # Alias content part
 
-Usa il content part **Contentpart alias** per mostrare un content part esistente su un altro articolo. Usa lo stesso contenuto, quindi le modifiche al content part originale compaiono ovunque venga usato l'alias.
+Usa il content part **Alias parte di contenuto** per mostrare un content part esistente su un altro articolo. Usa lo stesso contenuto, quindi le modifiche al content part originale compaiono ovunque venga usato l'alias.
 
 ![Impostazioni Contentpart alias nell'editor degli articoli](/img/manual/it/contentpart-alias/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 
-1. Apri **Articles** nel menu principale e scegli **Article center**.
+1. Apri **Articoli** nel menu principale e scegli **Amministrazione articoli**.
 2. Espandi il livello e fai clic sul pulsante matita nella riga dell'articolo.
-3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
-4. Compila il modulo e fai clic su **Save & close**.
+3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Aggiungi nuova parte di contenuto**.
+4. Compila il modulo e fai clic su **Salva & chiudi**.
 
 ## Campi {/* #fields */}
 
@@ -35,7 +35,7 @@ Ogni casella di controllo di acquisizione usa la stessa regola:
 - Selezionata: il content part originale mantiene il proprio valore.
 - Non selezionata: si applica il valore di questo content part alias.
 
-Per **Visibility of contentpart alias**, la casella selezionata aggiunge un controllo: il content part originale deve essere visibile, altrimenti l'alias non mostra nulla.
+Per **Visibilità dell’alias parte di contenuto**, la casella selezionata aggiunge un controllo: il content part originale deve essere visibile, altrimenti l'alias non mostra nulla.
 
 ## Note {/* #notes */}
 
@@ -44,7 +44,7 @@ Il content part alias non crea contenuto proprio. Modifica il content part origi
 :::
 
 :::note
-Quando l'alias ha una destinazione valida, un pulsante di modifica accanto a **Alias ID** apre il content part originale.
+Quando l'alias ha una destinazione valida, un pulsante di modifica accanto a **ID alias** apre il content part originale.
 :::
 
 :::note

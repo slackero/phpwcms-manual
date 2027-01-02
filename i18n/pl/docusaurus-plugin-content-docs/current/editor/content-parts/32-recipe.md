@@ -6,15 +6,15 @@ sidebar_position: 32
 
 # Przepis
 
-Użyj części treści **Recipe**, aby zapisać jeden przepis ze składnikami, czasami, wartościami odżywczymi, poziomem trudności i krokami przygotowania. Użyj słów kluczowych i pól do filtrowania lub listowania przepisów.
+Użyj części treści **Przepis**, aby zapisać jeden przepis ze składnikami, czasami, wartościami odżywczymi, poziomem trudności i krokami przygotowania. Użyj słów kluczowych i pól do filtrowania lub listowania przepisów.
 
 ![Ustawienia przepisu w edytorze artykułu](/img/manual/pl/recipe/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
-1. Otwórz **Articles** w menu głównym i wybierz **Article center**.
+1. Otwórz **Artykuły** w menu głównym i wybierz **Centrum artykułów**.
 2. Rozwiń poziom i kliknij przycisk ołówka w wierszu artykułu.
-3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
-4. Wypełnij formularz i kliknij **Save & close**.
+3. Wybierz typ treści z listy rozwijanej i kliknij **Dodaj nową treść**.
+4. Wypełnij formularz i kliknij **Zapisz i zamknij**.
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |
@@ -22,8 +22,8 @@ Użyj części treści **Recipe**, aby zapisać jeden przepis ze składnikami, c
 | Keywords | Słowa kluczowe oddzielone przecinkami do kategorii i filtrów. Używaj ponownie słów kluczowych z wcześniejszych przepisów za pomocą selektora słów kluczowych. |
 | Template | Layout przepisu. |
 | Zutaten (Ingredients) | Wiersze składników. Wiersz zaczynający się od `*` rozpoczyna nagłówek grupy. `\|` oddziela ilość od składnika. |
-| Zuber.Zeit (Preparation time) | Czas przygotowania w minutach oraz opcjonalny tekst **Addition**. |
-| Nährwert (Nutritional value) | Wartość energetyczna w kJ oraz opcjonalny tekst **Addition**. |
+| Zuber.Zeit (Preparation time) | Czas przygotowania w minutach oraz opcjonalny tekst **Dodatkowe**. |
+| Nährwert (Nutritional value) | Wartość energetyczna w kJ oraz opcjonalny tekst **Dodatkowe**. |
 | Schwierigkeit (Difficulty) | Poziom trudności od 1 do 5. |
 | Zubereitung (Preparation) | Instrukcje krok po kroku w edytorze tekstu sformatowanego. |
 

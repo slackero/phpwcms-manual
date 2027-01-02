@@ -113,7 +113,7 @@ Fai clic su **Save & Continue**.
 ![Impostazioni di URL del sito, fuso orario e trasporto mail](/img/manual/install/07-site-email.webp)
 
 :::note
-La maggior parte dei problemi di posta dipende dal trasporto mail. In caso di dubbio, lascia selezionato `PHP mail()` e passa a SMTP in seguito in **System → Configuration** sotto **Email**. La pagina di configurazione dispone dell'azione **Send Test Email**.
+La maggior parte dei problemi di posta dipende dal trasporto mail. In caso di dubbio, lascia selezionato `PHP mail()` e passa a SMTP in seguito in **Sistema → Configurazione** sotto **Email**. La pagina di configurazione dispone dell'azione **Invia email di prova**.
 :::
 
 ## 6. Percorsi interni e archiviazione {/* #6-internal-paths-and-storage */}

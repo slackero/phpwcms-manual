@@ -32,7 +32,7 @@ Un bloc personnalisé est défini par mise en page et rempli par les parties de 
 
 1. Ajoutez le nom de bloc dans le champ de bloc personnalisé de la mise en page.
 2. Utilisez `{BLOCKNAME}` dans la section du modèle de mise en page pour ce bloc.
-3. Dans chaque partie de contenu, choisissez le bloc dans le champ **Display**.
+3. Dans chaque partie de contenu, choisissez le bloc dans le champ **Montrer**.
 
 Les parties de contenu affectées à un bloc personnalisé ne sont rendues que dans une mise en page qui définit le bloc. Un nom de bloc absent de la mise en page n'affiche donc aucune sortie et n'apparaît pas dans la liste d'affichage de la partie de contenu.
 
@@ -43,8 +43,8 @@ Pour les blocs repliables tels que les FAQ ou les accordéons, préférez les pa
 Les blocs du modèle de mise en page peuvent charger leur contenu depuis des fichiers au lieu de la base de données. Cela facilite la gestion de version des grandes mises en page.
 
 1. Placez le balisage dans un fichier sous `template/inc_cntpart/template-sections/<section>/`, par exemple `template/inc_cntpart/template-sections/main/default.html`.
-2. Ouvrez **Design → Templates** et modifiez le modèle de mise en page.
-3. Sélectionnez le fichier dans le sélecteur de fichier à côté de la zone de texte du bloc, par exemple **Main**.
+2. Ouvrez **Design → Gabarits** et modifiez le modèle de mise en page.
+3. Sélectionnez le fichier dans le sélecteur de fichier à côté de la zone de texte du bloc, par exemple **Principal**.
 4. Enregistrez le modèle.
 
 Les sections disponibles sont `head`, `header`, `main`, `footer`, `left`, `right` et `error`. Les fichiers du `template-sections/` du jeu de modèles actif sont résolus comme repli ; les fichiers du site l'emportent. Un bloc avec un fichier sélectionné ignore le texte du champ de base de données, laissez donc la zone de texte vide pour éviter toute confusion.
@@ -96,7 +96,7 @@ La [référence des balises de mise en page](../integrator/layout-tags/01-layout
 phpwcms construit automatiquement le titre, la description, les mots-clés, l'URL canonique, Open Graph et les balises Twitter Card.
 
 - Remplissez les champs de titre, de description et de mots-clés sur les niveaux de structure et les articles. Les valeurs de l'article remplacent celles du niveau.
-- Retirez les balises `<title>`, `description` ou `keywords` codées en dur du champ **HTML head** du modèle de mise en page. Les balises automatiques ne sont ajoutées que lorsque le modèle ne les définit pas déjà.
+- Retirez les balises `<title>`, `description` ou `keywords` codées en dur du champ **Entête html** du modèle de mise en page. Les balises automatiques ne sont ajoutées que lorsque le modèle ne les définit pas déjà.
 - Remplacez ou ajoutez des balises meta depuis un script de rendu avec `set_meta()` :
 
 ```php
@@ -168,7 +168,7 @@ N'activez pas les balises obsolètes pour faire fonctionner d'anciennes balises 
 ## Modèles multilingues et domaines multiples {/* #multilingual-templates-and-multiple-domains */}
 
 - Donnez à chaque arborescence de langue son propre niveau et sélectionnez la langue des niveaux et des articles. Les blocs `[LANG:de]…[/LANG:de]` dans les modèles n'affichent le texte que pour cette langue du frontend.
-- Les jetons `@@Text@@` se résolvent via **Design → Template Translations** ; voir [Langues](../editor/languages/01-languages.md).
+- Les jetons `@@Text@@` se résolvent via **Design → Traductions de template** ; voir [Langues](../editor/languages/01-languages.md).
 - La langue d'un niveau définit automatiquement l'attribut `lang` de la page.
 - La langue du frontend est choisie par `?lang=de`, la langue du contenu, la session, un cookie ou la langue du navigateur.
 - Pour des redirections basées sur le navigateur ou le domaine, activez les exemples fournis `lang.init.php`, `lang_redirect.php` et `domaincheck.php`. Ils associent des domaines ou des ID de premier niveau à des URL d'accueil de langue et utilisent des redirections 301. Voir [Rediriger les visiteurs vers leur langue](../editor/languages/01-languages.md#redirect-visitors-to-their-language).

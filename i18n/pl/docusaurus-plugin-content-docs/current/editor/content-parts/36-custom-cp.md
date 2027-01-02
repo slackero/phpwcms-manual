@@ -11,16 +11,16 @@ Użyj części treści **Custom CP**, aby wyświetlać rekordy danych na podstaw
 ![Ustawienia Custom CP w edytorze artykułu](/img/manual/pl/custom-cp/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
-1. Otwórz **Articles** w menu głównym i wybierz **Article center**.
+1. Otwórz **Artykuły** w menu głównym i wybierz **Centrum artykułów**.
 2. Rozwiń poziom i kliknij przycisk ołówka w wierszu artykułu.
-3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
-4. Wypełnij formularz i kliknij **Save & close**.
+3. Wybierz typ treści z listy rozwijanej i kliknij **Dodaj nową treść**.
+4. Wypełnij formularz i kliknij **Zapisz i zamknij**.
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |
 | --- | --- |
 | Template | Layout dla tej własnej części treści. Szablony dla tej samej definicji pojawiają się jako pierwsze. |
-| Item | Jeden rekord danych. W trybie **Single Item** formularz pokazuje jeden rekord. W trybie **Repeater (List)** kliknij **Add**, aby utworzyć więcej rekordów, przeciągnij uchwyt, aby zmienić ich kolejność, i użyj przycisku kosza, aby usunąć rekord. |
+| Item | Jeden rekord danych. W trybie **Pojedynczy element** formularz pokazuje jeden rekord. W trybie **Powtarzalny (Lista)** kliknij **Dodaj**, aby utworzyć więcej rekordów, przeciągnij uchwyt, aby zmienić ich kolejność, i użyj przycisku kosza, aby usunąć rekord. |
 | Definition fields | Pola zdefiniowane przez administratora. Każda etykieta, typ pola i instrukcja pochodzą z definicji. |
 
 ### Typy pól {/* #field-types */}
@@ -42,11 +42,11 @@ Użyj części treści **Custom CP**, aby wyświetlać rekordy danych na podstaw
 
 ## Uwagi {/* #notes */}
 :::note
-Definicje tworzy się i edytuje w **Design → Custom Content Parts**. Administratorzy budują tam pola i tryby oraz projektują szablon wyniku. Zobacz [Budowanie i projektowanie własnych części treści](../../administrator/custom-content-parts/01-build-and-design.md).
+Definicje tworzy się i edytuje w **Wygląd → Custom Content Parts**. Administratorzy budują tam pola i tryby oraz projektują szablon wyniku. Zobacz [Budowanie i projektowanie własnych części treści](../../administrator/custom-content-parts/01-build-and-design.md).
 :::
 
 :::note
-**Single Item** pokazuje jeden rekord ze wszystkimi polami. **Repeater (List)** pokazuje jeden lub więcej rekordów na sortowalnej liście.
+**Pojedynczy element** pokazuje jeden rekord ze wszystkimi polami. **Powtarzalny (Lista)** pokazuje jeden lub więcej rekordów na sortowalnej liście.
 :::
 
 :::note
@@ -62,7 +62,7 @@ Wartości mogą używać tagów językowych `@@...@@`. phpwcms zastępuje każdy
 :::
 
 :::note
-Wybierz **Template**, aby użyć layoutu przygotowanego dla tej definicji. Domyślny layout ma zastosowanie, gdy nie wybrano szablonu.
+Wybierz **Szablon**, aby użyć layoutu przygotowanego dla tej definicji. Domyślny layout ma zastosowanie, gdy nie wybrano szablonu.
 :::
 
 :::warning

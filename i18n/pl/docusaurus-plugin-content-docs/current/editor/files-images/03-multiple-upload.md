@@ -10,7 +10,7 @@ Strona przesyłania wielu plików trafia wiele plików do centrum plików naraz.
 
 ![Strona przesyłania wielu plików ze strefą upuszczania i listą przejmowania plików z FTP](/img/manual/pl/multiple-upload/01-multiple-upload.webp)
 
-Otwórz **Files** w menu głównym i wybierz **Multiple file upload**. Strona zawiera dwie karty: **Multiple file upload** i **Select previously uploaded files**.
+Otwórz **Pliki** w menu głównym i wybierz **Przesyłanie wielu plików**. Strona zawiera dwie karty: **Przesyłanie wielu plików** i **Wybierz już przesłane pliki**.
 
 :::note
 Strona jest dostępna tylko dla użytkowników backendu z uprawnieniem przesyłania wielu plików.
@@ -18,40 +18,40 @@ Strona jest dostępna tylko dla użytkowników backendu z uprawnieniem przesyła
 
 ## Przesyłanie przez strefę upuszczania {/* #dropzone-upload */}
 1. Przeciągnij jeden lub więcej plików z komputera do strefy upuszczania albo kliknij strefę, aby wybrać pliki.
-2. Przesyłanie każdego wybranego pliku zaczyna się natychmiast. Użyj **Cancel** przy pliku, aby zatrzymać jego przesyłanie.
-3. Przesłane pliki są przechowywane w folderze FTP. Po każdym przesłaniu karta **Select previously uploaded files** odświeża się i wyświetla nowe pliki. Pliki nie są jeszcze wierszami plików w centrum plików.
+2. Przesyłanie każdego wybranego pliku zaczyna się natychmiast. Użyj **Anuluj** przy pliku, aby zatrzymać jego przesyłanie.
+3. Przesłane pliki są przechowywane w folderze FTP. Po każdym przesłaniu karta **Wybierz już przesłane pliki** odświeża się i wyświetla nowe pliki. Pliki nie są jeszcze wierszami plików w centrum plików.
 4. Sprawdź komunikaty pod strefą upuszczania, gdy plik został odrzucony. Plik, który już istnieje w folderze FTP, jest zgłaszany komunikatem, który podaje jego nazwę.
 
 ## Przejmowanie z FTP {/* #ftp-takeover */}
 1. Skopiuj pliki do folderu FTP skonfigurowanego dla Twojej witryny na serwerze.
-2. Otwórz **Multiple file upload**. Karta **Select previously uploaded files** wyświetla wszystkie pliki znalezione w folderze FTP z kolumnami **Mark**, **Available files** i **Size**.
-3. Zaznacz pliki, które chcesz przejąć. Użyj pola wyboru w wierszu nagłówka, aby zaznaczyć **All** pliki.
-4. Aby usunąć zaznaczone pliki z folderu FTP, kliknij **Delete selected files** i potwierdź pytanie.
+2. Otwórz **Przesyłanie wielu plików**. Karta **Wybierz już przesłane pliki** wyświetla wszystkie pliki znalezione w folderze FTP z kolumnami **Zaznacz**, **Dostępne pliki** i **Rozmiar**.
+3. Zaznacz pliki, które chcesz przejąć. Użyj pola wyboru w wierszu nagłówka, aby zaznaczyć **Wszystkie** pliki.
+4. Aby usunąć zaznaczone pliki z folderu FTP, kliknij **Usuń zaznaczone pliki** i potwierdź pytanie.
 5. Wypełnij formularz pod listą. Wartości dotyczą każdego zaznaczonego pliku.
-6. Kliknij **Take over selected files**. Komunikat **Every selected file was taken over!** potwierdza import.
+6. Kliknij **Odbierz wybrane pliki**. Komunikat **Każdy wybrany plik został przejęty!** potwierdza import.
 
 :::note
-Gdy folder FTP nie zawiera plików, lista pokazuje **There are no files available – you have to upload one by ftp or the the multiple file upload.**
+Gdy folder FTP nie zawiera plików, lista pokazuje **W tej chwili nie ma dostępnych plików – musisz wgrać jakiś przez ftp**
 :::
 
 :::note
-Przycisk **Take over selected files** pozostaje nieaktywny, dopóki nie zostanie zaznaczony co najmniej jeden plik.
+Przycisk **Odbierz wybrane pliki** pozostaje nieaktywny, dopóki nie zostanie zaznaczony co najmniej jeden plik.
 :::
 
 ## Pola przejmowania {/* #takeover-fields */}
 | Pole | Przeznaczenie |
 | --- | --- |
-| Directory | Folder docelowy w centrum plików. **Root directory** to poziom podstawowy. |
+| Directory | Folder docelowy w centrum plików. **Główny katalog** to poziom podstawowy. |
 | Create folder | Tworzy nowy folder o tej nazwie w katalogu głównym i importuje do niego. |
-| IPTC data | Pole wyboru **Use for caption, copyright etc. as long yet unset** wypełnia puste pola metadanych z danych IPTC obrazów. |
-| Title (attribute), Description, Copyright, Alternative text | Metadane dla przejętych plików. Jeden zestaw na każdy włączony język; **Default** to karta języka domyślnego. |
+| IPTC data | Pole wyboru **Użyj do podpisu, Praw autorskich itp. korzytaj , gdy nie jest ustawiony** wypełnia puste pola metadanych z danych IPTC obrazów. |
+| Title (attribute), Description, Copyright, Alternative text | Metadane dla przejętych plików. Jeden zestaw na każdy włączony język; **Domyślny** to karta języka domyślnego. |
 | Keywords | Predefiniowane kategorie słów kluczowych. Wymagana kategoria wymaga wybranej wartości. |
 | Additional | Krótka dodatkowa linia informacji o plikach. |
 | Tags | Swobodne tagi. Wpisz termin i potwierdź klawiszem tabulatora. |
-| Status | Przełączniki **Active**, **Public** i **Replace eponymous files** dla wszystkich zaznaczonych plików. |
+| Status | Przełączniki **Aktywny**, **Publiczne** i **Zastąp tytuły plików** dla wszystkich zaznaczonych plików. |
 
 :::note
-**Replace eponymous files** zastępuje aktywne pliki o tej samej nazwie w folderze docelowym i zachowuje ich ID oraz link, tak jak formularz przesyłania pojedynczego pliku.
+**Zastąp tytuły plików** zastępuje aktywne pliki o tej samej nazwie w folderze docelowym i zachowuje ich ID oraz link, tak jak formularz przesyłania pojedynczego pliku.
 :::
 
 :::note

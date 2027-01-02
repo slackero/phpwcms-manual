@@ -6,15 +6,15 @@ sidebar_position: 25
 
 # Formularz
 
-Użyj części treści **Form**, aby zbudować formularz z konfigurowalnych pól. phpwcms sprawdza dane wejściowe, wysyła wartości e-mailem do jednego lub więcej odbiorców i może zapisywać każde przesłanie do pobrania.
+Użyj części treści **Formularz**, aby zbudować formularz z konfigurowalnych pól. phpwcms sprawdza dane wejściowe, wysyła wartości e-mailem do jednego lub więcej odbiorców i może zapisywać każde przesłanie do pobrania.
 
 ![Formularz części treści Form](/img/manual/pl/form/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
-1. Otwórz **Articles** w menu głównym i wybierz **Article center**.
+1. Otwórz **Artykuły** w menu głównym i wybierz **Centrum artykułów**.
 2. Rozwiń poziom i kliknij przycisk ołówka w wierszu artykułu.
-3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
-4. Wypełnij formularz i kliknij **Save & close**.
+3. Wybierz typ treści z listy rozwijanej i kliknij **Dodaj nową treść**.
+4. Wypełnij formularz i kliknij **Zapisz i zamknij**.
 
 ## Pola {/* #fields */}
 Formularz ma pięć kart.
@@ -26,7 +26,7 @@ Formularz ma pięć kart.
 | Recipient | Adres lub adresy e-mail oddzielone `;` albo pole Email formularza, którego wartość staje się odbiorcą. |
 | From email | Adres używany jako nadawca: adres, adres systemowy albo pole Email formularza. |
 | From name | Nazwa używana jako nadawca: twój tekst, nazwa systemowa albo pole formularza. |
-| Copy to | Wyślij także kopię. Wybierz pole formularza, które otrzymuje kopię, albo wpisz stałe adresy oddzielone `;`. Pole **Checkbox (email copy on/off)** pozwala odwiedzającemu zrezygnować z kopii. |
+| Copy to | Wyślij także kopię. Wybierz pole formularza, które otrzymuje kopię, albo wpisz stałe adresy oddzielone `;`. Pole **Pole wyboru (kopia e-mail wł./wył.)** pozwala odwiedzającemu zrezygnować z kopii. |
 | Email of recipient must be different from sender | Odrzucaj przesłanie, gdy adres kopii jest równy adresowi odbiorcy. |
 
 ### Teksty {/* #texts */}
@@ -46,18 +46,18 @@ Formularz ma pięć kart.
 | Error class | Klasa CSS komunikatów błędów pola. |
 | Novalidate | Wyłącz wbudowane sprawdzanie formularzy w przeglądarce. |
 | PHP validation | Nazwa własnej funkcji walidacji. |
-| Form fields | Twoje pola. Użyj **Add Field**, aby dodać kartę pola, oraz **Expand all** lub **Collapse all**, aby otworzyć albo zamknąć wszystkie karty. |
+| Form fields | Twoje pola. Użyj **Dodaj pole**, aby dodać kartę pola, oraz **Rozwiń wszystko** lub **Zwiń wszystko**, aby otworzyć albo zamknąć wszystkie karty. |
 
-Każda karta pola ma **Type**, **Name**, **Label**, ustawienia rozmiaru i maksimum, **Required**, **Delete**, **Value**, **Placeholder**, **Error text**, **CSS class**, **CSS style** oraz uchwyt sortowania.
+Każda karta pola ma **Typ**, **Nazwa**, **Etykieta**, ustawienia rozmiaru i maksimum, **Wymagana**, **Usunięta**, **Wartość**, **Umieść**, **Tekst błędu**, **CSS Klasa**, **Styl CSS** oraz uchwyt sortowania.
 
-Dostępne typy pól to **Text (single-line)**, **Email**, **Telephone**, **URL (web address)**, **Number**, **Date**, **Time**, **Color picker**, **Range slider**, **Text (multi-line)**, **Text (spezial)**, **Hidden**, **Password**, **Select email menu**, **Select menu**, **Select country menu**, **List menu**, **Newsletter**, **Checkbox**, **Checkbox (email copy on/off)**, **Radio button**, **File**, **ReCAPTCHA**, **Invisible reCAPTCHA**, **Captcha code**, **Captcha image**, **Math spam protect**, **Send button**, **Reset button**, **Break** i **Break text**.
+Dostępne typy pól to **Text (jedno-liniowy)**, **E-mail**, **Telefon**, **URL (adres www)**, **Numer**, **Data**, **Czas**, **Wybór koloru**, **Suwak**, **Tekst (wielo-liniowy)**, **Tekst (specjalny)**, **Ukryty**, **Hasło**, **Wybierz menu e-mail**, **Wybór menu**, **Wybierz menu kraju**, **Lista menu**, **Nowości**, **Pole wyboru**, **Pole wyboru (kopia e-mail wł./wył.)**, **Pole wyboru**, **Plik**, **ReCAPTCHA**, **ReCAPTCHA niewidoczny**, **Kod captcha**, **Obraz captcha**, **Ochrona spamowa**, **Przycisk wysyłający**, **Przycisk resetujący**, **Przerwa** i **Tekst pomiędzy**.
 
 W polach menu, pola wyboru, przycisków opcji i listy wpisz jedną opcję w wierszu w postaci `label-|-value`. Wartość jest opcjonalna i domyślnie równa się etykiecie.
 
 ### Szablon {/* #template */}
 | Pole | Przeznaczenie |
 | --- | --- |
-| Custom HTML | Pełny layout dla trybu wyrównania **Custom**. Menu symboli zastępczych wstawia tagi `{Field}`, `{ERROR:Field}` i `{LABEL:Field}`. |
+| Custom HTML | Pełny layout dla trybu wyrównania **Własne**. Menu symboli zastępczych wstawia tagi `{Field}`, `{ERROR:Field}` i `{LABEL:Field}`. |
 | Recipient template | Treść e-maila do odbiorcy. Wybierz Text albo HTML. |
 | Copy template | Treść e-maila z kopią. Zaznacz pole, aby ponownie użyć e-maila odbiorcy. |
 
@@ -65,7 +65,7 @@ W polach menu, pola wyboru, przycisków opcji i listy wpisz jedną opcję w wier
 | Pole | Przeznaczenie |
 | --- | --- |
 | Save form results | Zapisuj każde udane przesłanie, aby można było je pobrać. |
-| Save user profile data | Pokazuj listę **Save to field** przy polach i zapisuj wartości w profilach użytkowników frontendu. |
+| Save user profile data | Pokazuj listę **Zapisz pole** przy polach i zapisuj wartości w profilach użytkowników frontendu. |
 | Disable form tracking | Pomijaj token śledzenia formularza. Zalecane w formularzach wysyłania znajomemu. |
 | Download | Pobierz wszystkie zapisane przesłania tego formularza. Przycisk pokazuje liczbę zapisanych wierszy. |
 | Delete all results of this form | Usuń wszystkie zapisane przesłania. Tylko dla administratorów. |
@@ -81,15 +81,15 @@ Pola przesyłania akceptują pliki do podanego rozmiaru i przechowują je prywat
 :::
 
 :::note
-Pola captcha, **Math spam protect** i pola reCAPTCHA są dozwolone po razie na formularz.
+Pola captcha, **Ochrona spamowa** i pola reCAPTCHA są dozwolone po razie na formularz.
 :::
 
 :::note
-W tekście **On success** możesz wstawić wartość dowolnego pola formularza za pomocą `{Field}`, anonimizowany adres odwiedzającego za pomocą `{REMOTE_IP}` oraz blok adresu kopii za pomocą `[EMAIL_COPY]…[/EMAIL_COPY]`. Nieznane symbole zastępcze są usuwane. Tekst **On error** nie zastępuje wartości pól formularza.
+W tekście **Przy sukcesie** możesz wstawić wartość dowolnego pola formularza za pomocą `{Field}`, anonimizowany adres odwiedzającego za pomocą `{REMOTE_IP}` oraz blok adresu kopii za pomocą `[EMAIL_COPY]…[/EMAIL_COPY]`. Nieznane symbole zastępcze są usuwane. Tekst **Przy błędzie** nie zastępuje wartości pól formularza.
 :::
 
 :::note
-W treściach e-maili **Recipient template** i **Copy template** możesz wstawić wartość dowolnego pola formularza za pomocą `{Field}`, anonimizowany adres odwiedzającego za pomocą `{REMOTE_IP}`, adres strony za pomocą `{FORM_URL}` oraz datę za pomocą `{DATE:format}`. Nieznane symbole zastępcze są usuwane.
+W treściach e-maili **Recipient template** i **Skopiuj szablon** możesz wstawić wartość dowolnego pola formularza za pomocą `{Field}`, anonimizowany adres odwiedzającego za pomocą `{REMOTE_IP}`, adres strony za pomocą `{FORM_URL}` oraz datę za pomocą `{DATE:format}`. Nieznane symbole zastępcze są usuwane.
 :::
 
 :::note
@@ -97,15 +97,15 @@ W własnym layoucie HTML tagi `{Field}`, `{LABEL:Field}` i `{ERROR:Field}` wstaw
 :::
 
 :::tip
-Dodaj jedno pole **Send button** na końcu formularza, aby odwiedzający mogli go przesłać.
+Dodaj jedno pole **Przycisk wysyłający** na końcu formularza, aby odwiedzający mogli go przesłać.
 :::
 
 :::tip
-Przy włączonym **Save form results** użyj **Download** na karcie **Result**, aby wyeksportować zapisane przesłania.
+Przy włączonym **Zapisz wyniki formularza** użyj **Pobierz** na karcie **Rezultat**, aby wyeksportować zapisane przesłania.
 :::
 
 :::tip
-**Allow download** tworzy publiczne łącze z kluczem API. Użyj **Reset**, aby utworzyć nowy klucz, a następnie skopiuj łącze.
+**Zezwól na pobieranie** tworzy publiczne łącze z kluczem API. Użyj **Resetuj**, aby utworzyć nowy klucz, a następnie skopiuj łącze.
 :::
 
 ## Zobacz także {/* #see-also */}

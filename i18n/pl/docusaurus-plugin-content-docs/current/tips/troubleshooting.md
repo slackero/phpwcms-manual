@@ -37,7 +37,7 @@ Odśwież stronę, zanotuj błąd i usuń linie po zakończeniu. Dziennik błęd
 Komunikat zwykle pojawia się, gdy GD2 zmienia rozmiar dużego obrazu źródłowego.
 
 1. Zwiększ `memory_limit` PHP na serwerze lub w panelu hostingu.
-2. Preferuj silnik Imagick w **System → Configuration** w grupie **Images & media**.
+2. Preferuj silnik Imagick w **System → Konfiguracja** w grupie **Obrazy i multimedia**.
 3. Wyczyść bufor obrazów po zmianie silnika.
 4. Ustaw `gd_memcheck_off` tylko wtedy, gdy wiesz, że serwer ma wystarczająco pamięci; pomija on wstępną kontrolę pamięci phpwcms przed zmianą rozmiaru.
 
@@ -56,7 +56,7 @@ Sprawdź też, czy prywatny katalog przechowywania jest zapisywalny i czy prefik
 2. Jeśli logowanie nadal nie działa, usuń nieaktualne pliki znaczników rewizji `r*.checked.tmp` w folderze `tmp/` prywatnego katalogu przechowywania, a następnie zaloguj się ponownie. Znajdują się one w `storage_path`, a nie w `content/tmp`.
 3. Włącz `$phpwcms['db_errorlog'] = true;` i odczytaj dziennik w prywatnym folderze `log/`.
 4. Nie importuj starego zrzutu bazy danych do nowszej instalacji; schemat już nie pasuje.
-5. W przypadku większych problemów użyj przywracania poprzedniej wersji w **System → System Update** lub przywróć własną kopię zapasową. Zobacz [Aktualizacje](../administrator/updates/01-updates.md).
+5. W przypadku większych problemów użyj przywracania poprzedniej wersji w **System → Aktualizacja systemu** lub przywróć własną kopię zapasową. Zobacz [Aktualizacje](../administrator/updates/01-updates.md).
 
 ## Wylogowanie z komunikatem „CSRF check failed” {/* #kicked-out-with-csrf-check-failed */}
 Token bezpieczeństwa nie pasował, zwykle z powodu różnic w protokole lub hoście.
@@ -70,7 +70,7 @@ Token bezpieczeństwa nie pasował, zwykle z powodu różnic w protokole lub ho�
 ## Artykuł lub strona zniknęła albo zwraca 404 {/* #an-article-or-page-disappeared-or-returns-404 */}
 1. **Daty artykułu:** otwórz artykuł i sprawdź jego pola daty rozpoczęcia i zakończenia. Artykuł poza oknem dat jest ukryty; miniona data zakończenia sprawia, że strona znika. Starsze wersje phpwcms 1.x ustawiały domyślną datę zakończenia dziesięć lat po utworzeniu, co powodowało dokładnie ten problem. Nowe artykuły 2.x domyślnie nie mają daty zakończenia.
 2. **Widoczność:** sprawdź, czy poziom i artykuł są aktywne i publiczne w drzewie struktury.
-3. **Wpisy przekierowań:** sprawdź w **Admin → Link & Redirect**, czy istnieje przekierowanie pasujące do adresu URL.
+3. **Wpisy przekierowań:** sprawdź w **Administracja → Link & Przekierowanie**, czy istnieje przekierowanie pasujące do adresu URL.
 4. **Bufor przeglądarki:** jeśli zmieniłeś przekierowania lub adresy URL, przetestuj w innej przeglądarce lub wyczyść bufor; przeglądarki pamiętają przekierowania 301.
 5. **Reguły przyjaznych adresów URL:** sprawdź, czy wykluczenia w `.htaccess` dla rzeczywistych katalogów są nienaruszone.
 
@@ -97,11 +97,11 @@ Token bezpieczeństwa nie pasował, zwykle z powodu różnic w protokole lub ho�
 phpwcms renderuje każdą stronę od nowa, więc widoczna stara treść zwykle pochodzi z buforowania przeglądarki lub proxy.
 
 - Sprawdź nagłówki odpowiedzi: `cache_timeout` wysyła `Cache-Control: public, max-age=…`.
-- Ustaw `cache_timeout` na `0` w **System → Configuration** w grupie **Cache**, chyba że chcesz buforowanych stron.
-- Stare rozmiary obrazów pozostają, dopóki nie uruchomisz **System → Flush image cache**.
+- Ustaw `cache_timeout` na `0` w **System → Konfiguracja** w grupie **Pamięć podręczna**, chyba że chcesz buforowanych stron.
+- Stare rozmiary obrazów pozostają, dopóki nie uruchomisz **System → Opróżnij pamięć podręczną grafik**.
 
 ## Poczta nie dociera {/* #mail-does-not-arrive */}
-Zobacz sekcję o poczcie na stronie [Porady dla administratorów](administrator-tips.md#mail-delivery-and-smtp): sprawdź adres nadawcy i SPF/DKIM, przetestuj za pomocą **Send Test Email**, najpierw wypróbuj port 25 bez szyfrowania, potem 587 z STARTTLS lub 465 z SSL, i włącz `SMTP_DEBUG` dla danych wyjściowych protokołu.
+Zobacz sekcję o poczcie na stronie [Porady dla administratorów](administrator-tips.md#mail-delivery-and-smtp): sprawdź adres nadawcy i SPF/DKIM, przetestuj za pomocą **Wyślij testowy e-mail**, najpierw wypróbuj port 25 bez szyfrowania, potem 587 z STARTTLS lub 465 z SSL, i włącz `SMTP_DEBUG` dla danych wyjściowych protokołu.
 
 ## Nadal utknąłeś {/* #still-stuck */}
 - Tymczasowo włącz przełączniki debugowania: `db_errorlog`, `log_404error`, wyświetlanie błędów. Wyłącz je wszystkie po diagnozie.

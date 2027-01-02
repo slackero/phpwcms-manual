@@ -6,13 +6,13 @@ sidebar_position: 1
 
 # Ajustes SEO
 
-Los ajustes de motores de búsqueda combinan valores de configuración del sitio con campos por página en niveles de estructura y artículos. Edita los valores del sitio en **System → Configuration**, en el grupo **URLs & aliases**. Edita los valores por página en el formulario del nivel de estructura y en el formulario del artículo.
+Los ajustes de motores de búsqueda combinan valores de configuración del sitio con campos por página en niveles de estructura y artículos. Edita los valores del sitio en **Sistema → Configuración**, en el grupo **URL y alias**. Edita los valores por página en el formulario del nivel de estructura y en el formulario del artículo.
 
 ![El grupo de ajustes URLs & aliases en la página Configuration](/img/manual/es/seo-settings/01-urls-aliases.webp)
 
 ## URL y alias {/* #urls-and-aliases */}
 
-Abre **System → Configuration** y despliega **URLs & aliases**:
+Abre **Sistema → Configuración** y despliega **URL y alias**:
 
 | Ajuste | Valor predeterminado | Efecto |
 | --- | --- | --- |
@@ -27,9 +27,9 @@ Abre **System → Configuration** y despliega **URLs & aliases**:
 | `remove_empty_get_vars` | `true` | Elimina los parámetros GET vacíos de las URL. |
 | `disable_next_prev` | `false` | Suprime las etiquetas de enlace anterior y siguiente de la paginación de partes de contenido. |
 
-Cambia los valores y haz clic en **Save values**. La reescritura de URL necesita reglas de reescritura en el servidor web. Pide ayuda a tu proveedor de alojamiento cuando las URL reescritas no se resuelvan.
+Cambia los valores y haz clic en **Guardar valores**. La reescritura de URL necesita reglas de reescritura en el servidor web. Pide ayuda a tu proveedor de alojamiento cuando las URL reescritas no se resuelvan.
 
-`log_404error` (valor predeterminado `false`) registra las visitas 404 para que puedas crear redirecciones a partir de ellas. Está en el grupo **Content defaults**, no en **URLs & aliases**. `reserved_alias` (valor predeterminado vacío) enumera nombres de alias que nunca pueden usarse y pertenece al grupo **Other settings**.
+`log_404error` (valor predeterminado `false`) registra las visitas 404 para que puedas crear redirecciones a partir de ellas. Está en el grupo **Valores predeterminados de contenido**, no en **URL y alias**. `reserved_alias` (valor predeterminado vacío) enumera nombres de alias que nunca pueden usarse y pertenece al grupo **Otros ajustes**.
 
 ## Cómo funciona la reescritura de URL {/* #how-url-rewriting-works */}
 
@@ -54,12 +54,12 @@ La ruta de la URL es el alias. Un alias simple `article` da `/article/`; una URL
 
 Para convertir `/my/structure/article.html` en `/my/structure/article/`:
 
-1. Abre **System → Configuration** y despliega **URLs & aliases**.
+1. Abre **Sistema → Configuración** y despliega **URL y alias**.
 2. Define `rewrite_ext` en `/`.
 3. Mantén `alias_allow_slash` activado. El valor predeterminado es `1`.
 4. Haz que los alias sean similares a rutas, con una de dos opciones:
-   - Activa `alias_auto_path`. phpwcms antepone a cada alias su ruta de estructura, de modo que el nivel `my`, el nivel hijo `structure` y el artículo `article` obtienen el alias `my/structure/article`. Ejecuta después **Admin → Alias** para reconstruir los alias existentes; mantén activado **Store 301 redirects from the old aliases**.
-   - O introduce la ruta completa manualmente en el campo **Alias this category** y en el campo **Alias** del artículo, por ejemplo `my/structure/article`.
+   - Activa `alias_auto_path`. phpwcms antepone a cada alias su ruta de estructura, de modo que el nivel `my`, el nivel hijo `structure` y el artículo `article` obtienen el alias `my/structure/article`. Ejecuta después **Administración → Alias** para reconstruir los alias existentes; mantén activado **Guardar redirecciones 301 desde los alias antiguos**.
+   - O introduce la ruta completa manualmente en el campo **Alias de la categoría** y en el campo **Alias** del artículo, por ejemplo `my/structure/article`.
 5. Guarda la configuración y recarga una página en el frontend.
 
 El frontend enlaza entonces `/my/structure/article/`. Las reglas incluidas para Apache, Nginx e IIS resuelven tanto la forma `.html` como la forma con barra sin cambios. No se necesita ninguna regla de servidor adicional para la barra final.
@@ -73,20 +73,20 @@ El frontend enlaza entonces `/my/structure/article/`. Las reglas incluidas para 
   RewriteRule ^(.+)\.html$ /$1/ [R=301,L,QSA]
   ```
 
-  Nginx e IIS necesitan la redirección correspondiente antes de su reescritura genérica `.html`. **Admin → Link & Redirect** solo maneja solicitudes que no se resuelven a una página, así que no puede redirigir una URL `.html` que aún se resuelve. El enlace canónico de la cabecera de la página ya apunta a la URL con barra.
-- **Enlaces mezclados:** las páginas cuyo alias no se reconstruyó conservan su alias de un solo segmento, así que sus enlaces emiten `/old-alias/` en lugar de `/my/structure/article/`. Reconstruye los alias en **Admin → Alias** y comprueba la vista previa antes de confirmar.
+  Nginx e IIS necesitan la redirección correspondiente antes de su reescritura genérica `.html`. **Administración → Enlace & Redirección** solo maneja solicitudes que no se resuelven a una página, así que no puede redirigir una URL `.html` que aún se resuelve. El enlace canónico de la cabecera de la página ya apunta a la URL con barra.
+- **Enlaces mezclados:** las páginas cuyo alias no se reconstruyó conservan su alias de un solo segmento, así que sus enlaces emiten `/old-alias/` en lugar de `/my/structure/article/`. Reconstruye los alias en **Administración → Alias** y comprueba la vista previa antes de confirmar.
 - **Alias con puntos:** mantén distintos la extensión y el alias. Con `rewrite_ext = '/'`, un punto final en un alias forma parte del alias, no es una extensión de archivo.
 - **URL forzadas:** `force301_id2alias` y `force301_2struct` redirigen a la URL del alias en la forma definida por `rewrite_ext`, así que siguen el cambio.
 
 :::tip
-Prueba primero una página con el nuevo ajuste, después ejecuta **Admin → Alias** y añade las redirecciones 301 para las URL `.html` antiguas.
+Prueba primero una página con el nuevo ajuste, después ejecuta **Administración → Alias** y añade las redirecciones 301 para las URL `.html` antiguas.
 :::
 
 ## Reconstruir alias {/* #rebuild-aliases */}
 
-1. Abre **Admin → Alias**.
+1. Abre **Administración → Alias**.
 2. Elige si conservar el segmento de alias actual o regenerarlo a partir del nombre de la categoría o del título del artículo.
-3. Mantén activado **Store 301 redirects from the old aliases** para que las URL antiguas sigan funcionando.
+3. Mantén activado **Guardar redirecciones 301 desde los alias antiguos** para que las URL antiguas sigan funcionando.
 4. Envía el formulario.
 5. Revisa la ventana de vista previa.
 6. Confirma la vista previa en un plazo de 15 minutos.
@@ -102,7 +102,7 @@ Los niveles de estructura y los artículos tienen sus propios campos SEO. Abre e
 | Nivel de estructura | Título de categoría, título alternativo, texto de información, palabras clave, título de página, alias, URL canónica | Meta descripción, palabras clave, título de página, enlace canónico y URL para el nivel. |
 | Artículo | Título del artículo, descripción, palabras clave, alias, URL canónica, interruptor OpenGraph | Meta descripción, palabras clave, enlace canónico, datos sociales y URL para el artículo. |
 
-Define una URL canónica explícita en el nivel o el artículo para sobrescribir el enlace canónico generado. Un valor en el artículo sobrescribe el valor del nivel. Activa el interruptor canónico del sitio en el grupo **URLs & aliases** para desactivar las etiquetas canónicas.
+Define una URL canónica explícita en el nivel o el artículo para sobrescribir el enlace canónico generado. Un valor en el artículo sobrescribe el valor del nivel. Activa el interruptor canónico del sitio en el grupo **URL y alias** para desactivar las etiquetas canónicas.
 
 ## Uso compartido social {/* #social-sharing */}
 
@@ -117,7 +117,7 @@ El interruptor OpenGraph por artículo y por nivel sobrescribe los valores prede
 ## Mapa del sitio y archivos de rastreadores {/* #sitemap-and-crawler-files */}
 
 - El mapa del sitio se genera en `sitemap.php` en la raíz del documento. Añade su URL a tu robots.txt o a tu consola de búsqueda.
-- Un nivel o artículo solo se incluye en el mapa del sitio cuando su casilla **Sitemap** está marcada.
+- Un nivel o artículo solo se incluye en el mapa del sitio cuando su casilla **Mapa del sitio** está marcada.
 - La salida del mapa del sitio se almacena en caché durante 12 horas en la carpeta de caché del almacenamiento privado. Elimina ese archivo para regenerarlo de inmediato.
 - Las entradas personalizadas del mapa del sitio usan las plantillas de mapa del sitio incluidas en el directorio de configuración.
 - Los archivos de rastreadores incluidos en la raíz del documento son archivos simples. `example.robots.txt` es un ejemplo para copiar como `robots.txt`, mientras que `ai.txt` y `llms.txt` son archivos activos. Adáptalos a tu dominio.
@@ -127,7 +127,7 @@ El interruptor OpenGraph por artículo y por nivel sobrescribe los valores prede
 :::
 
 :::note
-- Usa **Admin → Link & Redirect** para gestionar las entradas de redirección y las redirecciones 404.
+- Usa **Administración → Enlace & Redirección** para gestionar las entradas de redirección y las redirecciones 404.
 - El registro de referentes de motores de búsqueda es un interruptor de configuración independiente. Los agentes de usuario de bots no inician sesiones.
 :::
 

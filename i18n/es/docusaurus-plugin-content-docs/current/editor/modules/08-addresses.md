@@ -6,26 +6,26 @@ sidebar_position: 8
 
 # Direcciones
 
-El módulo Addresses gestiona registros de empresas y contactos en el backend. Los registros públicos y activos aparecen en un localizador de direcciones filtrable en el frontend. Abre **Modules** en el menú principal y elige **phpwcms Addresses**.
+El módulo Addresses gestiona registros de empresas y contactos en el backend. Los registros públicos y activos aparecen en un localizador de direcciones filtrable en el frontend. Abre **Módulos** en el menú principal y elige **phpwcms Direcciones**.
 
 ![Gestión de direcciones de phpwcms con el botón Add entry, filtro de país y lista de direcciones](/img/manual/es/addresses/01-addresses.webp)
 
 ## Añadir una dirección {/* #add-an-address */}
 
-1. Abre **Modules** > **phpwcms Addresses**.
-2. Haz clic en **Add entry**.
-3. Rellena **Company** o **Name**. La empresa o el apellido es obligatorio.
+1. Abre **Módulos** > **phpwcms Direcciones**.
+2. Haz clic en **Añadir entrada**.
+3. Rellena **Empresa** o **Nombre**. La empresa o el apellido es obligatorio.
 4. Introduce la dirección postal y los datos de contacto.
-5. Selecciona **Country** y, cuando sea necesario, los países en **Also for**.
-6. Activa **Public** para mostrar la entrada en el localizador del frontend.
-7. Mantén **Active** activado y guarda la entrada.
+5. Selecciona **País** y, cuando sea necesario, los países en **También para**.
+6. Activa **Público** para mostrar la entrada en el localizador del frontend.
+7. Mantén **Activo** activado y guarda la entrada.
 
 ## Vista de lista {/* #list-view */}
 
-El encabezado de la página es **phpwcms address management**. La lista muestra **Company/Name**, **City**, **C**, **S** y **Actions**.
+El encabezado de la página es **Gestión de direcciones phpwcms**. La lista muestra **Company/Name**, **Ciudad**, **C**, **S** y **Acciones**.
 
 - Escribe en el campo de búsqueda para filtrar por nombre, apellido, empresa, ciudad, código postal, calle, complemento o correo.
-- Selecciona un país en el filtro **- Country -** para limitar la lista.
+- Selecciona un país en el filtro **País** para limitar la lista.
 - Usa los botones de estado para cambiar entre entradas activas e inactivas.
 - Elige el número de filas por página en el selector de la lista.
 - Usa las acciones para editar, verificar o eliminar una entrada.
@@ -35,7 +35,7 @@ El encabezado de la página es **phpwcms address management**. La lista muestra 
 | Campo | Finalidad |
 | --- | --- |
 | Representation office | Marca la entrada como oficina de representación. |
-| Company | Nombre de la empresa. La empresa o **Name** es obligatorio. |
+| Company | Nombre de la empresa. La empresa o **Nombre** es obligatorio. |
 | Location | Nombre de ubicación para la entrada. |
 | Title / Forename / Name | Campos de persona. |
 | Street / Addition / City / Zip code / Region | Dirección postal. |
@@ -59,18 +59,18 @@ El encabezado de la página es **phpwcms address management**. La lista muestra 
 2. Añade el marcador de posición `{PHPWCMS-ADDRESS-LOCATOR}` al texto del artículo o a la plantilla.
 3. Guarda y publica el artículo.
 
-El localizador muestra solo registros con **Public** y **Active** activados. Los visitantes pueden filtrar por continente, país, ciudad, código postal y texto libre. Cada tarjeta muestra los datos de contacto, y las personas de contacto opcionales y los archivos adjuntos se despliegan dentro de la tarjeta.
+El localizador muestra solo registros con **Público** y **Activo** activados. Los visitantes pueden filtrar por continente, país, ciudad, código postal y texto libre. Cada tarjeta muestra los datos de contacto, y las personas de contacto opcionales y los archivos adjuntos se despliegan dentro de la tarjeta.
 
 :::note
 El layout del localizador es fijo y sigue los estilos Bootstrap del sitio. No tiene selección de plantilla.
 :::
 
 :::note
-Las entradas se ordenan por **Sort**, código postal y empresa.
+Las entradas se ordenan por **Orden**, código postal y empresa.
 :::
 
 :::tip
-**Get coordinates** necesita la calle, el código postal y la ciudad.
+**Obtener coordenadas** necesita la calle, el código postal y la ciudad.
 :::
 
 :::note
@@ -82,7 +82,7 @@ No hay importación ni exportación CSV para registros de direcciones.
 :::
 
 :::note
-Los suscriptores de newsletter son independientes de este módulo. Viven en **Communication**; consulta [Suscriptores de newsletter](../messaging/02-subscribers.md).
+Los suscriptores de newsletter son independientes de este módulo. Viven en **Mensajes**; consulta [Suscriptores de newsletter](../messaging/02-subscribers.md).
 :::
 
 ## Véase también {/* #see-also */}

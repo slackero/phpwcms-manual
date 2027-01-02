@@ -19,19 +19,19 @@ Le mode whitelabel remplace le nom et l'identité de phpwcms dans le backend par
 La clé de licence contient le nom du titulaire, le motif de domaine, le nom de marque et une date d'expiration facultative. Une clé expirée désactive le mode whitelabel. Le motif de domaine accepte n'importe quel hôte, un domaine exact ou un domaine générique.
 
 ## Activer une licence {/* #activate-a-license */}
-1. Ouvrez **System → Configuration**.
-2. Développez **White Label Branding**.
+1. Ouvrez **Système → Configuration**.
+2. Développez **Image de marque white label**.
 3. Saisissez la clé de licence dans `whitelabel_key`.
-4. Cliquez sur **Save values**.
+4. Cliquez sur **Enregistrer les valeurs**.
 
 La page enregistre la clé, la vérifie et affiche un avertissement lorsque la clé n'est pas valide pour cette installation. La clé est stockée comme secret. Laissez le champ vide pour conserver la clé actuelle.
 
-Pour supprimer une clé stockée, sélectionnez **Remove license**, confirmez la boîte de dialogue et cliquez sur **Save values**.
+Pour supprimer une clé stockée, sélectionnez **Supprimer la licence**, confirmez la boîte de dialogue et cliquez sur **Enregistrer les valeurs**.
 
 L'assistant d'installation valide une clé collée avant l'installation et affiche le titulaire, le domaine et la date d'expiration.
 
 ## Paramètres de marque {/* #brand-settings */}
-Les champs de marque apparaissent dans le groupe **White Label Branding** dès qu'une licence valide est active. Les valeurs de configuration l'emportent sur les valeurs de la charge utile de la licence lorsque les deux sont définies.
+Les champs de marque apparaissent dans le groupe **Image de marque white label** dès qu'une licence valide est active. Les valeurs de configuration l'emportent sur les valeurs de la charge utile de la licence lorsque les deux sont définies.
 
 | Paramètre | Valeur par défaut | Effet |
 | --- | --- | --- |

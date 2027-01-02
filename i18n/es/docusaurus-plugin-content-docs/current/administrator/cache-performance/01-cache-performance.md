@@ -6,12 +6,12 @@ sidebar_position: 1
 
 # Caché y rendimiento
 
-phpwcms 2.x renderiza cada página en cada petición. No hay ninguna tabla de caché de página completa en la base de datos ni ninguna tabla `phpwcms_cache`. Los ajustes de caché de **System → Configuration** controlan las cabeceras HTTP y los tiempos de espera, no copias almacenadas de páginas.
+phpwcms 2.x renderiza cada página en cada petición. No hay ninguna tabla de caché de página completa en la base de datos ni ninguna tabla `phpwcms_cache`. Los ajustes de caché de **Sistema → Configuración** controlan las cabeceras HTTP y los tiempos de espera, no copias almacenadas de páginas.
 
 ![El grupo de ajustes Cache en la página Configuration](/img/manual/es/cache-performance/01-cache.webp)
 
 ## Ajustes de caché {/* #cache-settings */}
-Abre **System → Configuration** y despliega **Cache**:
+Abre **Sistema → Configuración** y despliega **Caché**:
 
 | Ajuste | Valor predeterminado | Efecto |
 | --- | --- | --- |
@@ -25,18 +25,18 @@ La compresión de salida no la gestiona phpwcms. El servidor web se encarga de l
 ## Cachés de datos {/* #data-caches */}
 | Caché | Ubicación | Se vacía o reconstruye |
 | --- | --- | --- |
-| Caché de imágenes | Archivos generados en el directorio de caché de imágenes | **System → Flush image cache**. Los nuevos tamaños se regeneran en la siguiente petición. |
+| Caché de imágenes | Archivos generados en el directorio de caché de imágenes | **Sistema → Vaciar caché de imágenes**. Los nuevos tamaños se regeneran en la siguiente petición. |
 | Caché de metadatos de estructura | Valores del sistema en la base de datos | Se reconstruye automáticamente durante el renderizado de la página. No requiere ninguna acción manual. |
 | Caché del mapa del sitio | Archivo del mapa del sitio en la carpeta de caché del almacenamiento privado | Se reconstruye pasadas 12 horas, o de inmediato cuando eliminas el archivo. |
 | Caché de conversión de imágenes | Archivos en el directorio de caché de imágenes | Se vacía con la caché de imágenes. |
 
 ## Acciones de mantenimiento {/* #maintenance-actions */}
-**System → Flush image cache** pide confirmación y elimina todos los archivos JPG, PNG, GIF, SVG y WebP generados en el directorio de caché de imágenes. Informa del número de archivos eliminados. Los archivos de origen del almacenamiento de archivos no se tocan.
+**Sistema → Vaciar caché de imágenes** pide confirmación y elimina todos los archivos JPG, PNG, GIF, SVG y WebP generados en el directorio de caché de imágenes. Informa del número de archivos eliminados. Los archivos de origen del almacenamiento de archivos no se tocan.
 
-**System → Remove delete files** pide confirmación y procesa los archivos marcados como eliminados. Según el ajuste `trash_delete_files`, cada archivo se elimina o se mueve a la carpeta de eliminación del almacenamiento de archivos. Vacía la carpeta de eliminación manualmente.
+**Sistema → Mover archivos marcados para eliminar** pide confirmación y procesa los archivos marcados como eliminados. Según el ajuste `trash_delete_files`, cada archivo se elimina o se mueve a la carpeta de eliminación del almacenamiento de archivos. Vacía la carpeta de eliminación manualmente.
 
 ## Carga diferida {/* #lazy-loading */}
-El ajuste `lazy_loading` del grupo **Images & media** controla cómo se cargan las imágenes y los iframes:
+El ajuste `lazy_loading` del grupo **Imágenes y multimedia** controla cómo se cargan las imágenes y los iframes:
 
 | Valor | Efecto |
 | --- | --- |

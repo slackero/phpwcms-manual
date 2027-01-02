@@ -30,7 +30,7 @@ Własny blok jest definiowany dla każdego layoutu strony i wypełniany przez pr
 
 1. Dodaj nazwę bloku w polu własnych bloków layoutu strony.
 2. Użyj `{BLOCKNAME}` w sekcji szablonu layoutu dla tego bloku.
-3. W każdej części treści wybierz blok w polu **Display**.
+3. W każdej części treści wybierz blok w polu **Wyświetl**.
 
 Części treści przypisane do własnego bloku renderują się tylko w layoucie strony, który definiuje ten blok. Nazwa bloku brakująca w layoucie strony nie daje więc żadnych danych wyjściowych i nie pojawia się na liście wyświetlania części treści.
 
@@ -40,8 +40,8 @@ W przypadku bloków zwijanych, takich jak FAQ lub akordeony, wybierz [część t
 Bloki szablonu layoutu mogą ładować treść z plików zamiast z bazy danych. To ułatwia wersjonowanie dużych layoutów.
 
 1. Umieść znaczniki w pliku poniżej `template/inc_cntpart/template-sections/<section>/`, na przykład `template/inc_cntpart/template-sections/main/default.html`.
-2. Otwórz **Design → Templates** i edytuj szablon layoutu.
-3. Wybierz plik w selektorze plików obok pola tekstowego bloku, na przykład **Main**.
+2. Otwórz **Wygląd → Szablony** i edytuj szablon layoutu.
+3. Wybierz plik w selektorze plików obok pola tekstowego bloku, na przykład **Główny**.
 4. Zapisz szablon.
 
 Dostępne sekcje to `head`, `header`, `main`, `footer`, `left`, `right` i `error`. Pliki w `template-sections/` aktywnego zestawu szablonów są używane jako rozwiązanie zapasowe; pliki witryny mają pierwszeństwo. Blok z wybranym plikiem ignoruje tekst w polu bazy danych, więc pozostaw pole tekstowe puste, aby uniknąć nieporozumień.
@@ -90,7 +90,7 @@ Szczegóły znajdują się w [dokumentacji tagów layoutu](../integrator/layout-
 phpwcms buduje automatycznie tytuł, opis, słowa kluczowe, kanoniczny adres URL, Open Graph i tagi Twitter Card.
 
 - Wypełnij pola tytułu, opisu i słów kluczowych na poziomach struktury i artykułach. Wartości artykułu nadpisują wartości poziomu.
-- Usuń zakodowane na stałe tagi `<title>`, `description` lub `keywords` z pola **HTML head** szablonu layoutu. Automatyczne tagi są dodawane tylko wtedy, gdy szablon ich nie definiuje.
+- Usuń zakodowane na stałe tagi `<title>`, `description` lub `keywords` z pola **Nagłówek html** szablonu layoutu. Automatyczne tagi są dodawane tylko wtedy, gdy szablon ich nie definiuje.
 - Nadpisz lub dodaj tagi meta ze skryptu renderowania za pomocą `set_meta()`:
 
 ```php
@@ -158,7 +158,7 @@ Nie włączaj przestarzałych tagów, aby stare tagi nawigacji, takie jak `{NAV_
 
 ## Wielojęzyczne szablony i wiele domen {/* #multilingual-templates-and-multiple-domains */}
 - Nadaj każdemu drzewu języka własny poziom i wybierz język dla poziomów i artykułów. Bloki `[LANG:de]…[/LANG:de]` w szablonach wyświetlają tekst tylko dla tego języka frontendu.
-- Tokeny `@@Text@@` są rozwiązywane przez **Design → Template Translations**; zobacz [Języki](../editor/languages/01-languages.md).
+- Tokeny `@@Text@@` są rozwiązywane przez **Wygląd → T\u0142umaczenia szablonów**; zobacz [Języki](../editor/languages/01-languages.md).
 - Język poziomu automatycznie ustawia atrybut `lang` strony.
 - Język frontendu jest wybierany przez `?lang=de`, język treści, sesję, plik cookie lub język przeglądarki.
 - Aby przekierowywać według przeglądarki lub domeny, aktywuj dostarczone przykłady `lang.init.php`, `lang_redirect.php` i `domaincheck.php`. Mapują domeny lub identyfikatory najwyższego poziomu na adresy URL stron głównych języków i używają przekierowań 301. Zobacz [Przekierowanie odwiedzających do ich języka](../editor/languages/01-languages.md#redirect-visitors-to-their-language).

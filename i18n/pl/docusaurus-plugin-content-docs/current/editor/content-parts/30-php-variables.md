@@ -6,15 +6,15 @@ sidebar_position: 30
 
 # Zmienne PHP
 
-Użyj części treści **PHP variables**, aby przechowywać własne wartości dla strony. Nie wyświetla ona niczego na stronie; skrypty witryny i tagi zastępcze odczytują wartości, więc możesz ustawiać opcje dla każdego artykułu bez zmiany kodu.
+Użyj części treści **Zmienne PHP**, aby przechowywać własne wartości dla strony. Nie wyświetla ona niczego na stronie; skrypty witryny i tagi zastępcze odczytują wartości, więc możesz ustawiać opcje dla każdego artykułu bez zmiany kodu.
 
 ![Blok PHP variables w edytorze artykułu](/img/manual/pl/php-variables/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
-1. Otwórz **Articles** w menu głównym i wybierz **Article center**.
+1. Otwórz **Artykuły** w menu głównym i wybierz **Centrum artykułów**.
 2. Rozwiń poziom i kliknij przycisk ołówka w wierszu artykułu.
-3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
-4. Wypełnij formularz i kliknij **Save & close**.
+3. Wybierz typ treści z listy rozwijanej i kliknij **Dodaj nową treść**.
+4. Wypełnij formularz i kliknij **Zapisz i zamknij**.
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |

@@ -6,12 +6,12 @@ sidebar_position: 1
 
 # Traitement des images
 
-phpwcms génère à la demande des images redimensionnées et recadrées à partir des originaux téléversés. Le moteur graphique et la qualité de sortie sont des paramètres de configuration. Modifiez-les dans **System → Configuration**, dans le groupe **Images & media**.
+phpwcms génère à la demande des images redimensionnées et recadrées à partir des originaux téléversés. Le moteur graphique et la qualité de sortie sont des paramètres de configuration. Modifiez-les dans **Système → Configuration**, dans le groupe **Images et médias**.
 
 ![Le groupe de paramètres Images & media sur la page Configuration](/img/manual/fr/image-processing/01-images-media.webp)
 
 ## Paramètres principaux {/* #core-settings */}
-Ouvrez **System → Configuration** et développez **Images & media** :
+Ouvrez **Système → Configuration** et développez **Images et médias** :
 
 | Paramètre | Valeur par défaut | Effet |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ Ouvrez **System → Configuration** et développez **Images & media** :
 | `imgext_disabled` | vide | Types d'images séparés par des virgules à exclure du traitement, par exemple `pdf,ps`. |
 | `multimedia_ext` | liste | Extensions de fichiers séparées par des virgules que le navigateur de fichiers traite comme des entrées multimédias. |
 
-Modifiez les valeurs et cliquez sur **Save values**.
+Modifiez les valeurs et cliquez sur **Enregistrer les valeurs**.
 
 ## Moteurs graphiques {/* #graphics-engines */}
 | Moteur | Prérequis | Remarques |
@@ -48,15 +48,15 @@ Imagick bénéficie de la recommandation la plus élevée, suivi d'ImageMagick, 
 Ajoutez une extension à `imgext_disabled` lorsque ces types sources ne doivent pas être traités comme des images.
 
 ## Appliquer de nouveaux paramètres d'image {/* #apply-new-image-settings */}
-1. Ouvrez **System → Configuration** et modifiez les valeurs sous **Images & media**.
-2. Cliquez sur **Save values**.
-3. Ouvrez **System → Flush image cache**.
+1. Ouvrez **Système → Configuration** et modifiez les valeurs sous **Images et médias**.
+2. Cliquez sur **Enregistrer les valeurs**.
+3. Ouvrez **Système → Vider le cache des images**.
 4. Confirmez la boîte de dialogue.
 
 Le vidage supprime uniquement les fichiers redimensionnés et recadrés générés. Les originaux téléversés restent dans le stockage de fichiers. Les nouvelles tailles sont générées à la requête suivante.
 
 ## Alias d'images {/* #image-aliases */}
-**Admin → Pictures Alias** liste les fichiers d'image sans alias. Utilisez-le pour générer des alias par lots à partir des noms de fichier, éventuellement avec un préfixe. Les alias restent modifiables par fichier dans le centre de fichiers.
+**Administration → Alias d’images** liste les fichiers d'image sans alias. Utilisez-le pour générer des alias par lots à partir des noms de fichier, éventuellement avec un préfixe. Les alias restent modifiables par fichier dans le centre de fichiers.
 
 :::note
 - La limite de mémoire PHP influe sur le redimensionnement GD2. Augmentez-la lorsque de grandes images ne sont pas traitées.

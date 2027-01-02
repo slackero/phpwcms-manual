@@ -6,24 +6,24 @@ sidebar_position: 27
 
 # Newsletter
 
-Usa il content part **Newsletter** per aggiungere un modulo di iscrizione. I visitatori inseriscono il proprio indirizzo email e un nome facoltativo, scelgono uno o più elenchi e confermano l'iscrizione tramite una mail di verifica; il modulo newsletter usa gli indirizzi confermati per l'invio.
+Usa il content part **Invio newsletter** per aggiungere un modulo di iscrizione. I visitatori inseriscono il proprio indirizzo email e un nome facoltativo, scelgono uno o più elenchi e confermano l'iscrizione tramite una mail di verifica; il modulo newsletter usa gli indirizzi confermati per l'invio.
 
 ![Impostazioni del modulo di iscrizione alla newsletter nell'editor degli articoli](/img/manual/it/newsletter-cp/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 
-1. Apri **Articles** nel menu principale e scegli **Article center**.
+1. Apri **Articoli** nel menu principale e scegli **Amministrazione articoli**.
 2. Espandi il livello e fai clic sul pulsante matita nella riga dell'articolo.
-3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
-4. Compila il modulo e fai clic su **Save & close**.
+3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Aggiungi nuova parte di contenuto**.
+4. Compila il modulo e fai clic su **Salva & chiudi**.
 
 ## Campi {/* #fields */}
 
 | Campo | Scopo |
 | --- | --- |
-| Subscription | Elenchi offerti nel modulo. Sposta gli elenchi dalla colonna di destra a quella di sinistra. Seleziona **All subscriptions** per offrire ogni elenco. |
+| Subscription | Elenchi offerti nel modulo. Sposta gli elenchi dalla colonna di destra a quella di sinistra. Seleziona **Tutte le iscrizioni** per offrire ogni elenco. |
 | Label email | Etichetta per il campo di input dell'email. |
-| Table align | Allineamento del modulo: **Default**, **Left**, **Center** o **Right**. |
+| Table align | Allineamento del modulo: **Standard**, **Sinistra**, **Centro** o **Destra**. |
 | Label name | Etichetta per il campo di input del nome facoltativo. |
 | Button text | Testo sul pulsante di invio. |
 | Label subscr. | Legenda sopra le caselle di controllo degli elenchi. |
@@ -32,7 +32,7 @@ Usa il content part **Newsletter** per aggiungere un modulo di iscrizione. I vis
 | Success text | Messaggio mostrato dopo un invio valido. `{NEWSLETTER_EMAIL}` viene sostituito con l'indirizzo dell'iscritto. |
 | URL 1 | Pagina da aprire dopo che l'iscritto conferma l'indirizzo. |
 | URL 2 | Pagina da aprire dopo che l'iscritto elimina l'indirizzo. |
-| ReCAPTCHA | Protezione anti-bot: **Off**, **Invisible reCAPTCHA** o **ReCAPTCHA v2**. |
+| ReCAPTCHA | Protezione anti-bot: **Disattivato**, **ReCAPTCHA invisibile** o **ReCAPTCHA v2**. |
 | Settings | Site key, secret key e opzioni di visualizzazione per il tipo di reCAPTCHA selezionato. |
 | Regist.email | Mail di verifica per i nuovi iscritti. |
 | Logoff.email | Mail per gli iscritti esistenti che aggiornano il proprio indirizzo. |

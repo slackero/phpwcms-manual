@@ -12,28 +12,28 @@ Un layout de página controla cómo ensambla el frontend los bloques de una pág
 
 ## Abrir la lista de layouts de página {/* #open-the-page-layout-list */}
 
-1. En el backend, abre **Design** → **Page layout**.
+1. En el backend, abre **Diseño** → **Composición de página**.
 2. La lista muestra los layouts de página existentes. Una instalación estándar incluye **Default Pagelayout (Default)**.
-3. Haz clic en **Create new pagelayout** para añadir un layout, o en el nombre de un layout para editarlo.
+3. Haz clic en **Crear nueva composición de página** para añadir un layout, o en el nombre de un layout para editarlo.
 
 ## Crear un layout de página {/* #create-a-page-layout */}
 
-1. Haz clic en **Create new pagelayout**.
-2. Introduce un **Layout name**.
-3. Selecciona el modo **Rendering**: **Table**, **CSS div** o **Custom**.
+1. Haz clic en **Crear nueva composición de página**.
+2. Introduce un **Nombre de la composición**.
+3. Selecciona el modo **Rendering**: **Tabla**, **CSS div** o **Personalizado**.
 4. Selecciona el estilo de columna para el renderizado de tabla o div.
 5. Selecciona el indicador predeterminado cuando este layout deba usarse para plantillas de layout sin layout de página. Solo un layout de página lleva el indicador predeterminado.
-6. Define bloques personalizados en el campo **Custom** cuando necesites nombres de bloque más allá de los bloques predefinidos.
+6. Define bloques personalizados en el campo **Personalizado** cuando necesites nombres de bloque más allá de los bloques predefinidos.
 7. Rellena las dimensiones, colores, fondos y clases de los bloques que uses.
-8. Haz clic en **Save page layout**.
+8. Haz clic en **Guardar composición de página**.
 
 ## Modos de renderizado {/* #rendering-modes */}
 
 | Modo | Comportamiento |
 | --- | --- |
-| **Table** | Envuelve cabecera, izquierda, contenido, derecha y pie en una estructura de tabla clásica |
+| **Tabla** | Envuelve cabecera, izquierda, contenido, derecha y pie en una estructura de tabla clásica |
 | **CSS div** | Envuelve los mismos bloques en una estructura de columnas basada en div |
-| **Custom** | Usa los textos de bloque de la plantilla de layout tal como se escriben; la plantilla de layout controla el marcado |
+| **Personalizado** | Usa los textos de bloque de la plantilla de layout tal como se escriben; la plantilla de layout controla el marcado |
 
 Los modos de tabla y div añaden los campos clásicos de página: alineación, márgenes, fondo, colores de texto y enlace, estilo de columna y dimensiones de bloque. El modo Custom oculta esos campos.
 
@@ -43,22 +43,22 @@ Todos los layouts de página ofrecen los bloques fijos header, main, left, right
 
 | Campo de bloque | Finalidad |
 | --- | --- |
-| **Width** / **Height** | Dimensión del bloque en píxeles o porcentaje |
+| **Ancho** / **Altura** | Dimensión del bloque en píxeles o porcentaje |
 | **Color** | Color de fondo del bloque |
-| **Background** | Imagen de fondo del bloque |
+| **Fondo** | Imagen de fondo del bloque |
 | **Class** | Clase CSS aplicada al envoltorio del bloque |
-| **Header** | Bloque de cabecera |
-| **Footer** | Bloque de pie |
-| **Main** | Bloque de contenido principal |
-| **Left** / **Right** | Bloques laterales |
-| **Left space** / **Right space** | Bloques espaciadores en modos de renderizado clásicos |
-| **Top space** / **Bottom space** | Bloques espaciadores superior e inferior en modos de renderizado clásicos |
+| **Encabezado** | Bloque de cabecera |
+| **Pie** | Bloque de pie |
+| **Principal** | Bloque de contenido principal |
+| **Izquierda** / **Derecha** | Bloques laterales |
+| **Espacio a la izquierda** / **Espacio a la derecha** | Bloques espaciadores en modos de renderizado clásicos |
+| **Espacio superior** / **Espacio inferior** | Bloques espaciadores superior e inferior en modos de renderizado clásicos |
 
-Los estilos de columna clásicos son **3 Column layout**, **2 Column layout (main column right, nav column left)**, **2 Column layout (main column left, nav column right)** y **1 Column layout**.
+Los estilos de columna clásicos son **Composición de 3 columnas**, **Composición de 2 columnas (principal a la derecha, menú a la izquierda)**, **Composición de 2 columnas (principal a la izquierda, menú a la derecha)** y **Composición de una columna**.
 
 ## Bloques personalizados {/* #custom-blocks */}
 
-Introduce nombres de bloque separados por comas en el campo **Custom** para crear bloques adicionales para partes de contenido.
+Introduce nombres de bloque separados por comas en el campo **Personalizado** para crear bloques adicionales para partes de contenido.
 
 - Los nombres de bloque se pasan a mayúsculas y los espacios se normalizan.
 - Cada nombre está limitado a 20 caracteres.
@@ -70,9 +70,9 @@ Una parte de contenido asignada a un bloque personalizado se renderiza en la eti
 
 | Campo | Finalidad |
 | --- | --- |
-| **Page title** | Título base usado cuando ningún título de nivel o artículo lo sobrescribe |
-| **Add to title** | Orden del título de página, nombre del nivel y nombre del artículo en el título compuesto |
-| **Break** | Separador entre las partes del título, predeterminado espacio, barra, espacio |
+| **Título de pág.** | Título base usado cuando ningún título de nivel o artículo lo sobrescribe |
+| **Agregar al título** | Orden del título de página, nombre del nivel y nombre del artículo en el título compuesto |
+| **Separador** | Separador entre las partes del título, predeterminado espacio, barra, espacio |
 
 El título se compone automáticamente. No hay etiqueta de layout `{TITLE}`.
 
@@ -107,9 +107,9 @@ Etiquetas como `{CONTENT_LEFT}` o `{CONTENT_TOP}` no existen. Usa en su lugar lo
 
 ## Asignar un layout de página {/* #assign-a-page-layout */}
 
-1. Abre **Design** → **Templates**.
+1. Abre **Diseño** → **Plantillas**.
 2. Edita la plantilla de layout que debe usar el layout de página.
-3. Selecciona el layout de página en el campo **Layout**.
+3. Selecciona el layout de página en el campo **Composición**.
 4. Guarda la plantilla.
 
 Una plantilla de layout almacena un layout de página. Varias plantillas de layout pueden compartir el mismo layout de página.

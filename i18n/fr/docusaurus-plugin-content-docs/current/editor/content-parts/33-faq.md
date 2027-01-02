@@ -11,10 +11,10 @@ Utilisez la partie de contenu **FAQ** pour afficher une question avec sa répons
 ![Paramètres FAQ dans l'éditeur d'article](/img/manual/fr/faq/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
-1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.
+1. Ouvrez **Articles** dans le menu principal et choisissez **Centre d’articles**.
 2. Développez le niveau et cliquez sur le bouton crayon de la ligne de l'article.
-3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
-4. Remplissez le formulaire et cliquez sur **Save & close**.
+3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Ajouter un nouvel élément de contenu**.
+4. Remplissez le formulaire et cliquez sur **Enregistrer & fermer**.
 
 ## Champs {/* #fields */}
 | Champ | Rôle |
@@ -23,14 +23,14 @@ Utilisez la partie de contenu **FAQ** pour afficher une question avec sa répons
 | Question | Question en texte brut. Elle est affichée comme un titre. |
 | Answer | Réponse formatée dans l'éditeur de texte enrichi. |
 | Image | Image facultative sélectionnée dans le centre de fichiers. Utilisez le bouton de suppression pour la retirer. |
-| Size | **Max. width** et **Max. height** limitent l'image en pixels. **Click enlarge** lie l'image à une vue plus grande. |
+| Size | **Largeur max.** et **Hauteur max.** limitent l'image en pixels. **Clicker pour agrandir** lie l'image à une vue plus grande. |
 | Caption | Texte sous l'image. La première ligne est affichée comme texte de légende. Les lignes suivantes définissent les données de lien et de titre de la légende. |
 
 ### Image et légende {/* #image-and-caption */}
 - Sélectionnez une image dans le centre de fichiers. L'aperçu apparaît à côté du champ de légende.
 - La première ligne de légende s'affiche sous l'image.
 - Les lignes de légende suivantes définissent le lien et le titre de l'image.
-- Un lien de légende remplace le lien **Click enlarge**.
+- Un lien de légende remplace le lien **Clicker pour agrandir**.
 
 ## Remarques {/* #notes */}
 :::note
@@ -38,7 +38,7 @@ Le champ Question est du texte brut. Utilisez le champ Answer pour la mise en fo
 :::
 
 :::note
-La liste **Template** propose les modèles du jeu de modèles actif (par exemple `bootstrap-5:accordion.tmpl`) plus `default.tmpl`. Lorsqu'aucun modèle n'est stocké, phpwcms revient à `faq.tmpl` du jeu de modèles actif, qui affiche le titre et le sous-titre de la partie de contenu lorsqu'ils sont remplis. Seul le repli intégré et `default.tmpl` les masquent.
+La liste **Gabarit** propose les modèles du jeu de modèles actif (par exemple `bootstrap-5:accordion.tmpl`) plus `default.tmpl`. Lorsqu'aucun modèle n'est stocké, phpwcms revient à `faq.tmpl` du jeu de modèles actif, qui affiche le titre et le sous-titre de la partie de contenu lorsqu'ils sont remplis. Seul le repli intégré et `default.tmpl` les masquent.
 :::
 
 :::note
@@ -54,19 +54,19 @@ Le modèle contrôle si la question apparaît comme un titre ou comme un bouton.
 :::
 
 :::note
-**Max. width** et **Max. height** limitent l'image affichée avec la réponse.
+**Largeur max.** et **Hauteur max.** limitent l'image affichée avec la réponse.
 :::
 
 :::note
-Le champ **Answer** accepte le même formatage de texte enrichi que les autres champs de texte enrichi.
+Le champ **Réponse** accepte le même formatage de texte enrichi que les autres champs de texte enrichi.
 :::
 
 :::note
-Un lien dans la légende a priorité sur **Click enlarge**.
+Un lien dans la légende a priorité sur **Clicker pour agrandir**.
 :::
 
 :::tip
-Ajoutez une partie de contenu par question. Utilisez le même **Template** pour toutes les entrées d'une même liste FAQ.
+Ajoutez une partie de contenu par question. Utilisez le même **Gabarit** pour toutes les entrées d'une même liste FAQ.
 :::
 
 :::tip
@@ -74,7 +74,7 @@ Utilisez le bouton de suppression à côté de **Image** pour retirer une image 
 :::
 
 :::tip
-Vérifiez la liste FAQ dans le frontend après avoir modifié le **Template** d'une entrée.
+Vérifiez la liste FAQ dans le frontend après avoir modifié le **Gabarit** d'une entrée.
 :::
 
 :::tip

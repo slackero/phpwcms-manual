@@ -13,9 +13,9 @@ phpwcms trennt Seitenlayout und Inhalt. Jede Frontend-Seite wird aus einem Layou
 ## Bausteine {/* #building-blocks */}
 | Baustein | Zweck | Verwaltet in |
 | --- | --- | --- |
-| Layout-Template | Enthält das HTML-Gerüst, Blocktexte, CSS, JavaScript und Tracking-Einstellungen | **Design** → **Templates** |
-| Seitenlayout | Legt fest, wie Blöcke zusammengesetzt werden und wie breit oder gestaltet jeder Block ist | **Design** → **Page layout** |
-| Template-Set | Stellt Fallback-Templates und Framework-CSS/JS für ein gesamtes Layout-Template bereit | **Template set**-Auswahl im Layout-Template |
+| Layout-Template | Enthält das HTML-Gerüst, Blocktexte, CSS, JavaScript und Tracking-Einstellungen | **Design** → **Vorlagen** |
+| Seitenlayout | Legt fest, wie Blöcke zusammengesetzt werden und wie breit oder gestaltet jeder Block ist | **Design** → **Seitenlayout** |
+| Template-Set | Stellt Fallback-Templates und Framework-CSS/JS für ein gesamtes Layout-Template bereit | **Vorlagensatz**-Auswahl im Layout-Template |
 | Content-Part-Template | Steuert das Markup eines Content Parts | Template-Auswahl im Content-Part-Dialog |
 
 Sowohl ein Layout-Template als auch ein Seitenlayout sind erforderlich. Existiert kein Seitenlayout, kann das Frontend die Seite nicht zusammensetzen.
@@ -71,9 +71,9 @@ Das Set `legacy` enthält die ursprünglichen Fallback-Templates ohne Framework-
 Neuinstallationen erstellen Layout-Templates während des Setups aus den Seitenlayout-Presets der ausgewählten Sets. Die Presets `Full width`, `Left sidebar` und `Right sidebar` decken die üblichen Layouts ab.
 
 ## Zuordnung einer Seite prüfen {/* #check-the-assignment-of-a-page */}
-1. Öffnen Sie **Design** → **Page layout** und prüfen Sie, ob ein Standard-Seitenlayout existiert.
-2. Öffnen Sie **Design** → **Templates** und wählen Sie das Layout-Template aus.
-3. Prüfen Sie die Felder **Layout** und **Template set**.
+1. Öffnen Sie **Design** → **Seitenlayout** und prüfen Sie, ob ein Standard-Seitenlayout existiert.
+2. Öffnen Sie **Design** → **Vorlagen** und wählen Sie das Layout-Template aus.
+3. Prüfen Sie die Felder **Layout** und **Vorlagensatz**.
 4. Öffnen Sie die Strukturebene und prüfen Sie das ausgewählte Template.
 5. Öffnen Sie einen Artikel und prüfen Sie Block und Template jedes Content Parts.
 

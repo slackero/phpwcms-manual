@@ -6,24 +6,24 @@ sidebar_position: 27
 
 # Newsletter
 
-Usa la parte de contenido **Newsletter** para añadir un formulario de suscripción. Los visitantes introducen su dirección de correo y nombre opcional, eligen una o más listas y confirman la suscripción mediante un correo de verificación; el módulo de newsletter usa las direcciones confirmadas para enviar.
+Usa la parte de contenido **Boletín** para añadir un formulario de suscripción. Los visitantes introducen su dirección de correo y nombre opcional, eligen una o más listas y confirman la suscripción mediante un correo de verificación; el módulo de newsletter usa las direcciones confirmadas para enviar.
 
 ![Ajustes del formulario de suscripción a newsletter en el editor de artículos](/img/manual/es/newsletter-cp/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 
-1. Abre **Articles** en el menú principal y elige **Article center**.
+1. Abre **Artículos** en el menú principal y elige **Centro de artículos**.
 2. Despliega el nivel y haz clic en el botón de lápiz de la fila del artículo.
-3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
-4. Rellena el formulario y haz clic en **Save & close**.
+3. Elige el tipo de contenido en la lista desplegable y haz clic en **Añadir nueva parte de contenido**.
+4. Rellena el formulario y haz clic en **Guardar & cerrar**.
 
 ## Campos {/* #fields */}
 
 | Campo | Finalidad |
 | --- | --- |
-| Subscription | Listas ofrecidas en el formulario. Mueve listas de la columna derecha a la izquierda. Selecciona **All subscriptions** para ofrecer todas las listas. |
+| Subscription | Listas ofrecidas en el formulario. Mueve listas de la columna derecha a la izquierda. Selecciona **Todas las suscripciones** para ofrecer todas las listas. |
 | Label email | Etiqueta para la entrada de correo. |
-| Table align | Alineación del formulario: **Default**, **Left**, **Center** o **Right**. |
+| Table align | Alineación del formulario: **Estándar**, **Izquierda**, **Centro** o **Derecha**. |
 | Label name | Etiqueta para la entrada de nombre opcional. |
 | Button text | Texto del botón de envío. |
 | Label subscr. | Leyenda encima de las casillas de las listas. |
@@ -32,7 +32,7 @@ Usa la parte de contenido **Newsletter** para añadir un formulario de suscripci
 | Success text | Mensaje mostrado tras un envío válido. `{NEWSLETTER_EMAIL}` se sustituye por la dirección del suscriptor. |
 | URL 1 | Página que se abre después de que el suscriptor confirme la dirección. |
 | URL 2 | Página que se abre después de que el suscriptor elimine la dirección. |
-| ReCAPTCHA | Protección contra bots: **Off**, **Invisible reCAPTCHA** o **ReCAPTCHA v2**. |
+| ReCAPTCHA | Protección contra bots: **Desactivado**, **ReCAPTCHA invisible** o **ReCAPTCHA v2**. |
 | Settings | Clave del sitio, clave secreta y opciones de visualización para el tipo de reCAPTCHA seleccionado. |
 | Regist.email | Correo de verificación para suscriptores nuevos. |
 | Logoff.email | Correo para suscriptores existentes que actualizan su dirección. |

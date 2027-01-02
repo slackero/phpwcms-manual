@@ -6,25 +6,25 @@ sidebar_position: 0
 
 # Zwykły tekst
 
-Użyj części treści **Plain text**, aby dodać blok tekstu bez edytora sformatowanego tekstu. Wpisujesz zwykły tekst, a phpwcms konwertuje go na sformatowany HTML zgodnie z opcją **Format** podczas wyświetlania strony.
+Użyj części treści **Czysty Tekst**, aby dodać blok tekstu bez edytora sformatowanego tekstu. Wpisujesz zwykły tekst, a phpwcms konwertuje go na sformatowany HTML zgodnie z opcją **Format** podczas wyświetlania strony.
 
 ![Formularz części treści Plain text z opcją Format i polem tekstowym](/img/manual/pl/plaintext/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
-1. Otwórz **Articles** w menu głównym i wybierz **Article center**.
+1. Otwórz **Artykuły** w menu głównym i wybierz **Centrum artykułów**.
 2. Rozwiń poziom i kliknij przycisk ołówka w wierszu artykułu.
-3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
-4. Wypełnij formularz i kliknij **Save & close**.
+3. Wybierz typ treści z listy rozwijanej i kliknij **Dodaj nową treść**.
+4. Wypełnij formularz i kliknij **Zapisz i zamknij**.
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |
 | --- | --- |
 | Template | Wybierz szablon części treści z listy albo pozostaw puste, aby użyć wartości domyślnej. |
-| Format | Wybierz sposób konwersji tekstu do wyjścia: **Plain text**, **MarkDown** lub **Textile**. |
+| Format | Wybierz sposób konwersji tekstu do wyjścia: **Czysty Tekst**, **MarkDown** lub **Textile**. |
 | Plain text | Wpisz tekst. Edytor używa pola w stylu kodu, którego podświetlanie zależy od wybranego formatu. |
 
 ## Przykłady formatowania {/* #formatting-examples */}
-Przy formacie **Plain text** pojedynczy znak nowej linii staje się łamaniem wiersza na stronie, a pusty wiersz rozpoczyna nowy akapit. HTML jest escapowany i nieinterpretowany. Rozpoznawany jest podstawowy BBCode: `[b]`, `[i]`, `[u]`, `[s]`, `[strong]`, `[em]`, `[p]`, `[br]` i `[nowrap]`.
+Przy formacie **Czysty Tekst** pojedynczy znak nowej linii staje się łamaniem wiersza na stronie, a pusty wiersz rozpoczyna nowy akapit. HTML jest escapowany i nieinterpretowany. Rozpoznawany jest podstawowy BBCode: `[b]`, `[i]`, `[u]`, `[s]`, `[strong]`, `[em]`, `[p]`, `[br]` i `[nowrap]`.
 
 ```text
 This is the first paragraph.
@@ -44,7 +44,7 @@ Szablon wyświetla tytuł i podtytuł części treści nad tekstem, gdy są wype
 :::
 
 :::note
-Jeśli format jest niedostępny lub zapisana wartość jest nieprawidłowa, wyjście wraca do **Plain text**.
+Jeśli format jest niedostępny lub zapisana wartość jest nieprawidłowa, wyjście wraca do **Czysty Tekst**.
 :::
 
 :::tip

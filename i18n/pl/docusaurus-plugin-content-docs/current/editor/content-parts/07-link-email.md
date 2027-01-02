@@ -6,15 +6,15 @@ sidebar_position: 7
 
 # Link i e-mail
 
-Użyj części treści **Link & email**, aby wyświetlić na stronie jedno łącze. Łącze może być zewnętrznym adresem URL lub adresem e-mail, a tekst łącza i jego cel mają tę samą wartość, więc zewnętrzny adres URL jest pokazywany jako własny adres.
+Użyj części treści **Odnośnik & e-mail**, aby wyświetlić na stronie jedno łącze. Łącze może być zewnętrznym adresem URL lub adresem e-mail, a tekst łącza i jego cel mają tę samą wartość, więc zewnętrzny adres URL jest pokazywany jako własny adres.
 
 ![Formularz części treści Link & email z polami Direct link i Target](/img/manual/pl/link-email/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
-1. Otwórz **Articles** w menu głównym i wybierz **Article center**.
+1. Otwórz **Artykuły** w menu głównym i wybierz **Centrum artykułów**.
 2. Rozwiń poziom i kliknij przycisk ołówka w wierszu artykułu.
-3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
-4. Wypełnij formularz i kliknij **Save & close**.
+3. Wybierz typ treści z listy rozwijanej i kliknij **Dodaj nową treść**.
+4. Wypełnij formularz i kliknij **Zapisz i zamknij**.
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |
@@ -58,7 +58,7 @@ Wyjście jest opakowane domyślnymi ustawieniami układu twojego szablonu, więc
 :::
 
 :::note
-Wybór **Template** nie ma wpływu na tę część treści, ponieważ jej znaczniki są stałe.
+Wybór **Szablon** nie ma wpływu na tę część treści, ponieważ jej znaczniki są stałe.
 :::
 
 :::tip

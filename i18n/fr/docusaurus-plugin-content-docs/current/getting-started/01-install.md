@@ -115,7 +115,7 @@ Le stockage privé se trouve hors de la racine du site afin que les fichiers tem
 1. Supprimez tout le répertoire `setup` du serveur ou bloquez-y l'accès au niveau du serveur web. La dernière page de l'assistant vous le rappelle.
 2. Vérifiez que `include/config/conf.inc.php` n'est pas lisible depuis le navigateur. Les règles de serveur fournies le bloquent ; ouvrez l'URL une fois pour vérifier.
 3. Ouvrez `https://<your-site>/login.php` et connectez-vous avec le compte administrateur que vous avez créé.
-4. Exécutez **System → Security Check** et corrigez les éventuels problèmes sûrs proposés.
+4. Exécutez **Système → Contrôle de sécurité** et corrigez les éventuels problèmes sûrs proposés.
 5. Poursuivez avec [Se connecter au backend](02-login.md) et la [Visite du backend](03-backend-tour.md).
 
 :::warning

@@ -27,7 +27,7 @@ Template-Sets sind der Weg, auf dem phpwcms 2.x fertige Frontends ausliefert. Ei
 Das Standard-Set ist Bootstrap 5. Das Set Legacy hat keine Framework-Assets und wird im Einrichtungsassistenten nicht angeboten.
 
 ## Mitgelieferte Layout-Templates {/* #shipped-layout-templates */}
-Bei einer Neuinstallation erstellt der Einrichtungsassistent Layout-Templates aus den Seitenlayout-Presets jedes modernen Sets. Mit dem Standard-Set erhalten Sie diese Einträge unter **Design** → **Templates**:
+Bei einer Neuinstallation erstellt der Einrichtungsassistent Layout-Templates aus den Seitenlayout-Presets jedes modernen Sets. Mit dem Standard-Set erhalten Sie diese Einträge unter **Design** → **Vorlagen**:
 
 - **Bootstrap 5 – Full width (Default)**
 - **Bootstrap 5 – Left sidebar**
@@ -36,9 +36,9 @@ Bei einer Neuinstallation erstellt der Einrichtungsassistent Layout-Templates au
 Das Template **Full width** rendert nur Inhalt. **Left sidebar** fügt eine linke Seitenleiste mit `{LEFT}` hinzu. **Right sidebar** fügt eine rechte Seitenleiste mit `{RIGHT}` hinzu.
 
 ## Template-Set zuweisen {/* #assign-a-template-set */}
-1. Öffnen Sie **Design** → **Templates**.
+1. Öffnen Sie **Design** → **Vorlagen**.
 2. Klicken Sie auf ein Layout-Template, um es zu bearbeiten.
-3. Wählen Sie das Set im Feld **Template set** aus.
+3. Wählen Sie das Set im Feld **Vorlagensatz** aus.
 4. Speichern Sie das Template.
 
 Das ausgewählte Set gilt für das gesamte Layout-Template, einschließlich ausdrücklicher Content-Part-Templates sowie Druck- und PDF-Ausgabe. Das Set steuert außerdem die Template-Standardwerte und Fallback-Templates, die alle Seiten des Templates verwenden.
@@ -58,7 +58,7 @@ Jedes Set liegt in einem eigenen Verzeichnis unter `template/sets/<slug>/`:
 | `vendor/` | Gebündelte Framework-Dateien und Lizenzen |
 | `module/` | Template-Overrides für Module |
 
-Das Set-Manifest listet die CSS- und JS-Assets auf, die phpwcms in den Seiten-Head ausgibt. Set-Assets werden vor dem Template-CSS aus dem Feld **CSS file** des Layout-Templates geladen. Die Verzeichnisse `css/`, `js/`, `img/` und `vendor/` sind öffentlich. Die Verzeichnisse `tmpl/`, `custom/`, `module/` und die PHP-Manifestdateien sind vom direkten Webzugriff gesperrt.
+Das Set-Manifest listet die CSS- und JS-Assets auf, die phpwcms in den Seiten-Head ausgibt. Set-Assets werden vor dem Template-CSS aus dem Feld **CSS Datei** des Layout-Templates geladen. Die Verzeichnisse `css/`, `js/`, `img/` und `vendor/` sind öffentlich. Die Verzeichnisse `tmpl/`, `custom/`, `module/` und die PHP-Manifestdateien sind vom direkten Webzugriff gesperrt.
 
 Templates referenzieren set-lokale Dateien mit `{SET}`. Es wird zum Pfad des aktiven Sets unter `template/sets/<slug>/` aufgelöst. Für das Set `legacy` ist der Platzhalter leer.
 
@@ -95,13 +95,13 @@ Das Verzeichnis `template/lib/` enthält Bibliotheken für Template-Markup auße
 Referenzieren Sie `template/lib/` nicht aus einem Set. Verwenden Sie für ein modernes Layout die Assets, die das Set bereitstellt.
 
 ## Template-Set wechseln {/* #switch-the-template-set */}
-1. Öffnen Sie **Design** → **Templates**.
+1. Öffnen Sie **Design** → **Vorlagen**.
 2. Öffnen Sie das Layout-Template.
-3. Wählen Sie das neue Set in **Template set** aus.
+3. Wählen Sie das neue Set in **Vorlagensatz** aus.
 4. Speichern Sie das Template.
-5. Prüfen Sie die Frontend-Ausgabe auf doppelte Framework-Links im Feld **HTML head**.
+5. Prüfen Sie die Frontend-Ausgabe auf doppelte Framework-Links im Feld **HTML Kopf**.
 
-Wenn Ihr Layout-Template Bootstrap oder Bootstrap Icons noch manuell im Feld **HTML head** einbindet, entfernen Sie diese Links, nachdem Sie das Set Bootstrap 5 ausgewählt haben. Andernfalls enthält die Seite die Assets doppelt.
+Wenn Ihr Layout-Template Bootstrap oder Bootstrap Icons noch manuell im Feld **HTML Kopf** einbindet, entfernen Sie diese Links, nachdem Sie das Set Bootstrap 5 ausgewählt haben. Andernfalls enthält die Seite die Assets doppelt.
 
 ## Verwandte Projekte {/* #related-projects */}
 Die gebündelten Frameworks und Bibliotheken sind Open-Source-Projekte. Ihre Dateien werden unter `template/sets/<slug>/vendor/` zusammen mit ihren Lizenzdateien ausgeliefert.

@@ -12,7 +12,7 @@ Kleine Rezepte, die die tägliche Inhaltsarbeit schneller machen: direkt auf ein
 Jeder Content Part kann einen Anker tragen. Links auf einen bestimmten Absatz funktionieren dann auch von anderen Seiten aus.
 
 1. Öffnen Sie den Artikel und bearbeiten Sie den Content Part.
-2. Aktivieren Sie **Anchor** in den Content-Part-Einstellungen und speichern Sie.
+2. Aktivieren Sie **Anker** in den Content-Part-Einstellungen und speichern Sie.
 3. Der Content Part rendert nun ein Anker-Element mit der ID `cpid<ID>`, zum Beispiel `cpid123`. Die Content-Part-Liste zeigt das passende Ankerziel in ihrem Tooltip.
 
 Verlinken Sie darauf mit dem Alias der Seite gefolgt vom Anker:
@@ -29,7 +29,7 @@ Ankernamen sind kleingeschrieben (`cpid123`, nicht `CPID123`). Fahren Sie mit de
 ## Content Parts paginieren {/* #paginate-content-parts */}
 Lange Artikel können ihre Content Parts auf Seiten verteilen.
 
-1. Öffnen Sie die Artikeleinstellungen und aktivieren Sie **Paginate content parts**.
+1. Öffnen Sie die Artikeleinstellungen und aktivieren Sie **Inhaltsabschnitte paginieren**.
 2. Fügen Sie die Paginierungs-Tags zu Ihrem Artikelzusammenfassungs-Template hinzu (Fallback des aktiven Template-Sets, benutzerdefiniertes Zusammenfassungs-Template oder Paginierungsvariante). Eine minimale Version:
 
 ```html
@@ -96,15 +96,15 @@ Der [Content Part Search](../editor/content-parts/20-search.md) durchsucht nur d
 ## Formulare, die weiterleiten, und E-Mails mit aussagekräftigem Betreff {/* #forms-that-redirect-and-mails-with-a-useful-subject */}
 Der [Content Part Form](../editor/content-parts/25-form.md) deckt die gängigen Fälle ohne Code ab:
 
-- **On success** und **On error** können einen Text, HTML oder eine Weiterleitung an eine URL anzeigen.
-- Spam-Schutz ist ein Feldtyp: **Captcha code**, **Captcha image**, **Math spam protect** oder reCAPTCHA. Verwenden Sie ein Schutzfeld pro Formular.
+- **Bei Erfolg** und **Bei Fehler** können einen Text, HTML oder eine Weiterleitung an eine URL anzeigen.
+- Spam-Schutz ist ein Feldtyp: **Captcha Code**, **Captcha Bild**, **Mathe Spam Schutz** oder reCAPTCHA. Verwenden Sie ein Schutzfeld pro Formular.
 - Formular-Tracking zeichnet Absender, Zeit und Dauer für Anti-Bot-Prüfungen auf; deaktivieren Sie es pro Formular, wenn Sie es nicht verwenden.
 
 Für einen E-Mail-Betreff, der aus dem Seitentitel gebildet wird, fügen Sie ein verstecktes Feld hinzu, dessen Wert `[%GLOBAL_FORM_SUBJECT%]` ist, und aktivieren Sie das mitgelieferte Beispielskript `email_subject.php`, das unter [Rezepte für Frontend-Skripte](frontend-scripts.md) beschrieben ist.
 
 ## Mehrsprachige Inhalte {/* #multilingual-content */}
 - Geben Sie jeder Sprache einen eigenen Strukturbaum oder verwenden Sie das Sprachfeld auf Ebenen und Artikeln und verlinken Sie dann Übersetzungen im Sprachen-Register. Siehe [Sprachen](../editor/languages/01-languages.md).
-- Template-Texte wechseln mit `[LANG:de]…[/LANG:de]`-Blöcken. Wiederkehrende Beschriftungen wie Schaltflächentexte werden zu `@@Edit@@`-Tokens und in **Design → Template Translations** übersetzt.
+- Template-Texte wechseln mit `[LANG:de]…[/LANG:de]`-Blöcken. Wiederkehrende Beschriftungen wie Schaltflächentexte werden zu `@@Edit@@`-Tokens und in **Design → Template-Übersetzungen** übersetzt.
 - Besucher wählen die Frontend-Sprache mit `?lang=de` an jeder URL oder über ein Sprachwechselmenü.
 
 ## Was Sie gelernt haben {/* #what-you-learned */}

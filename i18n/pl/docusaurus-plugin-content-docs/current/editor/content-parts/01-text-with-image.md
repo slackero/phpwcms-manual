@@ -6,15 +6,15 @@ sidebar_position: 1
 
 # Tekst z obrazem
 
-Użyj części treści **Text w/image**, aby połączyć blok sformatowanego tekstu z jednym obrazem z centrum plików. Wybierasz, gdzie obraz znajduje się względem tekstu, jego rozmiar i zachowanie podpisu; bez obrazu część treści pokazuje sam tekst.
+Użyj części treści **Tekst z Grafiką**, aby połączyć blok sformatowanego tekstu z jednym obrazem z centrum plików. Wybierasz, gdzie obraz znajduje się względem tekstu, jego rozmiar i zachowanie podpisu; bez obrazu część treści pokazuje sam tekst.
 
 ![Formularz części treści Text w/image z edytorem tekstu, wyborem obrazu i opcjami położenia](/img/manual/pl/text-with-image/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
-1. Otwórz **Articles** w menu głównym i wybierz **Article center**.
+1. Otwórz **Artykuły** w menu głównym i wybierz **Centrum artykułów**.
 2. Rozwiń poziom i kliknij przycisk ołówka w wierszu artykułu.
-3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
-4. Wypełnij formularz i kliknij **Save & close**.
+3. Wybierz typ treści z listy rozwijanej i kliknij **Dodaj nową treść**.
+4. Wypełnij formularz i kliknij **Zapisz i zamknij**.
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |
@@ -27,18 +27,18 @@ Użyj części treści **Text w/image**, aby połączyć blok sformatowanego tek
 | Max height | Wpisz maksymalną wysokość obrazu w pikselach. Pozostaw oba pola rozmiaru na 0, aby skalować proporcjonalnie. |
 | Crop thumbnail | Włącz, aby przyciąć obraz do podanego rozmiaru zamiast skalować go proporcjonalnie. |
 | Click enlarge | Włącz, aby połączyć obraz z oryginalnym plikiem. Wymaga lightboxa na stronie. |
-| Gallery image | Włącz, aby wymusić skrypt lightboxa dla tego obrazu. Ta opcja włącza też **Click enlarge**. |
+| Gallery image | Włącz, aby wymusić skrypt lightboxa dla tego obrazu. Ta opcja włącza też **Włącz powiększanie**. |
 | Hide caption for thumbnails | Włącz, aby ukryć podpis tego obrazu. |
-| Title | Wpisz pierwszą linię podpisu w sekcji **Caption**. |
+| Title | Wpisz pierwszą linię podpisu w sekcji **Podpis**. |
 | Description | Wpisz tekst alternatywny obrazu. Jest on też wyświetlany jako druga linia podpisu. |
 | Link | Wpisz adres URL, który ma otaczać podpis. |
 | Target | Wybierz, gdzie otwiera się łącze podpisu: w nowym oknie, w ramce nadrzędnej, w tym samym oknie bez ramek albo w tej samej ramce lub oknie. Pozostaw puste dla wartości domyślnej. |
 
 ## Położenia obrazu {/* #image-positions */}
-- Położenia **Top** umieszczają obraz nad tekstem.
-- Położenia **Bottom** umieszczają obraz pod tekstem.
+- Położenia **Góra** umieszczają obraz nad tekstem.
+- Położenia **Dół** umieszczają obraz pod tekstem.
 - Położenia **Float** sprawiają, że tekst opływa obraz po lewej lub prawej stronie.
-- Położenia **Column** umieszczają obraz i tekst obok siebie w dwóch kolumnach.
+- Położenia **Kolumna(y)** umieszczają obraz i tekst obok siebie w dwóch kolumnach.
 
 ## Uwagi {/* #notes */}
 :::note
@@ -54,15 +54,15 @@ Położenia Float używają mniejszej maksymalnej szerokości, aby opływający 
 :::
 
 :::note
-Wartość **Description** służy też jako tekst alternatywny obrazu dla dostępności.
+Wartość **Opis** służy też jako tekst alternatywny obrazu dla dostępności.
 :::
 
 :::note
-**Target** dotyczy wartości **Link** wokół podpisu, a nie samego obrazu.
+**Cel** dotyczy wartości **Odnośn.** wokół podpisu, a nie samego obrazu.
 :::
 
 :::tip
-**Gallery image** implikuje **Click enlarge**, więc nie musisz włączać obu opcji.
+**Galeria obrazów** implikuje **Włącz powiększanie**, więc nie musisz włączać obu opcji.
 :::
 
 :::tip
@@ -74,7 +74,7 @@ Powiększony obraz otwiera się w lightboxie tylko wtedy, gdy strona ma włączo
 :::
 
 :::warning
-**Hide caption for thumbnails** tłumi całe wyjście podpisu, w tym tekst **Description**.
+**Ukryj nagłówek dla miniatur** tłumi całe wyjście podpisu, w tym tekst **Opis**.
 :::
 
 ## Zobacz także {/* #see-also */}

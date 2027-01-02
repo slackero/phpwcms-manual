@@ -6,7 +6,7 @@ sidebar_position: 1
 
 # Tworzenie i projektowanie własnych części treści
 
-Własna część treści (Custom Content Part) to wielokrotnego użytku struktura danych, którą redaktorzy wypełniają przez część treści **Custom CP**. Jako administrator tworzysz definicję w **Design → Custom Content Parts**: nadajesz jej nazwę, wybierasz, czy pokazuje jeden rekord czy listę, i definiujesz pola. Jako integrator projektujesz wyjście w pliku szablonu albo zaczynasz od wygenerowanego szablonu startowego.
+Własna część treści (Custom Content Part) to wielokrotnego użytku struktura danych, którą redaktorzy wypełniają przez część treści **Custom CP**. Jako administrator tworzysz definicję w **Wygląd → Custom Content Parts**: nadajesz jej nazwę, wybierasz, czy pokazuje jeden rekord czy listę, i definiujesz pola. Jako integrator projektujesz wyjście w pliku szablonu albo zaczynasz od wygenerowanego szablonu startowego.
 
 ![Lista Custom Content Parts w menu Design](/img/manual/pl/custom-content-parts/01-list.webp)
 
@@ -15,18 +15,18 @@ Własna część treści (Custom Content Part) to wielokrotnego użytku struktur
 - Wiesz, jakie dane muszą wprowadzać redaktorzy. Definicje są wspólne: zmiana jednej zmienia każdą część treści, która jej używa.
 
 ## Otwieranie kreatora {/* #open-the-builder */}
-1. W backendzie otwórz **Design** → **Custom Content Parts**.
-2. Lista pokazuje każdą skonfigurowaną definicję z kolumnami **Status**, **Title**, **Identifier Key**, **Mode**, **Fields** i **Actions**.
-3. Kliknij **New Custom Content Part**, aby dodać definicję, albo przycisk ołówka w wierszu, aby edytować istniejącą.
+1. W backendzie otwórz **Wygląd** → **Custom Content Parts**.
+2. Lista pokazuje każdą skonfigurowaną definicję z kolumnami **Status**, **Tytuł**, **Identifier Key**, **Tryb**, **Fields** i **Akcje**.
+3. Kliknij **Nowy Custom Content Part**, aby dodać definicję, albo przycisk ołówka w wierszu, aby edytować istniejącą.
 
 Lista pokazuje też definicje pochodzące z innych źródeł, których nie można edytować w backendzie:
 
 | Plakietka | Znaczenie |
 | --- | --- |
-| **Preset** | Preset w pliku JSON dostarczony lub wrzucony do folderu presetów; wymieniony do użycia, tylko do odczytu |
+| **Ustawienie wstępne** | Preset w pliku JSON dostarczony lub wrzucony do folderu presetów; wymieniony do użycia, tylko do odczytu |
 | **Legacy** | Definicja zarejestrowana przez starszą tablicę konfiguracji; wymieniona do użycia, tylko do odczytu |
 
-Wpisy tylko do odczytu pokazują **Read-only (File)** zamiast przycisków działań.
+Wpisy tylko do odczytu pokazują **Tylko do odczytu (Plik)** zamiast przycisków działań.
 
 ## Ustawienia definicji {/* #definition-settings */}
 ![Edycja definicji Team Members z tabelą pól i przełącznikiem szablonu startowego](/img/manual/pl/custom-content-parts/02-edit.webp)
@@ -35,7 +35,7 @@ Wpisy tylko do odczytu pokazują **Read-only (File)** zamiast przycisków dział
 | --- | --- |
 | Title / Display Name | Nazwa pokazywana redaktorom na liście typów treści jako `Custom CP: <title>`. Obsługuje tokeny językowe `@@…@@` |
 | Identifier Key / Alias | Klucz małymi literami dla adresów URL, szablonów i JSON. Dozwolone znaki: `a-z`, `0-9`, `-` i `_`. Musi być unikalny |
-| Mode | **Repeater (List)** pokazuje jeden lub więcej sortowalnych rekordów (domyślnie); **Single Item** pokazuje dokładnie jeden rekord |
+| Mode | **Powtarzalny (Lista)** pokazuje jeden lub więcej sortowalnych rekordów (domyślnie); **Pojedynczy element** pokazuje dokładnie jeden rekord |
 | Description | Krótka linia instrukcji pokazywana pod tytułem na liście administracyjnej **Custom Content Parts** |
 | Icon | Klasa FontAwesome pokazywana obok tytułu na liście administracyjnej, na przykład `fa-cube` lub `fa-star` |
 | Active | Nieaktywne definicje pozostają na liście, ale nie są proponowane redaktorom |
@@ -49,7 +49,7 @@ Tytuł bez klucza wyprowadza klucz z tytułu. Dwie definicje nie mogą dzielić 
 :::
 
 ## Definicje pól {/* #field-definitions */}
-Karta **Field Definitions** zawiera tabelę pól. Kliknij **Add Field**, aby dodać wiersz, przeciągnij uchwyt, aby zmienić kolejność wierszy, i kliknij przycisk kosza, aby usunąć wiersz. Kolejność wierszy to kolejność widoczna dla redaktorów.
+Karta **Definicje pól** zawiera tabelę pól. Kliknij **Dodaj pole**, aby dodać wiersz, przeciągnij uchwyt, aby zmienić kolejność wierszy, i kliknij przycisk kosza, aby usunąć wiersz. Kolejność wierszy to kolejność widoczna dla redaktorów.
 
 | Kolumna | Przeznaczenie |
 | --- | --- |
@@ -79,7 +79,7 @@ Karta **Field Definitions** zawiera tabelę pól. Kliknij **Add Field**, aby dod
 
 Formularz udostępnia tylko wartości opcji i wartość domyślną. Zaimportowane definicje JSON mogą też zawierać `class`, `attributes`, `wrapper_class` i `label_class` dla pola; `attributes` są wstawiane dosłownie i muszą pochodzić wyłącznie z zaufanej konfiguracji.
 
-Dla **Dropdown** i **Radio** wypełnij **Options / Config** jedną opcją na linię w formacie `key:Label`. Separator `=` jest również akceptowany, a linia bez separatora używa tego samego tekstu jako klucza i etykiety. Wartość tekstowa z dwukropkiem jest dzielona tylko przy pierwszym dwukropku.
+Dla **Dropdown** i **Radio** wypełnij **Opcje / Konfiguracja** jedną opcją na linię w formacie `key:Label`. Separator `=` jest również akceptowany, a linia bez separatora używa tego samego tekstu jako klucza i etykiety. Wartość tekstowa z dwukropkiem jest dzielona tylko przy pierwszym dwukropku.
 
 `{FIELD_KEY}` renderuje zapisany **klucz** opcji, a nie jej etykietę. Dla każdej opcji renderer wypełnia też warunkowy tag `[FIELD_KEY_OPTKEY]…[/FIELD_KEY_OPTKEY]`, gdzie `OPTKEY` to klucz opcji zapisany wielkimi literami. Użyj tych bloków, aby wypisywać etykiety lub znaczniki dla każdego wyboru:
 
@@ -114,8 +114,8 @@ Forma katalogowa wygrywa, gdy istnieją zarówno `default.tmpl`, jak i plik pła
 
 ### Tworzenie szablonu startowego {/* #create-a-starter-template */}
 1. Zapisz definicję, aby klucz istniał.
-2. Na formularzu edycji pozostaw włączony przełącznik **Automatically create starter template file**, aby zapisać szablon startowy przy zapisie. Gdy plik już istnieje, przełącznik ma etykietę **Overwrite template file** i jest domyślnie wyłączony.
-3. Alternatywnie skopiuj tekst z pola **Starter Template Boilerplate** za pomocą **Copy to Clipboard** i zapisz go ręcznie pod ścieżką podaną powyżej.
+2. Na formularzu edycji pozostaw włączony przełącznik **Automatycznie utwórz plik szablonu:**, aby zapisać szablon startowy przy zapisie. Gdy plik już istnieje, przełącznik ma etykietę **Nadpisz plik szablonu:** i jest domyślnie wyłączony.
+3. Alternatywnie skopiuj tekst z pola **Szablon startowy** za pomocą **Kopiuj do schowka** i zapisz go ręcznie pod ścieżką podaną powyżej.
 
 Formularz pokazuje zieloną plakietkę ze ścieżką, gdy plik szablonu istnieje.
 
@@ -136,7 +136,7 @@ Wygenerowany szablon startowy pokazuje tagi obsługiwane przez renderer. Każdy 
 | `{ANCHOR}`, `{ID}` | Przełącznik kotwicy i identyfikator części treści |
 | `{CPT_KEY}`, `{CPT_TITLE}`, `{CPT_DESC}` | Klucz, tytuł i opis definicji części treści |
 
-W trybie **Repeater (List)** szablon używa też sekcji rekordów:
+W trybie **Powtarzalny (Lista)** szablon używa też sekcji rekordów:
 
 | Sekcja | Otacza |
 | --- | --- |
@@ -167,8 +167,8 @@ Własne szablony w `template/inc_cntpart/custom/` są plikami instalacji. Pozost
 :::
 
 ## Import i eksport {/* #import-and-export */}
-- **Export JSON** w wierszu listy pobiera definicję jako `custom_cpt_<key>.json`.
-- **Import JSON** na stronie listy przyjmuje przesłany plik lub wklejony JSON. Import tworzy nową definicję i ignoruje zapisany identyfikator; definicja z tym samym kluczem nie jest nadpisywana.
+- **Eksportuj JSON** w wierszu listy pobiera definicję jako `custom_cpt_<key>.json`.
+- **Importuj JSON** na stronie listy przyjmuje przesłany plik lub wklejony JSON. Import tworzy nową definicję i ignoruje zapisany identyfikator; definicja z tym samym kluczem nie jest nadpisywana.
 - Nieprawidłowy JSON jest odrzucany z komunikatem i nic nie jest zapisywane.
 
 Użyj eksportu i importu do przenoszenia definicji między instalacjami. Przenieś razem z nią plik szablonu i sprawdź klucze pól i opcje w zaimportowanej kopii.

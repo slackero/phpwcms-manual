@@ -6,15 +6,15 @@ sidebar_position: 32
 
 # Recette
 
-Utilisez la partie de contenu **Recipe** pour stocker une recette avec ingrédients, temps, valeurs nutritionnelles, difficulté et étapes de préparation. Utilisez les mots-clés et les champs pour filtrer ou lister les recettes.
+Utilisez la partie de contenu **Recette** pour stocker une recette avec ingrédients, temps, valeurs nutritionnelles, difficulté et étapes de préparation. Utilisez les mots-clés et les champs pour filtrer ou lister les recettes.
 
 ![Paramètres de recette dans l'éditeur d'article](/img/manual/fr/recipe/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
-1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.
+1. Ouvrez **Articles** dans le menu principal et choisissez **Centre d’articles**.
 2. Développez le niveau et cliquez sur le bouton crayon de la ligne de l'article.
-3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
-4. Remplissez le formulaire et cliquez sur **Save & close**.
+3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Ajouter un nouvel élément de contenu**.
+4. Remplissez le formulaire et cliquez sur **Enregistrer & fermer**.
 
 ## Champs {/* #fields */}
 | Champ | Rôle |
@@ -22,8 +22,8 @@ Utilisez la partie de contenu **Recipe** pour stocker une recette avec ingrédie
 | Keywords | Mots-clés séparés par des virgules pour les catégories et les filtres. Réutilisez les mots-clés de recettes précédentes avec le sélecteur de mots-clés. |
 | Template | Mise en page de la recette. |
 | Zutaten (Ingredients) | Lignes d'ingrédients. Une ligne commençant par `*` commence un titre de groupe. Un `\|` sépare la quantité et l'ingrédient. |
-| Zuber.Zeit (Preparation time) | Temps de préparation en minutes, plus un texte **Addition** facultatif. |
-| Nährwert (Nutritional value) | Valeur énergétique en kJ, plus un texte **Addition** facultatif. |
+| Zuber.Zeit (Preparation time) | Temps de préparation en minutes, plus un texte **Supplémentaire** facultatif. |
+| Nährwert (Nutritional value) | Valeur énergétique en kJ, plus un texte **Supplémentaire** facultatif. |
 | Schwierigkeit (Difficulty) | Difficulté de 1 à 5. |
 | Zubereitung (Preparation) | Instructions étape par étape dans l'éditeur de texte enrichi. |
 

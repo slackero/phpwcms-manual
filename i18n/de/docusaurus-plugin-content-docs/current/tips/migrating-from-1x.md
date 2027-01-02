@@ -56,7 +56,7 @@ Die Migrationsanleitung im Repository behandelt das Upgrade von Datenbank und Da
 | `enable_deprecated = true` zum Wiederherstellen von Funktionen | Nicht aktivieren; auf die aktuellen Tags migrieren |
 
 ## Module und Add-ons {/* #modules-and-add-ons */}
-Community-Module und Wiki-Add-ons aus der 1.x-Ära sind nicht mit 2.x kompatibel. Die mitgelieferten Module — Shop, Kalender, Newsletter, Werbung, Adressbuch, Glossar, SEO-Log, Statistik und Feed-Import — werden im Backend unter **Modules** konfiguriert; siehe [Administratormodule](../administrator/modules/index.md).
+Community-Module und Wiki-Add-ons aus der 1.x-Ära sind nicht mit 2.x kompatibel. Die mitgelieferten Module — Shop, Kalender, Newsletter, Werbung, Adressbuch, Glossar, SEO-Log, Statistik und Feed-Import — werden im Backend unter **Module** konfiguriert; siehe [Administratormodule](../administrator/modules/index.md).
 
 ## Beispiele für Frontend-Skripte {/* #frontend-script-examples */}
 Alte Wiki- und Forenausschnitte, die eine Datei in `include/inc_script/frontend_init/` oder `frontend_render/` legten, beschreiben noch immer die richtige Idee. In 2.x:

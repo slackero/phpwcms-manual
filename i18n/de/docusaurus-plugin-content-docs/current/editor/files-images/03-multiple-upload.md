@@ -10,7 +10,7 @@ Die Seite zum Hochladen mehrerer Dateien bringt viele Dateien auf einmal ins Dat
 
 ![Seite Mehrere Dateien hochladen mit Dropzone und Liste zur FTP-Dateiübernahme](/img/manual/de/multiple-upload/01-multiple-upload.webp)
 
-Öffnen Sie **Files** im Hauptmenü und wählen Sie **Multiple file upload**. Die Seite enthält zwei Karten: **Multiple file upload** und **Select previously uploaded files**.
+Öffnen Sie **Dateiverwaltung** im Hauptmenü und wählen Sie **Mehrfach-Dateiupload**. Die Seite enthält zwei Karten: **Mehrfach-Dateiupload** und **Bereits hochgeladene Dateien auswählen**.
 
 :::note
 Die Seite ist nur für Backend-Benutzer mit der Berechtigung zum Hochladen mehrerer Dateien verfügbar.
@@ -18,40 +18,40 @@ Die Seite ist nur für Backend-Benutzer mit der Berechtigung zum Hochladen mehre
 
 ## Dropzone-Upload {/* #dropzone-upload */}
 1. Ziehen Sie eine oder mehrere Dateien von Ihrem Computer in die Dropzone, oder klicken Sie auf die Dropzone, um Dateien auszuwählen.
-2. Der Upload startet für jede ausgewählte Datei sofort. Verwenden Sie **Cancel** bei einer Datei, um ihren Upload zu stoppen.
-3. Die hochgeladenen Dateien werden im FTP-Ordner gespeichert. Nach jedem Upload aktualisiert sich die Karte **Select previously uploaded files** und listet die neuen Dateien auf. Die Dateien sind noch keine Dateizeilen im Dateizentrum.
+2. Der Upload startet für jede ausgewählte Datei sofort. Verwenden Sie **Abbrechen** bei einer Datei, um ihren Upload zu stoppen.
+3. Die hochgeladenen Dateien werden im FTP-Ordner gespeichert. Nach jedem Upload aktualisiert sich die Karte **Bereits hochgeladene Dateien auswählen** und listet die neuen Dateien auf. Die Dateien sind noch keine Dateizeilen im Dateizentrum.
 4. Prüfen Sie die Meldungen unterhalb der Dropzone, wenn eine Datei abgelehnt wurde. Eine im FTP-Ordner bereits vorhandene Datei wird mit einer Meldung gemeldet, die die Datei nennt.
 
 ## FTP-Übernahme {/* #ftp-takeover */}
 1. Kopieren Sie die Dateien auf dem Server in den für Ihre Website konfigurierten FTP-Ordner.
-2. Öffnen Sie **Multiple file upload**. Die Karte **Select previously uploaded files** listet alle im FTP-Ordner gefundenen Dateien mit den Spalten **Mark**, **Available files** und **Size** auf.
-3. Markieren Sie die Dateien, die Sie übernehmen möchten. Verwenden Sie das Kontrollkästchen in der Kopfzeile, um **All** Dateien zu markieren.
-4. Um markierte Dateien aus dem FTP-Ordner zu entfernen, klicken Sie auf **Delete selected files** und bestätigen Sie die Rückfrage.
+2. Öffnen Sie **Mehrfach-Dateiupload**. Die Karte **Bereits hochgeladene Dateien auswählen** listet alle im FTP-Ordner gefundenen Dateien mit den Spalten **Wahl**, **Verfügbare Dateien** und **Grösse** auf.
+3. Markieren Sie die Dateien, die Sie übernehmen möchten. Verwenden Sie das Kontrollkästchen in der Kopfzeile, um **Alle** Dateien zu markieren.
+4. Um markierte Dateien aus dem FTP-Ordner zu entfernen, klicken Sie auf **Markierte Dateien löschen** und bestätigen Sie die Rückfrage.
 5. Füllen Sie das Formular unterhalb der Liste aus. Die Werte gelten für jede markierte Datei.
-6. Klicken Sie auf **Take over selected files**. Die Meldung **Every selected file was taken over!** bestätigt den Import.
+6. Klicken Sie auf **Dateien übernehmen**. Die Meldung **Alle ausgewählten Dateien wurden übernommen!** bestätigt den Import.
 
 :::note
-Wenn der FTP-Ordner keine Dateien enthält, zeigt die Liste **There are no files available – you have to upload one by ftp or the the multiple file upload.**
+Wenn der FTP-Ordner keine Dateien enthält, zeigt die Liste **Keine Dateien verfügbar – Sie müssen diese per FTP oder Mehrfachupload hochladen.**
 :::
 
 :::note
-Die Schaltfläche **Take over selected files** bleibt deaktiviert, bis mindestens eine Datei markiert ist.
+Die Schaltfläche **Dateien übernehmen** bleibt deaktiviert, bis mindestens eine Datei markiert ist.
 :::
 
 ## Übernahmefelder {/* #takeover-fields */}
 | Feld | Zweck |
 | --- | --- |
-| Directory | Zielordner im Dateizentrum. **Root directory** ist die Basis-Ebene. |
+| Directory | Zielordner im Dateizentrum. **Wurzelverzeichnis** ist die Basis-Ebene. |
 | Create folder | Erstellt einen neuen Ordner mit diesem Namen im Wurzelverzeichnis und importiert hinein. |
-| IPTC data | Das Kontrollkästchen **Use for caption, copyright etc. as long yet unset** füllt leere Metadatenfelder aus den IPTC-Daten von Bildern. |
-| Title (attribute), Description, Copyright, Alternative text | Metadaten für die übernommenen Dateien. Ein Satz pro aktivierter Sprache; **Default** ist der Tab der Standardsprache. |
+| IPTC data | Das Kontrollkästchen **Für Beschreibung, Copyright etc. nutzen, solange nicht gesetzt** füllt leere Metadatenfelder aus den IPTC-Daten von Bildern. |
+| Title (attribute), Description, Copyright, Alternative text | Metadaten für die übernommenen Dateien. Ein Satz pro aktivierter Sprache; **Standard** ist der Tab der Standardsprache. |
 | Keywords | Vordefinierte Schlüsselwortkategorien. Eine erforderliche Kategorie benötigt einen ausgewählten Wert. |
 | Additional | Kurze zusätzliche Infozeile für die Dateien. |
 | Tags | Freie Tags. Geben Sie einen Begriff ein und bestätigen Sie mit der Tabulatortaste. |
-| Status | Schalter **Active**, **Public** und **Replace eponymous files** für alle markierten Dateien. |
+| Status | Schalter **Aktiv**, **Öffentlich** und **Ersetze gleichnamige Dateien** für alle markierten Dateien. |
 
 :::note
-**Replace eponymous files** ersetzt aktive Dateien mit demselben Namen im Zielordner und behält ihre Datei-ID und ihren Link, wie beim Formular für den Einzeldatei-Upload.
+**Ersetze gleichnamige Dateien** ersetzt aktive Dateien mit demselben Namen im Zielordner und behält ihre Datei-ID und ihren Link, wie beim Formular für den Einzeldatei-Upload.
 :::
 
 :::note

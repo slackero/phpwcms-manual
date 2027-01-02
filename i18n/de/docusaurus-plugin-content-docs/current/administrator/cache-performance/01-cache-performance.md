@@ -6,12 +6,12 @@ sidebar_position: 1
 
 # Cache und Leistung
 
-phpwcms 2.x rendert jede Seite bei der Anfrage. In der Datenbank gibt es keine Tabelle für Full-Page-Cache und keine Tabelle `phpwcms_cache`. Die Cache-Einstellungen in **System → Configuration** steuern HTTP-Header und Timeouts, nicht gespeicherte Seitenkopien.
+phpwcms 2.x rendert jede Seite bei der Anfrage. In der Datenbank gibt es keine Tabelle für Full-Page-Cache und keine Tabelle `phpwcms_cache`. Die Cache-Einstellungen in **System → Konfiguration** steuern HTTP-Header und Timeouts, nicht gespeicherte Seitenkopien.
 
 ![Die Einstellungsgruppe Cache auf der Seite Configuration](/img/manual/de/cache-performance/01-cache.webp)
 
 ## Cache-Einstellungen {/* #cache-settings */}
-Öffnen Sie **System → Configuration** und klappen Sie **Cache** auf:
+Öffnen Sie **System → Konfiguration** und klappen Sie **Cache** auf:
 
 | Einstellung | Standard | Wirkung |
 | --- | --- | --- |
@@ -25,18 +25,18 @@ Die Ausgabekomprimierung wird nicht von phpwcms behandelt. Der Webserver überni
 ## Daten-Caches {/* #data-caches */}
 | Cache | Ort | Geleert oder neu erstellt |
 | --- | --- | --- |
-| Bild-Cache | Erzeugte Dateien im Bild-Cache-Verzeichnis | **System → Flush image cache**. Neue Größen werden bei der nächsten Anfrage neu erzeugt. |
+| Bild-Cache | Erzeugte Dateien im Bild-Cache-Verzeichnis | **System → Bildcache leeren**. Neue Größen werden bei der nächsten Anfrage neu erzeugt. |
 | Struktur-Meta-Cache | Systemwerte in der Datenbank | Wird beim Seiten-Rendering automatisch neu erstellt. Keine manuelle Aktion nötig. |
 | Sitemap-Cache | Sitemap-Datei im Cache-Ordner des privaten Speichers | Wird nach 12 Stunden neu erstellt oder sofort, wenn Sie die Datei löschen. |
 | Bildkonvertierungs-Cache | Dateien im Bild-Cache-Verzeichnis | Wird mit dem Bild-Cache geleert. |
 
 ## Wartungsaktionen {/* #maintenance-actions */}
-**System → Flush image cache** fragt nach einer Bestätigung und löscht jede erzeugte JPG-, PNG-, GIF-, SVG- und WebP-Datei im Bild-Cache-Verzeichnis. Die Aktion meldet die Anzahl der gelöschten Dateien. Quelldateien im Dateispeicher bleiben unberührt.
+**System → Bildcache leeren** fragt nach einer Bestätigung und löscht jede erzeugte JPG-, PNG-, GIF-, SVG- und WebP-Datei im Bild-Cache-Verzeichnis. Die Aktion meldet die Anzahl der gelöschten Dateien. Quelldateien im Dateispeicher bleiben unberührt.
 
-**System → Remove delete files** fragt nach einer Bestätigung und verarbeitet als gelöscht markierte Dateien. Je nach Einstellung `trash_delete_files` wird jede Datei entweder gelöscht oder in den Löschordner im Dateispeicher verschoben. Leeren Sie den Löschordner manuell.
+**System → Dateien final löschen** fragt nach einer Bestätigung und verarbeitet als gelöscht markierte Dateien. Je nach Einstellung `trash_delete_files` wird jede Datei entweder gelöscht oder in den Löschordner im Dateispeicher verschoben. Leeren Sie den Löschordner manuell.
 
 ## Lazy Loading {/* #lazy-loading */}
-Die Einstellung `lazy_loading` in der Gruppe **Images & media** steuert, wie Bilder und Iframes geladen werden:
+Die Einstellung `lazy_loading` in der Gruppe **Bilder & Medien** steuert, wie Bilder und Iframes geladen werden:
 
 | Wert | Wirkung |
 | --- | --- |

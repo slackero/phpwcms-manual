@@ -6,7 +6,7 @@ sidebar_position: 1
 
 # Admin-Panel
 
-Das Admin-Panel ist der Verwaltungsbereich des phpwcms-Backends. Es ist in Menüs gegliedert. Das Menü **Admin** enthält die Seiten für Benutzer- und Inhaltsverwaltung. Das Menü **Design** enthält die Seiten für Seitenlayout und Templates. Das Menü **System** enthält Wartungsaktionen und den Konfigurationseditor.
+Das Admin-Panel ist der Verwaltungsbereich des phpwcms-Backends. Es ist in Menüs gegliedert. Das Menü **Einstellungen** enthält die Seiten für Benutzer- und Inhaltsverwaltung. Das Menü **Design** enthält die Seiten für Seitenlayout und Templates. Das Menü **System** enthält Wartungsaktionen und den Konfigurationseditor.
 
 Ein Menüeintrag erscheint nur, wenn Ihr Konto über die passende Berechtigung verfügt. Das Menü **System** ist nur für Super-Admins sichtbar.
 
@@ -23,7 +23,7 @@ Ein Menüeintrag erscheint nur, wenn Ihr Konto über die passende Berechtigung v
 | Alias | Erstellen Sie Struktur- und Artikelaliasse neu. |
 | Link & Redirect | Verwalten Sie Link- und Weiterleitungseinträge sowie 404-Weiterleitungen. |
 
-Das Menü **Design** bietet **Page layout**, **Templates**, **Template Translations** und **Custom Content Parts**.
+Das Menü **Design** bietet **Seitenlayout**, **Vorlagen**, **Template-Übersetzungen** und **Custom Content Parts**.
 
 ## System-Menü {/* #system-menu */}
 Das Menü **System** enthält diese Einträge:
@@ -37,25 +37,25 @@ Das Menü **System** enthält diese Einträge:
 | Configuration | Vergleicht die Konfiguration mit dem mitgelieferten Standard und bearbeitet Werte. |
 | phpinfo() | Zeigt PHP-Version, geladene Erweiterungen und Umgebungswerte schreibgeschützt an. |
 
-Verwenden Sie **Repair safe findings** auf der Seite Security Check, um fehlende private Verzeichnisse und Sperrdateien zu erstellen. Die Aktion löscht oder verschiebt niemals Benutzerdaten.
+Verwenden Sie **Sichere Befunde beheben** auf der Seite Security Check, um fehlende private Verzeichnisse und Sperrdateien zu erstellen. Die Aktion löscht oder verschiebt niemals Benutzerdaten.
 
 ## Konfiguration {/* #configuration */}
-**System → Configuration** zeigt die aktuelle Konfiguration neben dem mitgelieferten Standard. Die Seite meldet Änderungen vor dem Schreiben, prüft die Syntax und bewahrt von jedem Schreibvorgang eine Sicherung auf.
+**System → Konfiguration** zeigt die aktuelle Konfiguration neben dem mitgelieferten Standard. Die Seite meldet Änderungen vor dem Schreiben, prüft die Syntax und bewahrt von jedem Schreibvorgang eine Sicherung auf.
 
 ### Wert bearbeiten {/* #edit-a-value */}
-1. Öffnen Sie **System → Configuration**.
+1. Öffnen Sie **System → Konfiguration**.
 2. Klappen Sie die Einstellungsgruppe auf, die den Wert enthält.
 3. Ändern Sie das Feld oder schalten Sie den Schalter um.
-4. Klicken Sie auf **Save values**.
+4. Klicken Sie auf **Werte speichern**.
 
 Die Seite weist das Speichern ab, wenn die Konfiguration seit dem Öffnen von jemand anderem geändert wurde. Laden Sie die Seite neu, prüfen Sie den Vergleich erneut und senden Sie noch einmal ab.
 
 ### Einstellungsvergleich {/* #settings-comparison */}
 | Abschnitt | Aktion |
 | --- | --- |
-| Missing parameters | Listet Einstellungen, die in der Standardkonfiguration vorhanden sind, aber nicht in Ihrer. Klicken Sie auf **Add to conf.inc.php**, um sie einzufügen. |
-| No longer in the default file | Listet Einstellungen, die nur in Ihrer Konfiguration vorhanden sind. Wählen Sie Einträge aus und klicken Sie auf **Remove selected**. |
-| Values | Zeigt alle bearbeitbaren Einstellungen in aufklappbaren Gruppen. Klicken Sie auf **Save values**, um Änderungen zu schreiben. |
+| Missing parameters | Listet Einstellungen, die in der Standardkonfiguration vorhanden sind, aber nicht in Ihrer. Klicken Sie auf **Zu conf.inc.php hinzufügen**, um sie einzufügen. |
+| No longer in the default file | Listet Einstellungen, die nur in Ihrer Konfiguration vorhanden sind. Wählen Sie Einträge aus und klicken Sie auf **Ausgewählte entfernen**. |
+| Values | Zeigt alle bearbeitbaren Einstellungen in aufklappbaren Gruppen. Klicken Sie auf **Werte speichern**, um Änderungen zu schreiben. |
 
 ### Einstellungsgruppen {/* #setting-groups */}
 | Gruppe | Typische Einstellungen |
@@ -85,9 +85,9 @@ Die Seite weist das Speichern ab, wenn die Konfiguration seit dem Öffnen von je
 
 :::note
 - Geheime Felder sind leer, wenn die Seite geladen wird. Lassen Sie ein geheimes Feld leer, um den gespeicherten Wert zu behalten.
-- Wählen Sie **Remove license** und speichern Sie, um den gespeicherten Whitelabel-Lizenzschlüssel zu löschen.
-- Der Abschnitt **Send Test Email** sendet eine Testnachricht über die gespeicherten Mail-Einstellungen. Zwischen Testsendungen gilt eine kurze Wartezeit.
-- **Flush image cache** und **Remove delete files** fragen vor der Ausführung nach einer Bestätigung.
+- Wählen Sie **Lizenz entfernen** und speichern Sie, um den gespeicherten Whitelabel-Lizenzschlüssel zu löschen.
+- Der Abschnitt **Test-E-Mail senden** sendet eine Testnachricht über die gespeicherten Mail-Einstellungen. Zwischen Testsendungen gilt eine kurze Wartezeit.
+- **Bildcache leeren** und **Dateien final löschen** fragen vor der Ausführung nach einer Bestätigung.
 :::
 
 :::tip

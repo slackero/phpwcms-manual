@@ -6,21 +6,21 @@ sidebar_position: 18
 
 # Menu d'articles
 
-Utilisez la partie de contenu **Article menu** pour lister les articles d'un niveau de structure comme un menu simple. Vous pouvez afficher un texte de résumé facultatif sous chaque entrée et marquer l'article actuellement ouvert.
+Utilisez la partie de contenu **Menu d’articles** pour lister les articles d'un niveau de structure comme un menu simple. Vous pouvez afficher un texte de résumé facultatif sous chaque entrée et marquer l'article actuellement ouvert.
 
 ![Formulaire de la partie de contenu Article menu](/img/manual/fr/article-menu/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
-1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.
+1. Ouvrez **Articles** dans le menu principal et choisissez **Centre d’articles**.
 2. Développez le niveau et cliquez sur le bouton crayon de la ligne de l'article.
-3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
-4. Remplissez le formulaire et cliquez sur **Save & close**.
+3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Ajouter un nouvel élément de contenu**.
+4. Remplissez le formulaire et cliquez sur **Enregistrer & fermer**.
 
 ## Champs {/* #fields */}
 | Champ | Rôle |
 | --- | --- |
-| Site level | Choisissez **Current site level** pour lister les articles du niveau où se trouve cette partie de contenu, ou choisissez un autre niveau dans la liste de structure. |
-| Display | Choisissez le format de sortie de la liste : `ul`, `div`, `dl`, `span` ou **Table**. |
+| Site level | Choisissez **Niveau du site actuel** pour lister les articles du niveau où se trouve cette partie de contenu, ou choisissez un autre niveau dans la liste de structure. |
+| Display | Choisissez le format de sortie de la liste : `ul`, `div`, `dl`, `span` ou **Tableau**. |
 | CSS class | Nom d'une classe CSS pour le conteneur de la liste. L'entrée active reçoit le nom de classe suivi de `-active`. |
 | Numbered instead of article titles | Affiche le numéro de position de chaque entrée au lieu de son titre. |
 | Label | Texte facultatif affiché une fois dans la liste avant les entrées. |
@@ -32,13 +32,13 @@ Utilisez la partie de contenu **Article menu** pour lister les articles d'un niv
 | Hide active article in article menu | Exclut de la liste l'article affiché actuellement. |
 
 ## Configurer le menu {/* #configure-the-menu */}
-1. Choisissez le **Site level**. **Current site level** liste les articles du niveau qui contient cette partie de contenu.
-2. Choisissez le format **Display**. Prenez `ul` ou `div` pour un menu simple, `dl` pour des listes de définitions, `span` pour un menu en ligne, ou **Table** pour une mise en page en tableau.
-3. Facultatif : saisissez une **CSS class** pour styler la liste et l'entrée active.
-4. Facultatif : activez **Summary**, puis définissez **Max. Chars** et le texte **[More…] link** pour raccourcir les résumés longs.
-5. Facultatif : saisissez un texte **Label** et **Break** pour séparer les entrées.
-6. Facultatif : activez **Hide active article in article menu** pour garder l'article ouvert hors de la liste.
-7. Cliquez sur **Save & close**.
+1. Choisissez le **Niveau du site**. **Niveau du site actuel** liste les articles du niveau qui contient cette partie de contenu.
+2. Choisissez le format **Montrer**. Prenez `ul` ou `div` pour un menu simple, `dl` pour des listes de définitions, `span` pour un menu en ligne, ou **Tableau** pour une mise en page en tableau.
+3. Facultatif : saisissez une **Classe CSS** pour styler la liste et l'entrée active.
+4. Facultatif : activez **Résumé**, puis définissez **Caractères max.** et le texte **[More…] link** pour raccourcir les résumés longs.
+5. Facultatif : saisissez un texte **Étiquette** et **Séparateur** pour séparer les entrées.
+6. Facultatif : activez **Masquer le lien de l’article actif** pour garder l'article ouvert hors de la liste.
+7. Cliquez sur **Enregistrer & fermer**.
 
 ## Remarques {/* #notes */}
 :::note

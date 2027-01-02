@@ -6,14 +6,14 @@ sidebar_position: 3
 
 # Zamówienia
 
-Karta **Orders** wyświetla wszystkie otwarte zamówienia modułu Shop/Products. Otwórz zamówienie, aby zobaczyć adres klienta, zamówione produkty, sumy, wybraną metodę płatności i oba zapisane e-maile zamówienia. Karta otwiera się jako pierwsza po wybraniu **Modules** > **Shop/Products**.
+Karta **Zamówienia** wyświetla wszystkie otwarte zamówienia modułu Shop/Products. Otwórz zamówienie, aby zobaczyć adres klienta, zamówione produkty, sumy, wybraną metodę płatności i oba zapisane e-maile zamówienia. Karta otwiera się jako pierwsza po wybraniu **Moduły** > **Sklep/Produkty**.
 
 ![Strona Shop/Products z otwartą kartą Orders i pustą listą zamówień](/img/manual/pl/shop-ordering/01-orders.webp)
 
 ## Przeglądanie i obsługa zamówień {/* #view-and-handle-orders */}
-1. Otwórz **Modules** > **Shop/Products**. Karta **Orders** jest aktywna.
+1. Otwórz **Moduły** > **Sklep/Produkty**. Karta **Zamówienia** jest aktywna.
 2. Przeczytaj listę zamówień. Zamówienia są sortowane według daty, od najnowszych.
-3. Kliknij przycisk ołówka w wierszu zamówienia, aby otworzyć **Order details**.
+3. Kliknij przycisk ołówka w wierszu zamówienia, aby otworzyć **Szczegóły zamówienia**.
 4. Sprawdź adres, pozycje zamówienia, sumy i zapisane e-maile.
 5. Użyj przycisków statusu, aby zaktualizować zamówienie.
 
@@ -46,14 +46,14 @@ Użyj przycisków statusu, aby oznaczyć zamówienie:
 | Completed | Zamówienie jest zakończone. |
 | Return | Towar został zwrócony. |
 
-Nowe zamówienie ma status **NEW-ORDER**. Przyciski statusu łączą swoje flagi, więc zamówienie może być jednocześnie opłacone i wysłane. Komunikat **Order status changed.** potwierdza aktualizację.
+Nowe zamówienie ma status **NEW-ORDER**. Przyciski statusu łączą swoje flagi, więc zamówienie może być jednocześnie opłacone i wysłane. Komunikat **Status zamówienia został zaktualizowany.** potwierdza aktualizację.
 
 ## Kroki realizacji zamówienia {/* #checkout-steps */}
-Część treści **Cart / order** przeprowadza przez trzy kroki:
+Część treści **Koszyk / zamówienie** przeprowadza przez trzy kroki:
 
 1. Odwiedzający przegląda koszyk i otwiera realizację zamówienia.
 2. Odwiedzający wypełnia adres do faktury, e-mail, telefon i metodę płatności.
-3. Odwiedzający akceptuje **Terms & conditions** i składa zamówienie.
+3. Odwiedzający akceptuje **Regulamin** i składa zamówienie.
 
 Po pomyślnym złożeniu zamówienia klient widzi potwierdzenie i tworzone są oba e-maile zamówienia. W przypadku błędu klient widzi sekcję błędu z awaryjną opcją e-mail.
 
@@ -62,7 +62,7 @@ Koszyk znajduje się w sesji odwiedzającego. Nie ma widoku w backendzie.
 :::
 
 :::note
-Numer zamówienia jest losowy lub zgodny z **Order number format** ustawionym w części treści koszyka, na przykład `EN%05s`.
+Numer zamówienia jest losowy lub zgodny z **Format numeru zamówienia** ustawionym w części treści koszyka, na przykład `EN%05s`.
 :::
 
 :::note
@@ -70,19 +70,19 @@ Zamknięte i zarchiwizowane zamówienia nie pojawiają się na liście.
 :::
 
 :::note
-Stany magazynowe maleją po pomyślnym zamówieniu, chyba że w preferencjach aktywne jest **do NOT reduce inventory on order**.
+Stany magazynowe maleją po pomyślnym zamówieniu, chyba że w preferencjach aktywne jest **NIE zmniejszaj stanu po zamówieniu**.
 :::
 
 :::note
-Koszty wysyłki, rabaty i dopłata za niską wartość zamówienia pochodzą z karty **Preferences**.
+Koszty wysyłki, rabaty i dopłata za niską wartość zamówienia pochodzą z karty **Preferencje**.
 :::
 
 :::note
-Realizacja zamówienia oferuje wszystkie metody płatności włączone na karcie **Preferences**. Domyślnie włączone są wszystkie sześć: **PayPal**, **Credit card**, **Advance payment**, **Cash on delivery**, **On account** i **Cash**. Moduł nie ma bramki płatności.
+Realizacja zamówienia oferuje wszystkie metody płatności włączone na karcie **Preferencje**. Domyślnie włączone są wszystkie sześć: **PayPal**, **Karta kredytowa**, **Płatnořć z góry**, **Płatnořć przy odbiorze**, **Faktura** i **Gotówka**. Moduł nie ma bramki płatności.
 :::
 
 :::note
-E-maile zamówienia używają tematów ustawionych w szablonie sklepu i są wysyłane z adresu **Email sender (From)** w preferencjach.
+E-maile zamówienia używają tematów ustawionych w szablonie sklepu i są wysyłane z adresu **E-mail nadawcy (Od)** w preferencjach.
 :::
 
 ## Następne kroki {/* #next-steps */}

@@ -6,33 +6,33 @@ sidebar_position: 22
 
 # RSS-Feed
 
-Verwenden Sie den Content Part **RSS feed**, um einen externen RSS- oder Atom-Feed zu laden und Feed-Titel, Beschreibung und seine Einträge anzuzeigen. Der Content Part bleibt leer, wenn der Feed nicht gelesen werden kann.
+Verwenden Sie den Content Part **RSS Feed**, um einen externen RSS- oder Atom-Feed zu laden und Feed-Titel, Beschreibung und seine Einträge anzuzeigen. Der Content Part bleibt leer, wenn der Feed nicht gelesen werden kann.
 
 ![Das Formular des Content Parts RSS feed](/img/manual/de/rss-feed/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
-1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.
+1. Öffnen Sie **Artikelverwaltung** im Hauptmenü und wählen Sie **Artikelübersicht**.
 2. Klappen Sie die Ebene auf und klicken Sie auf die Stift-Schaltfläche in der Artikelzeile.
-3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
-4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
+3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Neuen Inhaltsabschnitt hinzufügen**.
+4. Füllen Sie das Formular aus und klicken Sie auf **Sichern**.
 
 ## Felder {/* #fields */}
 | Feld | Zweck |
 | --- | --- |
-| Template | Layout für die Feed-Informationen und die Eintragsliste. **Default** verwendet das Template des aktiven Template-Sets. |
+| Template | Layout für die Feed-Informationen und die Eintragsliste. **Standard** verwendet das Template des aktiven Template-Sets. |
 | RSS url | Webadresse des zu importierenden Feeds. Ohne URL zeigt der Content Part nichts an. |
 | Items | Maximale Anzahl anzuzeigender Feed-Einträge. Lassen Sie das Feld leer, um alle Einträge anzuzeigen, oder setzen Sie einen Wert für **Max.**. |
-| Source Content-type | Zeichensatz des Feeds, verwendet, wenn der Feed keinen angibt. **Automatic** ist die Standardeinstellung. |
-| Cache | Lassen Sie **Off** deaktiviert, um den abgerufenen Feed zur Wiederverwendung zu speichern. Aktivieren Sie **Off**, um den Feed bei jeder Anfrage abzurufen. |
-| Timeout | Wie lange der gecachte Feed gültig bleibt, von **Minute** bis **Month**. Der Standardwert ist eine Stunde. Das Auswählen eines Werts aktiviert das Caching wieder. |
+| Source Content-type | Zeichensatz des Feeds, verwendet, wenn der Feed keinen angibt. **Automatisch** ist die Standardeinstellung. |
+| Cache | Lassen Sie **Aus** deaktiviert, um den abgerufenen Feed zur Wiederverwendung zu speichern. Aktivieren Sie **Aus**, um den Feed bei jeder Anfrage abzurufen. |
+| Timeout | Wie lange der gecachte Feed gültig bleibt, von **Minute** bis **Monat**. Der Standardwert ist eine Stunde. Das Auswählen eines Werts aktiviert das Caching wieder. |
 
 ## Feed konfigurieren {/* #configure-the-feed */}
-1. Wählen Sie das **Template** für die Feed-Informationen und die Eintragsliste. Lassen Sie **Default** stehen, um das Template des aktiven Template-Sets zu verwenden.
-2. Geben Sie die **RSS url** des Feeds ein, zum Beispiel `https://example.com/feed.xml`.
-3. Optional: Geben Sie die maximale Anzahl **Items** ein. Lassen Sie das Feld leer, um alle Einträge anzuzeigen.
-4. Optional: Wählen Sie den Zeichensatz **Source Content-type**, wenn der Feed keinen angibt. Lassen Sie **Automatic** stehen, wenn Sie unsicher sind.
-5. Lassen Sie das Kontrollkästchen **Cache** deaktiviert, um abgerufene Einträge wiederzuverwenden. Geben Sie einen **Timeout** für den Cache ein oder aktivieren Sie **Off**, um den Feed bei jeder Anfrage abzurufen.
-6. Klicken Sie auf **Save & close**.
+1. Wählen Sie das **Vorlage** für die Feed-Informationen und die Eintragsliste. Lassen Sie **Standard** stehen, um das Template des aktiven Template-Sets zu verwenden.
+2. Geben Sie die **RSS URL** des Feeds ein, zum Beispiel `https://example.com/feed.xml`.
+3. Optional: Geben Sie die maximale Anzahl **Einträge** ein. Lassen Sie das Feld leer, um alle Einträge anzuzeigen.
+4. Optional: Wählen Sie den Zeichensatz **Source Content-type**, wenn der Feed keinen angibt. Lassen Sie **Automatisch** stehen, wenn Sie unsicher sind.
+5. Lassen Sie das Kontrollkästchen **Cache** deaktiviert, um abgerufene Einträge wiederzuverwenden. Geben Sie einen **Verfallszeit** für den Cache ein oder aktivieren Sie **Aus**, um den Feed bei jeder Anfrage abzurufen.
+6. Klicken Sie auf **Sichern**.
 
 ## Hinweise {/* #notes */}
 :::note
@@ -44,7 +44,7 @@ HTML-Tags in Feed-Titeln, Beschreibungen und Eintragsinhalten werden vor der Aus
 :::
 
 :::note
-Das Auswählen eines Cache-Timeouts deaktiviert das Kontrollkästchen **Off** automatisch; Sie müssen nicht beide Felder ändern.
+Das Auswählen eines Cache-Timeouts deaktiviert das Kontrollkästchen **Aus** automatisch; Sie müssen nicht beide Felder ändern.
 :::
 
 :::note
@@ -68,7 +68,7 @@ Der Content Part zeigt Feed-Titel, Beschreibung und ein Feed-Bild oben an, wenn 
 :::
 
 :::warning
-Ein Feed, der nicht erreichbar oder nicht lesbar ist, zeigt nichts auf der Seite an. Prüfen Sie die **RSS url** in einem Browser, wenn der Content Part leer bleibt.
+Ein Feed, der nicht erreichbar oder nicht lesbar ist, zeigt nichts auf der Seite an. Prüfen Sie die **RSS URL** in einem Browser, wenn der Content Part leer bleibt.
 :::
 
 ## Siehe auch {/* #see-also */}

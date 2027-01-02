@@ -6,12 +6,12 @@ sidebar_position: 1
 
 # Bildverarbeitung
 
-phpwcms erzeugt verkleinerte und zugeschnittene Bilder bei Bedarf aus den hochgeladenen Originalen. Grafik-Engine und Ausgabequalität sind Konfigurationseinstellungen. Bearbeiten Sie sie in **System → Configuration** in der Gruppe **Images & media**.
+phpwcms erzeugt verkleinerte und zugeschnittene Bilder bei Bedarf aus den hochgeladenen Originalen. Grafik-Engine und Ausgabequalität sind Konfigurationseinstellungen. Bearbeiten Sie sie in **System → Konfiguration** in der Gruppe **Bilder & Medien**.
 
 ![Die Einstellungsgruppe Images & media auf der Seite Configuration](/img/manual/de/image-processing/01-images-media.webp)
 
 ## Grundeinstellungen {/* #core-settings */}
-Öffnen Sie **System → Configuration** und klappen Sie **Images & media** auf:
+Öffnen Sie **System → Konfiguration** und klappen Sie **Bilder & Medien** auf:
 
 | Einstellung | Standard | Wirkung |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ phpwcms erzeugt verkleinerte und zugeschnittene Bilder bei Bedarf aus den hochge
 | `imgext_disabled` | leer | Kommagetrennte Bildtypen, die von der Verarbeitung ausgeschlossen werden, zum Beispiel `pdf,ps`. |
 | `multimedia_ext` | Liste | Kommagetrennte Datei-Erweiterungen, die der Dateibrowser als Multimedia-Einträge behandelt. |
 
-Ändern Sie die Werte und klicken Sie auf **Save values**.
+Ändern Sie die Werte und klicken Sie auf **Werte speichern**.
 
 ## Grafik-Engines {/* #graphics-engines */}
 | Engine | Voraussetzung | Hinweise |
@@ -48,15 +48,15 @@ Imagick wird am meisten empfohlen, danach folgen ImageMagick, GraphicsMagick und
 Fügen Sie eine Erweiterung zu `imgext_disabled` hinzu, wenn diese Quelltypen nicht als Bilder verarbeitet werden sollen.
 
 ## Neue Bildeinstellungen übernehmen {/* #apply-new-image-settings */}
-1. Öffnen Sie **System → Configuration** und ändern Sie die Werte unter **Images & media**.
-2. Klicken Sie auf **Save values**.
-3. Öffnen Sie **System → Flush image cache**.
+1. Öffnen Sie **System → Konfiguration** und ändern Sie die Werte unter **Bilder & Medien**.
+2. Klicken Sie auf **Werte speichern**.
+3. Öffnen Sie **System → Bildcache leeren**.
 4. Bestätigen Sie den Dialog.
 
 Das Leeren löscht nur erzeugte verkleinerte und zugeschnittene Dateien. Hochgeladene Originale bleiben im Dateispeicher. Neue Größen werden bei der nächsten Anfrage erzeugt.
 
 ## Bildaliasse {/* #image-aliases */}
-**Admin → Pictures Alias** listet Bilddateien ohne Alias auf. Verwenden Sie es, um Aliasse in Stapeln aus den Dateinamen zu erzeugen, optional mit einem Präfix. Aliasse bleiben pro Datei im Dateizentrum bearbeitbar.
+**Einstellungen → Bilder Alias** listet Bilddateien ohne Alias auf. Verwenden Sie es, um Aliasse in Stapeln aus den Dateinamen zu erzeugen, optional mit einem Präfix. Aliasse bleiben pro Datei im Dateizentrum bearbeitbar.
 
 :::note
 - Das PHP-Speicherlimit beeinflusst die Skalierung mit GD2. Erhöhen Sie es, wenn große Bilder nicht verarbeitet werden können.

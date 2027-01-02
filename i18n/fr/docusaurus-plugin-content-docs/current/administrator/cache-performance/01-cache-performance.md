@@ -6,12 +6,12 @@ sidebar_position: 1
 
 # Cache et performances
 
-phpwcms 2.x rend chaque page à la requête. Il n'existe pas de table de cache de pages complètes dans la base de données, ni de table `phpwcms_cache`. Les paramètres de cache de **System → Configuration** pilotent les en-têtes HTTP et les délais d'expiration, pas des copies de pages stockées.
+phpwcms 2.x rend chaque page à la requête. Il n'existe pas de table de cache de pages complètes dans la base de données, ni de table `phpwcms_cache`. Les paramètres de cache de **Système → Configuration** pilotent les en-têtes HTTP et les délais d'expiration, pas des copies de pages stockées.
 
 ![Le groupe de paramètres Cache sur la page Configuration](/img/manual/fr/cache-performance/01-cache.webp)
 
 ## Paramètres de cache {/* #cache-settings */}
-Ouvrez **System → Configuration** et développez **Cache** :
+Ouvrez **Système → Configuration** et développez **Cache** :
 
 | Paramètre | Valeur par défaut | Effet |
 | --- | --- | --- |
@@ -25,18 +25,18 @@ La compression de la sortie n'est pas gérée par phpwcms. Le serveur web se cha
 ## Caches de données {/* #data-caches */}
 | Cache | Emplacement | Vidé ou reconstruit |
 | --- | --- | --- |
-| Cache d'images | Fichiers générés dans le répertoire du cache d'images | **System → Flush image cache**. Les nouvelles tailles sont régénérées à la requête suivante. |
+| Cache d'images | Fichiers générés dans le répertoire du cache d'images | **Système → Vider le cache des images**. Les nouvelles tailles sont régénérées à la requête suivante. |
 | Cache des métadonnées de structure | Valeurs système de la base de données | Reconstruit automatiquement lors du rendu de la page. Aucune action manuelle n'est nécessaire. |
 | Cache du sitemap | Fichier sitemap dans le dossier de cache privé du stockage | Reconstruit après 12 heures, ou immédiatement lorsque vous supprimez le fichier. |
 | Cache de conversion d'images | Fichiers dans le répertoire du cache d'images | Vidé avec le cache d'images. |
 
 ## Actions de maintenance {/* #maintenance-actions */}
-**System → Flush image cache** demande une confirmation et supprime tous les fichiers JPG, PNG, GIF, SVG et WebP générés dans le répertoire du cache d'images. Il indique le nombre de fichiers supprimés. Les fichiers sources du stockage restent intacts.
+**Système → Vider le cache des images** demande une confirmation et supprime tous les fichiers JPG, PNG, GIF, SVG et WebP générés dans le répertoire du cache d'images. Il indique le nombre de fichiers supprimés. Les fichiers sources du stockage restent intacts.
 
-**System → Remove delete files** demande une confirmation et traite les fichiers marqués comme supprimés. Selon le paramètre `trash_delete_files`, chaque fichier est supprimé ou déplacé vers le dossier de suppression du stockage. Videz le dossier de suppression manuellement.
+**Système → Supprimer les fichiers effacés** demande une confirmation et traite les fichiers marqués comme supprimés. Selon le paramètre `trash_delete_files`, chaque fichier est supprimé ou déplacé vers le dossier de suppression du stockage. Videz le dossier de suppression manuellement.
 
 ## Chargement différé {/* #lazy-loading */}
-Le paramètre `lazy_loading` du groupe **Images & media** contrôle le chargement des images et des iframes :
+Le paramètre `lazy_loading` du groupe **Images et médias** contrôle le chargement des images et des iframes :
 
 | Valeur | Effet |
 | --- | --- |

@@ -6,22 +6,22 @@ sidebar_position: 1
 
 # E-Mail-Templates
 
-phpwcms sendet transaktionale E-Mails wie Passwortzurücksetzungen, Kontobenachrichtigungen und Sicherheitswarnungen. **Admin → Email Templates** listet jede System-E-Mail pro Sprache auf und ermöglicht Ihnen, Betreff, HTML-Inhalt und Klartext-Rückfall zu überschreiben.
+phpwcms sendet transaktionale E-Mails wie Passwortzurücksetzungen, Kontobenachrichtigungen und Sicherheitswarnungen. **Einstellungen → E-Mail-Vorlagen** listet jede System-E-Mail pro Sprache auf und ermöglicht Ihnen, Betreff, HTML-Inhalt und Klartext-Rückfall zu überschreiben.
 
 ![Die Liste Email Templates mit Template-Zeilen, Betreff und Status](/img/manual/de/email-templates/01-list.webp)
 
 ## Bevor Sie beginnen {/* #before-you-start */}
-- Sie sind mit einem Konto angemeldet, das die Berechtigung **Email Templates** besitzt. Siehe [Benutzer und Benutzergruppen](../users-usergroups/01-users-and-usergroups.md).
-- Der Mail-Transport funktioniert. Die Karte **Send Test Email** sendet über die gespeicherten Mail-Einstellungen aus **System → Configuration**, Gruppe **Email**.
+- Sie sind mit einem Konto angemeldet, das die Berechtigung **E-Mail-Vorlagen** besitzt. Siehe [Benutzer und Benutzergruppen](../users-usergroups/01-users-and-usergroups.md).
+- Der Mail-Transport funktioniert. Die Karte **Test-E-Mail senden** sendet über die gespeicherten Mail-Einstellungen aus **System → Konfiguration**, Gruppe **E-Mail**.
 
 ## Listenseite {/* #list-page */}
-Wählen Sie mit dem Drop-down **Backend language** oberhalb der Liste die Sprache, deren Templates Sie bearbeiten. Jedes Template erscheint mit Name, Schlüssel, Betreff und einer Statuskennzeichnung:
+Wählen Sie mit dem Drop-down **Backend-Sprache** oberhalb der Liste die Sprache, deren Templates Sie bearbeiten. Jedes Template erscheint mit Name, Schlüssel, Betreff und einer Statuskennzeichnung:
 
 | Status | Bedeutung |
 | --- | --- |
-| **Default** | Es ist keine angepasste Version gespeichert. Der mitgelieferte Inhalt wird verwendet |
-| **Customized** | Eine angepasste Version ist gespeichert und aktiviert |
-| **Inactive** | Eine angepasste Version ist gespeichert, aber deaktiviert. Der mitgelieferte Inhalt wird verwendet |
+| **Standard** | Es ist keine angepasste Version gespeichert. Der mitgelieferte Inhalt wird verwendet |
+| **Angepasst** | Eine angepasste Version ist gespeichert und aktiviert |
+| **Inaktiv** | Eine angepasste Version ist gespeichert, aber deaktiviert. Der mitgelieferte Inhalt wird verwendet |
 
 ## Templates {/* #templates */}
 | Template | Wird gesendet, wenn |
@@ -41,13 +41,13 @@ Wählen Sie mit dem Drop-down **Backend language** oberhalb der Liste die Sprach
 ![Bearbeiten des Templates Password Reset Request mit Platzhaltern und HTML-Tab](/img/manual/de/email-templates/02-edit.webp)
 
 1. Klicken Sie auf die Stift-Schaltfläche in einer Template-Zeile.
-2. Ändern Sie den **Subject**.
+2. Ändern Sie den **Betreff**.
 3. Bearbeiten Sie den Tab **HTML Content**. Das HTML-Markup wird automatisch in das Master-Layout eingebettet, sodass das Template nur den Nachrichtentext enthält.
 4. Optional: Bearbeiten Sie den Tab **Plain Text Content**. Er enthält den Klartext-Rückfall für Clients, die kein HTML anzeigen.
-5. Lassen Sie **Active** eingeschaltet (Bezeichnung: **Use this customized version when sending emails**), um die angepasste Version zu verwenden. Schalten Sie es aus, um die Anpassung gespeichert zu lassen und die mitgelieferte Version zu senden.
-6. Klicken Sie auf **Save**, um im Formular zu bleiben, oder auf **Save & close**, um zur Liste zurückzukehren. **Back to Overview** kehrt ohne Speichern zur Liste zurück.
+5. Lassen Sie **Aktiv** eingeschaltet (Bezeichnung: **Angepasste Version beim E-Mail-Versand verwenden**), um die angepasste Version zu verwenden. Schalten Sie es aus, um die Anpassung gespeichert zu lassen und die mitgelieferte Version zu senden.
+6. Klicken Sie auf **Speichern**, um im Formular zu bleiben, oder auf **Sichern**, um zur Liste zurückzukehren. **Zurück zur Übersicht** kehrt ohne Speichern zur Liste zurück.
 
-Beginnen Sie mit der mitgelieferten Version: Klicken Sie im Bearbeitungsformular auf **Reset to Default**, um die angepasste Kopie für diese Sprache und dieses Template zu löschen. Die Liste zeigt das Template danach wieder als **Default** an.
+Beginnen Sie mit der mitgelieferten Version: Klicken Sie im Bearbeitungsformular auf **Auf Standard zurücksetzen**, um die angepasste Kopie für diese Sprache und dieses Template zu löschen. Die Liste zeigt das Template danach wieder als **Standard** an.
 
 :::note
 Das Template **Master Email Layout** enthält das gesamte HTML-Dokument. Behalten Sie `{CONTENT}` für die innere Nachricht, `{HEADER}` und `{FOOTER}` für die Branding-Blöcke und `{TITLE}` für die Überschrift bei. Die Header- und Footer-Templates werden in diese beiden Blöcke gerendert.
@@ -58,7 +58,7 @@ Ein angepasstes Template wird pro Template und Sprache gespeichert. Das Ändern 
 :::
 
 ## Platzhalter {/* #placeholders */}
-Die Karte **Available Placeholders** listet die Variablen auf, die dieses Template unterstützt. Klicken Sie auf eine Kennzeichnung, um sie an der Cursorposition des aktiven Editors einzufügen. phpwcms ersetzt Platzhalter beim Rendern der E-Mail.
+Die Karte **Verfügbare Platzhalter** listet die Variablen auf, die dieses Template unterstützt. Klicken Sie auf eine Kennzeichnung, um sie an der Cursorposition des aktiven Editors einzufügen. phpwcms ersetzt Platzhalter beim Rendern der E-Mail.
 
 | Platzhalter | Wert |
 | --- | --- |
@@ -93,8 +93,8 @@ Behalten Sie einen `{RESET_LINK}`- oder `{LOGIN_PAGE}`-Link in Konto-E-Mails, di
 
 ## Test-E-Mail senden {/* #send-a-test-email */}
 1. Öffnen Sie das Bearbeitungsformular des Templates.
-2. Geben Sie in der Karte **Send Test Email** eine **Recipient Email** ein. Das Feld ist mit der Adresse des angemeldeten Kontos vorbelegt.
-3. Klicken Sie auf **Send Test Email**.
+2. Geben Sie in der Karte **Test-E-Mail senden** eine **Recipient Email** ein. Das Feld ist mit der Adresse des angemeldeten Kontos vorbelegt.
+3. Klicken Sie auf **Test-E-Mail senden**.
 
 phpwcms rendert das Template mit Beispielwerten und sendet es als `[TEST] <subject>` über den konfigurierten Mail-Transport. Für das Master-Layout sowie die Header- und Footer-Komponenten verwendet der Test Beispielinhalte. Prüfen Sie Mailpit oder Ihr Postfach, um Design und Formatierung zu überprüfen, bevor Redakteure die echte Nachricht erhalten.
 

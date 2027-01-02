@@ -123,7 +123,7 @@ L'archiviazione privata si trova fuori dal document root in modo che file tempor
 1. Elimina l'intera directory `setup` dal server oppure blocca l'accesso a livello di web server. L'ultima pagina della procedura guidata te lo ricorda.
 2. Conferma che `include/config/conf.inc.php` non sia leggibile dal browser. Le regole server fornite lo bloccano; apri l'URL una volta per controllare.
 3. Apri `https://<your-site>/login.php` e accedi con l'account amministratore che hai creato.
-4. Esegui **System → Security Check** e correggi eventuali risultati sicuri offerti.
+4. Esegui **Sistema → Controllo di sicurezza** e correggi eventuali risultati sicuri offerti.
 5. Prosegui con [Accedere al backend](02-login.md) e il [Tour del backend](03-backend-tour.md).
 
 :::warning

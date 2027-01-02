@@ -42,7 +42,7 @@ Le cookie remember-me est lu avant l'assemblage de la page, une connexion mémor
 
 ## Partie de contenu Connexion frontend {/* #frontend-login-content-part */}
 
-La partie de contenu intégrée **Frontend login** rend le formulaire de connexion standard depuis son modèle. Elle utilise les sections de modèle `LOGIN_FORM` (formulaire déconnecté) et `LOGIN_IS` (état connecté) plus les sections de profil et de rappel, et remplit :
+La partie de contenu intégrée **Connexion frontend** rend le formulaire de connexion standard depuis son modèle. Elle utilise les sections de modèle `LOGIN_FORM` (formulaire déconnecté) et `LOGIN_IS` (état connecté) plus les sections de profil et de rappel, et remplit :
 
 | Champ | Valeur |
 | ----- | ----- |

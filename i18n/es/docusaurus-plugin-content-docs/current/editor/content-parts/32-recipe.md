@@ -6,16 +6,16 @@ sidebar_position: 32
 
 # Receta
 
-Usa la parte de contenido **Recipe** para almacenar una receta con ingredientes, tiempos, nutrición, dificultad y pasos de preparación. Usa las palabras clave y los campos para filtrar o enumerar recetas.
+Usa la parte de contenido **Receta** para almacenar una receta con ingredientes, tiempos, nutrición, dificultad y pasos de preparación. Usa las palabras clave y los campos para filtrar o enumerar recetas.
 
 ![Ajustes de receta en el editor de artículos](/img/manual/es/recipe/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 
-1. Abre **Articles** en el menú principal y elige **Article center**.
+1. Abre **Artículos** en el menú principal y elige **Centro de artículos**.
 2. Despliega el nivel y haz clic en el botón de lápiz de la fila del artículo.
-3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
-4. Rellena el formulario y haz clic en **Save & close**.
+3. Elige el tipo de contenido en la lista desplegable y haz clic en **Añadir nueva parte de contenido**.
+4. Rellena el formulario y haz clic en **Guardar & cerrar**.
 
 ## Campos {/* #fields */}
 
@@ -24,8 +24,8 @@ Usa la parte de contenido **Recipe** para almacenar una receta con ingredientes,
 | Keywords | Palabras clave separadas por comas para categorías y filtros. Reutiliza palabras clave de recetas anteriores con el selector de palabras clave. |
 | Template | Layout de la receta. |
 | Zutaten (Ingredients) | Líneas de ingredientes. Una línea que empieza por `*` inicia un encabezado de grupo. Un `\|` separa la cantidad y el ingrediente. |
-| Zuber.Zeit (Preparation time) | Tiempo de preparación en minutos, más texto **Addition** opcional. |
-| Nährwert (Nutritional value) | Valor energético en kJ, más texto **Addition** opcional. |
+| Zuber.Zeit (Preparation time) | Tiempo de preparación en minutos, más texto **Adicional** opcional. |
+| Nährwert (Nutritional value) | Valor energético en kJ, más texto **Adicional** opcional. |
 | Schwierigkeit (Difficulty) | Dificultad de 1 a 5. |
 | Zubereitung (Preparation) | Instrucciones paso a paso en el editor de texto enriquecido. |
 

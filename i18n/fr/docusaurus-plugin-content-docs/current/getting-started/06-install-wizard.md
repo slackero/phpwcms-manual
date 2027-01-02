@@ -113,7 +113,7 @@ Cliquez sur **Save & Continue**.
 ![Les paramètres d'URL du site, de fuseau horaire et de transport du courrier](/img/manual/install/07-site-email.webp)
 
 :::note
-La plupart des problèmes d'envoi proviennent du transport du courrier. En cas de doute, laissez `PHP mail()` sélectionné et passez ultérieurement à SMTP dans **System → Configuration**, sous **Email**. La page de configuration comporte une action **Send Test Email**.
+La plupart des problèmes d'envoi proviennent du transport du courrier. En cas de doute, laissez `PHP mail()` sélectionné et passez ultérieurement à SMTP dans **Système → Configuration**, sous **Email**. La page de configuration comporte une action **Envoyer un e-mail de test**.
 :::
 
 ## 6. Chemins internes et stockage {/* #6-internal-paths-and-storage */}

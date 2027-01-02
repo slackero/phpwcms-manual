@@ -12,7 +12,7 @@ Krótkie przepisy, które przyspieszają codzienną pracę z treścią: linkowan
 Każda część treści może mieć kotwicę. Linki do konkretnego akapitu działają wtedy również z innych stron.
 
 1. Otwórz artykuł i edytuj część treści.
-2. Zaznacz **Anchor** w ustawieniach części treści i zapisz.
+2. Zaznacz **Kotwica** w ustawieniach części treści i zapisz.
 3. Część treści renderuje teraz element kotwicy z id `cpid<ID>`, na przykład `cpid123`. Lista części treści pokazuje pasujący cel kotwicy w podpowiedzi.
 
 Linkuj do niej za pomocą aliasu strony, po którym następuje kotwica:
@@ -29,7 +29,7 @@ Nazwy kotwic są pisane małymi literami (`cpid123`, nie `CPID123`). Najedź kur
 ## Paginacja części treści {/* #paginate-content-parts */}
 Długie artykuły mogą dzielić swoje części treści na strony.
 
-1. Otwórz ustawienia artykułu i zaznacz **Paginate content parts**.
+1. Otwórz ustawienia artykułu i zaznacz **Paginuj elementy zawartości**.
 2. Dodaj tagi paginacji do szablonu podsumowania artykułu (zapasowy szablon aktywnego zestawu szablonów, niestandardowy szablon podsumowania lub wariant paginacji). Minimalna wersja:
 
 ```html
@@ -96,15 +96,15 @@ Strona startowa to poziom **Home** w drzewie struktury. Jej alias, szablon i art
 ## Formularze z przekierowaniem i e-maile z użytecznym tematem {/* #forms-that-redirect-and-mails-with-a-useful-subject */}
 [Część treści Formularz](../editor/content-parts/25-form.md) obsługuje typowe przypadki bez kodu:
 
-- **On success** i **On error** mogą wyświetlać tekst, HTML lub przekierowywać na adres URL.
-- Ochrona przed spamem to typ pola: **Captcha code**, **Captcha image**, **Math spam protect** lub reCAPTCHA. Użyj jednego pola ochrony na formularz.
+- **Przy sukcesie** i **Przy błędzie** mogą wyświetlać tekst, HTML lub przekierowywać na adres URL.
+- Ochrona przed spamem to typ pola: **Kod captcha**, **Obraz captcha**, **Ochrona spamowa** lub reCAPTCHA. Użyj jednego pola ochrony na formularz.
 - Form tracking rejestruje nadawcę, czas i czas trwania do kontroli antybotowych; wyłącz go dla formularza, gdy go nie używasz.
 
 Aby utworzyć temat wiadomości na podstawie tytułu strony, dodaj ukryte pole o wartości `[%GLOBAL_FORM_SUBJECT%]` i aktywuj dostarczony przykładowy skrypt `email_subject.php` opisany na stronie [Przepisy skryptów frontendu](frontend-scripts.md).
 
 ## Treść wielojęzyczna {/* #multilingual-content */}
 - Nadaj każdemu językowi własne drzewo struktury lub użyj pola języka na poziomach i artykułach, a następnie połącz tłumaczenia w karcie języka. Zobacz [Języki](../editor/languages/01-languages.md).
-- Teksty szablonów przełączają się blokami `[LANG:de]…[/LANG:de]`. Powtarzające się etykiety, takie jak teksty przycisków, stają się tokenami `@@Edit@@` i są tłumaczone w **Design → Template Translations**.
+- Teksty szablonów przełączają się blokami `[LANG:de]…[/LANG:de]`. Powtarzające się etykiety, takie jak teksty przycisków, stają się tokenami `@@Edit@@` i są tłumaczone w **Wygląd → T\u0142umaczenia szablonów**.
 - Odwiedzający wybierają język frontendu za pomocą `?lang=de` w dowolnym adresie URL lub przez menu przełączania języka.
 
 ## Czego się nauczyłeś {/* #what-you-learned */}

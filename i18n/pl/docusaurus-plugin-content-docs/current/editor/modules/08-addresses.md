@@ -6,24 +6,24 @@ sidebar_position: 8
 
 # Adresy
 
-Moduł Adresy zarządza rekordami firm i kontaktów w backendzie. Publiczne, aktywne rekordy pojawiają się w filtrowanym lokalizatorze adresów na frontendzie. Otwórz **Modules** w menu głównym i wybierz **phpwcms Addresses**.
+Moduł Adresy zarządza rekordami firm i kontaktów w backendzie. Publiczne, aktywne rekordy pojawiają się w filtrowanym lokalizatorze adresów na frontendzie. Otwórz **Moduły** w menu głównym i wybierz **phpwcms Adresy**.
 
 ![Zarządzanie adresami phpwcms z przyciskiem Add entry, filtrem kraju i listą adresów](/img/manual/pl/addresses/01-addresses.webp)
 
 ## Dodawanie adresu {/* #add-an-address */}
-1. Otwórz **Modules** > **phpwcms Addresses**.
-2. Kliknij **Add entry**.
-3. Wypełnij **Company** lub **Name**. Firma lub nazwisko jest wymagane.
+1. Otwórz **Moduły** > **phpwcms Adresy**.
+2. Kliknij **Dodaj wpis**.
+3. Wypełnij **Firma** lub **Nazwa**. Firma lub nazwisko jest wymagane.
 4. Wpisz adres pocztowy i dane kontaktowe.
-5. Wybierz **Country** i w razie potrzeby kraje w **Also for**.
-6. Włącz **Public**, aby wyświetlić wpis w lokalizatorze frontendu.
-7. Pozostaw włączone **Active** i zapisz wpis.
+5. Wybierz **Kraj** i w razie potrzeby kraje w **Równieą dla**.
+6. Włącz **Publiczne**, aby wyświetlić wpis w lokalizatorze frontendu.
+7. Pozostaw włączone **Aktywny** i zapisz wpis.
 
 ## Widok listy {/* #list-view */}
-Nagłówek strony to **phpwcms address management**. Lista pokazuje **Company/Name**, **City**, **C**, **S** i **Actions**.
+Nagłówek strony to **phpwcms Zarządzanie adresami**. Lista pokazuje **Company/Name**, **Miejscowość**, **C**, **S** i **Akcje**.
 
 - Wpisz w polu wyszukiwania, aby filtrować według imienia, nazwiska, firmy, miasta, kodu pocztowego, ulicy, dodatku lub adresu e-mail.
-- Wybierz kraj w filtrze **- Country -**, aby ograniczyć listę.
+- Wybierz kraj w filtrze **Kraj**, aby ograniczyć listę.
 - Użyj przycisków statusu, aby przełączać między aktywnymi i nieaktywnymi wpisami.
 - Wybierz liczbę wierszy na stronę w selektorze listy.
 - Użyj akcji, aby edytować, zweryfikować lub usunąć wpis.
@@ -32,7 +32,7 @@ Nagłówek strony to **phpwcms address management**. Lista pokazuje **Company/Na
 | Pole | Przeznaczenie |
 | --- | --- |
 | Representation office | Oznacza wpis jako biuro reprezentacyjne. |
-| Company | Nazwa firmy. Firma lub **Name** jest wymagana. |
+| Company | Nazwa firmy. Firma lub **Nazwa** jest wymagana. |
 | Location | Nazwa lokalizacji wpisu. |
 | Title / Forename / Name | Pola osoby. |
 | Street / Addition / City / Zip code / Region | Adres pocztowy. |
@@ -55,18 +55,18 @@ Nagłówek strony to **phpwcms address management**. Lista pokazuje **Company/Na
 2. Dodaj placeholder `{PHPWCMS-ADDRESS-LOCATOR}` do tekstu artykułu lub szablonu.
 3. Zapisz i opublikuj artykuł.
 
-Lokalizator pokazuje tylko rekordy z włączonymi **Public** i **Active**. Odwiedzający mogą filtrować według kontynentu, kraju, miasta, kodu pocztowego i dowolnego tekstu. Każda karta pokazuje dane kontaktowe, a opcjonalne osoby kontaktowe i załączone pliki rozwijają się wewnątrz karty.
+Lokalizator pokazuje tylko rekordy z włączonymi **Publiczne** i **Aktywny**. Odwiedzający mogą filtrować według kontynentu, kraju, miasta, kodu pocztowego i dowolnego tekstu. Każda karta pokazuje dane kontaktowe, a opcjonalne osoby kontaktowe i załączone pliki rozwijają się wewnątrz karty.
 
 :::note
 Układ lokalizatora jest stały i zgodny ze stylami Bootstrap witryny. Nie ma wyboru szablonu.
 :::
 
 :::note
-Wpisy są uporządkowane według **Sort**, kodu pocztowego i firmy.
+Wpisy są uporządkowane według **Kolejnořć sortowania**, kodu pocztowego i firmy.
 :::
 
 :::tip
-**Get coordinates** wymaga ulicy, kodu pocztowego i miasta.
+**Pobierz współrzġdne** wymaga ulicy, kodu pocztowego i miasta.
 :::
 
 :::note
@@ -78,7 +78,7 @@ Nie ma importu ani eksportu CSV dla rekordów adresów.
 :::
 
 :::note
-Subskrybenci newslettera są oddzieleni od tego modułu. Znajdują się w **Communication**, zobacz [Subskrybenci newslettera](../messaging/02-subscribers.md).
+Subskrybenci newslettera są oddzieleni od tego modułu. Znajdują się w **Wiadomości**, zobacz [Subskrybenci newslettera](../messaging/02-subscribers.md).
 :::
 
 ## Zobacz też {/* #see-also */}

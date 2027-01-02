@@ -6,7 +6,7 @@ sidebar_position: 6
 
 # Newsletter
 
-Las herramientas de newsletter forman parte del núcleo de phpwcms y están en **Communication** en el menú principal, no en **Modules**. Las páginas de newsletter requieren derechos de superadministrador. El menú **Communication** también requiere permisos de newsletter en tu grupo de usuarios.
+Las herramientas de newsletter forman parte del núcleo de phpwcms y están en **Mensajes** en el menú principal, no en **Módulos**. Las páginas de newsletter requieren derechos de superadministrador. El menú **Mensajes** también requiere permisos de newsletter en tu grupo de usuarios.
 
 - [Newsletter](../messaging/01-newsletter.md): crea números, rellena contenido y envíalos.
 - [Suscriptores de newsletter](../messaging/02-subscribers.md): consulta, filtra, importa, exporta y verifica direcciones.
@@ -14,9 +14,9 @@ Las herramientas de newsletter forman parte del núcleo de phpwcms y están en *
 
 ## Datos clave {/* #key-facts */}
 
-- Introduce marcadores de posición como `###RECIPIENT_NAME###` en el campo **HTML newletter content** o **TEXT newletter content** del formulario del número. Haz clic en una insignia de marcador de posición para insertarla en el último campo enfocado.
-- Activa **Newsletter active** y guarda el número para crear la cola. La vista de envío se abre desde el icono de avión de papel de la fila de la vista general. El icono aparece para un número activo que tiene cola.
-- Cuando el número tiene un cuerpo **TEXT newletter content**, el mailer lo usa como alternativa de texto plano. Sin cuerpo de texto, el mailer convierte el contenido HTML a texto plano.
+- Introduce marcadores de posición como `###RECIPIENT_NAME###` en el campo **Contenido del boletín HTML** o **Contenido del boletín de TEXTO** del formulario del número. Haz clic en una insignia de marcador de posición para insertarla en el último campo enfocado.
+- Activa **Boletín activo** y guarda el número para crear la cola. La vista de envío se abre desde el icono de avión de papel de la fila de la vista general. El icono aparece para un número activo que tiene cola.
+- Cuando el número tiene un cuerpo **Contenido del boletín de TEXTO**, el mailer lo usa como alternativa de texto plano. Sin cuerpo de texto, el mailer convierte el contenido HTML a texto plano.
 
 :::note
 El formulario del número no tiene botón de envío ni casilla de guardar como duplicado. Las acciones de fila de la vista general son editar (lápiz), duplicar (copiar) y eliminar (papelera).

@@ -11,9 +11,9 @@ Twój profil zawiera własne ustawienia konta i dotyczy tylko Twojej sesji backe
 ![Strona profilu z kartą informacji o logowaniu i wyborem części treści](/img/manual/pl/profile/01-profile.webp)
 
 ## Ustawienia konta {/* #account-settings */}
-1. Otwórz **Profile** ikoną użytkownika w nagłówku.
-2. Zmień pola w karcie **Your login information**.
-3. Kliknij **Update**, aby zapisać zmiany.
+1. Otwórz **Profil** ikoną użytkownika w nagłówku.
+2. Zmień pola w karcie **Twoje dane do logowania**.
+3. Kliknij **Zaktualizuj**, aby zapisać zmiany.
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |
@@ -23,18 +23,18 @@ Twój profil zawiera własne ustawienia konta i dotyczy tylko Twojej sesji backe
 | Repeat new pwd | Powtarza nowe hasło. Oba pola haseł muszą się zgadzać. |
 | Email | Twój adres e-mail. Zmiana adresu wysyła powiadomienie na stary adres. |
 | Language | Język backendu interfejsu użytkownika. |
-| Theme | Schemat kolorów backendu: **Automatic** podąża za ustawieniem systemu, **Bright** używa jasnego motywu, **Dark** używa ciemnego motywu. |
-| WYSIWYG editor | Edytor używany w częściach treści z edytorem WYSIWYG: **Inactive**, **Default** ze skonfigurowanym edytorem domyślnym, **CKEditor (Legacy)** lub **TinyMCE 8**. |
+| Theme | Schemat kolorów backendu: **Automatyczny (Systemowy)** podąża za ustawieniem systemu, **Jasny** używa jasnego motywu, **Ciemny** używa ciemnego motywu. |
+| WYSIWYG editor | Edytor używany w częściach treści z edytorem WYSIWYG: **Nieaktywne**, **Domyślny** ze skonfigurowanym edytorem domyślnym, **CKEditor (starszy)** lub **TinyMCE 8**. |
 | Select content parts | Typy części treści, które możesz dodać do artykułu. Odznacz typ, aby ukryć go na swojej liście części treści. |
 
-Pola haseł mają przycisk **Show password**, który pokazuje wpisany tekst.
+Pola haseł mają przycisk **Pokaż hasło**, który pokazuje wpisany tekst.
 
 :::note
 Zmiana hasła wysyła e-mail z potwierdzeniem na adres konta.
 :::
 
 ## Języki backendu {/* #backend-languages */}
-Lista rozwijana **Language** oferuje te same języki backendu co strona logowania: 47 języków z folderów w `include/inc_lang/backend/`, każdy pokazany pod swoją nazwą rodzimą. Pełną listę z kodami i polskimi nazwami znajdziesz w [Logowanie do backendu](../../getting-started/02-login.md#backend-languages).
+Lista rozwijana **Język** oferuje te same języki backendu co strona logowania: 47 języków z folderów w `include/inc_lang/backend/`, każdy pokazany pod swoją nazwą rodzimą. Pełną listę z kodami i polskimi nazwami znajdziesz w [Logowanie do backendu](../../getting-started/02-login.md#backend-languages).
 
 | Kod | Etykieta listy | Nazwa polska | Kod | Etykieta listy | Nazwa polska | Kod | Etykieta listy | Nazwa polska |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -56,32 +56,32 @@ Lista rozwijana **Language** oferuje te same języki backendu co strona logowani
 | `VI` | Tiếng Việt | Wietnamski | `ZH-CN` | 简体中文 | Chiński (uproszczony) |  |  |  |
 
 ## Wybór części treści {/* #select-content-parts */}
-Siatka pól wyboru **Select content parts** wyświetla każdy typ części treści. Zaznaczony typ jest oferowany, gdy dodajesz część treści do artykułu. Typy, których Twoje konto nie może używać, są pokazywane jako nieaktywne i nie można ich zaznaczyć.
+Siatka pól wyboru **Wybierz elementy treści** wyświetla każdy typ części treści. Zaznaczony typ jest oferowany, gdy dodajesz część treści do artykułu. Typy, których Twoje konto nie może używać, są pokazywane jako nieaktywne i nie można ich zaznaczyć.
 
 :::note
 Profil nie zmienia przynależności do grup, praw administratora ani uprawnień poziomów struktury. Poproś administratora o takie zmiany.
 :::
 
 ## Uwierzytelnianie dwuskładnikowe {/* #two-factor-authentication */}
-Karta **Two-Factor Authentication (2FA)** chroni Twoje konto dodatkowym 6-cyfrowym kodem z aplikacji uwierzytelniającej, takiej jak Google Authenticator, 1Password lub Bitwarden, podczas logowania.
+Karta **Uwierzytelnianie dwuskładnikowe (2FA)** chroni Twoje konto dodatkowym 6-cyfrowym kodem z aplikacji uwierzytelniającej, takiej jak Google Authenticator, 1Password lub Bitwarden, podczas logowania.
 
 ### Włącz 2FA {/* #enable-2fa */}
 1. W karcie 2FA przejdź do kroku **1. Scan QR Code with Authenticator App**: zeskanuj kod QR aplikacją uwierzytelniającą lub wpisz klucz tajny ręcznie.
-2. W kroku **2. Enter Verification Code** wpisz **6-digit code** z aplikacji uwierzytelniającej.
-3. Kliknij **Confirm & Enable 2FA**.
-4. Karta pokazuje **Backup Recovery Codes** z ośmioma jednorazowymi kodami. Zapisz kody w bezpiecznym miejscu lub użyj **Copy Codes**, aby je skopiować. Kody są pokazywane tylko ten jeden raz.
+2. W kroku **2. Enter Verification Code** wpisz **6-cyfrowy kod** z aplikacji uwierzytelniającej.
+3. Kliknij **Potwierdź i włącz 2FA**.
+4. Karta pokazuje **Zapasowe kody odzyskiwania** z ośmioma jednorazowymi kodami. Zapisz kody w bezpiecznym miejscu lub użyj **Copy Codes**, aby je skopiować. Kody są pokazywane tylko ten jeden raz.
 
 :::warning
 Każdy zapasowy kod odzyskiwania działa jednorazowo. Jeśli stracisz dostęp do urządzenia uwierzytelniającego, zaloguj się jednym zapasowym kodem odzyskiwania.
 :::
 
 ### Wyłącz 2FA {/* #disable-2fa */}
-1. W karcie 2FA wpisz **Current password** w polu z placeholderem **Enter current password to disable**.
-2. Kliknij **Disable 2FA**.
+1. W karcie 2FA wpisz **Aktualne hasło** w polu z placeholderem **Wprowadź aktualne hasło, aby wyłączyć**.
+2. Kliknij **Wyłącz 2FA**.
 3. Komunikat o powodzeniu potwierdza wyłączenie uwierzytelniania dwuskładnikowego. Zapisane kody zapasowe są czyszczone i formularz konfiguracji wraca.
 
 :::note
-Gdy 2FA jest włączone, karta pokazuje zieloną odznakę **Enabled** oraz liczbę dostępnych jeszcze zapasowych kodów odzyskiwania.
+Gdy 2FA jest włączone, karta pokazuje zieloną odznakę **Włączone** oraz liczbę dostępnych jeszcze zapasowych kodów odzyskiwania.
 :::
 
 ## Następne kroki {/* #next-steps */}

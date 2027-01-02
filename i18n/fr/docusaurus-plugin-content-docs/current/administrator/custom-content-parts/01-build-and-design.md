@@ -16,17 +16,17 @@ Une partie de contenu personnalisée est une structure de données réutilisable
 
 ## Ouvrir le générateur {/* #open-the-builder */}
 1. Dans le backend, ouvrez **Design** → **Custom Content Parts**.
-2. La liste affiche chaque définition configurée avec les colonnes **Status**, **Title**, **Identifier Key**, **Mode**, **Fields** et **Actions**.
-3. Cliquez sur **New Custom Content Part** pour ajouter une définition, ou sur le bouton crayon d'une ligne pour en modifier une.
+2. La liste affiche chaque définition configurée avec les colonnes **État**, **Titre**, **Identifier Key**, **Mode**, **Fields** et **Actions**.
+3. Cliquez sur **Nouveau Custom Content Part** pour ajouter une définition, ou sur le bouton crayon d'une ligne pour en modifier une.
 
 La liste affiche aussi les définitions provenant d'ailleurs et non modifiables dans le backend :
 
 | Badge | Signification |
 | --- | --- |
-| **Preset** | Un préréglage de fichier JSON livré ou déposé dans le dossier des préréglages ; listé pour utilisation, en lecture seule |
+| **Prédéfini** | Un préréglage de fichier JSON livré ou déposé dans le dossier des préréglages ; listé pour utilisation, en lecture seule |
 | **Legacy** | Une définition enregistrée via un tableau de configuration hérité ; listée pour utilisation, en lecture seule |
 
-Les entrées en lecture seule affichent **Read-only (File)** au lieu des boutons d'action.
+Les entrées en lecture seule affichent **Lecture seule (Fichier)** au lieu des boutons d'action.
 
 ## Paramètres de la définition {/* #definition-settings */}
 ![Modification de la définition Team Members avec le tableau des champs et l'interrupteur de modèle de départ](/img/manual/fr/custom-content-parts/02-edit.webp)
@@ -35,7 +35,7 @@ Les entrées en lecture seule affichent **Read-only (File)** au lieu des boutons
 | --- | --- |
 | Title / Display Name | Nom affiché aux éditeurs dans la liste des types de contenu sous la forme `Custom CP: <title>`. Prend en charge les jetons de langue `@@…@@` |
 | Identifier Key / Alias | Clé en minuscules pour les URL, les modèles et le JSON. Caractères autorisés : `a-z`, `0-9`, `-` et `_`. Doit être unique |
-| Mode | **Repeater (List)** affiche un ou plusieurs enregistrements triables (par défaut) ; **Single Item** affiche exactement un enregistrement |
+| Mode | **Répéteur (Liste)** affiche un ou plusieurs enregistrements triables (par défaut) ; **Élément unique** affiche exactement un enregistrement |
 | Description | Courte ligne d'instruction affichée sous le titre dans la liste d'administration **Custom Content Parts** |
 | Icon | Classe FontAwesome affichée à côté du titre dans la liste d'administration, par exemple `fa-cube` ou `fa-star` |
 | Active | Les définitions inactives restent dans la liste mais ne sont pas proposées aux éditeurs |
@@ -49,7 +49,7 @@ Un titre sans clé dérive la clé du titre. Deux définitions ne peuvent pas pa
 :::
 
 ## Définitions des champs {/* #field-definitions */}
-La carte **Field Definitions** contient le tableau des champs. Cliquez sur **Add Field** pour ajouter une ligne, faites glisser la poignée pour réordonner les lignes et cliquez sur le bouton corbeille pour en supprimer une. L'ordre des lignes est celui que voient les éditeurs.
+La carte **Définitions des champs** contient le tableau des champs. Cliquez sur **Ajouter un champ** pour ajouter une ligne, faites glisser la poignée pour réordonner les lignes et cliquez sur le bouton corbeille pour en supprimer une. L'ordre des lignes est celui que voient les éditeurs.
 
 | Colonne | Rôle |
 | --- | --- |
@@ -79,7 +79,7 @@ La carte **Field Definitions** contient le tableau des champs. Cliquez sur **Add
 
 Le formulaire n'expose que les valeurs d'options et la valeur par défaut. Les définitions JSON importées peuvent aussi porter `class`, `attributes`, `wrapper_class` et `label_class` pour un champ ; `attributes` est inséré tel quel et doit provenir uniquement d'une configuration de confiance.
 
-Pour **Dropdown** et **Radio**, remplissez **Options / Config** avec une option par ligne sous la forme `key:Label`. Le séparateur `=` est également accepté, et une ligne sans séparateur utilise le même texte comme clé et comme libellé. Une valeur texte contenant deux-points est découpée uniquement au premier deux-points.
+Pour **Dropdown** et **Radio**, remplissez **Options / Configuration** avec une option par ligne sous la forme `key:Label`. Le séparateur `=` est également accepté, et une ligne sans séparateur utilise le même texte comme clé et comme libellé. Une valeur texte contenant deux-points est découpée uniquement au premier deux-points.
 
 `{FIELD_KEY}` affiche la **clé** de l'option stockée, pas son libellé. Pour chaque option, le moteur de rendu remplit aussi une balise conditionnelle nommée `[FIELD_KEY_OPTKEY]…[/FIELD_KEY_OPTKEY]`, où `OPTKEY` est la clé d'option en majuscules. Utilisez ces blocs pour afficher des libellés ou du balisage selon le choix :
 
@@ -114,8 +114,8 @@ La forme en dossier l'emporte lorsque `default.tmpl` et un fichier plat existent
 
 ### Créer un modèle de départ {/* #create-a-starter-template */}
 1. Enregistrez la définition pour que la clé existe.
-2. Sur le formulaire de modification, laissez l'interrupteur **Automatically create starter template file** activé pour écrire le squelette à l'enregistrement. Lorsque le fichier existe déjà, l'interrupteur est libellé **Overwrite template file** et est désactivé par défaut.
-3. Vous pouvez aussi copier la zone de texte **Starter Template Boilerplate** avec **Copy to Clipboard** et l'enregistrer manuellement sous le chemin indiqué ci-dessus.
+2. Sur le formulaire de modification, laissez l'interrupteur **Créer automatiquement le fichier de template :** activé pour écrire le squelette à l'enregistrement. Lorsque le fichier existe déjà, l'interrupteur est libellé **Écraser le fichier de template :** et est désactivé par défaut.
+3. Vous pouvez aussi copier la zone de texte **Modèle de template de départ** avec **Copier dans le presse-papier** et l'enregistrer manuellement sous le chemin indiqué ci-dessus.
 
 Le formulaire affiche un badge vert avec le chemin dès que le fichier de modèle existe.
 
@@ -136,7 +136,7 @@ Le squelette généré montre les balises prises en charge par le moteur de rend
 | `{ANCHOR}`, `{ID}` | Interrupteur d'ancre et ID de la partie de contenu |
 | `{CPT_KEY}`, `{CPT_TITLE}`, `{CPT_DESC}` | Clé, titre et description de la définition de la partie de contenu |
 
-En mode **Repeater (List)**, le modèle utilise aussi des sections d'enregistrement :
+En mode **Répéteur (Liste)**, le modèle utilise aussi des sections d'enregistrement :
 
 | Section | Contenu englobé |
 | --- | --- |
@@ -167,8 +167,8 @@ Les modèles personnalisés dans `template/inc_cntpart/custom/` sont des fichier
 :::
 
 ## Import et export {/* #import-and-export */}
-- **Export JSON** sur une ligne de la liste télécharge la définition sous le nom `custom_cpt_<key>.json`.
-- **Import JSON** sur la page de la liste accepte un fichier téléversé ou du JSON collé. L'import crée une nouvelle définition et ignore l'ID stocké ; une définition avec la même clé n'est pas écrasée.
+- **Exporter JSON** sur une ligne de la liste télécharge la définition sous le nom `custom_cpt_<key>.json`.
+- **Importer JSON** sur la page de la liste accepte un fichier téléversé ou du JSON collé. L'import crée une nouvelle définition et ignore l'ID stocké ; une définition avec la même clé n'est pas écrasée.
 - Un JSON invalide est refusé avec un message et rien n'est enregistré.
 
 Utilisez l'export et l'import pour déplacer une définition entre installations. Livrez le fichier de modèle avec elle et vérifiez les clés de champ et les options dans la copie importée.

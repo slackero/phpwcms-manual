@@ -6,12 +6,12 @@ sidebar_position: 1
 
 # SEO-Einstellungen
 
-Die Suchmaschineneinstellungen verbinden websiteweite Konfigurationswerte mit Seitenfeldern auf Strukturebenen und Artikeln. Bearbeiten Sie websiteweite Werte in **System → Configuration** in der Gruppe **URLs & aliases**. Bearbeiten Sie Werte pro Seite im Formular der Strukturebene und im Artikelformular.
+Die Suchmaschineneinstellungen verbinden websiteweite Konfigurationswerte mit Seitenfeldern auf Strukturebenen und Artikeln. Bearbeiten Sie websiteweite Werte in **System → Konfiguration** in der Gruppe **URLs & Aliase**. Bearbeiten Sie Werte pro Seite im Formular der Strukturebene und im Artikelformular.
 
 ![Die Einstellungsgruppe URLs & aliases auf der Seite Configuration](/img/manual/de/seo-settings/01-urls-aliases.webp)
 
 ## URLs und Aliasse {/* #urls-and-aliases */}
-Öffnen Sie **System → Configuration** und klappen Sie **URLs & aliases** auf:
+Öffnen Sie **System → Konfiguration** und klappen Sie **URLs & Aliase** auf:
 
 | Einstellung | Standard | Wirkung |
 | --- | --- | --- |
@@ -26,9 +26,9 @@ Die Suchmaschineneinstellungen verbinden websiteweite Konfigurationswerte mit Se
 | `remove_empty_get_vars` | `true` | Entfernt leere GET-Parameter aus URLs. |
 | `disable_next_prev` | `false` | Unterdrückt die Tags für vorherigen und nächsten Link aus der Blätterung von Content Parts. |
 
-Ändern Sie die Werte und klicken Sie auf **Save values**. URL-Rewriting benötigt Rewrite-Regeln auf dem Webserver. Fragen Sie Ihren Hosting-Anbieter, wenn umgeschriebene URLs nicht aufgelöst werden.
+Ändern Sie die Werte und klicken Sie auf **Werte speichern**. URL-Rewriting benötigt Rewrite-Regeln auf dem Webserver. Fragen Sie Ihren Hosting-Anbieter, wenn umgeschriebene URLs nicht aufgelöst werden.
 
-`log_404error` (Standard `false`) protokolliert 404-Treffer, damit Sie daraus Weiterleitungen erstellen können. Sie liegt in der Gruppe **Content defaults**, nicht in **URLs & aliases**. `reserved_alias` (Standard leer) listet Aliasnamen auf, die niemals verwendet werden dürfen, und gehört zur Gruppe **Other settings**.
+`log_404error` (Standard `false`) protokolliert 404-Treffer, damit Sie daraus Weiterleitungen erstellen können. Sie liegt in der Gruppe **Inhaltsvorgaben**, nicht in **URLs & Aliase**. `reserved_alias` (Standard leer) listet Aliasnamen auf, die niemals verwendet werden dürfen, und gehört zur Gruppe **Weitere Einstellungen**.
 
 ## So funktioniert URL-Rewriting {/* #how-url-rewriting-works */}
 Mit `rewrite_url = 1` bildet phpwcms Frontend-Links aus dem Alias der Strukturebene oder des Artikels statt aus `index.php?alias`:
@@ -51,12 +51,12 @@ Der Pfad in der URL ist der Alias. Ein einzelner Alias `article` ergibt `/articl
 ## Verzeichnisartige URLs ohne .html {/* #directory-style-urls-without-html */}
 Um `/my/structure/article.html` in `/my/structure/article/` umzuwandeln:
 
-1. Öffnen Sie **System → Configuration** und klappen Sie **URLs & aliases** auf.
+1. Öffnen Sie **System → Konfiguration** und klappen Sie **URLs & Aliase** auf.
 2. Setzen Sie `rewrite_ext` auf `/`.
 3. Lassen Sie `alias_allow_slash` eingeschaltet. Der Standard ist `1`.
 4. Gestalten Sie Aliasse pfadartig, mit einer von zwei Möglichkeiten:
-   - Schalten Sie `alias_auto_path` ein. phpwcms stellt jedem Alias seinen Strukturpfad voran, sodass die Ebene `my`, die Unterebene `structure` und der Artikel `article` den Alias `my/structure/article` erhalten. Führen Sie danach **Admin → Alias** aus, um bestehende Aliasse neu zu erstellen; lassen Sie **Store 301 redirects from the old aliases** eingeschaltet.
-   - Oder geben Sie den vollständigen Pfad manuell in den Feldern **Alias this category** und **Alias** des Artikels ein, zum Beispiel `my/structure/article`.
+   - Schalten Sie `alias_auto_path` ein. phpwcms stellt jedem Alias seinen Strukturpfad voran, sodass die Ebene `my`, die Unterebene `structure` und der Artikel `article` den Alias `my/structure/article` erhalten. Führen Sie danach **Einstellungen → Alias** aus, um bestehende Aliasse neu zu erstellen; lassen Sie **301-Weiterleitungen von den alten Aliasen speichern** eingeschaltet.
+   - Oder geben Sie den vollständigen Pfad manuell in den Feldern **Alias der Seitenebene** und **Alias** des Artikels ein, zum Beispiel `my/structure/article`.
 5. Speichern Sie die Konfiguration und laden Sie eine Seite im Frontend neu.
 
 Das Frontend verlinkt danach `/my/structure/article/`. Die mitgelieferten Regeln für Apache, Nginx und IIS lösen sowohl die `.html`- als auch die Schrägstrich-Variante ohne Änderungen auf. Für den abschließenden Schrägstrich ist keine zusätzliche Serverregel erforderlich.
@@ -69,19 +69,19 @@ Das Frontend verlinkt danach `/my/structure/article/`. Die mitgelieferten Regeln
   RewriteRule ^(.+)\.html$ /$1/ [R=301,L,QSA]
   ```
 
-  Nginx und IIS benötigen die passende Weiterleitung vor ihrem generischen `.html`-Rewriting. **Admin → Link & Redirect** behandelt nur Anfragen, die nicht auf eine Seite aufgelöst werden, und kann daher eine weiterhin auflösbare `.html`-URL nicht umleiten. Der kanonische Link im Seitenkopf zeigt bereits auf die URL mit Schrägstrich.
-- **Gemischte Links:** Seiten, deren Alias nicht neu erstellt wurde, behalten ihren einteiligen Alias, sodass ihre Links `/old-alias/` statt `/my/structure/article/` ausgeben. Erstellen Sie Aliasse in **Admin → Alias** neu und prüfen Sie die Vorschau, bevor Sie bestätigen.
+  Nginx und IIS benötigen die passende Weiterleitung vor ihrem generischen `.html`-Rewriting. **Einstellungen → Verlinkung & Umleitung** behandelt nur Anfragen, die nicht auf eine Seite aufgelöst werden, und kann daher eine weiterhin auflösbare `.html`-URL nicht umleiten. Der kanonische Link im Seitenkopf zeigt bereits auf die URL mit Schrägstrich.
+- **Gemischte Links:** Seiten, deren Alias nicht neu erstellt wurde, behalten ihren einteiligen Alias, sodass ihre Links `/old-alias/` statt `/my/structure/article/` ausgeben. Erstellen Sie Aliasse in **Einstellungen → Alias** neu und prüfen Sie die Vorschau, bevor Sie bestätigen.
 - **Alias mit Punkten:** Halten Sie Erweiterung und Alias getrennt. Bei `rewrite_ext = '/'` ist ein abschließender Punkt im Alias Teil des Alias, keine Datei-Erweiterung.
 - **Erzwungene URLs:** `force301_id2alias` und `force301_2struct` leiten auf die Alias-URL in der von `rewrite_ext` festgelegten Form um und folgen daher der Umstellung.
 
 :::tip
-Testen Sie zuerst eine Seite mit der neuen Einstellung, führen Sie dann **Admin → Alias** aus und fügen Sie die 301-Weiterleitungen für die alten `.html`-URLs hinzu.
+Testen Sie zuerst eine Seite mit der neuen Einstellung, führen Sie dann **Einstellungen → Alias** aus und fügen Sie die 301-Weiterleitungen für die alten `.html`-URLs hinzu.
 :::
 
 ## Aliasse neu erstellen {/* #rebuild-aliases */}
-1. Öffnen Sie **Admin → Alias**.
+1. Öffnen Sie **Einstellungen → Alias**.
 2. Wählen Sie, ob das aktuelle Aliassegment beibehalten oder aus dem Kategorienamen bzw. Artikeltitel neu erzeugt werden soll.
-3. Lassen Sie **Store 301 redirects from the old aliases** aktiviert, damit alte URLs weiter funktionieren.
+3. Lassen Sie **301-Weiterleitungen von den alten Aliasen speichern** aktiviert, damit alte URLs weiter funktionieren.
 4. Senden Sie das Formular ab.
 5. Prüfen Sie das Vorschaufenster.
 6. Bestätigen Sie die Vorschau innerhalb von 15 Minuten.
@@ -96,7 +96,7 @@ Strukturebenen und Artikel tragen eigene SEO-Felder. Öffnen Sie das Formular de
 | Strukturebene | Kategorietitel, alternativer Titel, Infotext, Schlüsselwörter, Seitentitel, Alias, kanonische URL | Meta-Beschreibung, Schlüsselwörter, Seitentitel, kanonischer Link und URL für die Ebene. |
 | Artikel | Artikeltitel, Beschreibung, Schlüsselwörter, Alias, kanonische URL, OpenGraph-Schalter | Meta-Beschreibung, Schlüsselwörter, kanonischer Link, Social-Daten und URL für den Artikel. |
 
-Setzen Sie eine ausdrückliche kanonische URL auf der Ebene oder dem Artikel, um den erzeugten kanonischen Link zu überschreiben. Ein Wert am Artikel überschreibt den Wert der Ebene. Aktivieren Sie den websiteweiten kanonischen Schalter in der Gruppe **URLs & aliases**, um kanonische Tags auszuschalten.
+Setzen Sie eine ausdrückliche kanonische URL auf der Ebene oder dem Artikel, um den erzeugten kanonischen Link zu überschreiben. Ein Wert am Artikel überschreibt den Wert der Ebene. Aktivieren Sie den websiteweiten kanonischen Schalter in der Gruppe **URLs & Aliase**, um kanonische Tags auszuschalten.
 
 ## Social Sharing {/* #social-sharing */}
 | Einstellung | Standard | Wirkung |
@@ -119,7 +119,7 @@ Der OpenGraph-Schalter pro Artikel und pro Ebene überschreibt die Standardwerte
 :::
 
 :::note
-- Verwenden Sie **Admin → Link & Redirect**, um Weiterleitungseinträge und 404-Weiterleitungen zu verwalten.
+- Verwenden Sie **Einstellungen → Verlinkung & Umleitung**, um Weiterleitungseinträge und 404-Weiterleitungen zu verwalten.
 - Die Protokollierung von Suchmaschinen-Referrern ist ein separater Konfigurationsschalter. Bot-User-Agents starten keine Sitzungen.
 :::
 

@@ -12,7 +12,7 @@ Un site web phpwcms peut servir du contenu en plusieurs langues. Vous attribuez 
 
 ## Langue des niveaux de structure et des articles {/* #language-of-structure-levels-and-articles */}
 1. Ouvrez un niveau de structure ou un article pour le modifier.
-2. Trouvez le champ **Language**. Il apparaît lorsque le site autorise plus d'une langue.
+2. Trouvez le champ **Langue**. Il apparaît lorsque le site autorise plus d'une langue.
 3. Sélectionnez la langue du niveau ou de l'article.
 4. Reliez l'entrée à son homologue dans la langue par défaut avec le sélecteur : choisissez un niveau ou un article de la langue par défaut.
 5. Sur un article, les traductions sœurs de l'entrée liée sont listées comme liens sous le champ.
@@ -117,11 +117,11 @@ La balise de fermeture répète le code de langue, `[LANG:de]…[/LANG:de]` se f
 ## Jetons de traduction {/* #translation-tokens */}
 Placez `@@custom_text@@` autour d'un texte que vous voulez traduire par langue du frontend. Lorsque la traduction est activée, phpwcms remplace le jeton par la traduction de la langue active du frontend. Le texte du jeton est débarrassé des espaces qui l'entourent avant utilisation.
 
-Les traductions sont stockées par langue du frontend et modifiées dans **Design** → **Template Translations**. Le premier rendu d'un nouveau jeton crée une entrée pour la langue active avec le texte du jeton comme traduction par défaut. Dans la liste :
+Les traductions sont stockées par langue du frontend et modifiées dans **Design** → **Traductions de template**. Le premier rendu d'un nouveau jeton crée une entrée pour la langue active avec le texte du jeton comme traduction par défaut. Dans la liste :
 
-- La liste affiche les colonnes **Token / Default Text** et **Translation**.
-- Utilisez **Filter** pour afficher **All** les jetons, les entrées **Missing translation** ou **Translated**.
-- Saisissez une traduction et enregistrez-la, ou cliquez sur **Add Token** pour créer une entrée de jeton à la main.
+- La liste affiche les colonnes **Clé / Texte par défaut** et **Traduction**.
+- Utilisez **Filtrer** pour afficher **Tous** les jetons, les entrées **Traduction manquante** ou **Traduit**.
+- Saisissez une traduction et enregistrez-la, ou cliquez sur **Ajouter une clé** pour créer une entrée de jeton à la main.
 - Supprimez un jeton avec son action de suppression.
 
 Des limites protègent les fichiers de langue générés :
@@ -136,7 +136,7 @@ Un jeton de traduction est uniquement du texte brut. Ne placez pas de code, de H
 :::
 
 :::note
-L'analyse des blocs de langue et l'analyse des jetons de traduction sont activées par défaut. Un administrateur peut les désactiver dans **System** → **Configuration**.
+L'analyse des blocs de langue et l'analyse des jetons de traduction sont activées par défaut. Un administrateur peut les désactiver dans **Système** → **Configuration**.
 :::
 
 :::note

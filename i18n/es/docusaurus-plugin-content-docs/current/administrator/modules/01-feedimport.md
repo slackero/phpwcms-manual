@@ -17,13 +17,13 @@ El módulo Feed to article importa elementos de un feed RSS o Atom como artícul
 
 ## Crear una fuente de feed {/* #create-a-feed-source */}
 
-1. Abre **Modules** en el menú principal y elige **Feed to article**.
-2. Haz clic en **Add feed source**.
-3. Introduce un **Title** para la fuente de feed y la **Feed source URL**.
-4. Selecciona la **Category** donde se colocan los artículos importados.
-5. Selecciona las plantillas **Article detail** y **Article listing**, la carpeta de imágenes y el autor.
+1. Abre **Módulos** en el menú principal y elige **Feed a artículos**.
+2. Haz clic en **Añadir fuente de feed**.
+3. Introduce un **Título** para la fuente de feed y la **URL de la fuente de feed**.
+4. Selecciona la **Categoría** donde se colocan los artículos importados.
+5. Selecciona las plantillas **Detalle del artículo** y **Listado de artículos**, la carpeta de imágenes y el autor.
 6. Define el intervalo de actualización y las opciones de importación.
-7. Haz clic en **Create** para guardar y seguir editando, o en **Save & close** para volver al listado. Las fuentes de feed existentes muestran **Update** en lugar de **Create**.
+7. Haz clic en **Crear contenido** para guardar y seguir editando, o en **Guardar & cerrar** para volver al listado. Las fuentes de feed existentes muestran **Actualizar el contenido** en lugar de **Crear contenido**.
 
 ## Campos {/* #fields */}
 
@@ -32,8 +32,8 @@ El módulo Feed to article importa elementos de un feed RSS o Atom como artícul
 | Title | Nombre de la fuente de feed en el listado. |
 | Feed source URL | Dirección del feed RSS o Atom. La URL debe ser válida y accesible. |
 | Category | Nivel de estructura donde se crean los artículos importados. |
-| Article detail | Plantilla de detalle para los artículos importados. **Default** usa la plantilla del conjunto de plantillas activo. |
-| Article listing | Plantilla de listado para los artículos importados. **Default** usa la plantilla del conjunto de plantillas activo. |
+| Article detail | Plantilla de detalle para los artículos importados. **Estándar** usa la plantilla del conjunto de plantillas activo. |
+| Article listing | Plantilla de listado para los artículos importados. **Estándar** usa la plantilla del conjunto de plantillas activo. |
 | Import image to folder | Carpeta de archivos donde se almacenan las imágenes de los adjuntos del feed. |
 | Image-URL replace search string | Par de búsqueda y reemplazo con el formato `search>replace` para las URL de imágenes adjuntas. |
 | Enable custom update intervals | Activa la comprobación de intervalo para esta fuente de feed. |
@@ -49,26 +49,26 @@ El módulo Feed to article importa elementos de un feed RSS o Atom como artícul
 
 ## Ejecutar una importación {/* #run-an-import */}
 
-1. Abre la fuente de feed y copia la **Import trigger URL**.
+1. Abre la fuente de feed y copia la **URL de activación de importación**.
 2. Solicita la URL en un navegador o apunta un programador externo a ella a intervalos regulares.
 3. La importación solo se ejecuta cuando ha transcurrido el intervalo de actualización desde la última importación.
 4. Añade `-now` al final de la URL del disparador para ejecutar la importación de inmediato e ignorar el intervalo.
-5. Comprueba el artículo en la **Category** seleccionada o lee el registro en la dirección de correo definida en **Import status email**.
+5. Comprueba el artículo en la **Categoría** seleccionada o lee el registro en la dirección de correo definida en **Email de estado de importación**.
 
 ## Gestionar fuentes de feed {/* #manage-feed-sources */}
 
 - Haz clic en el nombre del feed o en el botón de lápiz para editar una fuente de feed.
-- Haz clic en el botón de ojo para activar o desactivar **Activate**.
+- Haz clic en el botón de ojo para activar o desactivar **Activar**.
 - Haz clic en el botón de papelera para eliminar una fuente de feed. Confirma el mensaje para eliminarla.
-- El listado muestra el **Name**, el **Source Host** y las acciones disponibles.
+- El listado muestra el **Nombre**, el **Source Host** y las acciones disponibles.
 
 :::note
 - La URL de la fuente de feed se comprueba al guardar el formulario. Las URL no válidas o inaccesibles muestran un error.
 - Cada importación omite los elementos importados anteriormente. La URL del feed, el título del elemento y la fecha del elemento identifican un elemento.
 - La fecha del elemento se convierte en la fecha de inicio del artículo, y el resumen del elemento se convierte en el resumen del artículo.
 - El cuerpo limpio del elemento se almacena en la primera parte de contenido del artículo nuevo.
-- Las imágenes adjuntas se descargan en la carpeta definida en **Import image to folder**.
-- El intervalo de actualización solo se aplica cuando **Enable custom update intervals** está activado. En caso contrario, las importaciones se ejecutan en cada solicitud a la URL del disparador.
+- Las imágenes adjuntas se descargan en la carpeta definida en **Importar imagen a carpeta**.
+- El intervalo de actualización solo se aplica cuando **Habilitar intervalos de actualización personalizados** está activado. En caso contrario, las importaciones se ejecutan en cada solicitud a la URL del disparador.
 - El acceso al módulo sigue los ajustes del grupo de módulos del editor de grupos de usuarios.
 :::
 

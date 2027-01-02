@@ -6,16 +6,16 @@ sidebar_position: 8
 
 # Elenco di link
 
-Usa il content part **Link list** per aggiungere un elenco di link. Inserisci una voce per riga in testo semplice, con un nome, un URL e un titolo di suggerimento facoltativo; il template scelto definisce come viene renderizzato ogni link.
+Usa il content part **Link lista** per aggiungere un elenco di link. Inserisci una voce per riga in testo semplice, con un nome, un URL e un titolo di suggerimento facoltativo; il template scelto definisce come viene renderizzato ogni link.
 
 ![Modulo del content part Link list con l'area di testo Link list](/img/manual/it/linklist/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 
-1. Apri **Articles** nel menu principale e scegli **Article center**.
+1. Apri **Articoli** nel menu principale e scegli **Amministrazione articoli**.
 2. Espandi il livello e fai clic sul pulsante matita nella riga dell'articolo.
-3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
-4. Compila il modulo e fai clic su **Save & close**.
+3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Aggiungi nuova parte di contenuto**.
+4. Compila il modulo e fai clic su **Salva & chiudi**.
 
 ## Campi {/* #fields */}
 

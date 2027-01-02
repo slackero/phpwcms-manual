@@ -11,10 +11,10 @@ Verwenden Sie den Content Part **Sitemap**, um die Strukturebenen unterhalb eine
 ![Das Formular des Content Parts Sitemap](/img/manual/de/sitemap/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
-1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.
+1. Öffnen Sie **Artikelverwaltung** im Hauptmenü und wählen Sie **Artikelübersicht**.
 2. Klappen Sie die Ebene auf und klicken Sie auf die Stift-Schaltfläche in der Artikelzeile.
-3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
-4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
+3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Neuen Inhaltsabschnitt hinzufügen**.
+4. Füllen Sie das Formular aus und klicken Sie auf **Sichern**.
 
 ## Felder {/* #fields */}
 | Feld | Zweck |
@@ -23,21 +23,21 @@ Verwenden Sie den Content Part **Sitemap**, um die Strukturebenen unterhalb eine
 | After | Optionales HTML, das nach der Sitemap angezeigt wird. |
 | Level icon | Bild-URL, die als Aufzählungssymbol jedes Strukturebeneneintrags verwendet wird. |
 | Article icon | Bild-URL, die als Aufzählungssymbol jedes Artikeleintrags verwendet wird. |
-| Start at | Strukturebene, an der die Liste beginnt. **Index (website start)** beginnt auf der obersten Ebene. |
-| Display | Wählen Sie **Structure levels only** oder **Structure levels + articles**. |
+| Start at | Strukturebene, an der die Liste beginnt. **Homepage (Startseite)** beginnt auf der obersten Ebene. |
+| Display | Wählen Sie **Nur Seitenebenen** oder **Seiteneben + Artikel**. |
 | Without start level | Geben Sie die Startebene nicht als ersten Eintrag aus; geben Sie nur ihre Unterebenen aus. |
 | Level class | CSS-Klasse für die Liste der Ebenen. |
 | Article class | CSS-Klasse für die Liste der Artikel. |
-| Counter | Wählen Sie **Add to class name**, um beiden Klassennamen die Verschachtelungstiefe als Zahl anzuhängen. |
+| Counter | Wählen Sie **Im CSS Class Namen mitführen**, um beiden Klassennamen die Verschachtelungstiefe als Zahl anzuhängen. |
 
 ## Sitemap konfigurieren {/* #configure-the-sitemap */}
-1. Wählen Sie die Ebene **Start at**. **Index (website start)** beginnt auf der obersten Ebene der Struktur.
-2. Wählen Sie **Display**: **Structure levels only** oder **Structure levels + articles**.
-3. Optional: Aktivieren Sie **Without start level**, um die Startebene wegzulassen und nur ihre Unterebenen auszugeben.
-4. Optional: Geben Sie das HTML **Before** und **After** ein, das um die Sitemap angezeigt wird.
-5. Optional: Geben Sie die Bild-URLs **Level icon** und **Article icon** ein, die als Aufzählungssymbole verwendet werden.
-6. Optional: Geben Sie eine **Level class** und **Article class** ein und wählen Sie **Add to class name** unter **Counter**.
-7. Klicken Sie auf **Save & close**.
+1. Wählen Sie die Ebene **Startet ab**. **Homepage (Startseite)** beginnt auf der obersten Ebene der Struktur.
+2. Wählen Sie **Anzeigen**: **Nur Seitenebenen** oder **Seiteneben + Artikel**.
+3. Optional: Aktivieren Sie **Ohne Startebene**, um die Startebene wegzulassen und nur ihre Unterebenen auszugeben.
+4. Optional: Geben Sie das HTML **Davor** und **Danach** ein, das um die Sitemap angezeigt wird.
+5. Optional: Geben Sie die Bild-URLs **Ebene Icon** und **Artikel Icon** ein, die als Aufzählungssymbole verwendet werden.
+6. Optional: Geben Sie eine **Ebene CSS Class** und **Artikel CSS Class** ein und wählen Sie **Im CSS Class Namen mitführen** unter **Zähler**.
+7. Klicken Sie auf **Sichern**.
 
 ## Hinweise {/* #notes */}
 :::note

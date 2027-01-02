@@ -6,38 +6,38 @@ sidebar_position: 7
 
 # Banery reklamowe
 
-Moduł Banery reklamowe zarządza kampaniami banerowymi i miejscami reklamowymi. Miejsce reklamowe to slot na stronie. Kampania dostarcza media banera i docelowy adres URL. Otwórz **Modules** w menu głównym i wybierz **Banner ads**.
+Moduł Banery reklamowe zarządza kampaniami banerowymi i miejscami reklamowymi. Miejsce reklamowe to slot na stronie. Kampania dostarcza media banera i docelowy adres URL. Otwórz **Moduły** w menu głównym i wybierz **Zarządzanie banerami/reklamami**.
 
 ![Backend modułu Banery reklamowe z przyciskami Create new campaign, Create ad place oraz kartami Campaign i Banner ads format](/img/manual/pl/ads/01-ads.webp)
 
 ## Tworzenie miejsca reklamowego {/* #create-an-ad-place */}
-1. Otwórz **Modules** > **Banner ads**.
-2. Kliknij **Create ad place**.
-3. Wpisz **Ad place title**.
-4. Wybierz **Banner ads format**, na przykład Leaderboard lub Banner. Rozmiar w pikselach pochodzi z formatu.
-5. Wypełnij **HTML prefix** i **HTML suffix**, gdy dane wyjściowe potrzebują znacznika opakowującego.
-6. Pozostaw włączone **Activated** i kliknij **Save & close**.
-7. Skopiuj **banner code** i wklej go do artykułu lub szablonu tam, gdzie ma się pojawić baner.
+1. Otwórz **Moduły** > **Zarządzanie banerami/reklamami**.
+2. Kliknij **Utwórz miejsce reklamowe**.
+3. Wpisz **Tytuł miejsca reklamowego**.
+4. Wybierz **Format reklamy**, na przykład Leaderboard lub Banner. Rozmiar w pikselach pochodzi z formatu.
+5. Wypełnij **Prefiks HTML** i **Sufiks HTML**, gdy dane wyjściowe potrzebują znacznika opakowującego.
+6. Pozostaw włączone **Aktywowany** i kliknij **Zapisz i zamknij**.
+7. Skopiuj **Kod baneru** i wklej go do artykułu lub szablonu tam, gdzie ma się pojawić baner.
 
 :::tip
 Kod banera wklej w to samo miejsce, w którym ma się pojawić reklama.
 :::
 
 ## Tworzenie kampanii {/* #create-a-campaign */}
-1. Otwórz **Modules** > **Banner ads** i kliknij **Create new campaign**.
-2. Wpisz **Title of campaign** i wybierz **Ad place**.
-3. Wpisz **Target URL** i wybierz okno **Target**, na przykład `_blank`.
-4. Ustaw początek w **When** i koniec w **To**.
-5. Wpisz **Max. views**, **Max. clicks** i **Max. views/visitor**, aby ograniczyć dostarczanie.
-6. Wybierz **Ad type** i prześlij lub wpisz media.
-7. Wypełnij **ALT text**, **TITLE text**, **Background color** i **Border color**, gdy są potrzebne.
-8. Pozostaw włączone **Activated** i kliknij **Save & close**.
+1. Otwórz **Moduły** > **Zarządzanie banerami/reklamami** i kliknij **Utwórz nową kampaniġ**.
+2. Wpisz **Nazwa kampanii** i wybierz **Miejsce reklamowe**.
+3. Wpisz **Docelowy URL** i wybierz okno **Cel**, na przykład `_blank`.
+4. Ustaw początek w **Początek** i koniec w **Koniec**.
+5. Wpisz **Maks. wyřwietleń**, **Maks. klikniġć** i **Maks. wyřwietleń/odwiedzającego**, aby ograniczyć dostarczanie.
+6. Wybierz **Typ baneru** i prześlij lub wpisz media.
+7. Wypełnij **Tekst ALT**, **Tekst TITLE**, **Kolor tła** i **Kolor ramki**, gdy są potrzebne.
+8. Pozostaw włączone **Aktywowany** i kliknij **Zapisz i zamknij**.
 
 :::warning
 Przesyłanie i wybór plików multimedialnych jest możliwe tylko podczas tworzenia nowej kampanii.
 :::
 
-Formularz przechowuje też notatkę **Annotations** i opcję kopiowania **Save entry as duplicate**.
+Formularz przechowuje też notatkę **Uwagi** i opcję kopiowania **Zapisz wpisy jako duplikaty**.
 
 ## Pola kampanii {/* #campaign-fields */}
 | Pole | Przeznaczenie |
@@ -47,10 +47,10 @@ Formularz przechowuje też notatkę **Annotations** i opcję kopiowania **Save e
 | Target URL | Cel linku banera. |
 | Target | Okno, w którym otwiera się link: `_blank`, `_top`, `_self` lub `_parent`. |
 | When / To | Data i godzina rozpoczęcia i zakończenia dostarczania. |
-| Limit to | Limity dostarczania: **Max. views**, **Max. clicks** i **Max. views/visitor** z liczeniem **Unique (cookie)**. |
-| Ad type | **Image**, **Video**, **HTML**, **HTML5 Package** lub **Remote HTML**. |
+| Limit to | Limity dostarczania: **Maks. wyřwietleń**, **Maks. klikniġć** i **Maks. wyřwietleń/odwiedzającego** z liczeniem **Unikalne (Cookie)**. |
+| Ad type | **Obraz**, **Flash (przestarzałe)**, **HTML**, **Warstwa Flash (przestarzałe)** lub **Zdalny HTML**. |
 | Media | Obraz (`gif`, `jpg`, `jpeg`, `png`, `webp`), wideo (`mp4`, `webm`) lub pakiet zip HTML5 z opcjonalnym plikiem CSS. |
-| HTML | Surowy HTML dla kampanii **HTML** i **Remote HTML**. |
+| HTML | Surowy HTML dla kampanii **HTML** i **Zdalny HTML**. |
 | ALT text / TITLE text | Atrybuty obrazu. |
 | Background color / Border color | Kolory ramki opakowującej. |
 | Annotations | Wewnętrzna notatka. |
@@ -67,14 +67,14 @@ Formularz przechowuje też notatkę **Annotations** i opcję kopiowania **Save e
 | Activated | Stan miejsca reklamowego. |
 
 ## Karty {/* #tabs */}
-- **Campaign** wyświetla wszystkie kampanie z tytułem kampanii, zakresem dat `from–to`, miejscem reklamowym i akcjami.
-- **Banner ads format** wyświetla wszystkie miejsca reklamowe z tytułem, formatem, rozmiarem, kodem banera i akcjami.
+- **Kampania** wyświetla wszystkie kampanie z tytułem kampanii, zakresem dat `from–to`, miejscem reklamowym i akcjami.
+- **Format reklamy** wyświetla wszystkie miejsca reklamowe z tytułem, formatem, rozmiarem, kodem banera i akcjami.
 - Użyj pola wyszukiwania i przycisków statusu, aby filtrować wpisy.
 - Duplikowanie kampanii kopiuje jej ustawienia i odwołania do mediów.
 - Usunięcie kampanii ukrywa ją i zmienia nazwy jej plików multimedialnych, dodając prefiks usuniętych.
 
 :::note
-Placeholder `{ADS_<id>}` uruchamia dostarczanie banera na frontendzie. Każde miejsce reklamowe ma własne ID wyświetlane w **banner code**.
+Placeholder `{ADS_<id>}` uruchamia dostarczanie banera na frontendzie. Każde miejsce reklamowe ma własne ID wyświetlane w **Kod baneru**.
 :::
 
 :::note
@@ -90,7 +90,7 @@ Liczniki wyświetleń i kliknięć są przechowywane dla każdego odwiedzająceg
 :::
 
 :::note
-Śledzenie kliknięć przekierowuje odwiedzającego na **Target URL**.
+Śledzenie kliknięć przekierowuje odwiedzającego na **Docelowy URL**.
 :::
 
 :::note

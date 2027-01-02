@@ -6,27 +6,27 @@ sidebar_position: 24
 
 # E-Card
 
-Verwenden Sie den Content Part **E-card**, um ein Grußkarten-Formular zum Auswählen und Versenden anzuzeigen. Ein Besucher wählt ein Bild aus, gibt Absender- und Empfängerdaten sowie eine optionale Nachricht ein, und die Website mailt die Karte an den Empfänger.
+Verwenden Sie den Content Part **E-Card**, um ein Grußkarten-Formular zum Auswählen und Versenden anzuzeigen. Ein Besucher wählt ein Bild aus, gibt Absender- und Empfängerdaten sowie eine optionale Nachricht ein, und die Website mailt die Karte an den Empfänger.
 
 ![Das Formular des Content Parts E-card](/img/manual/de/ecard/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
-1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.
+1. Öffnen Sie **Artikelverwaltung** im Hauptmenü und wählen Sie **Artikelübersicht**.
 2. Klappen Sie die Ebene auf und klicken Sie auf die Stift-Schaltfläche in der Artikelzeile.
-3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
-4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
+3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Neuen Inhaltsabschnitt hinzufügen**.
+4. Füllen Sie das Formular aus und klicken Sie auf **Sichern**.
 
 ## Felder {/* #fields */}
 | Feld | Zweck |
 | --- | --- |
 | Subject | Betreffzeile der E-Card-E-Mail. Leer lassen, um die Bildunterschrift zu verwenden. |
-| Selector | Wie der Besucher eine Karte auswählt: **Radio button** zeigt ein Optionsfeld unter jedem Bild; **JavaScript functionality** verwendet Ihren Hover- und Klick-Code auf der Bildunterschrift. |
+| Selector | Wie der Besucher eine Karte auswählt: **Radio Button** zeigt ein Optionsfeld unter jedem Bild; **JavaScript Funktionalität** verwendet Ihren Hover- und Klick-Code auf der Bildunterschrift. |
 | onMouseOver | Code, der ausgeführt wird, wenn der Besucher auf eine Kartenunterschrift zeigt. Wird nur im JavaScript-Modus verwendet. |
 | onClick | Code, der ausgeführt wird, wenn der Besucher auf eine Kartenunterschrift klickt. Wird nur im JavaScript-Modus verwendet. |
 | onMouseOut | Code, der ausgeführt wird, wenn der Besucher eine Kartenunterschrift verlässt. Wird nur im JavaScript-Modus verwendet. |
-| Image | Bilder, die als Karten angeboten werden. Wählen Sie sie im Bildbrowser aus und ordnen Sie sie dann mit **Move up** und **Move down**. |
-| Alignment | Ausrichtung der Kartenauswahl: **Left (default)**, **Center** oder **Right**. |
-| Size | Größe des Kartenbilds. Legen Sie **Max. width** und **Max. height** in Pixeln fest. Lassen Sie einen Wert auf 0, um das Bild proportional zu halten. |
+| Image | Bilder, die als Karten angeboten werden. Wählen Sie sie im Bildbrowser aus und ordnen Sie sie dann mit **Nach oben** und **Nach unten**. |
+| Alignment | Ausrichtung der Kartenauswahl: **Links (Standard)**, **Zentriert** oder **Rechts**. |
+| Size | Größe des Kartenbilds. Legen Sie **Max. Breite** und **Max. Höhe** in Pixeln fest. Lassen Sie einen Wert auf 0, um das Bild proportional zu halten. |
 | Column | Anzahl der Kartenbilder pro Zeile, von 1 bis 25. |
 | Image space | Horizontaler Abstand zwischen Kartenbildern in Pixeln. |
 | Click enlarge | Wird mit dem Content Part gespeichert, aber der E-Card-Renderer verwendet sie nicht; die Option hat keine Wirkung. |
@@ -36,14 +36,14 @@ Verwenden Sie den Content Part **E-card**, um ein Grußkarten-Formular zum Ausw�
 | Mail tmpl | HTML-Layout der E-Mail, die der Empfänger erhält. Leer lassen, um das integrierte Layout zu verwenden. |
 
 ## E-Card konfigurieren {/* #configure-the-e-card */}
-1. Optional: Geben Sie den E-Mail-**Subject** ein. Lassen Sie ihn leer, um die Bildunterschrift als Betreff zu verwenden.
-2. Wählen Sie den **Selector**: **Radio button** oder **JavaScript functionality**. Füllen Sie **onMouseOver**, **onClick** und **onMouseOut** nur für den JavaScript-Modus aus.
-3. Wählen Sie die Kartenbilder mit dem Bildbrowser aus und ordnen Sie sie dann mit **Move up** und **Move down**.
-4. Legen Sie **Alignment**, **Size** (**Max. width** und **Max. height**), **Column** und **Image space** fest.
-5. **Click enlarge** hat keine Wirkung auf E-Cards; lassen Sie die Option aus.
-6. Geben Sie eine Bildunterschriftenzeile pro Bild in **Title/e-card** ein. Eine Zeile, die mit `~` beginnt, wird nur als Bildunterschrift angezeigt und nicht als Karte angeboten.
-7. Optional: Bearbeiten Sie die Layouts **Form tmpl**, **Sent tmpl** und **Mail tmpl**.
-8. Klicken Sie auf **Save & close**.
+1. Optional: Geben Sie den E-Mail-**Betreff** ein. Lassen Sie ihn leer, um die Bildunterschrift als Betreff zu verwenden.
+2. Wählen Sie den **Auswahlart**: **Radio Button** oder **JavaScript Funktionalität**. Füllen Sie **onMouseOver**, **onClick** und **onMouseOut** nur für den JavaScript-Modus aus.
+3. Wählen Sie die Kartenbilder mit dem Bildbrowser aus und ordnen Sie sie dann mit **Nach oben** und **Nach unten**.
+4. Legen Sie **Ausrichtung**, **Grösse** (**Max. Breite** und **Max. Höhe**), **Spalten** und **Bildabstand** fest.
+5. **Klick vergrößern** hat keine Wirkung auf E-Cards; lassen Sie die Option aus.
+6. Geben Sie eine Bildunterschriftenzeile pro Bild in **Titel/E-Card** ein. Eine Zeile, die mit `~` beginnt, wird nur als Bildunterschrift angezeigt und nicht als Karte angeboten.
+7. Optional: Bearbeiten Sie die Layouts **Formular**, **Gesendet** und **E-Mail**.
+8. Klicken Sie auf **Sichern**.
 
 ## Hinweise {/* #notes */}
 :::note

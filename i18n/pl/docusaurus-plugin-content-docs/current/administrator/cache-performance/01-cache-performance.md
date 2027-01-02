@@ -6,12 +6,12 @@ sidebar_position: 1
 
 # Pamięć podręczna i wydajność
 
-phpwcms 2.x renderuje każdą stronę na żądanie. W bazie danych nie ma tabeli pełnej pamięci podręcznej stron ani tabeli `phpwcms_cache`. Ustawienia pamięci podręcznej w **System → Configuration** sterują nagłówkami HTTP i limitami czasu, a nie przechowywanymi kopiami stron.
+phpwcms 2.x renderuje każdą stronę na żądanie. W bazie danych nie ma tabeli pełnej pamięci podręcznej stron ani tabeli `phpwcms_cache`. Ustawienia pamięci podręcznej w **System → Konfiguracja** sterują nagłówkami HTTP i limitami czasu, a nie przechowywanymi kopiami stron.
 
 ![Grupa ustawień Cache na stronie Configuration](/img/manual/pl/cache-performance/01-cache.webp)
 
 ## Ustawienia pamięci podręcznej {/* #cache-settings */}
-Otwórz **System → Configuration** i rozwiń **Cache**:
+Otwórz **System → Konfiguracja** i rozwiń **Pamięć podręczna**:
 
 | Ustawienie | Domyślne | Działanie |
 | --- | --- | --- |
@@ -25,18 +25,18 @@ Kompresją wyjścia nie zajmuje się phpwcms. Kompresję gzip lub Brotli obsług
 ## Pamięci podręczne danych {/* #data-caches */}
 | Pamięć podręczna | Lokalizacja | Czyszczenie lub ponowne budowanie |
 | --- | --- | --- |
-| Pamięć podręczna obrazów | Wygenerowane pliki w katalogu pamięci podręcznej obrazów | **System → Flush image cache**. Nowe rozmiary są generowane przy następnym żądaniu. |
+| Pamięć podręczna obrazów | Wygenerowane pliki w katalogu pamięci podręcznej obrazów | **System → Opróżnij pamięć podręczną grafik**. Nowe rozmiary są generowane przy następnym żądaniu. |
 | Pamięć podręczna metadanych struktury | Wartości systemowe bazy danych | Odbudowywana automatycznie podczas renderowania strony. Nie jest wymagane żadne działanie ręczne. |
 | Pamięć podręczna mapy witryny | Plik mapy witryny w prywatnym folderze pamięci podręcznej | Odbudowywana po 12 godzinach lub natychmiast po usunięciu pliku. |
 | Pamięć podręczna konwersji obrazów | Pliki w katalogu pamięci podręcznej obrazów | Czyszczona razem z pamięcią podręczną obrazów. |
 
 ## Działania konserwacyjne {/* #maintenance-actions */}
-**System → Flush image cache** prosi o potwierdzenie i usuwa każdy wygenerowany plik JPG, PNG, GIF, SVG i WebP w katalogu pamięci podręcznej obrazów. Raportuje liczbę usuniętych plików. Pliki źródłowe w przechowywaniu plików pozostają nietknięte.
+**System → Opróżnij pamięć podręczną grafik** prosi o potwierdzenie i usuwa każdy wygenerowany plik JPG, PNG, GIF, SVG i WebP w katalogu pamięci podręcznej obrazów. Raportuje liczbę usuniętych plików. Pliki źródłowe w przechowywaniu plików pozostają nietknięte.
 
-**System → Remove delete files** prosi o potwierdzenie i przetwarza pliki oznaczone jako usunięte. Zależnie od ustawienia `trash_delete_files` każdy plik jest usuwany albo przenoszony do folderu usuwania w przechowywaniu plików. Opróżnij folder usuwania ręcznie.
+**System → Skasuj usunięte pliki** prosi o potwierdzenie i przetwarza pliki oznaczone jako usunięte. Zależnie od ustawienia `trash_delete_files` każdy plik jest usuwany albo przenoszony do folderu usuwania w przechowywaniu plików. Opróżnij folder usuwania ręcznie.
 
 ## Lazy loading {/* #lazy-loading */}
-Ustawienie `lazy_loading` w grupie **Images & media** kontroluje sposób ładowania obrazów i ramek iframe:
+Ustawienie `lazy_loading` w grupie **Obrazy i multimedia** kontroluje sposób ładowania obrazów i ramek iframe:
 
 | Wartość | Działanie |
 | --- | --- |

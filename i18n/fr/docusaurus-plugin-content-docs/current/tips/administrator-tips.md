@@ -35,7 +35,7 @@ Les mots de passe des utilisateurs du frontend sont distincts. Les utilisateurs 
 phpwcms 2.x dispose d'un gestionnaire de redirections, les anciens scripts PHP de redirection ne sont plus nécessaires.
 
 1. Définissez `$phpwcms['log_404error'] = true;` dans `include/config/conf.inc.php` pour enregistrer les URL manquantes.
-2. Laissez des visiteurs accéder aux anciennes adresses, puis ouvrez **Admin → Link & Redirect** dans le backend.
+2. Laissez des visiteurs accéder aux anciennes adresses, puis ouvrez **Administration → Lien & Redirection** dans le backend.
 3. Créez des entrées de redirection avec le statut `301` pour les déplacements permanents, `302` ou `307` pour les temporaires. Les cibles peuvent être un niveau de structure, un article, un alias ou une URL libre.
 4. Désactivez à nouveau `log_404error` lorsque vous avez terminé.
 
@@ -53,7 +53,7 @@ Pour laisser phpwcms canoniser les URL en double, utilisez `force301_id2alias` (
 
 phpwcms 2.x rend chaque page à la requête. Il n'existe pas de table de cache de pages. Les paramètres de cache ne contrôlent que les en-têtes de cache HTTP, et avec les valeurs par défaut rien n'est mis en cache par les navigateurs.
 
-- **À l'échelle du site :** `cache_timeout` dans **System → Configuration**, sous **Cache**. `0` n'envoie aucun en-tête de cache ; une valeur en secondes envoie `Cache-Control: public, max-age=…`, `Expires`, `Last-Modified` et `Pragma`.
+- **À l'échelle du site :** `cache_timeout` dans **Système → Configuration**, sous **Cache**. `0` n'envoie aucun en-tête de cache ; une valeur en secondes envoie `Cache-Control: public, max-age=…`, `Expires`, `Last-Modified` et `Pragma`.
 - **Par niveau de structure :** le paramètre de cache du niveau remplace la valeur globale par défaut, ou désactive la mise en cache pour ce niveau.
 - **Par article :** le paramètre de cache de l'article remplace à nouveau.
 
@@ -63,16 +63,16 @@ Les pages avec connexion frontend, formulaires ou autres données de session env
 Si les visiteurs voient encore un ancien contenu après une modification, des navigateurs ou un proxy détiennent une copie en cache. Vérifiez d'abord les en-têtes de réponse ; définissez `cache_timeout` sur `0` sauf si vous publiez intentionnellement des pages cacheables.
 :::
 
-Le cache d'images est différent : les vignettes générées sont des fichiers dans `content/images/`. **System → Flush image cache** les supprime ; elles se reconstruisent à la requête suivante. Voir [Cache et performances](../administrator/cache-performance/01-cache-performance.md).
+Le cache d'images est différent : les vignettes générées sont des fichiers dans `content/images/`. **Système → Vider le cache des images** les supprime ; elles se reconstruisent à la requête suivante. Voir [Cache et performances](../administrator/cache-performance/01-cache-performance.md).
 
 ## Livraison des e-mails et SMTP {/* #mail-delivery-and-smtp */}
 
-Ouvrez **System → Configuration**, groupe **Email**, et utilisez **Send Test Email** après chaque modification.
+Ouvrez **Système → Configuration**, groupe **Email**, et utilisez **Envoyer un e-mail de test** après chaque modification.
 
 1. **From / Reply-To Email** doit appartenir à votre domaine, sinon les fournisseurs refusent ou réécrivent l'e-mail. Configurez SPF et DKIM pour le domaine.
 2. **PHP mail()** ne fonctionne que si l'hébergeur l'autorise. **SMTP Server** est le choix fiable.
 3. Pour SMTP, demandez l'hôte exact à votre fournisseur. Combinaisons courantes :
-   - Port `25`, chiffrement **None** — essayez d'abord ; cela fonctionne sur de nombreux hébergeurs.
+   - Port `25`, chiffrement **Aucun** — essayez d'abord ; cela fonctionne sur de nombreux hébergeurs.
    - Port `587`, chiffrement **STARTTLS (TLS)**
    - Port `465`, chiffrement **SMTPS (SSL)**
 4. Activez **Use SMTP Authentication** lorsque le serveur exige une connexion, et saisissez utilisateur et mot de passe.
@@ -99,7 +99,7 @@ L'ancien [Générateur de formulaire e-mail (ancien)](../editor/content-parts/26
 
 ## Maintenance des images {/* #image-maintenance */}
 
-**System → Flush image cache** supprime chaque fichier d'image généré dans `content/images/` et indique le nombre. Les originaux dans `filearchive/` restent intacts ; les images se régénèrent à la requête suivante.
+**Système → Vider le cache des images** supprime chaque fichier d'image généré dans `content/images/` et indique le nombre. Les originaux dans `filearchive/` restent intacts ; les images se régénèrent à la requête suivante.
 
 - Changer la qualité JPEG ou WebP, les tailles d'aperçu ou le moteur graphique nécessite un vidage du cache. Sinon, les anciens fichiers avec les paramètres précédents continuent d'être servis.
 - Les paramètres de qualité s'appliquent à GD2 ainsi qu'à Imagick et aux outils en ligne de commande.
@@ -111,7 +111,7 @@ Si la liste du centre de fichiers cesse de se charger après le téléversement 
 ## Fichiers crawler et sitemap {/* #crawler-files-and-sitemap */}
 
 - Copiez `example.robots.txt` en `robots.txt` et adaptez-le. Il exclut le backend et les chemins internes. Les URL de téléchargement sous `download.php` ne sont intentionnellement pas indexées ; pour indexer des fichiers, il faudrait exposer `filearchive/`, ce qui n'est pas recommandé.
-- Le sitemap XML est généré par `sitemap.php`. Seuls les niveaux et articles dont l'interrupteur **Sitemap** est activé apparaissent. Soumettez `https://<your-site>/sitemap.php` aux moteurs de recherche.
+- Le sitemap XML est généré par `sitemap.php`. Seuls les niveaux et articles dont l'interrupteur **Plan du site** est activé apparaissent. Soumettez `https://<your-site>/sitemap.php` aux moteurs de recherche.
 - Le sitemap est mis en cache 12 heures dans le dossier `cache/` du stockage privé. Supprimez le fichier de cache à cet endroit pour forcer une actualisation après de grandes modifications.
 - Les URL statiques supplémentaires vont dans `include/config/sitemap.custom.ini` et `sitemap.custom.php`.
 
@@ -128,7 +128,7 @@ $phpwcms['reserved_alias'] = ['myreserved-alias', 'blocked'];
 ## Routine de sécurité {/* #security-routine */}
 
 1. Maintenez phpwcms et PHP à jour. Voir [Mises à jour](../administrator/updates/01-updates.md).
-2. Après chaque mise à jour, ouvrez **System → Security Check** et exécutez *Repair safe findings*. Les mises à jour ignorent `content/`, `upload/`, `filearchive/` et `include/config/`, les fichiers de protection de ces dossiers ne sont donc pas actualisés automatiquement.
+2. Après chaque mise à jour, ouvrez **Système → Contrôle de sécurité** et exécutez *Repair safe findings*. Les mises à jour ignorent `content/`, `upload/`, `filearchive/` et `include/config/`, les fichiers de protection de ces dossiers ne sont donc pas actualisés automatiquement.
 3. Supprimez le répertoire `setup/` après l'installation ; voir [Installer phpwcms](../getting-started/01-install.md).
 4. Signalez les vulnérabilités via la politique de sécurité du projet : [SECURITY.md](https://github.com/slackero/phpwcms/blob/v2-dev/SECURITY.md) et les avis publiés.
 

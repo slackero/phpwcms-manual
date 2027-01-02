@@ -21,20 +21,20 @@ La chiave di licenza contiene il nome del licenziatario, il modello di dominio, 
 
 ## Attivare una licenza {/* #activate-a-license */}
 
-1. Apri **System → Configuration**.
-2. Espandi **White Label Branding**.
+1. Apri **Sistema → Configurazione**.
+2. Espandi **Branding white label**.
 3. Inserisci la chiave di licenza in `whitelabel_key`.
-4. Fai clic su **Save values**.
+4. Fai clic su **Salva valori**.
 
 La pagina salva la chiave, la controllo e mostra un avviso quando la chiave non è valida per questa installazione. La chiave è memorizzata come segreto. Lascia vuoto il campo per mantenere la chiave attuale.
 
-Per rimuovere una chiave memorizzata, seleziona **Remove license**, conferma la finestra di dialogo e fai clic su **Save values**.
+Per rimuovere una chiave memorizzata, seleziona **Rimuovi licenza**, conferma la finestra di dialogo e fai clic su **Salva valori**.
 
 La procedura guidata di installazione convalida una chiave incollata prima dell'installazione e mostra licenziatario, dominio e data di scadenza.
 
 ## Impostazioni del marchio {/* #brand-settings */}
 
-I campi del marchio compaiono nel gruppo **White Label Branding** quando è attiva una licenza valida. I valori di configurazione prevalgono sui valori del contenuto della licenza quando entrambi sono impostati.
+I campi del marchio compaiono nel gruppo **Branding white label** quando è attiva una licenza valida. I valori di configurazione prevalgono sui valori del contenuto della licenza quando entrambi sono impostati.
 
 | Impostazione | Predefinito | Effetto |
 | --- | --- | --- |

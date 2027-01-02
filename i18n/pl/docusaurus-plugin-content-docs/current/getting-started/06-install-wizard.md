@@ -113,7 +113,7 @@ Kliknij **Save & Continue**.
 ![Ustawienia adresu URL witryny, strefy czasowej i transportu poczty](/img/manual/install/07-site-email.webp)
 
 :::note
-Większość problemów z pocztą wynika z transportu poczty. Jeśli nie masz pewności, pozostaw wybrane `PHP mail()` i przełącz na SMTP później w **System → Configuration** w grupie **Email**. Strona konfiguracji ma działanie **Send Test Email**.
+Większość problemów z pocztą wynika z transportu poczty. Jeśli nie masz pewności, pozostaw wybrane `PHP mail()` i przełącz na SMTP później w **System → Konfiguracja** w grupie **E-mail**. Strona konfiguracji ma działanie **Wyślij testowy e-mail**.
 :::
 
 ## 6. Ścieżki wewnętrzne i przechowywanie {/* #6-internal-paths-and-storage */}

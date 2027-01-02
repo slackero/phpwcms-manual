@@ -15,12 +15,12 @@ Eine phpwcms-Website besteht aus wenigen einfachen Teilen. Sobald Sie sie kennen
 | **Artikel** | Der Inhalt einer Seite. Jeder Artikel gehört zu genau einer Strukturebene. Eine Strukturebene kann mehrere Artikel enthalten. | [Artikel](../editor/articles/01-create-article.md) |
 | **Content Part** | Ein Block innerhalb eines Artikels: ein Text mit Bild, ein Rich-Text-Block, eine Galerie, ein Formular, eine Shop-Produktliste und so weiter. Artikel stapeln Content Parts von oben nach unten. | [Content Parts](../editor/content-parts/index.md) |
 | **Datei** | Ein Bild, ein Dokument oder ein anderer Upload. Content Parts verweisen auf Dateien im Dateizentrum. | [Dateien und Bilder](../editor/files-images/01-file-center.md) |
-| **Template** | Das Layout der Seite und das Markup der Content Parts. Templates entscheiden, wo Content Parts auf der Seite erscheinen. | [Templates](../integrator/templates/01-template-system.md) |
+| **Vorlage** | Das Layout der Seite und das Markup der Content Parts. Templates entscheiden, wo Content Parts auf der Seite erscheinen. | [Templates](../integrator/templates/01-template-system.md) |
 | **Benutzer und Benutzergruppe** | Backend-Konten und ihre Berechtigungen. Die Berechtigungsgruppen entscheiden, welche Menüs und Aktionen ein Benutzer sieht. | [Benutzer und Benutzergruppen](../administrator/users-usergroups/01-users-and-usergroups.md) |
 | **Modul** | Optionale Funktionalität wie Shop, Kalender, Newsletter, Glossar, Banner-Werbung oder Statistiken. | [Module](../editor/modules/01-shop.md) |
 
 ## Von der Strukturebene zur Seite {/* #from-level-to-page */}
-1. Ein Besucher öffnet eine Webadresse, zum Beispiel die Adresse der Strukturebene **News**.
+1. Ein Besucher öffnet eine Webadresse, zum Beispiel die Adresse der Strukturebene **Newsverwaltung**.
 2. phpwcms sucht die Strukturebene und zeigt ihre Artikel an. Welche Artikel erscheinen und in welcher Reihenfolge, ergibt sich aus den Einstellungen der Strukturebene oder aus dem [Strukturbaum](../editor/structure/01-structure-tree.md).
 3. Für einen Artikel sammelt phpwcms die Artikeldetails (Titel, Untertitel, Alias, Datum, Status) und seine [Content Parts](../editor/content-parts/index.md) in der richtigen Reihenfolge.
 4. Ein Seiten-Layout und ein Template-Set geben der Seite ihren Rahmen: Header, Navigation, Hauptspalte, Seitenspalten und Footer. Die Hauptspalte zeigt üblicherweise die Haupt-Content-Parts des Artikels.

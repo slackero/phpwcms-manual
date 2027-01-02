@@ -6,20 +6,20 @@ sidebar_position: 11
 
 # Images spéciales
 
-Utilisez la partie de contenu **Images special** pour afficher une galerie où chaque image est une entrée avec ses propres paramètres. Chaque entrée peut avoir une vignette et une image de zoom distinctes, une légende, un texte d'information, une URL et des champs personnalisés, ce qui permet d'afficher un fichier comme petit aperçu et un autre fichier comme vue agrandie.
+Utilisez la partie de contenu **Images spéciales** pour afficher une galerie où chaque image est une entrée avec ses propres paramètres. Chaque entrée peut avoir une vignette et une image de zoom distinctes, une légende, un texte d'information, une URL et des champs personnalisés, ce qui permet d'afficher un fichier comme petit aperçu et un autre fichier comme vue agrandie.
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
-1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.
+1. Ouvrez **Articles** dans le menu principal et choisissez **Centre d’articles**.
 2. Développez le niveau et cliquez sur le bouton crayon de la ligne de l'article.
-3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
-4. Remplissez le formulaire et cliquez sur **Save & close**.
+3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Ajouter un nouvel élément de contenu**.
+4. Remplissez le formulaire et cliquez sur **Enregistrer & fermer**.
 
 ![Formulaire de la partie de contenu Images special avec les options globales et les entrées d'image](/img/manual/fr/images-special/01-editor.webp)
 
 ## Champs {/* #fields */}
 | Champ | Rôle |
 | --- | --- |
-| Template | Sélectionnez le modèle de galerie. L'option **default** utilise le modèle du jeu de modèles actif. |
+| Template | Sélectionnez le modèle de galerie. L'option **Par défaut** utilise le modèle du jeu de modèles actif. |
 | Image alignment | Centrez les images horizontalement, verticalement ou les deux. L'option n'est disponible que lorsque la taille de vignette est définie. |
 | Column | Définissez le nombre d'images par ligne. |
 | Image space | Définissez la valeur d'espacement que le modèle utilise entre les images. |
@@ -30,7 +30,7 @@ Utilisez la partie de contenu **Images special** pour afficher une galerie où c
 | Zoom Height | Définissez la hauteur de la vue agrandie en pixels. |
 | Zoom Crop image | Recadrez la vue agrandie à la taille donnée au lieu de la mettre à l'échelle proportionnellement. |
 | Click enlarge | Liez chaque vignette à sa vue agrandie. |
-| Gallery image | Regroupez les images pour la lightbox. Cette option active aussi **Click enlarge**. |
+| Gallery image | Regroupez les images pour la lightbox. Cette option active aussi **Clicker pour agrandir**. |
 | Hide caption for thumbnails | N'affichez pas de légendes pour les vignettes. |
 | Effect 1 | Active le premier bloc d'effet facultatif du modèle. |
 | Effect 2 | Active le deuxième bloc d'effet facultatif du modèle. |
@@ -54,11 +54,11 @@ Les trois interrupteurs d'effet ne fonctionnent que lorsque le modèle sélectio
 :::
 
 :::tip
-Pour rendre l'image cliquable, définissez la cible du lien dans la ligne **Caption**. Le champ **URL** est disponible pour le modèle comme lien et n'enveloppe pas l'image elle-même.
+Pour rendre l'image cliquable, définissez la cible du lien dans la ligne **Texte de remlacement**. Le champ **Site web (URL)** est disponible pour le modèle comme lien et n'enveloppe pas l'image elle-même.
 :::
 
 :::warning
-Une entrée dont **Active** est désactivé reste dans le backend mais n'est pas affichée sur le site web.
+Une entrée dont **Actif** est désactivé reste dans le backend mais n'est pas affichée sur le site web.
 :::
 
 :::warning

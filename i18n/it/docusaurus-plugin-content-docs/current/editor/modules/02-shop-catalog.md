@@ -6,18 +6,18 @@ sidebar_position: 2
 
 # Prodotti e categorie
 
-La scheda **Products** elenca tutti i prodotti dello shop e la scheda **Categories** costruisce l'albero delle categorie. Entrambe le schede si trovano in **Modules** > **Shop/Products**.
+La scheda **Prodotti** elenca tutti i prodotti dello shop e la scheda **Categorie** costruisce l'albero delle categorie. Entrambe le schede si trovano in **Moduli** > **Negozio/Prodotti**.
 
 ![Scheda Products con il pulsante Add product, filtri, ricerca ed elenco dei prodotti](/img/manual/it/shop-catalog/01-products.webp)
 
 ## Aggiungere un prodotto {/* #add-a-product */}
 
-1. Apri **Modules** > **Shop/Products** e scegli la scheda **Products**.
-2. Fai clic su **Add product**.
-3. Compila i campi del prodotto. **Order number** e **Product** sono obbligatori.
-4. Seleziona almeno una categoria in **Product category**.
+1. Apri **Moduli** > **Negozio/Prodotti** e scegli la scheda **Prodotti**.
+2. Fai clic su **Crea nuovo prodotto**.
+3. Compila i campi del prodotto. **N° ordine** e **Prodotto** sono obbligatori.
+4. Seleziona almeno una categoria in **Categoria prodotto**.
 5. Seleziona immagini e file dal file center.
-6. Fai clic su **Save & close**.
+6. Fai clic su **Salva & chiudi**.
 
 ## Elenco dei prodotti {/* #product-list */}
 
@@ -32,10 +32,10 @@ La scheda **Products** elenca tutti i prodotti dello shop e la scheda **Categori
 | --- | --- |
 | Order number | Numero di prodotto obbligatorio, univoco tra i prodotti della stessa lingua. |
 | Model/type | Nome del modello o del tipo facoltativo. |
-| Language | Lingua del prodotto quando **Frontend language support** è attivo. |
+| Language | Lingua del prodotto quando **Supporto lingua frontend** è attivo. |
 | Product | Nome del prodotto obbligatorio mostrato negli elenchi, nel titolo della pagina e nelle email. |
 | Additional | Seconda riga del nome facoltativa. |
-| Weight | Peso del prodotto nell'unità impostata nella scheda **Preferences**. |
+| Weight | Peso del prodotto nell'unità impostata nella scheda **Preferenze**. |
 | Inventory | Conteggio della giacenza. Gli ordini lo riducono a meno che la riduzione della giacenza non sia disattivata nelle preferenze. |
 | Unit | Unità di vendita mostrata con il prezzo. |
 | Price | Prezzo del prodotto. |
@@ -54,8 +54,8 @@ La scheda **Products** elenca tutti i prodotti dello shop e la scheda **Categori
 | Product link | URL esterno facoltativo del prodotto. |
 | Product category | Una o più categorie dello shop per il prodotto. |
 | Tag (*,*) | Tag separati da virgole. |
-| Order on request | Sostituisce il pulsante del carrello con un link di richiesta. Inserisci il link in **Request URL**. |
-| Status | **Activated** attiva il prodotto. |
+| Order on request | Sostituisce il pulsante del carrello con un link di richiesta. Inserisci il link in **URL richiesta**. |
+| Status | **Attivato** attiva il prodotto. |
 | List under "All products" | Mostra il prodotto senza filtro di categoria attivo. |
 | Product detail overwrites metadata | I dati del prodotto sostituiscono i metadati dell'articolo nella pagina di dettaglio. |
 | Allow Social Sharing | Aggiunge dati OpenGraph del prodotto alla pagina di dettaglio. |
@@ -63,11 +63,11 @@ La scheda **Products** elenca tutti i prodotti dello shop e la scheda **Categori
 
 ## Aggiungere una categoria {/* #add-a-category */}
 
-1. Scegli la scheda **Categories** e fai clic su **Add category**.
-2. Inserisci il nome della categoria in **Category**.
-3. Seleziona il genitore in **Sub category of** oppure lascialo vuoto per una categoria di primo livello.
-4. Compila **Info text** e **Sorting**.
-5. Mantieni attivo **Activated** e fai clic su **Save & close**.
+1. Scegli la scheda **Categorie** e fai clic su **Crea nuova categoria**.
+2. Inserisci il nome della categoria in **Categoria**.
+3. Seleziona il genitore in **Sottocategoria di** oppure lascialo vuoto per una categoria di primo livello.
+4. Compila **Testo info** e **Ordinamento**.
+5. Mantieni attivo **Attivato** e fai clic su **Salva & chiudi**.
 
 Le categorie supportano un livello di annidamento. Una categoria può essere figlia solo di una categoria di primo livello. I nomi delle categorie devono essere univoci.
 
@@ -84,7 +84,7 @@ Le righe delle opzioni usano il formato `Description|price|suffix`. Vedi [Prefer
 :::
 
 :::note
-I prodotti senza una categoria attiva compaiono comunque quando **List under "All products"** è attivo.
+I prodotti senza una categoria attiva compaiono comunque quando **Elenca sotto "Tutti i prodotti"** è attivo.
 :::
 
 :::note

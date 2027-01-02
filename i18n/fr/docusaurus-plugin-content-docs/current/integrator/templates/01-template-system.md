@@ -14,9 +14,9 @@ phpwcms sépare la mise en page du contenu. Chaque page du frontend est assembl�
 
 | Élément | Rôle | Géré dans |
 | --- | --- | --- |
-| Modèle de mise en page | Contient le squelette HTML, les textes de bloc, le CSS, le JavaScript et les paramètres de suivi | **Design** → **Templates** |
-| Mise en page | Définit comment les blocs sont assemblés et la largeur ou le style de chaque bloc | **Design** → **Page layout** |
-| Jeu de modèles | Fournit des modèles de repli et du CSS/JS de framework pour tout un modèle de mise en page | Sélecteur **Template set** dans le modèle de mise en page |
+| Modèle de mise en page | Contient le squelette HTML, les textes de bloc, le CSS, le JavaScript et les paramètres de suivi | **Design** → **Gabarits** |
+| Mise en page | Définit comment les blocs sont assemblés et la largeur ou le style de chaque bloc | **Design** → **Mise en page** |
+| Jeu de modèles | Fournit des modèles de repli et du CSS/JS de framework pour tout un modèle de mise en page | Sélecteur **Ensemble de gabarits** dans le modèle de mise en page |
 | Modèle de partie de contenu | Contrôle le balisage d'une partie de contenu | Sélecteur de modèle dans la boîte de dialogue de la partie de contenu |
 
 Un modèle de mise en page et une mise en page sont tous deux obligatoires. S'il n'existe aucune mise en page, le frontend ne peut pas assembler la page.
@@ -78,9 +78,9 @@ Les installations neuves créent des modèles de mise en page à partir des pré
 
 ## Vérifier l'affectation d'une page {/* #check-the-assignment-of-a-page */}
 
-1. Ouvrez **Design** → **Page layout** et vérifiez qu'une mise en page par défaut existe.
-2. Ouvrez **Design** → **Templates** et sélectionnez le modèle de mise en page.
-3. Vérifiez les champs **Layout** et **Template set**.
+1. Ouvrez **Design** → **Mise en page** et vérifiez qu'une mise en page par défaut existe.
+2. Ouvrez **Design** → **Gabarits** et sélectionnez le modèle de mise en page.
+3. Vérifiez les champs **Mise en page** et **Ensemble de gabarits**.
 4. Ouvrez le niveau de structure et vérifiez le modèle sélectionné.
 5. Ouvrez un article et vérifiez le bloc et le modèle de chaque partie de contenu.
 

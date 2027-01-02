@@ -11,9 +11,9 @@ phpwcms formatiert Text mit Klartextregeln, MarkDown oder Textile. Klartext unte
 ![Klartext-Content-Part-Editor im phpwcms-Backend](/img/manual/de/text-formatting/01-plaintext-editor.webp)
 
 ## Klartext-Content-Part {/* #plain-text-content-part */}
-1. Fügen Sie einem Artikel einen **Plain text**-Content-Part hinzu.
+1. Fügen Sie einem Artikel einen **Einfacher Text**-Content-Part hinzu.
 2. Wählen Sie ein Content-Part-Template aus, oder lassen Sie es leer, um den Standard des Sets zu verwenden.
-3. Wählen Sie eine der Formatoptionen: **Plain text**, **MarkDown** oder **Textile**.
+3. Wählen Sie eine der Formatoptionen: **Einfacher Text**, **MarkDown** oder **Textile**.
 4. Geben Sie den Text im Editor ein.
 5. Speichern Sie den Content Part.
 
@@ -21,14 +21,14 @@ Der Syntaxmodus des Editors folgt dem ausgewählten Format: Klartext, Markdown o
 
 | Format | Ergebnis |
 | --- | --- |
-| **Plain text** | Escaped HTML, wandelt einzelne Zeilenumbrüche in `<br />` um, bildet Absätze aus Leerzeilen und rendert einfaches BBCode |
+| **Einfacher Text** | Escaped HTML, wandelt einzelne Zeilenumbrüche in `<br />` um, bildet Absätze aus Leerzeilen und rendert einfaches BBCode |
 | **MarkDown** | Wandelt Markdown-Markup in HTML um |
 | **Textile** | Wandelt Textile-Markup in HTML um |
 
-Der verschachtelte **List**-Content-Part (CP 100) formatiert seine Einträge ebenfalls als Klartext. Der flache, templategesteuerte **List**-Content-Part (CP 4, ebenfalls List genannt) wendet sein ausgewähltes Template an und escaped seine Einträge nur als HTML; er rendert kein BBCode.
+Der verschachtelte **Aufzählung**-Content-Part (CP 100) formatiert seine Einträge ebenfalls als Klartext. Der flache, templategesteuerte **Aufzählung**-Content-Part (CP 4, ebenfalls List genannt) wendet sein ausgewähltes Template an und escaped seine Einträge nur als HTML; er rendert kein BBCode.
 
 ## Einfaches BBCode in Klartext {/* #basic-bbcode-in-plain-text */}
-Klartext und Einträge des verschachtelten **List** (CP 100) rendern diese BBCode-Tags:
+Klartext und Einträge des verschachtelten **Aufzählung** (CP 100) rendern diese BBCode-Tags:
 
 | Tag | Ergebnis |
 | --- | --- |
@@ -53,7 +53,7 @@ A second paragraph with a [u]link[/u].
 Die BBCode-Tags funktionieren ohne MarkDown oder Textile. Im MarkDown- oder Textile-Modus verarbeitet der ausgewählte Formatierer die Ausgabe.
 
 ## Verschachtelte Listen {/* #nested-lists */}
-Der **List**-Content-Part erstellt eine verschachtelte Liste aus Klartext. Wählen Sie den Listentyp `<ul>`, `<ol>` oder `<dl>`, und geben Sie dann einen Eintrag pro Zeile ein. Führende Tilden legen die Verschachtelungstiefe fest.
+Der **Aufzählung**-Content-Part erstellt eine verschachtelte Liste aus Klartext. Wählen Sie den Listentyp `<ul>`, `<ol>` oder `<dl>`, und geben Sie dann einen Eintrag pro Zeile ein. Führende Tilden legen die Verschachtelungstiefe fest.
 
 ```text
 ~ First level entry
@@ -107,7 +107,7 @@ Der **Custom CP**-Content-Part rendert Feldwerte über eine Template-Datei. Text
 Verwenden Sie ein Textarea-Feld mit Render-Modus, wenn Redakteure formatierten Text innerhalb eines strukturierten Content Parts schreiben sollen.
 
 ## Sprachverarbeitung im Backend {/* #backend-language-parsing */}
-Die Einstellung `be_lang_parse` in **System** → **Configuration**, Gruppe **Language & charset**, legt fest, wie Sprachblöcke im Backend verarbeitet werden:
+Die Einstellung `be_lang_parse` in **System** → **Konfiguration**, Gruppe **Sprache & Zeichensatz**, legt fest, wie Sprachblöcke im Backend verarbeitet werden:
 
 | Wert | Bedeutung |
 | --- | --- |
@@ -115,7 +115,7 @@ Die Einstellung `be_lang_parse` in **System** → **Configuration**, Gruppe **La
 | `BBCode` | Verarbeitung von Sprachblöcken im Backend mit Sprach-Markup im BBCode-Stil |
 | `BraceCode` | Verarbeitung von Sprachblöcken im Backend mit Sprach-Markup im Klammerstil |
 
-Im aktuellen phpwcms-2.x-Code wird die Einstellung gespeichert und in **Configuration** angezeigt, aber kein Backend-Textrenderer liest sie; der Standard `false` hält die Verarbeitung von Sprachblöcken im Backend aus. Lassen Sie sie auf `false`, sofern Sie keinen Code ausführen, der die Einstellung liest.
+Im aktuellen phpwcms-2.x-Code wird die Einstellung gespeichert und in **Konfiguration** angezeigt, aber kein Backend-Textrenderer liest sie; der Standard `false` hält die Verarbeitung von Sprachblöcken im Backend aus. Lassen Sie sie auf `false`, sofern Sie keinen Code ausführen, der die Einstellung liest.
 
 ## Siehe auch {/* #see-also */}
 - [Klartext-Content-Part](../../editor/content-parts/00-plaintext.md)

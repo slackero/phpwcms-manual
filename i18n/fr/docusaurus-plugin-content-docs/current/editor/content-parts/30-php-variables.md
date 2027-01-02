@@ -6,15 +6,15 @@ sidebar_position: 30
 
 # Variables PHP
 
-Utilisez la partie de contenu **PHP variables** pour stocker des valeurs personnalisées pour la page. Elle n'affiche rien sur la page ; les scripts du site et les balises de remplacement lisent les valeurs, ce qui permet de définir des options pour chaque article sans modifier le code.
+Utilisez la partie de contenu **Variables PHP** pour stocker des valeurs personnalisées pour la page. Elle n'affiche rien sur la page ; les scripts du site et les balises de remplacement lisent les valeurs, ce qui permet de définir des options pour chaque article sans modifier le code.
 
 ![Bloc PHP variables dans l'éditeur d'article](/img/manual/fr/php-variables/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
-1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.
+1. Ouvrez **Articles** dans le menu principal et choisissez **Centre d’articles**.
 2. Développez le niveau et cliquez sur le bouton crayon de la ligne de l'article.
-3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
-4. Remplissez le formulaire et cliquez sur **Save & close**.
+3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Ajouter un nouvel élément de contenu**.
+4. Remplissez le formulaire et cliquez sur **Enregistrer & fermer**.
 
 ## Champs {/* #fields */}
 | Champ | Rôle |

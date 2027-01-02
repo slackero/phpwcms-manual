@@ -13,7 +13,7 @@ Petites recettes qui accélèrent le travail de contenu quotidien : lier directe
 Chaque partie de contenu peut porter une ancre. Les liens vers un paragraphe précis fonctionnent alors aussi depuis d'autres pages.
 
 1. Ouvrez l'article et modifiez la partie de contenu.
-2. Cochez **Anchor** dans les paramètres de la partie de contenu et enregistrez.
+2. Cochez **Ancre** dans les paramètres de la partie de contenu et enregistrez.
 3. La partie de contenu rend maintenant un élément d'ancre avec l'id `cpid<ID>`, par exemple `cpid123`. La liste des parties de contenu affiche la cible d'ancre correspondante dans son infobulle.
 
 Liez-y l'alias de la page suivi de l'ancre :
@@ -31,7 +31,7 @@ Les noms d'ancre sont en minuscules (`cpid123`, pas `CPID123`). Survolez le lien
 
 Les longs articles peuvent répartir leurs parties de contenu sur plusieurs pages.
 
-1. Ouvrez les paramètres de l'article et cochez **Paginate content parts**.
+1. Ouvrez les paramètres de l'article et cochez **Paginer les parties de contenu**.
 2. Ajoutez les balises de pagination à votre modèle de résumé d'article (le repli du jeu de modèles actif, un modèle de résumé personnalisé ou une variante de pagination). Version minimale :
 
 ```html
@@ -104,7 +104,7 @@ La [partie de contenu Recherche](../editor/content-parts/20-search.md) ne recher
 
 La [partie de contenu Formulaire](../editor/content-parts/25-form.md) gère les cas courants sans code :
 
-- **On success** et **On error** peuvent afficher un texte, du HTML ou rediriger vers une URL.
+- **En cas de réussite** et **En cas d’erreur** peuvent afficher un texte, du HTML ou rediriger vers une URL.
 - La protection contre le spam est un type de champ : **Captcha code**, **Captcha image**, **Math spam protect** ou reCAPTCHA. Utilisez un champ de protection par formulaire.
 - Le suivi de formulaire enregistre l'expéditeur, l'heure et la durée pour les contrôles anti-robots ; désactivez-le par formulaire lorsque vous ne l'utilisez pas.
 
@@ -113,7 +113,7 @@ Pour un objet d'e-mail construit à partir du titre de la page, ajoutez un champ
 ## Contenu multilingue {/* #multilingual-content */}
 
 - Donnez à chaque langue sa propre arborescence de structure ou utilisez le champ de langue des niveaux et des articles, puis liez les traductions dans l'onglet de langue. Voir [Langues](../editor/languages/01-languages.md).
-- Les textes de modèle basculent avec les blocs `[LANG:de]…[/LANG:de]`. Les libellés répétés tels que les textes de bouton deviennent des jetons `@@Edit@@` et sont traduits dans **Design → Template Translations**.
+- Les textes de modèle basculent avec les blocs `[LANG:de]…[/LANG:de]`. Les libellés répétés tels que les textes de bouton deviennent des jetons `@@Edit@@` et sont traduits dans **Design → Traductions de template**.
 - Les visiteurs choisissent la langue du frontend avec `?lang=de` sur n'importe quelle URL ou via un menu de sélection de langue.
 
 ## Ce que vous avez appris {/* #what-you-learned */}

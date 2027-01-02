@@ -6,13 +6,13 @@ sidebar_position: 15
 
 # Mapa
 
-Użyj części treści **Map**, aby wyświetlić mapę lokalizacji na statycznym obrazie mapy dostarczonym przez szablon, z każdą lokalizacją umieszczoną jako punkt na tym obrazie. Odwiedzający widzą znaczniki i mogą kliknąć jeden, aby przeczytać tytuł, kod pocztowy, miasto i tekst informacyjny lokalizacji; część treści opiera się na plikach i nie łączy się z Google Maps ani OpenStreetMap.
+Użyj części treści **Mapa**, aby wyświetlić mapę lokalizacji na statycznym obrazie mapy dostarczonym przez szablon, z każdą lokalizacją umieszczoną jako punkt na tym obrazie. Odwiedzający widzą znaczniki i mogą kliknąć jeden, aby przeczytać tytuł, kod pocztowy, miasto i tekst informacyjny lokalizacji; część treści opiera się na plikach i nie łączy się z Google Maps ani OpenStreetMap.
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
-1. Otwórz **Articles** w menu głównym i wybierz **Article center**.
+1. Otwórz **Artykuły** w menu głównym i wybierz **Centrum artykułów**.
 2. Rozwiń poziom i kliknij przycisk ołówka w wierszu artykułu.
-3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
-4. Wypełnij formularz i kliknij **Save & close**.
+3. Wybierz typ treści z listy rozwijanej i kliknij **Dodaj nową treść**.
+4. Wypełnij formularz i kliknij **Zapisz i zamknij**.
 
 ![Formularz części treści Map z wyborem obrazu mapy i listą lokalizacji](/img/manual/pl/map/01-editor.webp)
 
@@ -36,7 +36,7 @@ Kliknij **open map** obok pól **X** i **Y**, aby wybrać pozycję przez klikni�
 :::
 
 :::note
-**Location list** zapisuje się przyciskiem **Save** części treści. Po dodaniu lub edycji lokalizacji kliknij **Save & close**.
+**Lista lokalizacji** zapisuje się przyciskiem **Zapisz** części treści. Po dodaniu lub edycji lokalizacji kliknij **Zapisz i zamknij**.
 :::
 
 :::note
@@ -48,7 +48,7 @@ Lista lokalizacji jest sortowana według kodu pocztowego i miasta.
 :::
 
 :::note
-Użyj pola **Text** na wstęp nad mapą lub obok niej, zależnie od szablonu.
+Użyj pola **Tekst** na wstęp nad mapą lub obok niej, zależnie od szablonu.
 :::
 
 :::note
@@ -60,7 +60,7 @@ Mapa i jej znaczniki są rysowane z wybranego obrazu i zapisanych współrzędny
 :::
 
 :::note
-Znacznik otwiera wpis informacyjny swojej lokalizacji na tej samej stronie. Strona pokazuje tytuł, kod pocztowy, miasto i tekst **Entry/info** tej lokalizacji.
+Znacznik otwiera wpis informacyjny swojej lokalizacji na tej samej stronie. Strona pokazuje tytuł, kod pocztowy, miasto i tekst **Wpis/informacja** tej lokalizacji.
 :::
 
 :::note
@@ -68,7 +68,7 @@ Kliknij znacznik ponownie, aby pokazać inną lokalizację. Mapa zachowuje wybra
 :::
 
 :::note
-Ustawienie **Template** kontroluje ramkę i okno informacyjne wokół mapy. Lista pokazuje pliki szablonu mapy dostępne w zestawie szablonów.
+Ustawienie **Szablon** kontroluje ramkę i okno informacyjne wokół mapy. Lista pokazuje pliki szablonu mapy dostępne w zestawie szablonów.
 :::
 
 :::note
@@ -80,15 +80,15 @@ Obrazy mapy znajdują się w folderze mapy szablonu. Poproś administratora o do
 :::
 
 :::warning
-Musisz wybrać obraz **Map**, zanim będziesz mógł dodać lokalizacje.
+Musisz wybrać obraz **Mapa**, zanim będziesz mógł dodać lokalizacje.
 :::
 
 :::warning
-Wpisz **Location title**. Zapis lokalizacji bez tytułu kończy się błędem.
+Wpisz **Tytuł lokalizacji**. Zapis lokalizacji bez tytułu kończy się błędem.
 :::
 
 :::warning
-**Delete** na liście lokalizacji usuwa lokalizację z mapy. Lokalizacja nie jest potem pokazywana na stronie.
+**Usunięta** na liście lokalizacji usuwa lokalizację z mapy. Lokalizacja nie jest potem pokazywana na stronie.
 :::
 
 ## Zobacz także {/* #see-also */}

@@ -6,15 +6,15 @@ sidebar_position: 31
 
 # Ankieta
 
-Użyj części treści **Poll**, aby dodać głosowanie z jednym wyborem. Odwiedzający wybiera jedną odpowiedź i wysyła ją, a następnie widzi wyniki jako słupki procentowe; każdy odwiedzający może zagłosować raz na adres IP.
+Użyj części treści **Ankieta**, aby dodać głosowanie z jednym wyborem. Odwiedzający wybiera jedną odpowiedź i wysyła ją, a następnie widzi wyniki jako słupki procentowe; każdy odwiedzający może zagłosować raz na adres IP.
 
 ![Ustawienia ankiety w edytorze artykułu](/img/manual/pl/poll/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
-1. Otwórz **Articles** w menu głównym i wybierz **Article center**.
+1. Otwórz **Artykuły** w menu głównym i wybierz **Centrum artykułów**.
 2. Rozwiń poziom i kliknij przycisk ołówka w wierszu artykułu.
-3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
-4. Wypełnij formularz i kliknij **Save & close**.
+3. Wybierz typ treści z listy rozwijanej i kliknij **Dodaj nową treść**.
+4. Wypełnij formularz i kliknij **Zapisz i zamknij**.
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |
@@ -23,7 +23,7 @@ Użyj części treści **Poll**, aby dodać głosowanie z jednym wyborem. Odwied
 | Button text | Tekst przycisku głosowania. |
 | Choices | Odpowiedzi do wyboru, jedna na wiersz. Każdy wiersz jest powiązany z obrazem na tej samej pozycji. |
 | Image | Opcjonalny obraz dla każdej odpowiedzi. Wybierz obrazy z File center i użyj przycisków strzałek, aby ustawić kolejność. |
-| Size | **Max. width** i **Max. height** ograniczają obrazy odpowiedzi w pikselach. **Click enlarge** ustawia opcję powiększania dla wybranych obrazów. |
+| Size | **Maks. Szer.** i **Maks. Wys.** ograniczają obrazy odpowiedzi w pikselach. **Włącz powiększanie** ustawia opcję powiększania dla wybranych obrazów. |
 
 ### Przykładowe odpowiedzi {/* #example-choices */}
 ```text
@@ -50,7 +50,7 @@ Wynik wyświetla każdą odpowiedź, jej obraz, wartość procentową i słupek.
 :::
 
 :::note
-**Max. width** ogranicza obrazy odpowiedzi. Pozostaw **Max. height** na 0, aby zachować proporcje obrazu.
+**Maks. Szer.** ogranicza obrazy odpowiedzi. Pozostaw **Maks. Wys.** na 0, aby zachować proporcje obrazu.
 :::
 
 :::note
@@ -58,7 +58,7 @@ Formularz głosowania i wynik używają tych samych limitów rozmiaru obrazów.
 :::
 
 :::note
-**Click enlarge** jest zapisywane wraz z obrazami, ale w tej wersji nie zmienia obrazów ankiety.
+**Włącz powiększanie** jest zapisywane wraz z obrazami, ale w tej wersji nie zmienia obrazów ankiety.
 :::
 
 :::note

@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Una cuenta de usuario contiene credenciales de acceso y pertenece al frontend, al backend o a ambos. Los grupos de usuarios agrupan usuarios para listas de miembros y para permisos de administración.
 
-Abre **Admin → User administration** para gestionar cuentas y **Admin → User groups** para gestionar grupos.
+Abre **Administración → Administracián de usuarios** para gestionar cuentas y **Administración → Grupos de usuarios** para gestionar grupos.
 
 ![Vista general de usuarios con cuentas del backend y del frontend](/img/manual/es/users-and-usergroups/01-users.webp)
 
@@ -16,7 +16,7 @@ Abre **Admin → User administration** para gestionar cuentas y **Admin → User
 
 ## Usuarios del backend y del frontend {/* #backend-and-frontend-users */}
 
-Usa **Login section** en el formulario de usuario para elegir dónde puede iniciar sesión la cuenta:
+Usa **Sección de inicio de sesión** en el formulario de usuario para elegir dónde puede iniciar sesión la cuenta:
 
 | Opción | Efecto |
 | --- | --- |
@@ -24,33 +24,33 @@ Usa **Login section** en el formulario de usuario para elegir dónde puede inici
 | Backend | La cuenta inicia sesión solo en el backend de phpwcms. |
 | Frontend and backend | La cuenta puede iniciar sesión en ambas áreas. |
 
-**Login section** decide dónde puede iniciar sesión una cuenta: solo las cuentas con **Backend** o **Frontend and backend** pueden acceder al backend. El interruptor **User is admin** concede derechos del panel de administración; no controla el acceso al backend. Una cuenta con **Frontend and backend** y el interruptor de administrador ve el backend y también puede entrar en niveles protegidos del frontend.
+**Sección de inicio de sesión** decide dónde puede iniciar sesión una cuenta: solo las cuentas con **Backend** o **Frontend y backend** pueden acceder al backend. El interruptor **Administración** concede derechos del panel de administración; no controla el acceso al backend. Una cuenta con **Frontend y backend** y el interruptor de administrador ve el backend y también puede entrar en niveles protegidos del frontend.
 
 ## Crear un usuario {/* #create-a-user */}
 
-1. Abre **Admin → User administration**.
-2. Haz clic en **Create new user**.
-3. Introduce **Username**, **Password**, **Email** y **Real name**.
-4. Selecciona la **Login section**. Elige **Backend** o **Frontend and backend** para el acceso al backend.
-5. Activa **Set user active** para que la cuenta pueda iniciar sesión.
-6. Activa **User is admin** cuando la cuenta necesite derechos del panel de administración.
-7. Opcionalmente, activa **Send an email to new user with the account information**.
-8. Haz clic en **Send user data**.
+1. Abre **Administración → Administracián de usuarios**.
+2. Haz clic en **Crear nuevo usuario**.
+3. Introduce **Nombre de usuario**, **Contraseña**, **Correo electrónico** y **Nombre real**.
+4. Selecciona la **Sección de inicio de sesión**. Elige **Backend** o **Frontend y backend** para el acceso al backend.
+5. Activa **Activación** para que la cuenta pueda iniciar sesión.
+6. Activa **Administración** cuando la cuenta necesite derechos del panel de administración.
+7. Opcionalmente, activa **Enviar un email al nuevo usuario con la información de la cuenta**.
+8. Haz clic en **Enviar los datos del usuario**.
 
 ## Editar un usuario {/* #edit-a-user */}
 
-1. Abre **Admin → User administration**.
+1. Abre **Administración → Administracián de usuarios**.
 2. Usa el campo de filtro para encontrar la cuenta.
-3. Haz clic en **Edit user** en la fila del usuario.
+3. Haz clic en **Editar el usuario** en la fila del usuario.
 4. Cambia los campos. Deja el campo de contraseña vacío para conservar la contraseña actual.
-5. Opcionalmente, abre la pestaña **Select content parts** para restringir los tipos de parte de contenido que este usuario puede insertar. Se permiten todos los tipos cuando todas las casillas están marcadas.
-6. Haz clic en **Update user data**.
+5. Opcionalmente, abre la pestaña **Seleccionar partes de contenido** para restringir los tipos de parte de contenido que este usuario puede insertar. Se permiten todos los tipos cuando todas las casillas están marcadas.
+6. Haz clic en **Actualizar información de usuario**.
 
 En el formulario de edición también puedes restablecer o desactivar la autenticación de dos factores de la cuenta.
 
 ### Pestañas del formulario de edición {/* #edit-form-tabs */}
 
-El formulario de edición de un usuario existente tiene cuatro pestañas. El formulario de creación solo tiene las pestañas **Send user data** y **Select content parts**.
+El formulario de edición de un usuario existente tiene cuatro pestañas. El formulario de creación solo tiene las pestañas **Enviar los datos del usuario** y **Seleccionar partes de contenido**.
 
 | Pestaña | Contenido |
 | --- | --- |
@@ -63,7 +63,7 @@ El formulario de edición de un usuario existente tiene cuatro pestañas. El for
 
 ![Formulario de edición de usuario con la pestaña Users online enumerando inicios de sesión recientes](/img/manual/es/users-and-usergroups/04-edit-user-log-tab.webp)
 
-La pestaña **User groups** es una vista general rápida; añades o quitas miembros en **Admin → User groups** como se describe abajo.
+La pestaña **Grupos de usuarios** es una vista general rápida; añades o quitas miembros en **Administración → Grupos de usuarios** como se describe abajo.
 
 ## Campos de usuario {/* #user-fields */}
 
@@ -83,14 +83,14 @@ Eliminar un usuario quita la cuenta de circulación. La cuenta ya no aparece en 
 
 ## Gestionar grupos {/* #manage-groups */}
 
-1. Abre **Admin → User groups**.
-2. Haz clic en **Add group**.
-3. Introduce **Name** y **Description**.
-4. Usa las listas **Selection** para mover usuarios al grupo.
-5. Define la cuenta como **Active**.
-6. Haz clic en **Update** o en **Create**.
+1. Abre **Administración → Grupos de usuarios**.
+2. Haz clic en **Añadir grupo**.
+3. Introduce **Nombre** y **Descripción**.
+4. Usa las listas **Selección** para mover usuarios al grupo.
+5. Define la cuenta como **Activo**.
+6. Haz clic en **Actualizar el contenido** o en **Crear contenido**.
 
-La vista general enumera cada grupo con su recuento de miembros. Usa **Edit permissions** para cambiar un grupo, el icono de ojo para alternar el estado activo o el icono de papelera para eliminar el grupo. Desactivar o eliminar un grupo no afecta a sus cuentas de usuario.
+La vista general enumera cada grupo con su recuento de miembros. Usa **Editar permisos** para cambiar un grupo, el icono de ojo para alternar el estado activo o el icono de papelera para eliminar el grupo. Desactivar o eliminar un grupo no afecta a sus cuentas de usuario.
 
 ## Permisos {/* #permissions */}
 
@@ -108,7 +108,7 @@ Los permisos de editor se conceden mediante el mismo editor de grupos. Las clave
 | Niveles de estructura | `artstruc` |
 | Centro de artículos | `artcent` |
 | Crear artículos | `artnew` |
-| Página **News** del menú Articles | `artnews` |
+| Página **Noticias** del menú Articles | `artnews` |
 | Centro de archivos | `filecent` |
 | Subida de archivos | `fileupload` |
 | Acciones de archivos | `fileaction` |
@@ -137,7 +137,7 @@ La visibilidad de las páginas de administración sigue estos permisos:
 | Security Check | Solo superadministradores |
 | Configuration | Solo superadministradores |
 
-El menú **System** solo se renderiza para superadministradores. Otros administradores aún pueden ejecutar directamente las dos acciones de mantenimiento cuando tienen el permiso correspondiente: **Flush image cache** requiere el permiso de administrador (`adm`), y **Remove delete files** requiere el permiso de administrador (`adm`) o de eliminación de archivos (`filedelete`).
+El menú **Sistema** solo se renderiza para superadministradores. Otros administradores aún pueden ejecutar directamente las dos acciones de mantenimiento cuando tienen el permiso correspondiente: **Vaciar caché de imágenes** requiere el permiso de administrador (`adm`), y **Mover archivos marcados para eliminar** requiere el permiso de administrador (`adm`) o de eliminación de archivos (`filedelete`).
 
 :::warning
 Los administradores omiten la propiedad de artículos. Las cuentas sin derechos de administrador solo pueden editar los artículos que poseen, salvo que pertenezcan al permiso de todos los artículos.

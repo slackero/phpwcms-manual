@@ -9,7 +9,7 @@ sidebar_position: 0
 Content Parts sind die Bausteine eines Artikels: Jeder Eintrag im Artikelstapel enthält ein Stück dessen, was Besucher auf der Seite sehen, etwa Text, Bilder, ein Formular oder eine Liste von Artikeln. Die folgenden Seiten folgen der Reihenfolge der Inhaltstypenliste im Artikelersteller.
 
 :::tip
-Um einen Content Part hinzuzufügen, öffnen Sie den Artikel im **Article center**, wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**. Siehe [Einen Artikel bearbeiten und veröffentlichen](../articles/02-edit-and-publish.md).
+Um einen Content Part hinzuzufügen, öffnen Sie den Artikel im **Artikelübersicht**, wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Neuen Inhaltsabschnitt hinzufügen**. Siehe [Einen Artikel bearbeiten und veröffentlichen](../articles/02-edit-and-publish.md).
 :::
 
 - [Plaintext](00-plaintext.md)

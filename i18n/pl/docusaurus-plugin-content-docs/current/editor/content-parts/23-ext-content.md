@@ -6,15 +6,15 @@ sidebar_position: 23
 
 # Treść zewnętrzna
 
-Użyj części treści **Ext. content**, aby wciągnąć do artykułu zawartość pliku lub adresu internetowego. Możesz wybrać plik z plików strony albo wpisać własną ścieżkę lub adres URL.
+Użyj części treści **Zewnętrzna treść**, aby wciągnąć do artykułu zawartość pliku lub adresu internetowego. Możesz wybrać plik z plików strony albo wpisać własną ścieżkę lub adres URL.
 
 ![Formularz części treści Ext. content](/img/manual/pl/ext-content/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
-1. Otwórz **Articles** w menu głównym i wybierz **Article center**.
+1. Otwórz **Artykuły** w menu głównym i wybierz **Centrum artykułów**.
 2. Rozwiń poziom i kliknij przycisk ołówka w wierszu artykułu.
-3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
-4. Wypełnij formularz i kliknij **Save & close**.
+3. Wybierz typ treści z listy rozwijanej i kliknij **Dodaj nową treść**.
+4. Wypełnij formularz i kliknij **Zapisz i zamknij**.
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |
@@ -25,10 +25,10 @@ Użyj części treści **Ext. content**, aby wciągnąć do artykułu zawartoś�
 | Select file | Lista dostępnych plików strony. Kliknij przycisk opcji, aby wybrać plik. Akceptowane są pliki HTML, tekstowe, szablonów i PHP. |
 
 ## Konfiguracja źródła {/* #configure-the-source */}
-1. Wybierz **File from structure**, aby użyć pliku z listy plików strony.
-2. Kliknij przycisk opcji obok pliku w **Select file**. Wybrany plik jest zapisywany bezpośrednio; w tym trybie pole **File/URL** nie jest używane.
-3. Albo wybierz **Custom path/file or URL** i wpisz ścieżkę lub adres internetowy w polu **File/URL**.
-4. Kliknij **Save & close**.
+1. Wybierz **Plik ze struktury**, aby użyć pliku z listy plików strony.
+2. Kliknij przycisk opcji obok pliku w **Wybierz plik**. Wybrany plik jest zapisywany bezpośrednio; w tym trybie pole **Plik/URL** nie jest używane.
+3. Albo wybierz **Własna ścieżka/plik lub adres URL** i wpisz ścieżkę lub adres internetowy w polu **Plik/URL**.
+4. Kliknij **Zapisz i zamknij**.
 
 ## Uwagi {/* #notes */}
 :::note
@@ -68,7 +68,7 @@ Część treści wyświetla ten sam plik przy każdym żądaniu strony. Użyj op
 :::
 
 :::warning
-W trybie **Custom path/file or URL** adres jest sprawdzany przy zapisie. Błędny adres lub adres, który nie używa HTTP ani HTTPS, jest odrzucany, a pole jest czyszczone. Prawidłowy adres, którego nie można osiągnąć, zostaje zachowany.
+W trybie **Własna ścieżka/plik lub adres URL** adres jest sprawdzany przy zapisie. Błędny adres lub adres, który nie używa HTTP ani HTTPS, jest odrzucany, a pole jest czyszczone. Prawidłowy adres, którego nie można osiągnąć, zostaje zachowany.
 :::
 
 :::warning

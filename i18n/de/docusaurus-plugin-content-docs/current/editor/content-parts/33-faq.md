@@ -11,10 +11,10 @@ Verwenden Sie den Content Part **FAQ**, um eine Frage mit ihrer Antwort anzuzeig
 ![FAQ-Einstellungen im Artikelersteller](/img/manual/de/faq/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
-1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.
+1. Öffnen Sie **Artikelverwaltung** im Hauptmenü und wählen Sie **Artikelübersicht**.
 2. Klappen Sie die Ebene auf und klicken Sie auf die Stift-Schaltfläche in der Artikelzeile.
-3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
-4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
+3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Neuen Inhaltsabschnitt hinzufügen**.
+4. Füllen Sie das Formular aus und klicken Sie auf **Sichern**.
 
 ## Felder {/* #fields */}
 | Feld | Zweck |
@@ -23,14 +23,14 @@ Verwenden Sie den Content Part **FAQ**, um eine Frage mit ihrer Antwort anzuzeig
 | Question | Frage als einfacher Text. Sie wird als Überschrift angezeigt. |
 | Answer | Formatierte Antwort im Rich-Text-Editor. |
 | Image | Optionales Bild aus dem Dateizentrum. Verwenden Sie die Löschen-Schaltfläche, um es zu entfernen. |
-| Size | **Max. width** und **Max. height** begrenzen das Bild in Pixeln. **Click enlarge** verlinkt das Bild mit einer größeren Ansicht. |
+| Size | **Max. Breite** und **Max. Höhe** begrenzen das Bild in Pixeln. **Klick vergrößern** verlinkt das Bild mit einer größeren Ansicht. |
 | Caption | Text unter dem Bild. Die erste Zeile wird als Bildunterschriftentext angezeigt. Weitere Zeilen legen Link- und Titeldaten der Bildunterschrift fest. |
 
 ### Bild und Bildunterschrift {/* #image-and-caption */}
 - Wählen Sie ein Bild aus dem Dateizentrum. Die Vorschau erscheint neben dem Bildunterschriftenfeld.
 - Die erste Bildunterschriftenzeile wird unter dem Bild ausgegeben.
 - Weitere Bildunterschriftenzeilen legen Bildlink und Titel fest.
-- Ein Link in der Bildunterschrift hat Vorrang vor dem Link **Click enlarge**.
+- Ein Link in der Bildunterschrift hat Vorrang vor dem Link **Klick vergrößern**.
 
 ## Hinweise {/* #notes */}
 :::note
@@ -38,7 +38,7 @@ Das Feld Question ist einfacher Text. Verwenden Sie das Feld Answer für Formati
 :::
 
 :::note
-Die Liste **Template** bietet die Templates des aktiven Template-Sets (zum Beispiel `bootstrap-5:accordion.tmpl`) sowie `default.tmpl`. Wenn kein Template gespeichert ist, fällt phpwcms auf `faq.tmpl` aus dem aktiven Template-Set zurück, das Titel und Untertitel des Content Parts ausgibt, wenn sie ausgefüllt sind. Nur der integrierte Fallback und `default.tmpl` blenden sie aus.
+Die Liste **Vorlage** bietet die Templates des aktiven Template-Sets (zum Beispiel `bootstrap-5:accordion.tmpl`) sowie `default.tmpl`. Wenn kein Template gespeichert ist, fällt phpwcms auf `faq.tmpl` aus dem aktiven Template-Set zurück, das Titel und Untertitel des Content Parts ausgibt, wenn sie ausgefüllt sind. Nur der integrierte Fallback und `default.tmpl` blenden sie aus.
 :::
 
 :::note
@@ -54,27 +54,27 @@ Das Template steuert, ob die Frage als Überschrift oder als Schaltfläche ersch
 :::
 
 :::note
-**Max. width** und **Max. height** begrenzen das mit der Antwort angezeigte Bild.
+**Max. Breite** und **Max. Höhe** begrenzen das mit der Antwort angezeigte Bild.
 :::
 
 :::note
-Das Feld **Answer** akzeptiert dieselbe Rich-Text-Formatierung wie andere Rich-Text-Felder.
+Das Feld **Antwort** akzeptiert dieselbe Rich-Text-Formatierung wie andere Rich-Text-Felder.
 :::
 
 :::note
-Ein Link in der Bildunterschrift hat Vorrang vor **Click enlarge**.
+Ein Link in der Bildunterschrift hat Vorrang vor **Klick vergrößern**.
 :::
 
 :::tip
-Fügen Sie einen Content Part pro Frage hinzu. Verwenden Sie dasselbe **Template** für alle Einträge einer FAQ-Liste.
+Fügen Sie einen Content Part pro Frage hinzu. Verwenden Sie dasselbe **Vorlage** für alle Einträge einer FAQ-Liste.
 :::
 
 :::tip
-Verwenden Sie die Löschen-Schaltfläche neben **Image**, um ein Bild vor dem Speichern zu entfernen.
+Verwenden Sie die Löschen-Schaltfläche neben **Bild**, um ein Bild vor dem Speichern zu entfernen.
 :::
 
 :::tip
-Prüfen Sie die FAQ-Liste im Frontend, nachdem Sie das **Template** eines Eintrags geändert haben.
+Prüfen Sie die FAQ-Liste im Frontend, nachdem Sie das **Vorlage** eines Eintrags geändert haben.
 :::
 
 :::tip

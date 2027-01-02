@@ -6,7 +6,7 @@ sidebar_position: 1
 
 # Panel administracyjny
 
-Panel administracyjny to obszar administracji w backendzie phpwcms. Dzieli się na menu. Menu **Admin** zawiera strony administracji użytkownikami i treścią. Menu **Design** zawiera strony układu strony i szablonów. Menu **System** zawiera działania konserwacyjne i edytor konfiguracji.
+Panel administracyjny to obszar administracji w backendzie phpwcms. Dzieli się na menu. Menu **Administracja** zawiera strony administracji użytkownikami i treścią. Menu **Wygląd** zawiera strony układu strony i szablonów. Menu **System** zawiera działania konserwacyjne i edytor konfiguracji.
 
 Każda pozycja menu pojawia się tylko wtedy, gdy twoje konto ma odpowiednie uprawnienie. Menu **System** jest widoczne tylko dla superadministratorów.
 
@@ -23,7 +23,7 @@ Każda pozycja menu pojawia się tylko wtedy, gdy twoje konto ma odpowiednie upr
 | Alias | Ponowne budowanie aliasów struktury i artykułów. |
 | Link & Redirect | Zarządzanie wpisami linków i przekierowań oraz przekierowaniami 404. |
 
-Menu **Design** oferuje Page layout, Templates, Template Translations i Custom Content Parts.
+Menu **Wygląd** oferuje Page layout, Templates, Template Translations i Custom Content Parts.
 
 ## Menu System {/* #system-menu */}
 Menu **System** zawiera następujące pozycje:
@@ -37,25 +37,25 @@ Menu **System** zawiera następujące pozycje:
 | Configuration | Porównuje konfigurację z dostarczonym domyślną i edytuje wartości. |
 | phpinfo() | Pokazuje wersję PHP, załadowane rozszerzenia i wartości środowiska w trybie tylko do odczytu. |
 
-Użyj **Repair safe findings** na stronie Security Check, aby utworzyć brakujące prywatne katalogi i pliki deny. Nigdy nie usuwa ani nie przenosi danych użytkownika.
+Użyj **Napraw bezpieczne ustalenia** na stronie Security Check, aby utworzyć brakujące prywatne katalogi i pliki deny. Nigdy nie usuwa ani nie przenosi danych użytkownika.
 
 ## Konfiguracja {/* #configuration */}
-**System → Configuration** pokazuje bieżącą konfigurację obok dostarczonej domyślnej. Strona raportuje zmiany przed zapisem, sprawdza składnię i zachowuje kopię zapasową każdego zapisu.
+**System → Konfiguracja** pokazuje bieżącą konfigurację obok dostarczonej domyślnej. Strona raportuje zmiany przed zapisem, sprawdza składnię i zachowuje kopię zapasową każdego zapisu.
 
 ### Edycja wartości {/* #edit-a-value */}
-1. Otwórz **System → Configuration**.
+1. Otwórz **System → Konfiguracja**.
 2. Rozwiń grupę ustawień zawierającą wartość.
 3. Zmień pole lub przełącz przełącznik.
-4. Kliknij **Save values**.
+4. Kliknij **Zapisz wartości**.
 
 Strona odrzuca zapis, gdy konfiguracja została zmieniona przez kogoś innego od czasu otwarcia strony. Odśwież stronę, ponownie sprawdź porównanie i wyślij jeszcze raz.
 
 ### Porównanie ustawień {/* #settings-comparison */}
 | Sekcja | Działanie |
 | --- | --- |
-| Missing parameters | Wyświetla ustawienia obecne w konfiguracji domyślnej, ale nieobecne w twojej. Kliknij **Add to conf.inc.php**, aby je wstawić. |
-| No longer in the default file | Wyświetla ustawienia obecne tylko w twojej konfiguracji. Zaznacz wpisy i kliknij **Remove selected**. |
-| Values | Pokazuje wszystkie edytowalne ustawienia w zwijanych grupach. Kliknij **Save values**, aby zapisać zmiany. |
+| Missing parameters | Wyświetla ustawienia obecne w konfiguracji domyślnej, ale nieobecne w twojej. Kliknij **Dodaj do conf.inc.php**, aby je wstawić. |
+| No longer in the default file | Wyświetla ustawienia obecne tylko w twojej konfiguracji. Zaznacz wpisy i kliknij **Usuń zaznaczone**. |
+| Values | Pokazuje wszystkie edytowalne ustawienia w zwijanych grupach. Kliknij **Zapisz wartości**, aby zapisać zmiany. |
 
 ### Grupy ustawień {/* #setting-groups */}
 | Grupa | Typowe ustawienia |
@@ -85,9 +85,9 @@ Strona odrzuca zapis, gdy konfiguracja została zmieniona przez kogoś innego od
 
 :::note
 - Pola tajne są puste przy wczytywaniu strony. Pozostaw pole tajne puste, aby zachować zapisaną wartość.
-- Wybierz **Remove license** i zapisz, aby usunąć zapisany klucz licencyjny whitelabel.
-- Sekcja **Send Test Email** wysyła wiadomość testową za pomocą zapisanych ustawień poczty. Między wysyłkami testowymi obowiązuje krótkie oczekiwanie.
-- **Flush image cache** i **Remove delete files** przed uruchomieniem proszą o potwierdzenie.
+- Wybierz **Usuń licencję** i zapisz, aby usunąć zapisany klucz licencyjny whitelabel.
+- Sekcja **Wyślij testowy e-mail** wysyła wiadomość testową za pomocą zapisanych ustawień poczty. Między wysyłkami testowymi obowiązuje krótkie oczekiwanie.
+- **Opróżnij pamięć podręczną grafik** i **Skasuj usunięte pliki** przed uruchomieniem proszą o potwierdzenie.
 :::
 
 :::tip

@@ -6,14 +6,14 @@ sidebar_position: 14
 
 # Imágenes rollover
 
-Usa la parte de contenido **Rollover images** para mostrar una imagen grande con una fila de miniaturas pequeñas. La primera imagen de la lista es la vista grande; cuando un visitante pasa el ratón sobre una miniatura, la imagen grande cambia a esa imagen y la capa del pie de foto se actualiza.
+Usa la parte de contenido **Imágenes de sustitución** para mostrar una imagen grande con una fila de miniaturas pequeñas. La primera imagen de la lista es la vista grande; cuando un visitante pasa el ratón sobre una miniatura, la imagen grande cambia a esa imagen y la capa del pie de foto se actualiza.
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 
-1. Abre **Articles** en el menú principal y elige **Article center**.
+1. Abre **Artículos** en el menú principal y elige **Centro de artículos**.
 2. Despliega el nivel y haz clic en el botón de lápiz de la fila del artículo.
-3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
-4. Rellena el formulario y haz clic en **Save & close**.
+3. Elige el tipo de contenido en la lista desplegable y haz clic en **Añadir nueva parte de contenido**.
+4. Rellena el formulario y haz clic en **Guardar & cerrar**.
 
 ![Formulario de la parte de contenido Rollover images con la lista de imágenes y tamaños de imagen de referencia](/img/manual/es/rollover-images/01-editor.webp)
 
@@ -21,16 +21,16 @@ Usa la parte de contenido **Rollover images** para mostrar una imagen grande con
 
 | Campo | Finalidad |
 | --- | --- |
-| Template | Selecciona la plantilla de la salida. La opción **default** usa la plantilla del conjunto de plantillas activo. |
+| Template | Selecciona la plantilla de la salida. La opción **Estándar** usa la plantilla del conjunto de plantillas activo. |
 | Plain text | Añade un texto que aparece a la derecha de las imágenes. Se conservan los saltos de línea. |
 | Image | Selecciona las imágenes del centro de archivos. Usa los botones de flecha para cambiar el orden. La primera imagen es la vista grande. |
 | Caption | Introduce una línea por imagen. El número de línea coincide con el número de imagen. La línea se usa como texto alternativo, título y texto de la capa del pie de foto. |
 | Zoom | Abre la imagen ampliada en una ventana emergente cuando se hace clic en una miniatura. |
-| **Large reference image** |  |
+| **Imagen de referencia grande** |  |
 | Max width | Define el ancho máximo de la imagen grande en píxeles. |
 | Max height | Define la altura máxima de la imagen grande en píxeles. |
 | Border | Define el ancho del borde de la imagen grande en píxeles. |
-| **Small reference images** |  |
+| **Imágenes de referencia pequeñas** |  |
 | Alignment | Elige **Horizontal** para colocar todas las miniaturas en una fila, o **Vertical** para colocar una miniatura por fila. |
 | Cell position | Define la alineación de cada celda de miniatura. Elige una combinación de izquierda, centro o derecha y arriba, medio o abajo. |
 | Block w | Define el ancho disponible para la fila de miniaturas en píxeles. |
@@ -45,7 +45,7 @@ Cada imagen, incluida la primera, aparece como miniatura. Pasar el ratón sobre 
 :::
 
 :::note
-El tamaño de la miniatura se calcula a partir de los valores **Block w** y **Block h**, **Image space** y el número de miniaturas. El resultado es de al menos 10 píxeles.
+El tamaño de la miniatura se calcula a partir de los valores **Block w** y **Block h**, **Espacio de imagen** y el número de miniaturas. El resultado es de al menos 10 píxeles.
 :::
 
 :::note
@@ -65,11 +65,11 @@ La imagen grande se intercambia con la miniatura mostrada a tamaño grande. Para
 :::
 
 :::tip
-El campo **Plain text** aparece a la derecha del bloque de imágenes. Mantenlo breve para que las imágenes tengan espacio.
+El campo **Texto simple** aparece a la derecha del bloque de imágenes. Mantenlo breve para que las imágenes tengan espacio.
 :::
 
 :::tip
-Cambia **Alignment** a **Vertical** cuando tengas muchas miniaturas y no quepan en una fila.
+Cambia **Alineación** a **Vertical** cuando tengas muchas miniaturas y no quepan en una fila.
 :::
 
 :::warning

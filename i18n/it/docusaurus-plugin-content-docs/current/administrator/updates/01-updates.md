@@ -6,7 +6,7 @@ sidebar_position: 1
 
 # Aggiornamenti
 
-Usa **System → System Update** per verificare la disponibilità di una nuova versione di phpwcms e applicarla. La pagina mostra la versione installata, l'ultima versione disponibile, le note di rilascio, la cronologia degli aggiornamenti e le azioni di ripristino.
+Usa **Sistema → Aggiornamento del sistema** per verificare la disponibilità di una nuova versione di phpwcms e applicarla. La pagina mostra la versione installata, l'ultima versione disponibile, le note di rilascio, la cronologia degli aggiornamenti e le azioni di ripristino.
 
 ![La pagina System Update con le versioni installata e disponibile](/img/manual/it/updates/01-system-update.webp)
 
@@ -27,17 +27,17 @@ L'aggiornatore integrato crea un proprio backup nella cartella di backup dell'ar
 
 ## Verificare la disponibilità di un aggiornamento {/* #check-for-an-update */}
 
-1. Apri **System → System Update**.
-2. Leggi **Installed version** e **Available version**.
-3. Fai clic su **Check for update** per recuperare di nuovo i dati dell'ultima versione.
+1. Apri **Sistema → Aggiornamento del sistema**.
+2. Leggi **Versione installata** e **Versione disponibile**.
+3. Fai clic su **Controlla aggiornamenti** per recuperare di nuovo i dati dell'ultima versione.
 
 La pagina recupera le informazioni sulla versione da GitHub alla prima visita e conserva il risultato per la sessione. Se il recupero fallisce, controlla la connessione a Internet e la disponibilità dell'API di GitHub, oppure riprova più tardi.
 
 ## Applicare un aggiornamento {/* #apply-an-update */}
 
-1. Apri **System → System Update** e conferma che è disponibile un aggiornamento.
+1. Apri **Sistema → Aggiornamento del sistema** e conferma che è disponibile un aggiornamento.
 2. Leggi le note di rilascio.
-3. Fai clic su **Backup & update now**.
+3. Fai clic su **Esegui backup & aggiorna ora**.
 4. Conferma la finestra di dialogo.
 
 L'aggiornatore esegue questi passaggi:
@@ -47,7 +47,7 @@ L'aggiornatore esegue questi passaggi:
 3. Pianifica i file aggiunti, modificati ed eliminati. Salta `include/config/`, `include/vendor-mpdf/`, `filearchive/`, `content/`, `upload/`, `setup/` e alcuni file nella radice (`.htaccess`, `robots.txt`). I file dei template fanno parte del rilascio e vengono aggiornati.
 4. Applica le modifiche ai file in modalità manutenzione.
 5. Aggiorna lo schema del database.
-6. Registra l'esecuzione in **Update history**.
+6. Registra l'esecuzione in **Cronologia aggiornamenti**.
 
 L'aggiornatore richiede:
 - una versione di phpwcms superiore a 2.0.0
@@ -57,7 +57,7 @@ L'aggiornatore richiede:
 
 Quando ci sono migrazioni in sospeso, accedi una volta al backend per eseguirle prima di aggiornare. Le installazioni dalla versione 2.0.0 o precedenti usano lo script di aggiornamento autonomo o un aggiornamento manuale da archivio.
 
-Il pannello System Update non ha un campo per il percorso dell'archiviazione privata. Modifica `storage_path` nel gruppo di configurazione **Paths** quando la radice di archiviazione configurata non è scrivibile.
+Il pannello System Update non ha un campo per il percorso dell'archiviazione privata. Modifica `storage_path` nel gruppo di configurazione **Percorsi** quando la radice di archiviazione configurata non è scrivibile.
 
 ## Come funziona il sistema di aggiornamento {/* #how-the-update-system-works */}
 
@@ -94,7 +94,7 @@ Mantieni i tuoi template in `template/inc_cntpart/`, `template/inc_css/` e `temp
 ## Dopo un aggiornamento {/* #after-an-update */}
 
 1. Accedi di nuovo se l'aggiornamento ha modificato il cookie di sessione.
-2. Apri **System → Security Check** ed esegui **Repair safe findings**. Gli aggiornamenti saltano `content/`, `upload/`, `filearchive/` e `include/config/`, quindi i file di protezione in quelle directory non vengono aggiornati automaticamente.
+2. Apri **Sistema → Controllo di sicurezza** ed esegui **Ripara le risultanze sicure**. Gli aggiornamenti saltano `content/`, `upload/`, `filearchive/` e `include/config/`, quindi i file di protezione in quelle directory non vengono aggiornati automaticamente.
 3. Controlla la pagina iniziale del frontend, un accesso al backend, il file center e il caricamento di un'immagine.
 4. Svuota la cache delle immagini se l'aggiornamento ha modificato la gestione delle immagini.
 5. Leggi le note di rilascio per i passaggi di intervento manuali.
@@ -117,16 +117,16 @@ Su host con PHP più vecchio, passa a una linea di rilascio compatibile con la v
 
 ## Ripristinare una versione precedente {/* #restore-a-previous-version */}
 
-1. Apri **System → System Update**.
-2. Trova l'esecuzione dell'aggiornamento in **Update history**.
-3. Fai clic su **Restore previous version**.
+1. Apri **Sistema → Aggiornamento del sistema**.
+2. Trova l'esecuzione dell'aggiornamento in **Cronologia aggiornamenti**.
+3. Fai clic su **Ripristina versione precedente**.
 4. Conferma la finestra di dialogo.
 
 Il ripristino è offerto per le righe che dispongono di un backup dei file memorizzato. Il ripristino copia indietro i file salvati nel backup e contrassegna l'esecuzione come ripristinata. Ripristina il database dal tuo backup quando deve tornare indietro anche lo schema.
 
 ## Modalità manutenzione {/* #maintenance-mode */}
 
-Durante le modifiche ai file, il sito funziona in modalità manutenzione. Il flag scade automaticamente dopo 15 minuti. Dopo un aggiornamento fallito, il flag resta attivo in modo che uno stato non funzionante non venga esposto. Fai clic su **Clear maintenance mode** dopo aver risolto la causa.
+Durante le modifiche ai file, il sito funziona in modalità manutenzione. Il flag scade automaticamente dopo 15 minuti. Dopo un aggiornamento fallito, il flag resta attivo in modo che uno stato non funzionante non venga esposto. Fai clic su **Disattiva modalità manutenzione** dopo aver risolto la causa.
 
 :::note
 - Gli aggiornamenti conservano la configurazione e i file di proprietà dell'installazione.

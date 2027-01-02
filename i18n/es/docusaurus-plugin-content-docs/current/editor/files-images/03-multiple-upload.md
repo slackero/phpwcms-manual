@@ -10,7 +10,7 @@ La página de subida de varios archivos lleva muchos archivos al centro de archi
 
 ![Página Multiple file upload con zona de arrastre y lista de adopción de archivos FTP](/img/manual/es/multiple-upload/01-multiple-upload.webp)
 
-Abre **Files** en el menú principal y elige **Multiple file upload**. La página contiene dos tarjetas: **Multiple file upload** y **Select previously uploaded files**.
+Abre **Archivos** en el menú principal y elige **Subida de varios archivos**. La página contiene dos tarjetas: **Subida de varios archivos** y **Seleccionar archivos subidos anteriormente**.
 
 :::note
 La página solo está disponible para usuarios del backend con permiso de subida de varios archivos.
@@ -19,42 +19,42 @@ La página solo está disponible para usuarios del backend con permiso de subida
 ## Subida por zona de arrastre {/* #dropzone-upload */}
 
 1. Arrastra uno o más archivos de tu ordenador a la zona de arrastre, o haz clic en la zona de arrastre para seleccionar archivos.
-2. La subida comienza de inmediato para cada archivo seleccionado. Usa **Cancel** en un archivo para detener su subida.
-3. Los archivos subidos se almacenan en la carpeta FTP. Después de cada subida, la tarjeta **Select previously uploaded files** se actualiza y enumera los archivos nuevos. Los archivos aún no son filas de archivo en el centro de archivos.
+2. La subida comienza de inmediato para cada archivo seleccionado. Usa **Cancelar** en un archivo para detener su subida.
+3. Los archivos subidos se almacenan en la carpeta FTP. Después de cada subida, la tarjeta **Seleccionar archivos subidos anteriormente** se actualiza y enumera los archivos nuevos. Los archivos aún no son filas de archivo en el centro de archivos.
 4. Revisa los mensajes debajo de la zona de arrastre cuando se rechaza un archivo. Un archivo que ya existe en la carpeta FTP se informa con un mensaje que nombra el archivo.
 
 ## Adopción por FTP {/* #ftp-takeover */}
 
 1. Copia los archivos a la carpeta FTP configurada para tu sitio en el servidor.
-2. Abre **Multiple file upload**. La tarjeta **Select previously uploaded files** enumera todos los archivos encontrados en la carpeta FTP con las columnas **Mark**, **Available files** y **Size**.
-3. Marca los archivos que quieres adoptar. Usa la casilla de la fila de cabecera para marcar **All** los archivos.
-4. Para eliminar los archivos marcados de la carpeta FTP, haz clic en **Delete selected files** y confirma la pregunta.
+2. Abre **Subida de varios archivos**. La tarjeta **Seleccionar archivos subidos anteriormente** enumera todos los archivos encontrados en la carpeta FTP con las columnas **Marcar**, **Archivos disponibles** y **Tamaño**.
+3. Marca los archivos que quieres adoptar. Usa la casilla de la fila de cabecera para marcar **Todos** los archivos.
+4. Para eliminar los archivos marcados de la carpeta FTP, haz clic en **Eliminar archivos seleccionados** y confirma la pregunta.
 5. Rellena el formulario debajo de la lista. Los valores se aplican a cada archivo marcado.
-6. Haz clic en **Take over selected files**. El mensaje **Every selected file was taken over!** confirma la importación.
+6. Haz clic en **Tomar los archivos seleccionados**. El mensaje **¡Cada archivo seleccionado ha sido transferido!** confirma la importación.
 
 :::note
-Cuando la carpeta FTP no contiene archivos, la lista muestra **There are no files available – you have to upload one by ftp or the the multiple file upload.**
+Cuando la carpeta FTP no contiene archivos, la lista muestra **No hay archivos disponibles – debe subir alguno por ftp**
 :::
 
 :::note
-El botón **Take over selected files** permanece deshabilitado hasta que se marca al menos un archivo.
+El botón **Tomar los archivos seleccionados** permanece deshabilitado hasta que se marca al menos un archivo.
 :::
 
 ## Campos de adopción {/* #takeover-fields */}
 
 | Campo | Finalidad |
 | --- | --- |
-| Directory | Carpeta de destino en el centro de archivos. **Root directory** es el nivel base. |
+| Directory | Carpeta de destino en el centro de archivos. **Directorio raíz** es el nivel base. |
 | Create folder | Crea una carpeta nueva con este nombre en el directorio raíz e importa en ella. |
-| IPTC data | La casilla **Use for caption, copyright etc. as long yet unset** rellena los campos de metadatos vacíos a partir de los datos IPTC de las imágenes. |
-| Title (attribute), Description, Copyright, Alternative text | Metadatos para los archivos adoptados. Un conjunto por idioma habilitado; **Default** es la pestaña del idioma predeterminado. |
+| IPTC data | La casilla **Utilizar para el título, derechos de autor, etc. mientras aún no esté configurado** rellena los campos de metadatos vacíos a partir de los datos IPTC de las imágenes. |
+| Title (attribute), Description, Copyright, Alternative text | Metadatos para los archivos adoptados. Un conjunto por idioma habilitado; **Estándar** es la pestaña del idioma predeterminado. |
 | Keywords | Categorías de palabras clave predefinidas. Una categoría obligatoria necesita un valor seleccionado. |
 | Additional | Línea corta de información adicional para los archivos. |
 | Tags | Etiquetas libres. Introduce un término y confírmalo con la tecla de tabulación. |
-| Status | Interruptores **Active**, **Public** y **Replace eponymous files** para todos los archivos marcados. |
+| Status | Interruptores **Activo**, **Público** y **Reemplazar archivos homónimos** para todos los archivos marcados. |
 
 :::note
-**Replace eponymous files** reemplaza los archivos activos con el mismo nombre en la carpeta de destino y conserva su ID y enlace de archivo, como el formulario de subida de un solo archivo.
+**Reemplazar archivos homónimos** reemplaza los archivos activos con el mismo nombre en la carpeta de destino y conserva su ID y enlace de archivo, como el formulario de subida de un solo archivo.
 :::
 
 :::note

@@ -14,9 +14,9 @@ phpwcms separa il layout della pagina dal contenuto. Ogni pagina del frontend vi
 
 | Componente | Scopo | Gestito in |
 | --- | --- | --- |
-| Template di layout | Contiene lo scheletro HTML, i testi dei blocchi, CSS, JavaScript e impostazioni di tracciamento | **Design** → **Templates** |
-| Page layout | Definisce come vengono composti i blocchi e quanto è larga o stilizzata ogni blocco | **Design** → **Page layout** |
-| Set di template | Fornisce template di ripiego e CSS/JS del framework per un intero template di layout | Selettore **Template set** nel template di layout |
+| Template di layout | Contiene lo scheletro HTML, i testi dei blocchi, CSS, JavaScript e impostazioni di tracciamento | **Design** → **Modelli** |
+| Page layout | Definisce come vengono composti i blocchi e quanto è larga o stilizzata ogni blocco | **Design** → **Aspetto della pagina** |
+| Set di template | Fornisce template di ripiego e CSS/JS del framework per un intero template di layout | Selettore **Set di template** nel template di layout |
 | Template di content part | Controlla il markup di un content part | Selettore di template nella finestra del content part |
 
 Sono obbligatori sia un template di layout sia un page layout. Se non esiste alcun page layout, il frontend non può comporre la pagina.
@@ -78,9 +78,9 @@ Le nuove installazioni creano template di layout dai preset del page layout dei 
 
 ## Controllare l'assegnazione di una pagina {/* #check-the-assignment-of-a-page */}
 
-1. Apri **Design** → **Page layout** e verifica che esista un page layout predefinito.
-2. Apri **Design** → **Templates** e seleziona il template di layout.
-3. Controlla i campi **Layout** e **Template set**.
+1. Apri **Design** → **Aspetto della pagina** e verifica che esista un page layout predefinito.
+2. Apri **Design** → **Modelli** e seleziona il template di layout.
+3. Controlla i campi **Layout** e **Set di template**.
 4. Apri il livello della struttura e controlla il template selezionato.
 5. Apri un articolo e verifica blocco e template di ogni content part.
 

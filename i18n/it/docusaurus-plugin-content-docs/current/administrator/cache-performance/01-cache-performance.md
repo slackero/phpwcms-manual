@@ -6,13 +6,13 @@ sidebar_position: 1
 
 # Cache e prestazioni
 
-phpwcms 2.x esegue il rendering di ogni pagina su richiesta. Non esiste alcuna tabella di cache a pagina intera nel database né una tabella `phpwcms_cache`. Le impostazioni di cache in **System → Configuration** controllano intestazioni HTTP e timeout, non copie delle pagine memorizzate.
+phpwcms 2.x esegue il rendering di ogni pagina su richiesta. Non esiste alcuna tabella di cache a pagina intera nel database né una tabella `phpwcms_cache`. Le impostazioni di cache in **Sistema → Configurazione** controllano intestazioni HTTP e timeout, non copie delle pagine memorizzate.
 
 ![Il gruppo di impostazioni Cache nella pagina Configuration](/img/manual/it/cache-performance/01-cache.webp)
 
 ## Impostazioni di cache {/* #cache-settings */}
 
-Apri **System → Configuration** ed espandi **Cache**:
+Apri **Sistema → Configurazione** ed espandi **Cache**:
 
 | Impostazione | Predefinito | Effetto |
 | --- | --- | --- |
@@ -27,20 +27,20 @@ La compressione dell'output non è gestita da phpwcms. La compressione gzip o Br
 
 | Cache | Posizione | Svuotata o ricostruita |
 | --- | --- | --- |
-| Cache delle immagini | File generati nella directory della cache delle immagini | **System → Flush image cache**. Le nuove dimensioni vengono rigenerate alla richiesta successiva. |
+| Cache delle immagini | File generati nella directory della cache delle immagini | **Sistema → Svuota cache immagini**. Le nuove dimensioni vengono rigenerate alla richiesta successiva. |
 | Cache dei metadati della struttura | Valori di sistema del database | Ricostruita automaticamente durante il rendering delle pagine. Non è richiesta alcuna azione manuale. |
 | Cache della sitemap | File sitemap nella cartella cache di archiviazione privata | Ricostruita dopo 12 ore o immediatamente quando si elimina il file. |
 | Cache di conversione delle immagini | File nella directory della cache delle immagini | Svuotata insieme alla cache delle immagini. |
 
 ## Azioni di manutenzione {/* #maintenance-actions */}
 
-**System → Flush image cache** chiede conferma ed elimina ogni file JPG, PNG, GIF, SVG e WebP generato nella directory della cache delle immagini. Segnala il numero di file eliminati. I file di origine nell'archivio file restano invariati.
+**Sistema → Svuota cache immagini** chiede conferma ed elimina ogni file JPG, PNG, GIF, SVG e WebP generato nella directory della cache delle immagini. Segnala il numero di file eliminati. I file di origine nell'archivio file restano invariati.
 
-**System → Remove delete files** chiede conferma e gestisce i file contrassegnati come eliminati. In base all'impostazione `trash_delete_files`, ogni file viene eliminato o spostato nella cartella di eliminazione nell'archivio file. Svuota manualmente la cartella di eliminazione.
+**Sistema → Rimuovi i file eliminati** chiede conferma e gestisce i file contrassegnati come eliminati. In base all'impostazione `trash_delete_files`, ogni file viene eliminato o spostato nella cartella di eliminazione nell'archivio file. Svuota manualmente la cartella di eliminazione.
 
 ## Caricamento differito {/* #lazy-loading */}
 
-L'impostazione `lazy_loading` nel gruppo **Images & media** controlla come vengono caricati immagini e iframe:
+L'impostazione `lazy_loading` nel gruppo **Immagini e media** controlla come vengono caricati immagini e iframe:
 
 | Valore | Effetto |
 | --- | --- |

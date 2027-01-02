@@ -6,16 +6,16 @@ sidebar_position: 1
 
 # Testo con immagine
 
-Usa il content part **Text w/image** per combinare un blocco di testo formattato con un'immagine dal file center. Scegli dove si trova l'immagine rispetto al testo, la sua dimensione e come si comporta la didascalia; senza un'immagine il content part mostra solo il testo.
+Usa il content part **Testo c/immagine** per combinare un blocco di testo formattato con un'immagine dal file center. Scegli dove si trova l'immagine rispetto al testo, la sua dimensione e come si comporta la didascalia; senza un'immagine il content part mostra solo il testo.
 
 ![Modulo del content part Text w/image con editor di testo, selettore di immagine e opzioni di posizione](/img/manual/it/text-with-image/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 
-1. Apri **Articles** nel menu principale e scegli **Article center**.
+1. Apri **Articoli** nel menu principale e scegli **Amministrazione articoli**.
 2. Espandi il livello e fai clic sul pulsante matita nella riga dell'articolo.
-3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
-4. Compila il modulo e fai clic su **Save & close**.
+3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Aggiungi nuova parte di contenuto**.
+4. Compila il modulo e fai clic su **Salva & chiudi**.
 
 ## Campi {/* #fields */}
 
@@ -29,19 +29,19 @@ Usa il content part **Text w/image** per combinare un blocco di testo formattato
 | Max height | Inserisci l'altezza massima dell'immagine in pixel. Lascia entrambi i campi di dimensione a 0 per scalare proporzionalmente. |
 | Crop thumbnail | Attiva per ritagliare l'immagine alla dimensione indicata invece di scalarla proporzionalmente. |
 | Click enlarge | Attiva per collegare l'immagine al file originale. Richiede una lightbox nella pagina. |
-| Gallery image | Attiva per forzare lo script lightbox per questa immagine. Questa opzione abilita anche **Click enlarge**. |
+| Gallery image | Attiva per forzare lo script lightbox per questa immagine. Questa opzione abilita anche **Clicca per fare allargare**. |
 | Hide caption for thumbnails | Attiva per nascondere la didascalia di questa immagine. |
-| Title | Inserisci la prima riga della didascalia, nella sezione **Caption**. |
+| Title | Inserisci la prima riga della didascalia, nella sezione **Titolo**. |
 | Description | Inserisci il testo alternativo dell'immagine. È mostrato anche come seconda riga della didascalia. |
 | Link | Inserisci un URL da applicare alla didascalia. |
 | Target | Scegli dove si apre il link della didascalia: in una nuova finestra, nel frame padre, nella stessa finestra senza frame o nello stesso frame o finestra. Lascialo vuoto per il valore predefinito. |
 
 ## Posizioni dell'immagine {/* #image-positions */}
 
-- Le posizioni **Top** mettono l'immagine sopra il testo.
-- Le posizioni **Bottom** mettono l'immagine sotto il testo.
+- Le posizioni **Intestazione** mettono l'immagine sopra il testo.
+- Le posizioni **Basso** mettono l'immagine sotto il testo.
 - Le posizioni **Float** fanno scorrere il testo attorno all'immagine a sinistra o a destra.
-- Le posizioni **Column** mettono immagine e testo affiancati in due colonne.
+- Le posizioni **Colonna** mettono immagine e testo affiancati in due colonne.
 
 ## Note {/* #notes */}
 
@@ -58,15 +58,15 @@ Le posizioni Float usano una larghezza massima più stretta in modo che il testo
 :::
 
 :::note
-Il valore **Description** serve anche come testo alternativo dell'immagine per l'accessibilità.
+Il valore **Descrizione** serve anche come testo alternativo dell'immagine per l'accessibilità.
 :::
 
 :::note
-**Target** si applica al valore **Link** attorno alla didascalia, non all'immagine stessa.
+**Obiettivo** si applica al valore **Link** attorno alla didascalia, non all'immagine stessa.
 :::
 
 :::tip
-**Gallery image** implica **Click enlarge**, quindi non devi abilitare entrambi.
+**Immagine galleria** implica **Clicca per fare allargare**, quindi non devi abilitare entrambi.
 :::
 
 :::tip
@@ -78,7 +78,7 @@ Un'immagine ingrandita si apre in una lightbox solo quando la pagina ha uno scri
 :::
 
 :::warning
-**Hide caption for thumbnails** sopprime tutto l'output della didascalia, compreso il testo **Description**.
+**Nascondi didascalia per le miniature** sopprime tutto l'output della didascalia, compreso il testo **Descrizione**.
 :::
 
 ## Vedi anche {/* #see-also */}

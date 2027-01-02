@@ -6,15 +6,15 @@ sidebar_position: 5
 
 # Liste
 
-Verwenden Sie den Content Part **List**, um eine flache Aufzählungsliste hinzuzufügen. Sie geben einen Eintrag pro Zeile ein, und phpwcms rendert jede Zeile über das gewählte Template als Listeneintrag; die Liste hat keine Verschachtelungsebenen und keine Links.
+Verwenden Sie den Content Part **Aufzählung**, um eine flache Aufzählungsliste hinzuzufügen. Sie geben einen Eintrag pro Zeile ein, und phpwcms rendert jede Zeile über das gewählte Template als Listeneintrag; die Liste hat keine Verschachtelungsebenen und keine Links.
 
 ![Das Formular des Content Parts List mit dem Textbereich List](/img/manual/de/list/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
-1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.
+1. Öffnen Sie **Artikelverwaltung** im Hauptmenü und wählen Sie **Artikelübersicht**.
 2. Klappen Sie die Ebene auf und klicken Sie auf die Stift-Schaltfläche in der Artikelzeile.
-3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
-4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
+3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Neuen Inhaltsabschnitt hinzufügen**.
+4. Füllen Sie das Formular aus und klicken Sie auf **Sichern**.
 
 ## Felder {/* #fields */}
 | Feld | Zweck |
@@ -23,7 +23,7 @@ Verwenden Sie den Content Part **List**, um eine flache Aufzählungsliste hinzuz
 | List (table) | Geben Sie einen Listeneintrag pro Zeile ein. |
 
 ## Beispiel {/* #example */}
-Geben Sie einen Eintrag pro Zeile in das Feld **List (table)** ein:
+Geben Sie einen Eintrag pro Zeile in das Feld **Aufzählung** ein:
 
 ```text
 First entry
@@ -47,7 +47,7 @@ Das Template steuert den Listen-Wrapper und das Markup jedes Listeneintrags. Die
 :::
 
 :::note
-Das Backend bezeichnet sowohl diesen Content Part als auch **List (HTML list)** als **List**. Prüfen Sie die Formularfelder, um sie zu unterscheiden.
+Das Backend bezeichnet sowohl diesen Content Part als auch **Liste** als **Aufzählung**. Prüfen Sie die Formularfelder, um sie zu unterscheiden.
 :::
 
 :::note

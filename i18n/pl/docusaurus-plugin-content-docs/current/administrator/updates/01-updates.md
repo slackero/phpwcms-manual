@@ -6,7 +6,7 @@ sidebar_position: 1
 
 # Aktualizacje
 
-Użyj **System → System Update**, aby sprawdzić nowe wydanie phpwcms i je zastosować. Strona pokazuje zainstalowaną wersję, najnowszą dostępną wersję, informacje o wydaniu, historię aktualizacji i działania przywracania.
+Użyj **System → Aktualizacja systemu**, aby sprawdzić nowe wydanie phpwcms i je zastosować. Strona pokazuje zainstalowaną wersję, najnowszą dostępną wersję, informacje o wydaniu, historię aktualizacji i działania przywracania.
 
 ![Strona System Update z zainstalowaną i dostępną wersją](/img/manual/pl/updates/01-system-update.webp)
 
@@ -25,16 +25,16 @@ Przed każdą aktualizacją wykonaj kopię zapasową bazy danych i plików. Obie
 Wbudowany aktualizator tworzy własną kopię zapasową w folderze kopii zapasowych prywatnego przechowywania na tym samym serwerze. Ta kopia pomaga w wycofaniu, ale nie chroni przed awarią serwera. Skopiuj ją też poza hosta.
 
 ## Sprawdzanie aktualizacji {/* #check-for-an-update */}
-1. Otwórz **System → System Update**.
-2. Przeczytaj **Installed version** i **Available version**.
-3. Kliknij **Check for update**, aby ponownie pobrać dane najnowszego wydania.
+1. Otwórz **System → Aktualizacja systemu**.
+2. Przeczytaj **Zainstalowana wersja** i **Dostępna wersja**.
+3. Kliknij **Sprawdź aktualizacje**, aby ponownie pobrać dane najnowszego wydania.
 
 Strona pobiera informacje o wydaniu z GitHuba przy pierwszej wizycie i zachowuje wynik w sesji. Jeśli pobieranie się nie powiedzie, sprawdź połączenie z internetem i dostępność API GitHuba albo spróbuj później.
 
 ## Stosowanie aktualizacji {/* #apply-an-update */}
-1. Otwórz **System → System Update** i potwierdź, że dostępna jest aktualizacja.
+1. Otwórz **System → Aktualizacja systemu** i potwierdź, że dostępna jest aktualizacja.
 2. Przeczytaj informacje o wydaniu.
-3. Kliknij **Backup & update now**.
+3. Kliknij **Wykonaj kopię zapasową & zaktualizuj teraz**.
 4. Potwierdź okno dialogowe.
 
 Aktualizator wykonuje te kroki:
@@ -44,7 +44,7 @@ Aktualizator wykonuje te kroki:
 3. Planuje dodane, zmodyfikowane i usunięte pliki. Pomija `include/config/`, `include/vendor-mpdf/`, `filearchive/`, `content/`, `upload/`, `setup/` i wybrane pliki główne (`.htaccess`, `robots.txt`). Pliki szablonów są częścią wydania i są aktualizowane.
 4. Stosuje zmiany plików w trybie konserwacji.
 5. Aktualizuje schemat bazy danych.
-6. Zapisuje uruchomienie w **Update history**.
+6. Zapisuje uruchomienie w **Historia aktualizacji**.
 
 Aktualizator wymaga:
 - wersji phpwcms wyższej niż 2.0.0
@@ -54,7 +54,7 @@ Aktualizator wymaga:
 
 Gdy migracje oczekują, zaloguj się raz do backendu, aby je uruchomić przed aktualizacją. Instalacje w wersji 2.0.0 lub starszej używają zamiast tego samodzielnego skryptu aktualizacji albo ręcznej aktualizacji z archiwum.
 
-Panel System Update nie ma pola ścieżki prywatnego przechowywania. Zmień `storage_path` w grupie konfiguracji **Paths**, gdy skonfigurowany katalog główny przechowywania nie jest zapisywalny.
+Panel System Update nie ma pola ścieżki prywatnego przechowywania. Zmień `storage_path` w grupie konfiguracji **Ścieżki**, gdy skonfigurowany katalog główny przechowywania nie jest zapisywalny.
 
 ## Jak działa system aktualizacji {/* #how-the-update-system-works */}
 Każde wydanie phpwcms dołącza dwa archiwa do wydania na GitHubie:
@@ -87,7 +87,7 @@ Trzymaj własne szablony w `template/inc_cntpart/`, `template/inc_css/` i `templ
 
 ## Po aktualizacji {/* #after-an-update */}
 1. Zaloguj się ponownie, jeśli aktualizacja zmieniła ciasteczko sesji.
-2. Otwórz **System → Security Check** i uruchom **Repair safe findings**. Aktualizacje pomijają `content/`, `upload/`, `filearchive/` i `include/config/`, więc pliki ochronne w tych katalogach nie są odświeżane automatycznie.
+2. Otwórz **System → Kontrola bezpieczeństwa** i uruchom **Napraw bezpieczne ustalenia**. Aktualizacje pomijają `content/`, `upload/`, `filearchive/` i `include/config/`, więc pliki ochronne w tych katalogach nie są odświeżane automatycznie.
 3. Sprawdź stronę startową frontendu, logowanie do backendu, centrum plików i przesyłanie obrazu.
 4. Opróżnij pamięć podręczną obrazów, jeśli aktualizacja zmieniła obsługę obrazów.
 5. Przeczytaj informacje o wydaniu, aby poznać ręczne kroki uzupełniające.
@@ -107,15 +107,15 @@ Trzymaj własne szablony w `template/inc_cntpart/`, `template/inc_css/` i `templ
 Na hostach ze starszym PHP przejdź na linię wydań pasującą do dostępnej wersji PHP. Aktualizacja PHP wymaga wydania phpwcms, które ją obsługuje; nie łat w dostarczonych plikach rdzenia.
 
 ## Przywracanie poprzedniej wersji {/* #restore-a-previous-version */}
-1. Otwórz **System → System Update**.
-2. Znajdź uruchomienie aktualizacji w **Update history**.
-3. Kliknij **Restore previous version**.
+1. Otwórz **System → Aktualizacja systemu**.
+2. Znajdź uruchomienie aktualizacji w **Historia aktualizacji**.
+3. Kliknij **Przywróć poprzednią wersję**.
 4. Potwierdź okno dialogowe.
 
 Przywracanie jest oferowane dla wierszy z zapisaną kopią zapasową plików. Przywracanie kopiuje pliki z kopii zapasowej z powrotem i oznacza uruchomienie jako wycofane. Przywróć bazę danych z własnej kopii zapasowej, gdy schemat też musi wrócić do poprzedniego stanu.
 
 ## Tryb konserwacji {/* #maintenance-mode */}
-Podczas zmian plików witryna działa w trybie konserwacji. Flaga wygasa automatycznie po 15 minutach. Po nieudanej aktualizacji flaga pozostaje aktywna, aby zepsuty stan nie był widoczny. Kliknij **Clear maintenance mode** po naprawieniu przyczyny.
+Podczas zmian plików witryna działa w trybie konserwacji. Flaga wygasa automatycznie po 15 minutach. Po nieudanej aktualizacji flaga pozostaje aktywna, aby zepsuty stan nie był widoczny. Kliknij **Wyczyść tryb konserwacji** po naprawieniu przyczyny.
 
 :::note
 - Aktualizacje zachowują konfigurację i pliki należące do instalacji.

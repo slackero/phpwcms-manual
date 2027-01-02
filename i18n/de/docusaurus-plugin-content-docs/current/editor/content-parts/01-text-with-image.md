@@ -6,15 +6,15 @@ sidebar_position: 1
 
 # Text mit Bild
 
-Verwenden Sie den Content Part **Text w/image**, um einen formatierten Textblock mit einem Bild aus dem Dateizentrum zu kombinieren. Sie wählen, wo das Bild relativ zum Text sitzt, wie groß es ist und wie sich die Bildunterschrift verhält; ohne Bild zeigt der Content Part nur den Text.
+Verwenden Sie den Content Part **Text mit Bild**, um einen formatierten Textblock mit einem Bild aus dem Dateizentrum zu kombinieren. Sie wählen, wo das Bild relativ zum Text sitzt, wie groß es ist und wie sich die Bildunterschrift verhält; ohne Bild zeigt der Content Part nur den Text.
 
 ![Das Formular des Content Parts Text w/image mit Texteditor, Bildauswahl und Positionsoptionen](/img/manual/de/text-with-image/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
-1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.
+1. Öffnen Sie **Artikelverwaltung** im Hauptmenü und wählen Sie **Artikelübersicht**.
 2. Klappen Sie die Ebene auf und klicken Sie auf die Stift-Schaltfläche in der Artikelzeile.
-3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
-4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
+3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Neuen Inhaltsabschnitt hinzufügen**.
+4. Füllen Sie das Formular aus und klicken Sie auf **Sichern**.
 
 ## Felder {/* #fields */}
 | Feld | Zweck |
@@ -27,18 +27,18 @@ Verwenden Sie den Content Part **Text w/image**, um einen formatierten Textblock
 | Max height | Geben Sie die maximale Bildhöhe in Pixeln ein. Lassen Sie beide Größenfelder auf 0, um proportional zu skalieren. |
 | Crop thumbnail | Aktivieren Sie diese Option, um das Bild auf die angegebene Größe zuzuschneiden, statt es proportional zu skalieren. |
 | Click enlarge | Aktivieren Sie diese Option, um das Bild mit der Originaldatei zu verlinken. Erfordert eine Lightbox auf der Seite. |
-| Gallery image | Aktivieren Sie diese Option, um das Lightbox-Skript für dieses Bild zu erzwingen. Diese Option aktiviert auch **Click enlarge**. |
+| Gallery image | Aktivieren Sie diese Option, um das Lightbox-Skript für dieses Bild zu erzwingen. Diese Option aktiviert auch **Klick vergrößern**. |
 | Hide caption for thumbnails | Aktivieren Sie diese Option, um die Bildunterschrift für dieses Bild auszublenden. |
-| Title | Geben Sie die erste Zeile der Bildunterschrift im Abschnitt **Caption** ein. |
+| Title | Geben Sie die erste Zeile der Bildunterschrift im Abschnitt **Bildunterzeile** ein. |
 | Description | Geben Sie den Alternativtext für das Bild ein. Er wird auch als zweite Zeile der Bildunterschrift angezeigt. |
 | Link | Geben Sie eine URL ein, die um die Bildunterschrift gelegt wird. |
 | Target | Wählen Sie, wo der Link der Bildunterschrift geöffnet wird: in einem neuen Fenster, im übergeordneten Frame, im selben Fenster ohne Frames oder im selben Frame oder Fenster. Lassen Sie das Feld leer für die Standardeinstellung. |
 
 ## Bildpositionen {/* #image-positions */}
-- **Top**-Platzierungen setzen das Bild über den Text.
-- **Bottom**-Platzierungen setzen das Bild unter den Text.
+- **Oben**-Platzierungen setzen das Bild über den Text.
+- **Unten**-Platzierungen setzen das Bild unter den Text.
 - **Float**-Platzierungen lassen den Text um das Bild links oder rechts laufen.
-- **Column**-Platzierungen setzen Bild und Text nebeneinander in zwei Spalten.
+- **Spalten**-Platzierungen setzen Bild und Text nebeneinander in zwei Spalten.
 
 ## Hinweise {/* #notes */}
 :::note
@@ -54,15 +54,15 @@ Float-Platzierungen verwenden eine schmalere maximale Breite, damit der umflosse
 :::
 
 :::note
-Der Wert von **Description** dient auch als Alternativtext des Bildes für die Barrierefreiheit.
+Der Wert von **Beschreibung** dient auch als Alternativtext des Bildes für die Barrierefreiheit.
 :::
 
 :::note
-**Target** gilt für den Wert von **Link** um die Bildunterschrift, nicht für das Bild selbst.
+**Ziel** gilt für den Wert von **Link** um die Bildunterschrift, nicht für das Bild selbst.
 :::
 
 :::tip
-**Gallery image** schließt **Click enlarge** ein, Sie müssen also nicht beides aktivieren.
+**Galeriebild** schließt **Klick vergrößern** ein, Sie müssen also nicht beides aktivieren.
 :::
 
 :::tip
@@ -74,7 +74,7 @@ Ein vergrößertes Bild öffnet sich nur dann in einer Lightbox, wenn die Seite 
 :::
 
 :::warning
-**Hide caption for thumbnails** unterdrückt die gesamte Ausgabe der Bildunterschrift, einschließlich des Textes von **Description**.
+**Vorschaubilder ohne Bildunterzeile** unterdrückt die gesamte Ausgabe der Bildunterschrift, einschließlich des Textes von **Beschreibung**.
 :::
 
 ## Siehe auch {/* #see-also */}

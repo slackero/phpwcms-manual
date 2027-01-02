@@ -6,16 +6,16 @@ sidebar_position: 5
 
 # Elenco
 
-Usa il content part **List** per aggiungere un elenco puntato piatto. Inserisci una voce per riga e phpwcms renderizza ogni riga come elemento di elenco tramite il template scelto; l'elenco non ha livelli di annidamento né link.
+Usa il content part **Elenco puntato** per aggiungere un elenco puntato piatto. Inserisci una voce per riga e phpwcms renderizza ogni riga come elemento di elenco tramite il template scelto; l'elenco non ha livelli di annidamento né link.
 
 ![Modulo del content part List con l'area di testo List](/img/manual/it/list/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 
-1. Apri **Articles** nel menu principale e scegli **Article center**.
+1. Apri **Articoli** nel menu principale e scegli **Amministrazione articoli**.
 2. Espandi il livello e fai clic sul pulsante matita nella riga dell'articolo.
-3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
-4. Compila il modulo e fai clic su **Save & close**.
+3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Aggiungi nuova parte di contenuto**.
+4. Compila il modulo e fai clic su **Salva & chiudi**.
 
 ## Campi {/* #fields */}
 
@@ -26,7 +26,7 @@ Usa il content part **List** per aggiungere un elenco puntato piatto. Inserisci 
 
 ## Esempio {/* #example */}
 
-Inserisci una voce per riga nel campo **List (table)**:
+Inserisci una voce per riga nel campo **Indice puntuato**:
 
 ```text
 First entry
@@ -51,7 +51,7 @@ Il template controlla il contenitore dell'elenco e il markup di ogni elemento. I
 :::
 
 :::note
-Il backend etichetta sia questo content part sia **List (HTML list)** come **List**. Controlla i campi del modulo per distinguerli.
+Il backend etichetta sia questo content part sia **Lista** come **Elenco puntato**. Controlla i campi del modulo per distinguerli.
 :::
 
 :::note

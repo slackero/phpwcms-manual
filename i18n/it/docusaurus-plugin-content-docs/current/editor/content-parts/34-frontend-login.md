@@ -6,16 +6,16 @@ sidebar_position: 34
 
 # Login frontend
 
-Usa il content part **Frontend login** per aggiungere accesso, disconnessione, promemoria password, registrazione e gestione del profilo per i visitatori. Usalo per proteggere articoli e livelli della struttura per gli utenti registrati del frontend.
+Usa il content part **Login frontend** per aggiungere accesso, disconnessione, promemoria password, registrazione e gestione del profilo per i visitatori. Usalo per proteggere articoli e livelli della struttura per gli utenti registrati del frontend.
 
 ![Impostazioni Frontend login nell'editor degli articoli](/img/manual/it/frontend-login/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 
-1. Apri **Articles** nel menu principale e scegli **Article center**.
+1. Apri **Articoli** nel menu principale e scegli **Amministrazione articoli**.
 2. Espandi il livello e fai clic sul pulsante matita nella riga dell'articolo.
-3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
-4. Compila il modulo e fai clic su **Save & close**.
+3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Aggiungi nuova parte di contenuto**.
+4. Compila il modulo e fai clic su **Salva & chiudi**.
 
 ## Campi {/* #fields */}
 
@@ -25,8 +25,8 @@ Usa il content part **Frontend login** per aggiungere accesso, disconnessione, p
 | Cookie expire | Durata dell'accesso Remember in secondi. Questo valore si applica solo quando il visitatore seleziona Remember. |
 | Date format | Formato della data usato nell'editor del profilo. |
 | Locale | Lingua e regione per le date nell'editor del profilo, ad esempio `de` o `de_DE`. |
-| Validate login against | **User profile database**: accetta profili utente del frontend. **Backend user database**: accetta utenti del backend. **Accept email as login**: consente l'indirizzo email nel campo di accesso. |
-| Frontend user profile | **Registration**: consente ai visitatori di creare un profilo. **Managed by user**: consente ai visitatori di modificare il proprio profilo. |
+| Validate login against | **Database profili utente**: accetta profili utente del frontend. **Database utenti backend**: accetta utenti del backend. **Accetta email come login**: consente l'indirizzo email nel campo di accesso. |
+| Frontend user profile | **Registrazione**: consente ai visitatori di creare un profilo. **Gestito dall’utente**: consente ai visitatori di modificare il proprio profilo. |
 | Alias, aid=ID, id=ID | Pagina per il link di gestione del profilo. Inserisci un alias, `aid=ID` o `id=ID`, oppure usa il pulsante del browser degli articoli. |
 
 ### Moduli e stati {/* #forms-and-states */}
@@ -39,11 +39,11 @@ Usa il content part **Frontend login** per aggiungere accesso, disconnessione, p
 ## Note {/* #notes */}
 
 :::note
-Il campo di accesso accetta un nome di accesso. Abilita **Accept email as login** per accettare anche indirizzi email.
+Il campo di accesso accetta un nome di accesso. Abilita **Accetta email come login** per accettare anche indirizzi email.
 :::
 
 :::note
-Il link di gestione del profilo apre la pagina di reindirizzamento configurata quando **Managed by user** è abilitato.
+Il link di gestione del profilo apre la pagina di reindirizzamento configurata quando **Gestito dall’utente** è abilitato.
 :::
 
 :::note
@@ -59,7 +59,7 @@ Registrazione e modifica del profilo richiedono una configurazione corrispondent
 :::
 
 :::tip
-Disabilita **Registration** o **Managed by user** per nascondere il link corrispondente dal blocco del profilo.
+Disabilita **Registrazione** o **Gestito dall’utente** per nascondere il link corrispondente dal blocco del profilo.
 :::
 
 :::warning

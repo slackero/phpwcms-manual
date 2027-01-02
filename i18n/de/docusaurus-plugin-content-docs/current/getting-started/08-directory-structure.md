@@ -214,7 +214,7 @@ Wird vom Einrichtungsassistenten neben dem Dokumentenverzeichnis erstellt. Nicht
 | `upload/` | Per FTP abgelegte Dateien | Nicht der Dateizentrum-Speicher |
 
 :::tip
-Beim Leeren generierter Bilder leeren Sie `content/images/`, lassen aber `index.html` an seinem Platz. Löschen Sie `filearchive/` nie; es enthält die Originaldateien. Die Backend-Aktion **System → Flush image cache** erledigt dasselbe sauber.
+Beim Leeren generierter Bilder leeren Sie `content/images/`, lassen aber `index.html` an seinem Platz. Löschen Sie `filearchive/` nie; es enthält die Originaldateien. Die Backend-Aktion **System → Bildcache leeren** erledigt dasselbe sauber.
 :::
 
 ## Was Sie gelernt haben {/* #what-you-learned */}

@@ -6,16 +6,16 @@ sidebar_position: 29
 
 # Alias de parte de contenido
 
-Usa la parte de contenido **Contentpart alias** para mostrar una parte de contenido existente en otro artículo. Usa el mismo contenido, así que los cambios en la parte de contenido original aparecen en todos los lugares donde se usa el alias.
+Usa la parte de contenido **Alias de parte de contenido** para mostrar una parte de contenido existente en otro artículo. Usa el mismo contenido, así que los cambios en la parte de contenido original aparecen en todos los lugares donde se usa el alias.
 
 ![Ajustes de Contentpart alias en el editor de artículos](/img/manual/es/contentpart-alias/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 
-1. Abre **Articles** en el menú principal y elige **Article center**.
+1. Abre **Artículos** en el menú principal y elige **Centro de artículos**.
 2. Despliega el nivel y haz clic en el botón de lápiz de la fila del artículo.
-3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
-4. Rellena el formulario y haz clic en **Save & close**.
+3. Elige el tipo de contenido en la lista desplegable y haz clic en **Añadir nueva parte de contenido**.
+4. Rellena el formulario y haz clic en **Guardar & cerrar**.
 
 ## Campos {/* #fields */}
 
@@ -35,7 +35,7 @@ Cada casilla de transferencia usa la misma regla:
 - Marcada: la parte de contenido original conserva su propio valor.
 - Desmarcada: se aplica el valor de esta parte de contenido alias.
 
-Para **Visibility of contentpart alias**, marcada añade una comprobación: la parte de contenido original debe ser visible, o el alias no muestra nada.
+Para **Visibilidad del alias de parte de contenido**, marcada añade una comprobación: la parte de contenido original debe ser visible, o el alias no muestra nada.
 
 ## Notas {/* #notes */}
 
@@ -44,7 +44,7 @@ La parte de contenido alias no crea contenido propio. Edita la parte de contenid
 :::
 
 :::note
-Cuando el alias tiene un destino válido, un botón de edición junto a **Alias ID** abre la parte de contenido original.
+Cuando el alias tiene un destino válido, un botón de edición junto a **ID de alias** abre la parte de contenido original.
 :::
 
 :::note

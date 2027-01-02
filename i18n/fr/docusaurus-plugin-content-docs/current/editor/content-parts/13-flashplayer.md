@@ -6,21 +6,21 @@ sidebar_position: 13
 
 # Lecteur multimédia HTML5/Flash
 
-Utilisez la partie de contenu **HTML5/Flash media player** pour ajouter un lecteur multimédia pour la vidéo ou l'audio. Vous pouvez ajouter un fichier source pour chaque format afin que le lecteur fonctionne dans davantage de navigateurs, et définir une image de poster, des légendes, des marqueurs et le comportement du lecteur.
+Utilisez la partie de contenu **Lecteur multimédia** pour ajouter un lecteur multimédia pour la vidéo ou l'audio. Vous pouvez ajouter un fichier source pour chaque format afin que le lecteur fonctionne dans davantage de navigateurs, et définir une image de poster, des légendes, des marqueurs et le comportement du lecteur.
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
-1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.
+1. Ouvrez **Articles** dans le menu principal et choisissez **Centre d’articles**.
 2. Développez le niveau et cliquez sur le bouton crayon de la ligne de l'article.
-3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
-4. Remplissez le formulaire et cliquez sur **Save & close**.
+3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Ajouter un nouvel élément de contenu**.
+4. Remplissez le formulaire et cliquez sur **Enregistrer & fermer**.
 
 ![Formulaire de la partie de contenu HTML5/Flash media player avec les sources de formats et les paramètres du lecteur](/img/manual/fr/flashplayer/01-editor.webp)
 
 ## Champs {/* #fields */}
 | Champ | Rôle |
 | --- | --- |
-| Template | Sélectionnez le modèle pour la sortie du lecteur. L'option **default** utilise le modèle du jeu de modèles actif. |
-| Player size | Choisissez une taille prédéfinie ou saisissez **Width** et **Height** en pixels. Les préréglages couvrent de 240p à 4k et les formats 21:9. |
+| Template | Sélectionnez le modèle pour la sortie du lecteur. L'option **Par défaut** utilise le modèle du jeu de modèles actif. |
+| Player size | Choisissez une taille prédéfinie ou saisissez **Largeur** et **Hauteur** en pixels. Les préréglages couvrent de 240p à 4k et les formats 21:9. |
 | HTML5 H.264 | Ajoutez un fichier source ou une URL pour les formats vidéo et audio H.264, tels que MP4, MOV, M4A ou MP3. |
 | HTML5 WebM | Ajoutez un fichier source ou une URL au format WebM. |
 | HTML5 Ogg | Ajoutez un fichier source ou une URL au format Ogg, tels que OGV ou OGA. |
@@ -34,9 +34,9 @@ Utilisez la partie de contenu **HTML5/Flash media player** pour ajouter un lecte
 | Autostart | Lance la lecture dès le chargement de la page. |
 | Loop | Répète le média une fois terminé. |
 | Hide HTML5 download button | Masque le bouton de téléchargement dans les commandes du lecteur. |
-| Preload | Définit comment le navigateur charge le média : **Automatic**, **Metadata** ou **Off**. |
+| Preload | Définit comment le navigateur charge le média : **Auto (Système)**, **Metadata** ou **Eteint**. |
 | Skin HTML5 | Choisissez le style des commandes du lecteur HTML5. |
-| Controlbar | Choisissez **Default**, **Hide** ou **Over** pour la barre de commandes. **Hide** masque la barre. |
+| Controlbar | Choisissez **Par défaut**, **Cacher** ou **Survole** pour la barre de commandes. **Cacher** masque la barre. |
 | Volume | Définissez le volume de départ de 0 à 100. La valeur 0 démarre le lecteur en sourdine. |
 | Background color (HEX) | Définissez la couleur d'arrière-plan de la barre de commandes Flash. |
 | Foreground color (HEX) | Définissez la couleur du texte et des icônes de la barre de commandes Flash. |
@@ -48,11 +48,11 @@ Ajoutez autant de sources de formats que vos navigateurs en ont besoin. Le lecte
 :::
 
 :::note
-Utilisez **Thumbnail** pour afficher une image d'aperçu avant la lecture. Une source avec une extension d'image annule l'image de poster.
+Utilisez **Vignette** pour afficher une image d'aperçu avant la lecture. Une source avec une extension d'image annule l'image de poster.
 :::
 
 :::note
-Les options **Flash**, **Background color**, **Foreground color** et **Watermark** n'affectent que le repli Flash. Lorsque **HTML5 only** est activé, elles sont ignorées.
+Les options **Média Flash**, **Couleur d’arrière-plan**, **Couleur de premier plan** et **Filigrane** n'affectent que le repli Flash. Lorsque **Afficher en HTML5 uniquement** est activé, elles sont ignorées.
 :::
 
 :::note
@@ -60,11 +60,11 @@ Les marqueurs se positionnent sur un temps en secondes. Un lien peut sauter à u
 :::
 
 :::note
-Activez **Audio only** pour les fichiers MP3 et autres fichiers audio afin que le navigateur traite la source comme de l'audio.
+Activez **Audio uniquement** pour les fichiers MP3 et autres fichiers audio afin que le navigateur traite la source comme de l'audio.
 :::
 
 :::tip
-Pour un seul fichier média simple, utilisez **Multimedia**.
+Pour un seul fichier média simple, utilisez **Multimédia**.
 :::
 
 :::warning

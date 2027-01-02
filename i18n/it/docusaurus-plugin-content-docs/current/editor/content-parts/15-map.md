@@ -6,14 +6,14 @@ sidebar_position: 15
 
 # Mappa
 
-Usa il content part **Map** per mostrare una mappa di località su un'immagine mappa statica fornita dal template, con ogni località inserita come punto su quell'immagine. I visitatori vedono i marcatori e possono farne clic su uno per leggere titolo, CAP, città e testo informativo della località; il content part è basato su file e non si collega a Google Maps o OpenStreetMap.
+Usa il content part **Mappa** per mostrare una mappa di località su un'immagine mappa statica fornita dal template, con ogni località inserita come punto su quell'immagine. I visitatori vedono i marcatori e possono farne clic su uno per leggere titolo, CAP, città e testo informativo della località; il content part è basato su file e non si collega a Google Maps o OpenStreetMap.
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 
-1. Apri **Articles** nel menu principale e scegli **Article center**.
+1. Apri **Articoli** nel menu principale e scegli **Amministrazione articoli**.
 2. Espandi il livello e fai clic sul pulsante matita nella riga dell'articolo.
-3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
-4. Compila il modulo e fai clic su **Save & close**.
+3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Aggiungi nuova parte di contenuto**.
+4. Compila il modulo e fai clic su **Salva & chiudi**.
 
 ![Modulo del content part Map con selettore dell'immagine mappa ed elenco delle località](/img/manual/it/map/01-editor.webp)
 
@@ -39,7 +39,7 @@ Fai clic su **open map** accanto ai campi **X** e **Y** per scegliere la posizio
 :::
 
 :::note
-La **Location list** viene salvata con il pulsante **Save** del content part. Fai clic su **Save & close** dopo aver aggiunto o modificato località.
+La **Elenco posizioni** viene salvata con il pulsante **Salva** del content part. Fai clic su **Salva & chiudi** dopo aver aggiunto o modificato località.
 :::
 
 :::note
@@ -51,7 +51,7 @@ L'elenco delle località è ordinato per codice postale e città.
 :::
 
 :::note
-Usa il campo **Text** per un'introduzione sopra o accanto alla mappa, a seconda del template.
+Usa il campo **Testo** per un'introduzione sopra o accanto alla mappa, a seconda del template.
 :::
 
 :::note
@@ -63,7 +63,7 @@ La mappa e i suoi marcatori sono disegnati dall'immagine selezionata e dalle coo
 :::
 
 :::note
-Un marcatore apre la voce informativa della sua località nella stessa pagina. La pagina mostra titolo, CAP, città e testo **Entry/info** di quella località.
+Un marcatore apre la voce informativa della sua località nella stessa pagina. La pagina mostra titolo, CAP, città e testo **Voce/info** di quella località.
 :::
 
 :::note
@@ -71,7 +71,7 @@ Fai di nuovo clic su un marcatore per mostrare un'altra località. La mappa cons
 :::
 
 :::note
-L'impostazione **Template** controlla la cornice e la casella informativa attorno alla mappa. L'elenco mostra i file template di mappa disponibili nel set di template.
+L'impostazione **Modello** controlla la cornice e la casella informativa attorno alla mappa. L'elenco mostra i file template di mappa disponibili nel set di template.
 :::
 
 :::note
@@ -83,15 +83,15 @@ Le immagini mappa risiedono nella cartella map del template. Chiedi all'amminist
 :::
 
 :::warning
-Devi selezionare un'immagine **Map** prima di poter aggiungere località.
+Devi selezionare un'immagine **Mappa** prima di poter aggiungere località.
 :::
 
 :::warning
-Inserisci una **Location title**. Il salvataggio di una località senza titolo fallisce con un errore.
+Inserisci una **Titolo posizione**. Il salvataggio di una località senza titolo fallisce con un errore.
 :::
 
 :::warning
-**Delete** nell'elenco delle località rimuove una località dalla mappa. La località non viene più mostrata sul sito web in seguito.
+**Elimina** nell'elenco delle località rimuove una località dalla mappa. La località non viene più mostrata sul sito web in seguito.
 :::
 
 ## Vedi anche {/* #see-also */}

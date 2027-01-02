@@ -28,12 +28,12 @@ phpwcms construye `$template_default` en este orden; los archivos posteriores so
 1. Tu `conf.template_default.inc.php` (inicializado desde `dist.conf.template_default.inc.php`). Cuando falta ese archivo, phpwcms recurre al archivo incluido `dist.conf.template_default.inc.php`.
 2. Clases y atributos del núcleo de `$phpwcms['default_template_classes']` y `$phpwcms['default_template_attributes']`, combinados con cualquier `$template_default['classes']` y `$template_default['attributes']` que definas. `data-gallery` usa `gallery` de forma predeterminada.
 3. El conjunto de plantillas activo: `template/sets/<slug>/template_default.php`, después `template/sets/<slug>/custom/template_default.php` cuando existe.
-4. El archivo **Settings** seleccionado en la plantilla de layout: `template/inc_settings/template_default/<file>`, recurriendo al archivo de ajustes del conjunto.
-5. El archivo **Settings** seleccionado en el nivel de estructura, resuelto de la misma forma.
+4. El archivo **Configuración** seleccionado en la plantilla de layout: `template/inc_settings/template_default/<file>`, recurriendo al archivo de ajustes del conjunto.
+5. El archivo **Configuración** seleccionado en el nivel de estructura, resuelto de la misma forma.
 
 Fuentes: `include/inc_front/content.func.inc.php:498-530`, `include/inc_lib/template_sets.inc.php:532-550`.
 
-Las listas desplegables **Settings** de la plantilla de layout y del nivel de estructura enumeran solo archivos `.php` de `template/inc_settings/template_default/`; un archivo de sobrescritura debe usar la extensión `.php` para aparecer allí. El valor almacenado es el nombre simple del archivo; phpwcms quita las barras del valor antes de resolverlo. Un archivo que no se encuentra se omite silenciosamente.
+Las listas desplegables **Configuración** de la plantilla de layout y del nivel de estructura enumeran solo archivos `.php` de `template/inc_settings/template_default/`; un archivo de sobrescritura debe usar la extensión `.php` para aparecer allí. El valor almacenado es el nombre simple del archivo; phpwcms quita las barras del valor antes de resolverlo. Un archivo que no se encuentra se omite silenciosamente.
 
 :::warning
 Un archivo de sobrescritura es PHP simple incluido en tiempo de renderizado. Puede cambiar cualquier clave `$template_default`, incluidas claves de las que depende otra plantilla. Mantén los archivos de sobrescritura centrados en las claves que necesita el layout o el nivel.
@@ -140,7 +140,7 @@ Reglas de grupo y campo:
 - Las etiquetas de campo usan el prefijo de la parte de contenido, por ejemplo `[TAB_STRING1]{TAB_STRING1}[/TAB_STRING1]` para un campo llamado `string1` en un grupo de pestañas. Los ejemplos comentados en `dist.conf.template_default.inc.php` muestran las etiquetas para cada parte de contenido.
 
 :::note
-Las partes de contenido personalizadas creadas en **Design → Custom Content Parts** ya no necesitan `customctp_custom_fields`. La clave permanece para instalaciones que aún usan grupos de campos basados en archivos; `customctp_custom_fields` es la alternativa cuando una parte Custom CP no tiene una fila de definición coincidente.
+Las partes de contenido personalizadas creadas en **Diseño → Custom Content Parts** ya no necesitan `customctp_custom_fields`. La clave permanece para instalaciones que aún usan grupos de campos basados en archivos; `customctp_custom_fields` es la alternativa cuando una parte Custom CP no tiene una fila de definición coincidente.
 :::
 
 ### `tracking` {/* #tracking */}
@@ -160,7 +160,7 @@ if (!defined('PHPWCMS_ROOT')) {
 $template_default['body']['class'] = 'theme-dark';
 ```
 
-Después introduce `theme-dark.php` en el campo **Settings** de la plantilla de layout. Solo las páginas que usan esa plantilla obtienen la clase.
+Después introduce `theme-dark.php` en el campo **Configuración** de la plantilla de layout. Solo las páginas que usan esa plantilla obtienen la clase.
 
 Cambia el tamaño de imagen predeterminado para cada página, en `include/config/conf.template_default.inc.php` (los conjuntos de plantillas no sobrescriben los valores predeterminados de imagen de `article`):
 

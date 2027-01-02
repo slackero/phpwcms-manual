@@ -115,7 +115,7 @@ Prywatne przechowywanie znajduje się poza głównym katalogiem dokumentów, aby
 1. Usuń cały katalog `setup` z serwera albo zablokuj do niego dostęp na poziomie serwera WWW. Ostatnia strona kreatora ci o tym przypomina.
 2. Potwierdź, że `include/config/conf.inc.php` nie jest czytelny z przeglądarki. Dostarczone reguły serwera go blokują; otwórz adres URL raz, aby to sprawdzić.
 3. Otwórz `https://<your-site>/login.php` i zaloguj się na utworzone konto administratora.
-4. Uruchom **System → Security Check** i napraw wszelkie bezpieczne ustalenia tam oferowane.
+4. Uruchom **System → Kontrola bezpieczeństwa** i napraw wszelkie bezpieczne ustalenia tam oferowane.
 5. Przejdź do [Logowanie do backendu](02-login.md) i [Przeglądu backendu](03-backend-tour.md).
 
 :::warning

@@ -6,28 +6,28 @@ sidebar_position: 5
 
 # Calendrier
 
-Le module calendrier stocke des événements avec date, heure, lieu, description et image. Le backend affiche les événements en vue mensuelle. Ouvrez **Modules** dans le menu principal et choisissez **calendar/events**.
+Le module calendrier stocke des événements avec date, heure, lieu, description et image. Le backend affiche les événements en vue mensuelle. Ouvrez **Modules** dans le menu principal et choisissez **Calendrier/Événements**.
 
 ![Vue d'ensemble du calendrier avec navigation par mois, numéros de semaine, lignes de jours et boutons d'ajout par jour](/img/manual/fr/calendar/01-calendar.webp)
 
 ## Vue d'ensemble du backend {/* #backend-overview */}
-Le titre de la page est **calendar** et le panneau principal est **calendar overview**. Il affiche le mois courant avec une ligne par jour et les numéros de semaine dans la colonne de gauche.
+Le titre de la page est **Calendrier** et le panneau principal est **Aperçu du calendrier**. Il affiche le mois courant avec une ligne par jour et les numéros de semaine dans la colonne de gauche.
 
 - Cliquez sur la flèche gauche ou droite pour changer de mois.
-- Cliquez sur **today** pour revenir au mois courant.
+- Cliquez sur **Aujourd’hui** pour revenir au mois courant.
 - Cliquez sur le bouton calendrier-plus d'une ligne de jour pour créer un événement ce jour-là.
 - Cliquez sur le bouton crayon d'un événement pour le modifier, et sur le bouton de suppression pour le retirer.
 
 ## Créer un événement {/* #create-an-event */}
-1. Ouvrez **Modules** > **calendar/events**.
+1. Ouvrez **Modules** > **Calendrier/Événements**.
 2. Cliquez sur le bouton calendrier-plus de la ligne du jour.
-3. Remplissez **what** et la date dans **when**.
-4. Définissez **to** pour la date et l'heure de fin.
-5. Activez **all day** lorsque l'événement n'a pas d'heure.
-6. Choisissez la règle de répétition dans **repeats**, et définissez **time period** et **till** lorsqu'il se répète.
-7. Remplissez **where**, **calendar** et le lien facultatif.
-8. Ajoutez le **teaser text**, la **description** et une **image**.
-9. Activez **Activated** et cliquez sur **Save & close**.
+3. Remplissez **Quoi** et la date dans **Quand**.
+4. Définissez **À** pour la date et l'heure de fin.
+5. Activez **toute la journée** lorsque l'événement n'a pas d'heure.
+6. Choisissez la règle de répétition dans **Répétition**, et définissez **Période** et **jusqu’à** lorsqu'il se répète.
+7. Remplissez **Où**, **Calendrier** et le lien facultatif.
+8. Ajoutez le **Texte d’accroche**, la **Description** et une **Image**.
+9. Activez **Activé** et cliquez sur **Enregistrer & fermer**.
 
 ## Champs {/* #fields */}
 | Champ | Rôle |
@@ -36,15 +36,15 @@ Le titre de la page est **calendar** et le panneau principal est **calendar over
 | when | Date et heure de début. |
 | to | Date et heure de fin. Par défaut, une heure après le début. |
 | all day | Masque les champs d'heure et marque l'événement comme toute la journée. |
-| repeats | Règle de répétition. Choisissez **Does not repeat**, **Daily**, **Weekly**, **Monthly**, **Yearly** ou une règle de jour de semaine. |
+| repeats | Règle de répétition. Choisissez **Ne se répète pas**, **Quotidien**, **Hebdomadaire**, **Mensuel**, **Annuel** ou une règle de jour de semaine. |
 | time period / till | Date de début et de fin de la plage de répétition. Affichées lorsqu'une règle de répétition est sélectionnée. |
 | where | Lieu de l'événement. Utilisé aussi comme valeur du filtre de lieu du frontend. |
 | calendar | Tags séparés par des virgules pour filtrer les événements. |
 | AID/alias/url | Cible frontend du lien de l'événement. Génère le lien suivant dans le frontend. |
 | teaser text | Texte court pour les vues de liste. |
 | description | Texte complet de l'événement dans l'éditeur WYSIWYG. |
-| Image | Image de l'événement avec les options **Enlarge**, **Lightbox**, **Caption** et de lien. |
-| Status | **Activated** affiche l'événement sur le frontend. |
+| Image | Image de l'événement avec les options **Enlarge**, **Lightbox**, **Texte de remlacement** et de lien. |
+| Status | **Activé** affiche l'événement sur le frontend. |
 | Save entry as duplicate | Stocke à nouveau l'événement sous forme de nouvelle copie. |
 
 :::note
@@ -60,7 +60,7 @@ Les règles de répétition incluent quotidien, jours de semaine uniquement, lun
 :::
 
 :::note
-Les dates de répétition ne s'appliquent qu'à l'intérieur de **time period** et **till**.
+Les dates de répétition ne s'appliquent qu'à l'intérieur de **Période** et **jusqu’à**.
 :::
 
 :::note

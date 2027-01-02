@@ -6,22 +6,22 @@ sidebar_position: 13
 
 # Glossaire
 
-Le module Glossary stocke des définitions de termes et transforme les balises de glossaire explicites dans le contenu du frontend en infobulles. Il fournit aussi une partie de contenu **Plug-in** qui liste les termes du glossaire avec un filtre alphabétique. Ouvrez **Modules** dans le menu principal et choisissez **Glossary**.
+Le module Glossary stocke des définitions de termes et transforme les balises de glossaire explicites dans le contenu du frontend en infobulles. Il fournit aussi une partie de contenu **Plug-in** qui liste les termes du glossaire avec un filtre alphabétique. Ouvrez **Modules** dans le menu principal et choisissez **Glossaire**.
 
 ![Backend Glossary avec le bouton Create glossary entry, la recherche et les colonnes Title, Keyword, Tag et Actions](/img/manual/fr/glossary/01-glossary.webp)
 
 ## Créer une entrée de glossaire {/* #create-a-glossary-entry */}
-1. Ouvrez **Modules** > **Glossary**.
-2. Cliquez sur **Create glossary entry**.
-3. Saisissez le terme dans **Glossary title**.
-4. Saisissez les mots-clés séparés par des virgules dans **Glossary keyword**.
-5. Remplissez **Glossary tag** lorsque vous filtrez les entrées par tag.
-6. Rédigez la définition dans **Glossary description**.
-7. Activez **Tag glossary keyword in frontend** pour rendre l'entrée disponible pour les balises de glossaire sur les pages.
-8. Activez **Activated** et enregistrez l'entrée.
+1. Ouvrez **Modules** > **Glossaire**.
+2. Cliquez sur **Créer une entrée de glossaire**.
+3. Saisissez le terme dans **Titre du glossaire**.
+4. Saisissez les mots-clés séparés par des virgules dans **Mot-clé du glossaire**.
+5. Remplissez **Tag de glossaire** lorsque vous filtrez les entrées par tag.
+6. Rédigez la définition dans **Description du glossaire**.
+7. Activez **Marquer le mot-clé du glossaire sur le site** pour rendre l'entrée disponible pour les balises de glossaire sur les pages.
+8. Activez **Activé** et enregistrez l'entrée.
 
 ## Vue de liste {/* #list-view */}
-La liste affiche **Title**, **Keyword**, **Tag** et **Actions**.
+La liste affiche **Titre**, **Mot-clé**, **Balise / Tag** et **Actions**.
 
 - Saisissez dans le champ de recherche et cliquez sur le bouton de recherche pour filtrer les entrées.
 - Utilisez les boutons de statut pour passer entre les entrées actives et inactives.
@@ -40,15 +40,15 @@ La liste affiche **Title**, **Keyword**, **Tag** et **Actions**.
 
 ## Utiliser la partie de contenu Glossaire {/* #use-the-glossary-content-part */}
 1. Ouvrez **Articles** et modifiez l'article qui doit afficher le glossaire.
-2. Ajoutez la partie de contenu **Plug-in** et sélectionnez le module **glossary**.
+2. Ajoutez la partie de contenu **Plug-in** et sélectionnez le module **Glossaire**.
 3. Remplissez les champs.
-4. Cliquez sur **Save & close**.
+4. Cliquez sur **Enregistrer & fermer**.
 
 | Paramètre | Rôle |
 | --- | --- |
 | Template | Fichier de modèle pour la liste de mots-clés. Laissez vide pour le modèle par défaut. |
 | Glossary filter | Groupes de navigation alphabétique, par exemple `A B C D E ... Z` ou `A-D E-H ... W-Z`. |
-| List view | **Max. number of words from description** limite la longueur de la définition dans la liste. |
+| List view | **Nombre max. de mots de la description** limite la longueur de la définition dans la liste. |
 | Glossary tag | Affiche uniquement les entrées avec ce tag. |
 | No entry found text | Message affiché lorsque le filtre ne retourne aucune entrée. |
 
@@ -59,10 +59,10 @@ Marquez un terme dans le contenu avec la balise de glossaire :
 [glossary CMS]content management system[/glossary]
 ```
 
-Le module transforme ce balisage en infobulle. Le mot-clé entre `[glossary ` et `]` doit correspondre à un mot-clé d'une entrée active qui a **Tag glossary keyword in frontend** activé. L'entrée correspondante fournit le titre et la description de l'infobulle. Le texte visible entre les balises est enveloppé dans un élément de classe CSS `glossary`. Le module ne parcourt pas automatiquement le texte de la page à la recherche de mots-clés ; seules les balises de glossaire explicites créent des infobulles.
+Le module transforme ce balisage en infobulle. Le mot-clé entre `[glossary ` et `]` doit correspondre à un mot-clé d'une entrée active qui a **Marquer le mot-clé du glossaire sur le site** activé. L'entrée correspondante fournit le titre et la description de l'infobulle. Le texte visible entre les balises est enveloppé dans un élément de classe CSS `glossary`. Le module ne parcourt pas automatiquement le texte de la page à la recherche de mots-clés ; seules les balises de glossaire explicites créent des infobulles.
 
 :::note
-Une infobulle nécessite une entrée active avec **Tag glossary keyword in frontend** activé.
+Une infobulle nécessite une entrée active avec **Marquer le mot-clé du glossaire sur le site** activé.
 :::
 
 :::note

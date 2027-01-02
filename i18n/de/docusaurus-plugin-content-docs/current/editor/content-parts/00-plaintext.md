@@ -6,25 +6,25 @@ sidebar_position: 0
 
 # Plaintext
 
-Verwenden Sie den Content Part **Plain text**, um einen Textblock ohne Rich-Text-Editor hinzuzufügen. Sie geben unformatierten Text ein, und phpwcms wandelt ihn beim Anzeigen der Seite gemäß der Option **Format** in formatiertes HTML um.
+Verwenden Sie den Content Part **Einfacher Text**, um einen Textblock ohne Rich-Text-Editor hinzuzufügen. Sie geben unformatierten Text ein, und phpwcms wandelt ihn beim Anzeigen der Seite gemäß der Option **Format** in formatiertes HTML um.
 
 ![Das Formular des Content Parts Plain text mit der Option Format und dem Textbereich](/img/manual/de/plaintext/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
-1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.
+1. Öffnen Sie **Artikelverwaltung** im Hauptmenü und wählen Sie **Artikelübersicht**.
 2. Klappen Sie die Ebene auf und klicken Sie auf die Stift-Schaltfläche in der Artikelzeile.
-3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
-4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
+3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Neuen Inhaltsabschnitt hinzufügen**.
+4. Füllen Sie das Formular aus und klicken Sie auf **Sichern**.
 
 ## Felder {/* #fields */}
 | Feld | Zweck |
 | --- | --- |
 | Template | Wählen Sie ein Content-Part-Template aus der Liste oder lassen Sie das Feld leer, um das Standard-Template zu verwenden. |
-| Format | Wählen Sie, wie der Text für die Ausgabe umgewandelt wird: **Plain text**, **MarkDown** oder **Textile**. |
+| Format | Wählen Sie, wie der Text für die Ausgabe umgewandelt wird: **Einfacher Text**, **MarkDown** oder **Textile**. |
 | Plain text | Geben Sie den Text ein. Der Editor verwendet eine Code-Eingabe, deren Hervorhebung dem ausgewählten Format folgt. |
 
 ## Formatierungsbeispiele {/* #formatting-examples */}
-Mit **Plain text** als Format wird ein einzelner Zeilenumbruch zu einem Zeilenumbruch auf der Seite, und eine Leerzeile beginnt einen neuen Absatz. HTML wird maskiert und nicht interpretiert. Einfaches BBCode wird erkannt: `[b]`, `[i]`, `[u]`, `[s]`, `[strong]`, `[em]`, `[p]`, `[br]` und `[nowrap]`.
+Mit **Einfacher Text** als Format wird ein einzelner Zeilenumbruch zu einem Zeilenumbruch auf der Seite, und eine Leerzeile beginnt einen neuen Absatz. HTML wird maskiert und nicht interpretiert. Einfaches BBCode wird erkannt: `[b]`, `[i]`, `[u]`, `[s]`, `[strong]`, `[em]`, `[p]`, `[br]` und `[nowrap]`.
 
 ```text
 This is the first paragraph.
@@ -44,7 +44,7 @@ Das Template zeigt Titel und Untertitel des Content Parts über dem Text an, wen
 :::
 
 :::note
-Wenn ein Format nicht verfügbar ist oder der gespeicherte Wert ungültig ist, fällt die Ausgabe auf **Plain text** zurück.
+Wenn ein Format nicht verfügbar ist oder der gespeicherte Wert ungültig ist, fällt die Ausgabe auf **Einfacher Text** zurück.
 :::
 
 :::tip

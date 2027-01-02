@@ -20,7 +20,7 @@ Un site phpwcms est construit à partir de quelques éléments simples. Une fois
 | **Module** | Une fonctionnalité facultative telle que boutique, calendrier, newsletter, glossaire, bannières publicitaires ou statistiques. | [Modules](../editor/modules/01-shop.md) |
 
 ## Du niveau à la page {/* #from-level-to-page */}
-1. Un visiteur ouvre une adresse web, par exemple l'adresse du niveau **News**.
+1. Un visiteur ouvre une adresse web, par exemple l'adresse du niveau **Actualités**.
 2. phpwcms recherche le niveau de structure et affiche ses articles. Les articles affichés et leur ordre dépendent des paramètres du niveau ou de l'[arborescence de structure](../editor/structure/01-structure-tree.md).
 3. Pour un article, phpwcms rassemble les détails de l'article (titre, sous-titre, alias, dates, statut) et ses [parties de contenu](../editor/content-parts/index.md) dans l'ordre.
 4. Une mise en page et un ensemble de modèles donnent son cadre à la page : en-tête, navigation, colonne principale, colonnes latérales et pied de page. La colonne principale affiche généralement les parties de contenu principales de l'article.

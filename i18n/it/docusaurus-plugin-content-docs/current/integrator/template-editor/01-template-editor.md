@@ -12,23 +12,23 @@ L'editor di template modifica un template di layout. Un template di layout conti
 
 ## Aprire l'editor di template {/* #open-the-template-editor */}
 
-1. Nel backend, apri **Design** → **Templates**.
+1. Nel backend, apri **Design** → **Modelli**.
 2. L'elenco mostra tutti i template di layout.
-3. Fai clic sul nome di un template per modificarlo oppure su **Create new** per aggiungere un template.
-4. L'editor mostra i campi per il template di layout selezionato in quattro schede: **Layout** (impostazioni di base), **Blocks** (testi dei blocchi), **HTML head** (markup dell'head e libreria JavaScript) e **Tracking & Cookie Consent** (template di consenso ai cookie e blocco del consenso per i codici di tracciamento). Le sezioni corrispondenti qui sotto seguono quell'ordine; i campi **Tracking** appartengono alla scheda **Tracking & Cookie Consent** e sono documentati accanto alle impostazioni del consenso ai cookie.
+3. Fai clic sul nome di un template per modificarlo oppure su **Crea nuova newsletter** per aggiungere un template.
+4. L'editor mostra i campi per il template di layout selezionato in quattro schede: **Layout** (impostazioni di base), **Blocco** (testi dei blocchi), **Head dell’html** (markup dell'head e libreria JavaScript) e **Tracking & Cookie Consent** (template di consenso ai cookie e blocco del consenso per i codici di tracciamento). Le sezioni corrispondenti qui sotto seguono quell'ordine; i campi **Tracking** appartengono alla scheda **Tracking & Cookie Consent** e sono documentati accanto alle impostazioni del consenso ai cookie.
 
 ## Impostazioni di base {/* #base-settings */}
 
 | Campo | Scopo |
 | --- | --- |
-| **Name** | Etichetta mostrata nell'elenco dei template |
-| **Default** | Usato per i livelli della struttura senza un template selezionato |
+| **Nome** | Etichetta mostrata nell'elenco dei template |
+| **Standard** | Usato per i livelli della struttura senza un template selezionato |
 | **Layout** | Page layout usato per comporre i blocchi |
-| **Template set** | Template di ripiego e asset del framework da `template/sets/<slug>/` |
-| **Treat as OnePage template** | Collega tutti i livelli della struttura come anchor `#<alias>` in una pagina |
-| **Settings** | File da `template/inc_settings/template_default/` che sovrascrive i valori predefiniti dei template |
-| **CSS file** | Selezione multipla di file da `template/inc_css/`; ogni file viene renderizzato come link a foglio di stile |
-| **FE login url** | Destinazione di reindirizzamento per i livelli riservati ai registrati; `{SITE}` viene sostituito con l'URL del sito |
+| **Set di template** | Template di ripiego e asset del framework da `template/sets/<slug>/` |
+| **Tratta come modello OnePage** | Collega tutti i livelli della struttura come anchor `#<alias>` in una pagina |
+| **Impostazioni** | File da `template/inc_settings/template_default/` che sovrascrive i valori predefiniti dei template |
+| **File css** | Selezione multipla di file da `template/inc_css/`; ogni file viene renderizzato come link a foglio di stile |
+| **URL login FE** | Destinazione di reindirizzamento per i livelli riservati ai registrati; `{SITE}` viene sostituito con l'URL del sito |
 
 Cambiare il page layout può cambiare i blocchi disponibili. L'editor mostra un avviso e chiede conferma quando esistono differenze rilevanti per i blocchi.
 
@@ -64,12 +64,12 @@ I testi dei blocchi accettano anche tag di navigazione come `{NAV_LIST_UL:…}`,
 
 | Campo | Scopo |
 | --- | --- |
-| **HTML head** | Markup emesso nell'head della pagina così come scritto, come meta tag, link e script |
-| **JS Library** | Libreria JavaScript di base per il template |
-| **Always load** | Carica la libreria di base su ogni pagina |
-| **Use CDN** | Carica la libreria JavaScript da una CDN quando disponibile |
+| **Head dell’html** | Markup emesso nell'head della pagina così come scritto, come meta tag, link e script |
+| **Libreria JS** | Libreria JavaScript di base per il template |
+| **Carica sempre** | Carica la libreria di base su ogni pagina |
+| **Usa CDN** | Carica la libreria JavaScript da una CDN quando disponibile |
 | **Js onload** | Chiamate JavaScript unite nel blocco DOM-ready |
-| **Load frontend.js (more for historical reasons)** | Carica sempre `template/inc_js/frontend.js` |
+| **Carica frontend.js (per motivi storici)** | Carica sempre `template/inc_js/frontend.js` |
 
 Un valore di libreria non valido ripiega su `jquery-3.8-migrate`.
 
@@ -79,7 +79,7 @@ L'editor offre interruttori di abilitazione e campi ID per Google Analytics con 
 
 | Servizio | Valori richiesti |
 | --- | --- |
-| Google Analytics | Interruttore di abilitazione, **Tracking ID** (segnaposto legacy `UA-XXXXX-Y`), opzioni facoltative di anonimizzazione IP e cookie |
+| Google Analytics | Interruttore di abilitazione, **ID di tracciamento** (segnaposto legacy `UA-XXXXX-Y`), opzioni facoltative di anonimizzazione IP e cookie |
 | Google Tag Manager | Interruttore di abilitazione e ID del contenitore |
 | Matomo / Piwik | Interruttore di abilitazione, URL dell'host senza schema e ID del sito |
 
@@ -98,13 +98,13 @@ Le categorie della versione 3 sono General, Necessary, Functional, Analytics, Ma
 
 | Opzione | Scopo |
 | --- | --- |
-| **Deactivate tracking code without consent** | Sopprime gli script di tracciamento finché non esiste il cookie di consenso con nome e valore configurati. Il rendering degli altri script non è interessato. |
+| **Disattiva il codice di tracciamento senza consenso** | Sopprime gli script di tracciamento finché non esiste il cookie di consenso con nome e valore configurati. Il rendering degli altri script non è interessato. |
 
 ## Salvare, copiare ed eliminare {/* #save-copy-and-delete */}
 
-1. Fai clic su **Save template** per memorizzare il template di layout.
+1. Fai clic su **Salva template** per memorizzare il template di layout.
 2. L'editor aggiorna la cache del backend, quindi elenchi e moduli della struttura vedono subito la modifica.
-3. Usa **Copy template** per creare un nuovo template con le stesse impostazioni.
+3. Usa **Copia modello** per creare un nuovo template con le stesse impostazioni.
 4. Elimina un template di layout dall'elenco dei template.
 
 L'editor di template unisce i valori memorizzati ai valori predefiniti correnti al caricamento. Le nuove opzioni aggiunte in un aggiornamento di phpwcms restano disponibili per i vecchi template.

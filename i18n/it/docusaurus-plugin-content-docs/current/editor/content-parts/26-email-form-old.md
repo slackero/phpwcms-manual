@@ -16,10 +16,10 @@ Questo content part è deprecato. Usa [Modulo](25-form.md) per i nuovi moduli.
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 
-1. Apri **Articles** nel menu principale e scegli **Article center**.
+1. Apri **Articoli** nel menu principale e scegli **Amministrazione articoli**.
 2. Espandi il livello e fai clic sul pulsante matita nella riga dell'articolo.
-3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
-4. Compila il modulo e fai clic su **Save & close**.
+3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Aggiungi nuova parte di contenuto**.
+4. Compila il modulo e fai clic su **Salva & chiudi**.
 
 ## Campi {/* #fields */}
 
@@ -28,7 +28,7 @@ Questo content part è deprecato. Usa [Modulo](25-form.md) per i nuovi moduli.
 | Subject | Oggetto dell'email. |
 | Recipient | Indirizzo del destinatario memorizzato. L'email viene sempre consegnata al destinatario globale dei moduli impostato dall'amministratore. |
 | Button text | Testo sul pulsante di invio. Il valore predefinito è **Send**. |
-| Send as | Formato dell'email: **Text** o **HTML**. |
+| Send as | Formato dell'email: **Testo** o **HTML**. |
 | Form fields | Definizioni dei campi, un campo per riga, nel formato `TYPE\|name\|required\|label\|length,maxheight\|value or options\|width`. |
 
 ## Codici di campo {/* #field-codes */}

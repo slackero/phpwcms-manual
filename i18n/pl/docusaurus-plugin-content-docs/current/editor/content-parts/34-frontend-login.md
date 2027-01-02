@@ -6,15 +6,15 @@ sidebar_position: 34
 
 # Logowanie frontendu
 
-Użyj części treści **Frontend login**, aby dodać logowanie, wylogowywanie, przypomnienie hasła, rejestrację i zarządzanie profilem dla odwiedzających. Użyj jej do ochrony artykułów i poziomów struktury dla zarejestrowanych użytkowników frontendu.
+Użyj części treści **Logowanie na stronie frontowej**, aby dodać logowanie, wylogowywanie, przypomnienie hasła, rejestrację i zarządzanie profilem dla odwiedzających. Użyj jej do ochrony artykułów i poziomów struktury dla zarejestrowanych użytkowników frontendu.
 
 ![Ustawienia logowania frontendu w edytorze artykułu](/img/manual/pl/frontend-login/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
-1. Otwórz **Articles** w menu głównym i wybierz **Article center**.
+1. Otwórz **Artykuły** w menu głównym i wybierz **Centrum artykułów**.
 2. Rozwiń poziom i kliknij przycisk ołówka w wierszu artykułu.
-3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
-4. Wypełnij formularz i kliknij **Save & close**.
+3. Wybierz typ treści z listy rozwijanej i kliknij **Dodaj nową treść**.
+4. Wypełnij formularz i kliknij **Zapisz i zamknij**.
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |
@@ -23,8 +23,8 @@ Użyj części treści **Frontend login**, aby dodać logowanie, wylogowywanie, 
 | Cookie expire | Czas życia opcji Remember login w sekundach. Ta wartość ma zastosowanie tylko wtedy, gdy odwiedzający wybierze Remember. |
 | Date format | Format daty używany w edytorze profilu. |
 | Locale | Język i region dla dat w edytorze profilu, na przykład `de` lub `de_DE`. |
-| Validate login against | **User profile database**: akceptuj profile użytkowników frontendu. **Backend user database**: akceptuj użytkowników backendu. **Accept email as login**: zezwalaj na adres e-mail w polu logowania. |
-| Frontend user profile | **Registration**: pozwól odwiedzającym utworzyć profil. **Managed by user**: pozwól odwiedzającym edytować swój profil. |
+| Validate login against | **Profil użytkownika bazy danych**: akceptuj profile użytkowników frontendu. **Zaplecze użytkownika bazy danych**: akceptuj użytkowników backendu. **Zezwalaj na e-mail jako login**: zezwalaj na adres e-mail w polu logowania. |
+| Frontend user profile | **Rejestracja**: pozwól odwiedzającym utworzyć profil. **Zarządzane przez użytkownika**: pozwól odwiedzającym edytować swój profil. |
 | Alias, aid=ID, id=ID | Strona dla łącza zarządzania profilem. Wpisz alias, `aid=ID` lub `id=ID` albo użyj przycisku przeglądarki artykułów. |
 
 ### Formularze i stany {/* #forms-and-states */}
@@ -35,11 +35,11 @@ Użyj części treści **Frontend login**, aby dodać logowanie, wylogowywanie, 
 
 ## Uwagi {/* #notes */}
 :::note
-Pole logowania akceptuje nazwę logowania. Włącz **Accept email as login**, aby akceptowało także adresy e-mail.
+Pole logowania akceptuje nazwę logowania. Włącz **Zezwalaj na e-mail jako login**, aby akceptowało także adresy e-mail.
 :::
 
 :::note
-Łącze zarządzania profilem otwiera skonfigurowaną stronę przekierowania, gdy włączono **Managed by user**.
+Łącze zarządzania profilem otwiera skonfigurowaną stronę przekierowania, gdy włączono **Zarządzane przez użytkownika**.
 :::
 
 :::note
@@ -55,7 +55,7 @@ Rejestracja i edycja profilu wymagają odpowiedniej konfiguracji formularza prof
 :::
 
 :::tip
-Wyłącz **Registration** lub **Managed by user**, aby ukryć odpowiednie łącze w bloku profilu.
+Wyłącz **Rejestracja** lub **Zarządzane przez użytkownika**, aby ukryć odpowiednie łącze w bloku profilu.
 :::
 
 :::warning

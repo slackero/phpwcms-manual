@@ -6,16 +6,16 @@ sidebar_position: 6
 
 # Elenco (lista HTML)
 
-Usa il content part **List (HTML list)** per costruire un elenco annidato da testo semplice. Inserisci una voce per riga e le tilde iniziali indicano la profondità di annidamento; scegli anche se l'elenco è non ordinato, numerato o un elenco di definizioni.
+Usa il content part **Lista** per costruire un elenco annidato da testo semplice. Inserisci una voce per riga e le tilde iniziali indicano la profondità di annidamento; scegli anche se l'elenco è non ordinato, numerato o un elenco di definizioni.
 
 ![Modulo del content part List (HTML list) con le opzioni del tipo di elenco e l'area di testo](/img/manual/it/list-ul/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 
-1. Apri **Articles** nel menu principale e scegli **Article center**.
+1. Apri **Articoli** nel menu principale e scegli **Amministrazione articoli**.
 2. Espandi il livello e fai clic sul pulsante matita nella riga dell'articolo.
-3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
-4. Compila il modulo e fai clic su **Save & close**.
+3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Aggiungi nuova parte di contenuto**.
+4. Compila il modulo e fai clic su **Salva & chiudi**.
 
 ## Campi {/* #fields */}
 
@@ -26,7 +26,7 @@ Usa il content part **List (HTML list)** per costruire un elenco annidato da tes
 
 ## Esempio {/* #example */}
 
-Inserisci l'elenco nel campo **List**:
+Inserisci l'elenco nel campo **Elenco puntato**:
 
 ```text
 ~ First level entry
@@ -59,7 +59,7 @@ Se una riga non ha una tilde iniziale, phpwcms ne aggiunge una automaticamente.
 :::
 
 :::note
-Il campo **List** accetta BBCode di base come `[b]`, `[i]`, `[u]`, `[s]`, `[strong]`, `[em]` e `[nowrap]` e conserva le interruzioni di riga singole.
+Il campo **Elenco puntato** accetta BBCode di base come `[b]`, `[i]`, `[u]`, `[s]`, `[strong]`, `[em]` e `[nowrap]` e conserva le interruzioni di riga singole.
 :::
 
 :::note

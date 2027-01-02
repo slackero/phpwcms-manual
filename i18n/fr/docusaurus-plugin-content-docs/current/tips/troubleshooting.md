@@ -40,7 +40,7 @@ Rechargez la page, notez l'erreur et retirez les lignes ensuite. Le journal d'er
 Le message apparaît généralement lorsque GD2 redimensionne une grande image source.
 
 1. Augmentez `memory_limit` de PHP sur le serveur ou dans votre panneau d'hébergement.
-2. Préférez le moteur Imagick dans **System → Configuration**, sous **Images & media**.
+2. Préférez le moteur Imagick dans **Système → Configuration**, sous **Images et médias**.
 3. Videz le cache d'images après avoir changé de moteur.
 4. Ne définissez `gd_memcheck_off` que lorsque vous savez que le serveur dispose de suffisamment de mémoire ; il ignore la pré-vérification mémoire de phpwcms avant le redimensionnement.
 
@@ -61,7 +61,7 @@ Vérifiez aussi que le répertoire de stockage privé est accessible en écritur
 2. Si la connexion échoue toujours, supprimez les fichiers de marqueur de révision obsolètes `r*.checked.tmp` dans le dossier `tmp/` du répertoire de stockage privé, puis reconnectez-vous. Ils se trouvent sous `storage_path`, pas dans `content/tmp`.
 3. Activez `$phpwcms['db_errorlog'] = true;` et lisez le journal dans le dossier privé `log/`.
 4. N'importez pas un ancien vidage de base de données dans une installation plus récente ; le schéma ne correspond plus.
-5. Pour des problèmes plus importants, utilisez la restauration de version précédente dans **System → System Update** ou restaurez votre propre sauvegarde. Voir [Mises à jour](../administrator/updates/01-updates.md).
+5. Pour des problèmes plus importants, utilisez la restauration de version précédente dans **Système → Mise à jour du système** ou restaurez votre propre sauvegarde. Voir [Mises à jour](../administrator/updates/01-updates.md).
 
 ## Déconnecté avec « CSRF check failed » {/* #kicked-out-with-csrf-check-failed */}
 
@@ -77,7 +77,7 @@ Le jeton de sécurité ne correspondait pas, généralement à cause de différe
 
 1. **Dates de l'article :** ouvrez l'article et vérifiez ses champs de date de début et de fin. Un article hors de la fenêtre de dates est masqué ; une date de fin passée fait disparaître la page. Les anciennes versions de phpwcms 1.x définissaient une date de fin par défaut dix ans après la création, ce qui causait exactement cela. Les nouveaux articles 2.x n'ont pas de date de fin par défaut.
 2. **Visibilité :** vérifiez que le niveau et l'article sont actifs et publics dans l'arborescence de structure.
-3. **Entrées de redirection :** vérifiez dans **Admin → Link & Redirect** s'il existe une redirection correspondant à l'URL.
+3. **Entrées de redirection :** vérifiez dans **Administration → Lien & Redirection** s'il existe une redirection correspondant à l'URL.
 4. **Cache du navigateur :** si vous avez changé des redirections ou des URL, testez dans un autre navigateur ou videz le cache ; les navigateurs mémorisent les redirections 301.
 5. **Règles d'URL conviviales :** vérifiez que vos exclusions `.htaccess` pour les vrais répertoires sont intactes.
 
@@ -108,12 +108,12 @@ Le jeton de sécurité ne correspondait pas, généralement à cause de différe
 phpwcms rend chaque page à nouveau, un ancien contenu visible vient donc généralement du cache du navigateur ou d'un proxy.
 
 - Vérifiez les en-têtes de réponse : `cache_timeout` envoie `Cache-Control: public, max-age=…`.
-- Définissez `cache_timeout` sur `0` dans **System → Configuration**, sous **Cache**, sauf si vous voulez des pages en cache.
-- Les anciennes tailles d'image persistent jusqu'à l'exécution de **System → Flush image cache**.
+- Définissez `cache_timeout` sur `0` dans **Système → Configuration**, sous **Cache**, sauf si vous voulez des pages en cache.
+- Les anciennes tailles d'image persistent jusqu'à l'exécution de **Système → Vider le cache des images**.
 
 ## Les e-mails n'arrivent pas {/* #mail-does-not-arrive */}
 
-Voir la section e-mail des [Conseils pour l'administrateur](administrator-tips.md#mail-delivery-and-smtp) : vérifiez l'adresse From et SPF/DKIM, testez avec **Send Test Email**, essayez d'abord le port 25 sans chiffrement, puis 587 avec STARTTLS ou 465 avec SSL, et activez `SMTP_DEBUG` pour la sortie du protocole.
+Voir la section e-mail des [Conseils pour l'administrateur](administrator-tips.md#mail-delivery-and-smtp) : vérifiez l'adresse From et SPF/DKIM, testez avec **Envoyer un e-mail de test**, essayez d'abord le port 25 sans chiffrement, puis 587 avec STARTTLS ou 465 avec SSL, et activez `SMTP_DEBUG` pour la sortie du protocole.
 
 ## Toujours bloqué {/* #still-stuck */}
 

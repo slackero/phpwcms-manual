@@ -13,7 +13,7 @@ Recetas pequeñas que aceleran el trabajo de contenido diario: enlazar directame
 Cada parte de contenido puede llevar un ancla. Los enlaces a un párrafo específico funcionan entonces también desde otras páginas.
 
 1. Abre el artículo y edita la parte de contenido.
-2. Marca **Anchor** en los ajustes de la parte de contenido y guarda.
+2. Marca **Ancla** en los ajustes de la parte de contenido y guarda.
 3. La parte de contenido renderiza ahora un elemento de ancla con el id `cpid<ID>`, por ejemplo `cpid123`. La lista de partes de contenido muestra el destino de ancla correspondiente en su información sobre herramientas.
 
 Enlaza a ella con el alias de la página seguido del ancla:
@@ -31,7 +31,7 @@ Los nombres de ancla están en minúsculas (`cpid123`, no `CPID123`). Pasa el ra
 
 Los artículos largos pueden dividir sus partes de contenido entre páginas.
 
-1. Abre los ajustes del artículo y marca **Paginate content parts**.
+1. Abre los ajustes del artículo y marca **Paginar partes de contenido**.
 2. Añade las etiquetas de paginación a tu plantilla de resumen de artículo (la alternativa del conjunto de plantillas activo, una plantilla de resumen personalizada o una variante de paginación). Una versión mínima:
 
 ```html
@@ -104,8 +104,8 @@ La [parte de contenido Search](../editor/content-parts/20-search.md) solo busca 
 
 La [parte de contenido Form](../editor/content-parts/25-form.md) maneja los casos comunes sin código:
 
-- **On success** y **On error** pueden mostrar un texto, HTML o redirigir a una URL.
-- La protección contra spam es un tipo de campo: **Captcha code**, **Captcha image**, **Math spam protect** o reCAPTCHA. Usa un campo de protección por formulario.
+- **En caso de éxito** y **En caso de error** pueden mostrar un texto, HTML o redirigir a una URL.
+- La protección contra spam es un tipo de campo: **Código de captcha**, **Imagen de captcha**, **Protección contra spam matemático** o reCAPTCHA. Usa un campo de protección por formulario.
 - El seguimiento de formularios registra remitente, hora y duración para comprobaciones anti-bot; desactívalo por formulario cuando no lo uses.
 
 Para un asunto de correo construido a partir del título de la página, añade un campo oculto cuyo valor sea `[%GLOBAL_FORM_SUBJECT%]` y activa el script de ejemplo incluido `email_subject.php` descrito en [Recetas de scripts de frontend](frontend-scripts.md).
@@ -113,7 +113,7 @@ Para un asunto de correo construido a partir del título de la página, añade u
 ## Contenido multilingüe {/* #multilingual-content */}
 
 - Da a cada idioma su propio árbol de estructura o usa el campo de idioma en niveles y artículos, y después vincula las traducciones en la pestaña de idioma. Consulta [Idiomas](../editor/languages/01-languages.md).
-- Los textos de plantilla cambian con bloques `[LANG:de]…[/LANG:de]`. Las etiquetas repetidas como los textos de botón se convierten en tokens `@@Edit@@` y se traducen en **Design → Template Translations**.
+- Los textos de plantilla cambian con bloques `[LANG:de]…[/LANG:de]`. Las etiquetas repetidas como los textos de botón se convierten en tokens `@@Edit@@` y se traducen en **Diseño → Traducciones de plantillas**.
 - Los visitantes eligen el idioma del frontend con `?lang=de` en cualquier URL o mediante un menú de cambio de idioma.
 
 ## Lo que has aprendido {/* #what-you-learned */}

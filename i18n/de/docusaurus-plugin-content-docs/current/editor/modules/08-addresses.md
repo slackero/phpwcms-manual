@@ -6,24 +6,24 @@ sidebar_position: 8
 
 # Adressen
 
-Das Modul Adressen verwaltet Firmen- und Kontaktdatensätze im Backend. Öffentliche, aktive Datensätze erscheinen in einem filterbaren Adress-Finder im Frontend. Öffnen Sie **Modules** im Hauptmenü und wählen Sie **phpwcms Addresses**.
+Das Modul Adressen verwaltet Firmen- und Kontaktdatensätze im Backend. Öffentliche, aktive Datensätze erscheinen in einem filterbaren Adress-Finder im Frontend. Öffnen Sie **Module** im Hauptmenü und wählen Sie **phpwcms Adressen**.
 
 ![phpwcms-Adressverwaltung mit der Schaltfläche Add entry, Länderfilter und Adressliste](/img/manual/de/addresses/01-addresses.webp)
 
 ## Adresse hinzufügen {/* #add-an-address */}
-1. Öffnen Sie **Modules** > **phpwcms Addresses**.
-2. Klicken Sie auf **Add entry**.
-3. Füllen Sie **Company** oder **Name** aus. Firma oder Nachname ist erforderlich.
+1. Öffnen Sie **Module** > **phpwcms Adressen**.
+2. Klicken Sie auf **Neuer Eintrag**.
+3. Füllen Sie **Firma** oder **Name** aus. Firma oder Nachname ist erforderlich.
 4. Geben Sie die Postanschrift und Kontaktdaten ein.
-5. Wählen Sie **Country** und bei Bedarf die Länder in **Also for**.
-6. Schalten Sie **Public** ein, um den Eintrag im Frontend-Finder anzuzeigen.
-7. Lassen Sie **Active** eingeschaltet und speichern Sie den Eintrag.
+5. Wählen Sie **Land** und bei Bedarf die Länder in **Auch für**.
+6. Schalten Sie **Öffentlich** ein, um den Eintrag im Frontend-Finder anzuzeigen.
+7. Lassen Sie **Aktiv** eingeschaltet und speichern Sie den Eintrag.
 
 ## Listenansicht {/* #list-view */}
-Die Seitenüberschrift lautet **phpwcms address management**. Die Liste zeigt **Company/Name**, **City**, **C**, **S** und **Actions**.
+Die Seitenüberschrift lautet **phpwcms Adressverwaltung**. Die Liste zeigt **Company/Name**, **Stadt**, **C**, **S** und **Aktionen**.
 
 - Geben Sie einen Begriff in das Suchfeld ein, um nach Vorname, Nachname, Firma, Stadt, Postleitzahl, Straße, Zusatz oder E-Mail zu filtern.
-- Wählen Sie ein Land im Filter **- Country -**, um die Liste einzuschränken.
+- Wählen Sie ein Land im Filter **Land**, um die Liste einzuschränken.
 - Verwenden Sie die Status-Schaltflächen, um zwischen aktiven und inaktiven Einträgen umzuschalten.
 - Wählen Sie die Anzahl der Zeilen pro Seite in der Listenauswahl.
 - Verwenden Sie die Aktionen, um einen Eintrag zu bearbeiten, zu verifizieren oder zu löschen.
@@ -55,18 +55,18 @@ Die Seitenüberschrift lautet **phpwcms address management**. Die Liste zeigt **
 2. Fügen Sie den Platzhalter `{PHPWCMS-ADDRESS-LOCATOR}` in den Artikeltext oder das Template ein.
 3. Speichern und veröffentlichen Sie den Artikel.
 
-Der Finder zeigt nur Datensätze mit eingeschaltetem **Public** und **Active** an. Besucher können nach Kontinent, Land, Stadt, Postleitzahl und Freitext filtern. Jede Karte zeigt die Kontaktdaten, und optionale Ansprechpartner sowie angehängte Dateien werden in der Karte ausgeklappt.
+Der Finder zeigt nur Datensätze mit eingeschaltetem **Öffentlich** und **Aktiv** an. Besucher können nach Kontinent, Land, Stadt, Postleitzahl und Freitext filtern. Jede Karte zeigt die Kontaktdaten, und optionale Ansprechpartner sowie angehängte Dateien werden in der Karte ausgeklappt.
 
 :::note
 Das Layout des Finders ist fest und folgt den Bootstrap-Stilen der Website. Es hat keine Template-Auswahl.
 :::
 
 :::note
-Einträge werden nach **Sort**, Postleitzahl und Firma sortiert.
+Einträge werden nach **Sortierwert**, Postleitzahl und Firma sortiert.
 :::
 
 :::tip
-**Get coordinates** benötigt Straße, Postleitzahl und Stadt.
+**Koordinaten holen** benötigt Straße, Postleitzahl und Stadt.
 :::
 
 :::note
@@ -78,7 +78,7 @@ Es gibt keinen CSV-Import und -Export für Adressdatensätze.
 :::
 
 :::note
-Newsletter-Abonnenten sind von diesem Modul getrennt. Sie befinden sich unter **Communication**, siehe [Newsletter-Abonnenten](../messaging/02-subscribers.md).
+Newsletter-Abonnenten sind von diesem Modul getrennt. Sie befinden sich unter **Newsletter**, siehe [Newsletter-Abonnenten](../messaging/02-subscribers.md).
 :::
 
 ## Siehe auch {/* #see-also */}

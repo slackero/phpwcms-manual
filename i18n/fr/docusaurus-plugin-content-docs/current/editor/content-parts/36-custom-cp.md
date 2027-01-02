@@ -11,16 +11,16 @@ Utilisez la partie de contenu **Custom CP** pour afficher des enregistrements de
 ![Paramètres de Custom CP dans l'éditeur d'article](/img/manual/fr/custom-cp/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
-1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.
+1. Ouvrez **Articles** dans le menu principal et choisissez **Centre d’articles**.
 2. Développez le niveau et cliquez sur le bouton crayon de la ligne de l'article.
-3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
-4. Remplissez le formulaire et cliquez sur **Save & close**.
+3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Ajouter un nouvel élément de contenu**.
+4. Remplissez le formulaire et cliquez sur **Enregistrer & fermer**.
 
 ## Champs {/* #fields */}
 | Champ | Rôle |
 | --- | --- |
 | Template | Mise en page pour cette partie de contenu personnalisée. Les modèles de la même définition apparaissent en premier. |
-| Item | Un enregistrement de données. En mode **Single Item**, le formulaire affiche un enregistrement. En mode **Repeater (List)**, cliquez sur **Add** pour créer d'autres enregistrements, faites glisser la poignée pour les réordonner et utilisez le bouton corbeille pour supprimer un enregistrement. |
+| Item | Un enregistrement de données. En mode **Élément unique**, le formulaire affiche un enregistrement. En mode **Répéteur (Liste)**, cliquez sur **Ajouter un bloc de contenu** pour créer d'autres enregistrements, faites glisser la poignée pour les réordonner et utilisez le bouton corbeille pour supprimer un enregistrement. |
 | Definition fields | Les champs définis par l'administrateur. Chaque libellé, type de champ et instruction provient de la définition. |
 
 ### Types de champs {/* #field-types */}
@@ -46,7 +46,7 @@ Les définitions sont créées et modifiées dans **Design → Custom Content Pa
 :::
 
 :::note
-**Single Item** affiche un enregistrement avec tous les champs. **Repeater (List)** affiche un ou plusieurs enregistrements dans une liste triable.
+**Élément unique** affiche un enregistrement avec tous les champs. **Répéteur (Liste)** affiche un ou plusieurs enregistrements dans une liste triable.
 :::
 
 :::note
@@ -62,7 +62,7 @@ Les valeurs acceptent les balises de langue `@@...@@`. phpwcms remplace chaque b
 :::
 
 :::note
-Sélectionnez **Template** pour utiliser une mise en page préparée pour cette définition. La mise en page par défaut s'applique lorsqu'aucun modèle n'est sélectionné.
+Sélectionnez **Gabarit** pour utiliser une mise en page préparée pour cette définition. La mise en page par défaut s'applique lorsqu'aucun modèle n'est sélectionné.
 :::
 
 :::warning

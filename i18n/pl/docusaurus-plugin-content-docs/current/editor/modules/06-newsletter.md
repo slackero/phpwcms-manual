@@ -6,16 +6,16 @@ sidebar_position: 6
 
 # Newsletter
 
-Narzędzia newslettera są częścią rdzenia phpwcms i znajdują się w **Communication** w menu głównym, a nie w **Modules**. Strony newslettera wymagają uprawnień superadministratora. Menu **Communication** wymaga też uprawnień do newslettera w Twojej grupie użytkowników.
+Narzędzia newslettera są częścią rdzenia phpwcms i znajdują się w **Wiadomości** w menu głównym, a nie w **Moduły**. Strony newslettera wymagają uprawnień superadministratora. Menu **Wiadomości** wymaga też uprawnień do newslettera w Twojej grupie użytkowników.
 
 - [Newsletter](../messaging/01-newsletter.md): twórz wydania, wypełniaj treść i wysyłaj je.
 - [Subskrybenci newslettera](../messaging/02-subscribers.md): przeglądaj, filtruj, importuj, eksportuj i weryfikuj adresy.
 - [Subskrypcje newslettera](../messaging/03-subscriptions.md): twórz listy subskrypcji i zarządzaj nimi.
 
 ## Najważniejsze informacje {/* #key-facts */}
-- Wpisz placeholdery, takie jak `###RECIPIENT_NAME###`, w polu **HTML newletter content** lub **TEXT newletter content** formularza wydania. Kliknij plakietkę placeholdera, aby wstawić go do ostatnio aktywnego pola.
-- Włącz **Newsletter active** i zapisz wydanie, aby zbudować kolejkę. Widok wysyłki otwiera się ikoną papierowego samolotu w wierszu przeglądu. Ikona pojawia się dla aktywnego wydania, które ma kolejkę.
-- Gdy wydanie ma treść **TEXT newletter content**, mailer używa jej jako alternatywy w postaci zwykłego tekstu. Bez treści tekstowej mailer konwertuje treść HTML na zwykły tekst.
+- Wpisz placeholdery, takie jak `###RECIPIENT_NAME###`, w polu **Treść nowości w HTML** lub **Treść nowości tekstowa** formularza wydania. Kliknij plakietkę placeholdera, aby wstawić go do ostatnio aktywnego pola.
+- Włącz **Biuletyn aktywny** i zapisz wydanie, aby zbudować kolejkę. Widok wysyłki otwiera się ikoną papierowego samolotu w wierszu przeglądu. Ikona pojawia się dla aktywnego wydania, które ma kolejkę.
+- Gdy wydanie ma treść **Treść nowości tekstowa**, mailer używa jej jako alternatywy w postaci zwykłego tekstu. Bez treści tekstowej mailer konwertuje treść HTML na zwykły tekst.
 
 :::note
 Formularz wydania nie ma przycisku wysyłania ani pola wyboru zapisu jako duplikat. Akcje wiersza w przeglądzie to edycja (ołówek), duplikowanie (kopiuj) i usuwanie (kosz).

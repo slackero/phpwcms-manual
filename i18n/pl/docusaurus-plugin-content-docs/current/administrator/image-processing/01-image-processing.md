@@ -6,12 +6,12 @@ sidebar_position: 1
 
 # Przetwarzanie obrazów
 
-phpwcms generuje przeskalowane i przycięte obrazy na żądanie z przesłanych oryginałów. Silnik grafiki i jakość wyjścia są ustawieniami konfiguracji. Edytuj je w **System → Configuration** w grupie **Images & media**.
+phpwcms generuje przeskalowane i przycięte obrazy na żądanie z przesłanych oryginałów. Silnik grafiki i jakość wyjścia są ustawieniami konfiguracji. Edytuj je w **System → Konfiguracja** w grupie **Obrazy i multimedia**.
 
 ![Grupa ustawień Images & media na stronie Configuration](/img/manual/pl/image-processing/01-images-media.webp)
 
 ## Ustawienia główne {/* #core-settings */}
-Otwórz **System → Configuration** i rozwiń **Images & media**:
+Otwórz **System → Konfiguracja** i rozwiń **Obrazy i multimedia**:
 
 | Ustawienie | Domyślne | Działanie |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ Otwórz **System → Configuration** i rozwiń **Images & media**:
 | `imgext_disabled` | puste | Rozdzielana przecinkami lista typów obrazów wykluczonych z przetwarzania, na przykład `pdf,ps`. |
 | `multimedia_ext` | lista | Rozdzielana przecinkami lista rozszerzeń plików, które przeglądarka plików traktuje jako wpisy multimedialne. |
 
-Zmień wartości i kliknij **Save values**.
+Zmień wartości i kliknij **Zapisz wartości**.
 
 ## Silniki grafiki {/* #graphics-engines */}
 | Silnik | Wymaganie | Uwagi |
@@ -48,15 +48,15 @@ Imagick ma najwyższy priorytet zalecenia, po nim ImageMagick, GraphicsMagick i 
 Dodaj rozszerzenie do `imgext_disabled`, gdy te typy źródeł nie mają być przetwarzane jako obrazy.
 
 ## Stosowanie nowych ustawień obrazów {/* #apply-new-image-settings */}
-1. Otwórz **System → Configuration** i zmień wartości w **Images & media**.
-2. Kliknij **Save values**.
-3. Otwórz **System → Flush image cache**.
+1. Otwórz **System → Konfiguracja** i zmień wartości w **Obrazy i multimedia**.
+2. Kliknij **Zapisz wartości**.
+3. Otwórz **System → Opróżnij pamięć podręczną grafik**.
 4. Potwierdź okno dialogowe.
 
 Opróżnienie usuwa tylko wygenerowane pliki przeskalowane i przycięte. Przesłane oryginały pozostają w przechowywaniu plików. Nowe rozmiary są generowane przy następnym żądaniu.
 
 ## Aliasy obrazów {/* #image-aliases */}
-**Admin → Pictures Alias** wyświetla pliki obrazów bez aliasu. Użyj go do generowania aliasów partiami na podstawie nazw plików, opcjonalnie z prefiksem. Aliasy pozostają edytowalne dla każdego pliku w centrum plików.
+**Administracja → Alias obrazu** wyświetla pliki obrazów bez aliasu. Użyj go do generowania aliasów partiami na podstawie nazw plików, opcjonalnie z prefiksem. Aliasy pozostają edytowalne dla każdego pliku w centrum plików.
 
 :::note
 - Limit pamięci PHP wpływa na zmianę rozmiaru w GD2. Zwiększ go, gdy duże obrazy nie mogą zostać przetworzone.

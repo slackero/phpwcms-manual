@@ -21,20 +21,20 @@ La clave de licencia contiene el nombre del licenciatario, el patrón de dominio
 
 ## Activar una licencia {/* #activate-a-license */}
 
-1. Abre **System → Configuration**.
-2. Despliega **White Label Branding**.
+1. Abre **Sistema → Configuración**.
+2. Despliega **Marca blanca**.
 3. Introduce la clave de licencia en `whitelabel_key`.
-4. Haz clic en **Save values**.
+4. Haz clic en **Guardar valores**.
 
 La página guarda la clave, la comprueba y muestra un aviso cuando la clave no es válida para esta instalación. La clave se almacena como secreto. Deja el campo vacío para conservar la clave actual.
 
-Para eliminar una clave almacenada, selecciona **Remove license**, confirma el diálogo y haz clic en **Save values**.
+Para eliminar una clave almacenada, selecciona **Eliminar licencia**, confirma el diálogo y haz clic en **Guardar valores**.
 
 El asistente de configuración valida una clave pegada antes de la instalación y muestra el licenciatario, el dominio y la fecha de caducidad.
 
 ## Ajustes de marca {/* #brand-settings */}
 
-Los campos de marca aparecen en el grupo **White Label Branding** una vez que hay una licencia válida activa. Los valores de configuración prevalecen sobre los valores de la licencia cuando ambos están definidos.
+Los campos de marca aparecen en el grupo **Marca blanca** una vez que hay una licencia válida activa. Los valores de configuración prevalecen sobre los valores de la licencia cuando ambos están definidos.
 
 | Ajuste | Valor predeterminado | Efecto |
 | --- | --- | --- |

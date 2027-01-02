@@ -6,24 +6,24 @@ sidebar_position: 1
 
 # Template email
 
-phpwcms invia email transazionali come reimpostazioni della password, notifiche dell'account e avvisi di sicurezza. **Admin → Email Templates** elenca ogni email di sistema per lingua e permette di sovrascrivere l'oggetto, il contenuto HTML e l'alternativa in testo semplice.
+phpwcms invia email transazionali come reimpostazioni della password, notifiche dell'account e avvisi di sicurezza. **Amministrazione → Modelli di email** elenca ogni email di sistema per lingua e permette di sovrascrivere l'oggetto, il contenuto HTML e l'alternativa in testo semplice.
 
 ![L'elenco Email Templates con righe dei template, oggetto e stato](/img/manual/it/email-templates/01-list.webp)
 
 ## Prima di iniziare {/* #before-you-start */}
 
-- Hai effettuato l'accesso con un account che dispone del permesso **Email Templates**. Vedi [Utenti e gruppi di utenti](../users-usergroups/01-users-and-usergroups.md).
-- Il trasporto della posta funziona. La scheda **Send Test Email** invia tramite le impostazioni email salvate in **System → Configuration**, gruppo **Email**.
+- Hai effettuato l'accesso con un account che dispone del permesso **Modelli di email**. Vedi [Utenti e gruppi di utenti](../users-usergroups/01-users-and-usergroups.md).
+- Il trasporto della posta funziona. La scheda **Invia email di prova** invia tramite le impostazioni email salvate in **Sistema → Configurazione**, gruppo **Email**.
 
 ## Pagina dell'elenco {/* #list-page */}
 
-Usa l'elenco a discesa **Backend language** sopra l'elenco per scegliere la lingua di cui modificare i template. Ogni template compare con nome, chiave, oggetto e un'etichetta di stato:
+Usa l'elenco a discesa **Lingua del back office** sopra l'elenco per scegliere la lingua di cui modificare i template. Ogni template compare con nome, chiave, oggetto e un'etichetta di stato:
 
 | Stato | Significato |
 | --- | --- |
-| **Default** | Non è memorizzata alcuna versione personalizzata. Viene usato il contenuto fornito |
-| **Customized** | È memorizzata una versione personalizzata ed è abilitata |
-| **Inactive** | È memorizzata una versione personalizzata ma è disabilitata. Viene usato il contenuto fornito |
+| **Standard** | Non è memorizzata alcuna versione personalizzata. Viene usato il contenuto fornito |
+| **Personalizzato** | È memorizzata una versione personalizzata ed è abilitata |
+| **Inattivo** | È memorizzata una versione personalizzata ma è disabilitata. Viene usato il contenuto fornito |
 
 ## Template {/* #templates */}
 
@@ -45,13 +45,13 @@ Usa l'elenco a discesa **Backend language** sopra l'elenco per scegliere la ling
 ![Modifica del template Password Reset Request con segnaposto e scheda HTML](/img/manual/it/email-templates/02-edit.webp)
 
 1. Fai clic sul pulsante a matita in una riga del template.
-2. Modifica l'**Subject**.
+2. Modifica l'**Argomento**.
 3. Modifica la scheda **HTML Content**. Il markup HTML viene racchiuso automaticamente nel layout principale, quindi il template contiene solo il corpo del messaggio.
 4. Facoltativo: modifica la scheda **Plain Text Content**. Contiene l'alternativa in testo semplice per i client che non mostrano l'HTML.
-5. Mantieni attivo **Active** (etichetta: **Use this customized version when sending emails**) per usare la versione personalizzata. Disattivalo per mantenere memorizzata la personalizzazione ma inviare la versione fornita.
-6. Fai clic su **Save** per restare nel modulo o su **Save & close** per tornare all'elenco. **Back to Overview** torna all'elenco senza salvare.
+5. Mantieni attivo **Attivo** (etichetta: **Usa questa versione personalizzata per l’invio delle email**) per usare la versione personalizzata. Disattivalo per mantenere memorizzata la personalizzazione ma inviare la versione fornita.
+6. Fai clic su **Salva** per restare nel modulo o su **Salva & chiudi** per tornare all'elenco. **Torna alla panoramica** torna all'elenco senza salvare.
 
-Parti dalla versione fornita: fai clic su **Reset to Default** nel modulo di modifica per eliminare la copia personalizzata per questa lingua e questo template. L'elenco mostra di nuovo quel template come **Default**.
+Parti dalla versione fornita: fai clic su **Ripristina ai valori predefiniti** nel modulo di modifica per eliminare la copia personalizzata per questa lingua e questo template. L'elenco mostra di nuovo quel template come **Standard**.
 
 :::note
 Il template **Master Email Layout** contiene l'intero documento HTML. Mantieni `{CONTENT}` per il messaggio interno, `{HEADER}` e `{FOOTER}` per i blocchi di branding e `{TITLE}` per il titolo. I template di intestazione e piè di pagina vengono renderizzati in quei due blocchi.
@@ -63,7 +63,7 @@ Un template personalizzato viene memorizzato per template e lingua. Cambiare la 
 
 ## Segnaposto {/* #placeholders */}
 
-La scheda **Available Placeholders** elenca le variabili supportate da questo template. Fai clic su un'etichetta per inserirla nella posizione del cursore dell'editor attivo. phpwcms sostituisce i segnaposto durante il rendering dell'email.
+La scheda **Segnaposto disponibili** elenca le variabili supportate da questo template. Fai clic su un'etichetta per inserirla nella posizione del cursore dell'editor attivo. phpwcms sostituisce i segnaposto durante il rendering dell'email.
 
 | Segnaposto | Valore |
 | --- | --- |
@@ -99,8 +99,8 @@ Mantieni un link `{RESET_LINK}` o `{LOGIN_PAGE}` nelle email dell'account che ch
 ## Inviare un'email di prova {/* #send-a-test-email */}
 
 1. Apri il modulo di modifica del template.
-2. Nella scheda **Send Test Email**, inserisci un **Recipient Email**. Il campo è precompilato con l'indirizzo dell'account connesso.
-3. Fai clic su **Send Test Email**.
+2. Nella scheda **Invia email di prova**, inserisci un **Recipient Email**. Il campo è precompilato con l'indirizzo dell'account connesso.
+3. Fai clic su **Invia email di prova**.
 
 phpwcms renderizza il template con valori di esempio e lo invia come `[TEST] <subject>` tramite il trasporto email configurato. Per il layout principale e i componenti di intestazione e piè di pagina il test usa un contenuto di esempio. Controlla Mailpit o la tua casella di posta per verificare design e formattazione prima che gli editori ricevano il messaggio reale.
 

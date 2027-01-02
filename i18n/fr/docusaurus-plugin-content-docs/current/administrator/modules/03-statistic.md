@@ -11,11 +11,11 @@ Le module Statistiques présente des rapports sur des données que d'autres part
 ![Vue d'ensemble du module Statistics avec les onglets et les compteurs d'état des articles](/img/manual/fr/statistic/01-statistics.webp)
 
 ## Ouvrir un rapport {/* #open-a-report */}
-1. Ouvrez **Modules** dans le menu principal et choisissez **Statistics**.
-2. L'onglet **Overview** s'ouvre.
+1. Ouvrez **Modules** dans le menu principal et choisissez **Statistiques**.
+2. L'onglet **Vue d’ensemble** s'ouvre.
 3. Choisissez un onglet en haut de la page.
-4. Certains onglets n'apparaissent que lorsque des données correspondantes existent. L'onglet **User** n'est visible que par les administrateurs.
-5. Dans les onglets **Downloads** et **SEO Log**, utilisez le champ **Search...** et le bouton de filtre pour rechercher.
+4. Certains onglets n'apparaissent que lorsque des données correspondantes existent. L'onglet **Utilisateur** n'est visible que par les administrateurs.
+5. Dans les onglets **Téléchargements** et **Journal SEO**, utilisez le champ **Rechercher** et le bouton de filtre pour rechercher.
 6. Sélectionnez une valeur dans la liste des lignes par page, ou utilisez le champ de page et les flèches, pour parcourir les longues listes.
 
 ## Champs {/* #fields */}
@@ -30,28 +30,28 @@ Le module Statistiques présente des rapports sur des données que d'autres part
 | User | Les 100 dernières connexions au backend avec nom d'utilisateur et date de connexion. Administrateurs uniquement. |
 
 ## Onglet Overview {/* #overview-tab */}
-- La carte **Overview** affiche les articles actifs et les compteurs d'état des articles : date de début non atteinte, date de fin atteinte, alias manquant et description manquante.
-- Cliquez sur **Add missing aliases or descriptions** pour ouvrir la page de maintenance des alias et descriptions manquants.
-- La carte **Image aliases** affiche les images du centre de fichiers et les images sans alias.
-- La carte **Content parts used** compte les parties de contenu actives par type. Cliquez sur un nom de partie de contenu pour lister les articles qui l'utilisent.
-- La carte **Expired articles** liste les articles dont la date de fin est passée et les articles actifs sans date de fin. Cliquez sur une ligne ou sur le bouton crayon pour ouvrir l'article.
+- La carte **Vue d’ensemble** affiche les articles actifs et les compteurs d'état des articles : date de début non atteinte, date de fin atteinte, alias manquant et description manquante.
+- Cliquez sur **Compléter les alias ou descriptions manquants** pour ouvrir la page de maintenance des alias et descriptions manquants.
+- La carte **Alias d’images** affiche les images du centre de fichiers et les images sans alias.
+- La carte **Contenus utilisés** compte les parties de contenu actives par type. Cliquez sur un nom de partie de contenu pour lister les articles qui l'utilisent.
+- La carte **Articles expirés** liste les articles dont la date de fin est passée et les articles actifs sans date de fin. Cliquez sur une ligne ou sur le bouton crayon pour ouvrir l'article.
 
 ## Onglet Newsletter {/* #newsletter-tab */}
-- La carte **Newsletter** liste les listes d'abonnement avec leurs nombres d'abonnés.
+- La carte **Lettres d’infos > expédiées** liste les listes d'abonnement avec leurs nombres d'abonnés.
 - La carte **Activations** affiche les abonnés activés et désactivés.
-- La carte **Subscriber mutations** liste les modifications récentes d'abonnés. La légende explique les numéros d'action : 1 = Re-subscribed, 2 = First time subscribed, 3 = Subscription confirmed, 4 = Unsubscribed.
+- La carte **Mutations d’abonnés** liste les modifications récentes d'abonnés. La légende explique les numéros d'action : 1 = Re-subscribed, 2 = First time subscribed, 3 = Subscription confirmed, 4 = Unsubscribed.
 - Cliquez sur le bouton corbeille pour supprimer une entrée du journal.
 - Cliquez sur le bouton de bannissement pour ajouter l'adresse de l'abonné à la liste noire.
 - Cliquez sur le bouton de statut pour faire passer une adresse de vérifiée à non vérifiée ou inversement.
 
 :::note
-- L'onglet **Downloads** n'apparaît que lorsque des fichiers ont du trafic de téléchargement.
-- L'onglet **Newsletter** n'apparaît que lorsque des adresses de newsletter existent.
-- L'onglet **Polls** n'apparaît que lorsque des parties de contenu sondage actives existent.
-- L'onglet **Guestbook** n'apparaît que lorsque des parties de contenu livre d'or actives existent.
-- L'onglet **SEO Log** utilise son propre filtre, distinct de celui du module SEO Log.
-- La liste **Downloads** peut être triée par nom de fichier, téléchargements démarrés, téléchargements terminés ou date de téléversement.
-- Les vues de rapport ne modifient pas les données de contenu. Les actions de l'onglet **Newsletter** modifient les données d'adresses de newsletter.
+- L'onglet **Téléchargements** n'apparaît que lorsque des fichiers ont du trafic de téléchargement.
+- L'onglet **Lettres d’infos > expédiées** n'apparaît que lorsque des adresses de newsletter existent.
+- L'onglet **Sondages** n'apparaît que lorsque des parties de contenu sondage actives existent.
+- L'onglet **Livre d’or** n'apparaît que lorsque des parties de contenu livre d'or actives existent.
+- L'onglet **Journal SEO** utilise son propre filtre, distinct de celui du module SEO Log.
+- La liste **Téléchargements** peut être triée par nom de fichier, téléchargements démarrés, téléchargements terminés ou date de téléversement.
+- Les vues de rapport ne modifient pas les données de contenu. Les actions de l'onglet **Lettres d’infos > expédiées** modifient les données d'adresses de newsletter.
 - L'accès au module suit les paramètres du groupe de modules de l'éditeur de groupes d'utilisateurs.
 :::
 

@@ -12,28 +12,28 @@ Un page layout controlla come il frontend compone i blocchi di una pagina. Memor
 
 ## Aprire l'elenco dei page layout {/* #open-the-page-layout-list */}
 
-1. Nel backend, apri **Design** → **Page layout**.
+1. Nel backend, apri **Design** → **Aspetto della pagina**.
 2. L'elenco mostra i page layout esistenti. Un'installazione standard include **Default Pagelayout (Default)**.
-3. Fai clic su **Create new pagelayout** per aggiungere un layout oppure sul nome di un layout per modificarlo.
+3. Fai clic su **Crea nuovo layout pagina** per aggiungere un layout oppure sul nome di un layout per modificarlo.
 
 ## Creare un page layout {/* #create-a-page-layout */}
 
-1. Fai clic su **Create new pagelayout**.
-2. Inserisci un **Layout name**.
-3. Seleziona la modalità **Rendering**: **Table**, **CSS div** o **Custom**.
+1. Fai clic su **Crea nuovo layout pagina**.
+2. Inserisci un **Nome layout**.
+3. Seleziona la modalità **Rendering**: **Tabella**, **CSS div** o **Personalizzato**.
 4. Seleziona lo stile delle colonne per il rendering table o div.
 5. Seleziona il flag predefinito quando questo layout deve essere usato per i template di layout senza un page layout. Solo un page layout porta il flag predefinito.
-6. Definisci blocchi personalizzati nel campo **Custom** quando ti servono nomi di blocchi oltre i blocchi predefiniti.
+6. Definisci blocchi personalizzati nel campo **Personalizzato** quando ti servono nomi di blocchi oltre i blocchi predefiniti.
 7. Compila dimensioni, colori, sfondi e classi dei blocchi per i blocchi che usi.
-8. Fai clic su **Save page layout**.
+8. Fai clic su **Modifica layout pagina**.
 
 ## Modalità di rendering {/* #rendering-modes */}
 
 | Modalità | Comportamento |
 | --- | --- |
-| **Table** | Racchiude header, left, content, right e footer in una classica struttura a tabella |
+| **Tabella** | Racchiude header, left, content, right e footer in una classica struttura a tabella |
 | **CSS div** | Racchiude gli stessi blocchi in una struttura a colonne basata su div |
-| **Custom** | Usa i testi dei blocchi del template di layout così come scritti; il template di layout controlla il markup |
+| **Personalizzato** | Usa i testi dei blocchi del template di layout così come scritti; il template di layout controlla il markup |
 
 Le modalità table e div aggiungono i classici campi di pagina: allineamento, margini, sfondo, colori di testo e link, stile delle colonne e dimensioni dei blocchi. La modalità custom nasconde quei campi.
 
@@ -43,22 +43,22 @@ Tutti i page layout offrono i blocchi fissi header, main, left, right, footer, p
 
 | Campo del blocco | Scopo |
 | --- | --- |
-| **Width** / **Height** | Dimensione del blocco in pixel o percentuale |
-| **Color** | Colore di sfondo del blocco |
-| **Background** | Immagine di sfondo del blocco |
-| **Class** | Classe CSS applicata al contenitore del blocco |
-| **Header** | Blocco header |
-| **Footer** | Blocco footer |
-| **Main** | Blocco del contenuto principale |
-| **Left** / **Right** | Blocchi laterali |
-| **Left space** / **Right space** | Blocchi distanziatori nelle classiche modalità di rendering |
-| **Top space** / **Bottom space** | Blocchi distanziatori superiore e inferiore nelle classiche modalità di rendering |
+| **Larghezza** / **Altezza** | Dimensione del blocco in pixel o percentuale |
+| **Colore** | Colore di sfondo del blocco |
+| **Sfondo (immagine)** | Immagine di sfondo del blocco |
+| **Classe** | Classe CSS applicata al contenitore del blocco |
+| **Intestazione** | Blocco header |
+| **Fondo della pagina** | Blocco footer |
+| **Principale** | Blocco del contenuto principale |
+| **Sinistra** / **Destra** | Blocchi laterali |
+| **Spazio a sinistra** / **Spazio a destra** | Blocchi distanziatori nelle classiche modalità di rendering |
+| **Spazio in cima** / **Spazio in fondo** | Blocchi distanziatori superiore e inferiore nelle classiche modalità di rendering |
 
-Gli stili classici delle colonne sono **3 Column layout**, **2 Column layout (main column right, nav column left)**, **2 Column layout (main column left, nav column right)** e **1 Column layout**.
+Gli stili classici delle colonne sono **Layout a 3 colonne**, **Layout a 2 colonne (colonna principale destra, colonna menu sinistra)**, **Layout a 2 colonne (colonna principale sinistra, colonna menu destra)** e **Layout a 1 colonna**.
 
 ## Blocchi personalizzati {/* #custom-blocks */}
 
-Inserisci nomi di blocchi separati da virgole nel campo **Custom** per creare blocchi aggiuntivi per i content part.
+Inserisci nomi di blocchi separati da virgole nel campo **Personalizzato** per creare blocchi aggiuntivi per i content part.
 
 - I nomi dei blocchi sono convertiti in maiuscolo e gli spazi vengono normalizzati.
 - Ogni nome è limitato a 20 caratteri.
@@ -70,9 +70,9 @@ Un content part assegnato a un blocco personalizzato viene renderizzato nel tag 
 
 | Campo | Scopo |
 | --- | --- |
-| **Page title** | Titolo di base usato quando nessun titolo di livello o articolo lo sovrascrive |
-| **Add to title** | Ordine di titolo della pagina, nome del livello e nome dell'articolo nel titolo composto |
-| **Break** | Separatore tra le parti del titolo, predefinito spazio, barra verticale, spazio |
+| **Titolo della pagina** | Titolo di base usato quando nessun titolo di livello o articolo lo sovrascrive |
+| **Aggiungi al titolo** | Ordine di titolo della pagina, nome del livello e nome dell'articolo nel titolo composto |
+| **Interruzione** | Separatore tra le parti del titolo, predefinito spazio, barra verticale, spazio |
 
 Il titolo viene composto automaticamente. Non esiste un tag di layout `{TITLE}`.
 
@@ -107,7 +107,7 @@ Tag come `{CONTENT_LEFT}` o `{CONTENT_TOP}` non esistono. Usa invece i nomi semp
 
 ## Assegnare un page layout {/* #assign-a-page-layout */}
 
-1. Apri **Design** → **Templates**.
+1. Apri **Design** → **Modelli**.
 2. Modifica il template di layout che deve usare il page layout.
 3. Seleziona il page layout nel campo **Layout**.
 4. Salva il template.

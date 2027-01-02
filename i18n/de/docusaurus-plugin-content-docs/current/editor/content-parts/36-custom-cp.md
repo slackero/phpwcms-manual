@@ -11,16 +11,16 @@ Verwenden Sie den Content Part **Custom CP**, um Datensätze auf Basis einer Def
 ![Custom-CP-Einstellungen im Artikelersteller](/img/manual/de/custom-cp/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
-1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.
+1. Öffnen Sie **Artikelverwaltung** im Hauptmenü und wählen Sie **Artikelübersicht**.
 2. Klappen Sie die Ebene auf und klicken Sie auf die Stift-Schaltfläche in der Artikelzeile.
-3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
-4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
+3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Neuen Inhaltsabschnitt hinzufügen**.
+4. Füllen Sie das Formular aus und klicken Sie auf **Sichern**.
 
 ## Felder {/* #fields */}
 | Feld | Zweck |
 | --- | --- |
 | Template | Layout für diesen benutzerdefinierten Content Part. Templates für dieselbe Definition erscheinen zuerst. |
-| Item | Ein Datensatz. Im Modus **Single Item** zeigt das Formular einen Datensatz. Im Modus **Repeater (List)** klicken Sie auf **Add**, um weitere Datensätze zu erstellen, ziehen Sie den Griff, um sie neu zu ordnen, und verwenden Sie die Papierkorb-Schaltfläche, um einen Datensatz zu löschen. |
+| Item | Ein Datensatz. Im Modus **Einzelnes Element** zeigt das Formular einen Datensatz. Im Modus **Repeater (Liste)** klicken Sie auf **Hinzufügen**, um weitere Datensätze zu erstellen, ziehen Sie den Griff, um sie neu zu ordnen, und verwenden Sie die Papierkorb-Schaltfläche, um einen Datensatz zu löschen. |
 | Definition fields | Die vom Administrator definierten Felder. Jede Beschriftung, jeder Feldtyp und jede Anweisung stammt aus der Definition. |
 
 ### Feldtypen {/* #field-types */}
@@ -46,7 +46,7 @@ Definitionen werden in **Design → Custom Content Parts** erstellt und bearbeit
 :::
 
 :::note
-**Single Item** zeigt einen Datensatz mit allen Feldern. **Repeater (List)** zeigt einen oder mehrere Datensätze in einer sortierbaren Liste.
+**Einzelnes Element** zeigt einen Datensatz mit allen Feldern. **Repeater (Liste)** zeigt einen oder mehrere Datensätze in einer sortierbaren Liste.
 :::
 
 :::note
@@ -62,7 +62,7 @@ Werte können `@@...@@`-Sprach-Tags verwenden. phpwcms ersetzt jedes Tag durch d
 :::
 
 :::note
-Wählen Sie **Template**, um ein für diese Definition vorbereitetes Layout zu verwenden. Das Standardlayout gilt, wenn kein Template ausgewählt ist.
+Wählen Sie **Vorlage**, um ein für diese Definition vorbereitetes Layout zu verwenden. Das Standardlayout gilt, wenn kein Template ausgewählt ist.
 :::
 
 :::warning

@@ -6,7 +6,7 @@ sidebar_position: 3
 
 # Configuración y entorno
 
-La mayoría de los ajustes de phpwcms se editan en el backend, en **System → Configuration**. Algunas cosas residen en archivos: el archivo de configuración generado, los ajustes de plantilla propiedad de la instalación, el directorio de almacenamiento privado y las reglas del servidor web. Esta página explica cómo encajan estas piezas.
+La mayoría de los ajustes de phpwcms se editan en el backend, en **Sistema → Configuración**. Algunas cosas residen en archivos: el archivo de configuración generado, los ajustes de plantilla propiedad de la instalación, el directorio de almacenamiento privado y las reglas del servidor web. Esta página explica cómo encajan estas piezas.
 
 ## Qué vas a hacer {/* #what-you-will-do */}
 - Entender qué archivos de configuración existen y cuáles te pertenecen.
@@ -17,7 +17,7 @@ La mayoría de los ajustes de phpwcms se editan en el backend, en **System → C
 ## Dónde reside la configuración {/* #where-configuration-lives */}
 | Lugar | Qué se guarda ahí | Quién lo cambia |
 | --- | --- | --- |
-| **System → Configuration** | Ajustes habituales: valores del sitio, rutas, caché, imágenes, correo electrónico, SEO y valores predeterminados del editor | Administradores en el backend |
+| **Sistema → Configuración** | Ajustes habituales: valores del sitio, rutas, caché, imágenes, correo electrónico, SEO y valores predeterminados del editor | Administradores en el backend |
 | `include/config/conf.inc.php` | La configuración completa generada por el asistente de configuración. Contiene todos los valores del backend y opciones adicionales sin campo en el backend | El asistente de configuración y, después, ediciones manuales si es necesario |
 | `include/config/dist.conf.inc.php` | La plantilla incluida de la configuración; documenta cada clave y valor predeterminado | Solo las versiones de phpwcms |
 | `include/config/conf.template_default.inc.php` | Clases, marcado y formatos de fecha usados por las plantillas | Copia de la instalación; edítala para un cambio de marcado en todo el sitio |
@@ -41,7 +41,7 @@ Estos archivos se crean una sola vez con el asistente de configuración a partir
 
 `iptc.inc.php` es opcional y no lo crea el asistente. Copia `include/config/dist.iptc.inc.php` a `include/config/iptc.inc.php` cuando necesites valores predeterminados de metadatos IPTC; el entorno de ejecución solo carga ese nombre exacto.
 
-Para cambiar los valores predeterminados de plantilla de un layout o nivel de estructura concreto, no edites el archivo global. Usa en su lugar un archivo de sobrescritura. El directorio del sitio `template/inc_settings/template_default/` se busca antes que los ajustes del conjunto de plantillas, y los ajustes por nivel se seleccionan en el campo **Settings** del nivel. Consulta [Valores predeterminados de plantilla](../integrator/templates/04-template-defaults.md) para conocer el orden de carga, las claves y el array `settings`.
+Para cambiar los valores predeterminados de plantilla de un layout o nivel de estructura concreto, no edites el archivo global. Usa en su lugar un archivo de sobrescritura. El directorio del sitio `template/inc_settings/template_default/` se busca antes que los ajustes del conjunto de plantillas, y los ajustes por nivel se seleccionan en el campo **Configuración** del nivel. Consulta [Valores predeterminados de plantilla](../integrator/templates/04-template-defaults.md) para conocer el orden de carga, las claves y el array `settings`.
 
 ## Almacenamiento privado {/* #private-storage */}
 El directorio de almacenamiento privado se encuentra fuera de la raíz del documento. Su ubicación predeterminada es `../phpwcms-storage`, junto a tu directorio web; el asistente crea este árbol con permisos restrictivos y las reglas del servidor incluidas bloquean el acceso web.
@@ -54,7 +54,7 @@ El directorio de almacenamiento privado se encuentra fuera de la raíz del docum
 | `backup/` | Volcados de la base de datos y copias de archivos creadas por el actualizador integrado |
 | `form/` | Archivos subidos mediante formularios, servidos solo a través de enlaces firmados |
 
-Cambia la ubicación en **System → Configuration**, en **Paths**, o en `$phpwcms['storage_path']`. El directorio debe permanecer fuera de la raíz del documento y ser escribible por el usuario de PHP. Nunca lo apuntes dentro de `content/`.
+Cambia la ubicación en **Sistema → Configuración**, en **Rutas**, o en `$phpwcms['storage_path']`. El directorio debe permanecer fuera de la raíz del documento y ser escribible por el usuario de PHP. Nunca lo apuntes dentro de `content/`.
 
 :::warning
 Las instrucciones antiguas de phpwcms 1.x mencionan `content/tmp`, `content/log` y `content/cache`. Esas rutas pertenecen al diseño de 1.x. En 2.x todo esto reside en el directorio de almacenamiento privado.
@@ -63,7 +63,7 @@ Las instrucciones antiguas de phpwcms 1.x mencionan `content/tmp`, `content/log`
 ## Conceptos básicos del entorno del servidor {/* #server-environment-basics */}
 - **Se necesita PHP 8.5 o posterior.** Las versiones anteriores no son compatibles con la rama 2.x.
 - **Base de datos:** MySQL 5.5+ o MariaDB 10.4+ con una base de datos `utf8mb4`. El asistente crea una base de datos inexistente y establece la intercalación en `utf8mb4_unicode_ci`.
-- **Motor de imágenes:** se recomienda Imagick. ImageMagick, GraphicsMagick, GD2 y NetPBM funcionan como alternativas. Elige el motor en **System → Configuration**, en **Images & media**; cambiarlo requiere vaciar la caché de imágenes.
+- **Motor de imágenes:** se recomienda Imagick. ImageMagick, GraphicsMagick, GD2 y NetPBM funcionan como alternativas. Elige el motor en **Sistema → Configuración**, en **Imágenes y multimedia**; cambiarlo requiere vaciar la caché de imágenes.
 - **Límite de memoria:** el cambio de tamaño con GD2 necesita varios bytes por píxel. Para subidas grandes, aumenta `memory_limit` o cambia a Imagick. El interruptor `gd_memcheck_off` omite la comprobación previa de memoria; úsalo solo si sabes que el servidor tiene suficiente memoria.
 - **Sesiones:** se usa el manejo de sesiones propio de PHP. Las sesiones del frontend están desactivadas salvo que se use el inicio de sesión en el frontend.
 - **HTTPS:** sirve el backend mediante HTTPS y mantén coherente el esquema de la URL del sitio. Los esquemas mezclados rompen las acciones del backend con un error CSRF.
@@ -99,7 +99,7 @@ Muchos interruptores no tienen campo en el backend. Edítalos en `include/config
 | `log_404error`, `db_errorlog` | Registra los errores 404 para el editor de redirecciones y registra las consultas y errores de la base de datos en la carpeta privada de registros. Desactiva ambos después de diagnosticar. |
 | `parse_html_mode` | Controla cuándo se ejecutan la capa de marcado de texto y los pares de reemplazo personalizados: `before` (predeterminado), `after` o `before+after`. |
 | `enable_GDPR` | Anonimiza las direcciones IP almacenadas y admite la gestión de consentimiento. Activado de forma predeterminada. |
-| `SMTP_*` | Transporte de correo, incluido OAuth2 para Microsoft 365 y Google. Es preferible usar el grupo **Email** en **System → Configuration**; consulta [Consejos y solución de problemas para administradores](../tips/administrator-tips.md). |
+| `SMTP_*` | Transporte de correo, incluido OAuth2 para Microsoft 365 y Google. Es preferible usar el grupo **Correo electrónico** en **Sistema → Configuración**; consulta [Consejos y solución de problemas para administradores](../tips/administrator-tips.md). |
 
 ### Modo de edición en el frontend {/* #frontend-edit-mode */}
 Con `frontend_edit = 1` en `conf.inc.php`, phpwcms añade pequeños enlaces de edición al frontend mientras un usuario del backend tiene la sesión iniciada en el mismo navegador. El enlace lleva un token CSRF y abre la página correspondiente del backend en una ventana nueva (`target="backend"`).
@@ -122,7 +122,7 @@ No actives `enable_deprecated`, `allow_cntPHP_rt` ni `enable_inline_php` a la li
 5. Elimina después las líneas temporales de depuración y guarda la copia de seguridad con los datos del sitio, no en la raíz web.
 
 :::note
-La mayoría de los ajustes se pueden cambiar en el backend. Usa primero **System → Configuration** y edita el archivo solo para las claves sin campo. Los cambios del backend también se guardan en `conf.inc.php`, así que mantén actualizada tu copia de seguridad antes de editar el archivo a mano.
+La mayoría de los ajustes se pueden cambiar en el backend. Usa primero **Sistema → Configuración** y edita el archivo solo para las claves sin campo. Los cambios del backend también se guardan en `conf.inc.php`, así que mantén actualizada tu copia de seguridad antes de editar el archivo a mano.
 :::
 
 ## Lo que has aprendido {/* #what-you-learned */}

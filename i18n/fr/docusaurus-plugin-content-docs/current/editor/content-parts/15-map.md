@@ -6,13 +6,13 @@ sidebar_position: 15
 
 # Carte
 
-Utilisez la partie de contenu **Map** pour afficher une carte de localisation sur une image de carte statique fournie par le modèle, chaque lieu étant placé comme un point sur cette image. Les visiteurs voient des marqueurs et peuvent cliquer sur l'un d'eux pour lire le titre, le code postal, la ville et le texte d'information du lieu ; la partie de contenu est basée sur des fichiers et ne se connecte pas à Google Maps ni à OpenStreetMap.
+Utilisez la partie de contenu **Plan** pour afficher une carte de localisation sur une image de carte statique fournie par le modèle, chaque lieu étant placé comme un point sur cette image. Les visiteurs voient des marqueurs et peuvent cliquer sur l'un d'eux pour lire le titre, le code postal, la ville et le texte d'information du lieu ; la partie de contenu est basée sur des fichiers et ne se connecte pas à Google Maps ni à OpenStreetMap.
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
-1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.
+1. Ouvrez **Articles** dans le menu principal et choisissez **Centre d’articles**.
 2. Développez le niveau et cliquez sur le bouton crayon de la ligne de l'article.
-3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
-4. Remplissez le formulaire et cliquez sur **Save & close**.
+3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Ajouter un nouvel élément de contenu**.
+4. Remplissez le formulaire et cliquez sur **Enregistrer & fermer**.
 
 ![Formulaire de la partie de contenu Map avec le sélecteur d'image de carte et la liste de lieux](/img/manual/fr/map/01-editor.webp)
 
@@ -36,7 +36,7 @@ Cliquez sur **open map** à côté des champs **X** et **Y** pour choisir la pos
 :::
 
 :::note
-La **Location list** s'enregistre avec le bouton **Save** de la partie de contenu. Cliquez sur **Save & close** après avoir ajouté ou modifié des lieux.
+La **Liste d’endroits** s'enregistre avec le bouton **Sauvegarder** de la partie de contenu. Cliquez sur **Enregistrer & fermer** après avoir ajouté ou modifié des lieux.
 :::
 
 :::note
@@ -48,7 +48,7 @@ La liste des lieux est triée par code postal et par ville.
 :::
 
 :::note
-Utilisez le champ **Text** pour une introduction au-dessus ou à côté de la carte, selon le modèle.
+Utilisez le champ **Texte brut** pour une introduction au-dessus ou à côté de la carte, selon le modèle.
 :::
 
 :::note
@@ -60,7 +60,7 @@ La carte et ses marqueurs sont dessinés à partir de l'image sélectionnée et 
 :::
 
 :::note
-Un marqueur ouvre l'entrée d'information de son lieu sur la même page. La page affiche le titre, le code postal, la ville et le texte **Entry/info** de ce lieu.
+Un marqueur ouvre l'entrée d'information de son lieu sur la même page. La page affiche le titre, le code postal, la ville et le texte **Entrée/info** de ce lieu.
 :::
 
 :::note
@@ -68,7 +68,7 @@ Cliquez à nouveau sur un marqueur pour afficher un autre lieu. La carte conserv
 :::
 
 :::note
-Le paramètre **Template** contrôle le cadre et la boîte d'information autour de la carte. La liste affiche les fichiers de modèle de carte disponibles dans le jeu de modèles.
+Le paramètre **Gabarit** contrôle le cadre et la boîte d'information autour de la carte. La liste affiche les fichiers de modèle de carte disponibles dans le jeu de modèles.
 :::
 
 :::note
@@ -80,15 +80,15 @@ Les images de carte se trouvent dans le dossier map du modèle. Demandez à l'ad
 :::
 
 :::warning
-Vous devez sélectionner une image **Map** avant de pouvoir ajouter des lieux.
+Vous devez sélectionner une image **Plan** avant de pouvoir ajouter des lieux.
 :::
 
 :::warning
-Saisissez un **Location title**. L'enregistrement d'un lieu sans titre échoue avec une erreur.
+Saisissez un **Titre de l’endroit**. L'enregistrement d'un lieu sans titre échoue avec une erreur.
 :::
 
 :::warning
-**Delete** dans la liste des lieux retire un lieu de la carte. Le lieu n'est plus affiché sur le site web par la suite.
+**Effacer** dans la liste des lieux retire un lieu de la carte. Le lieu n'est plus affiché sur le site web par la suite.
 :::
 
 ## Voir aussi {/* #see-also */}

@@ -6,19 +6,19 @@ sidebar_position: 7
 
 # Anuncios de banner
 
-El módulo Banner ads gestiona campañas de banner y espacios publicitarios. Un espacio publicitario es el hueco de una página. Una campaña proporciona el medio del banner y la URL de destino. Abre **Modules** en el menú principal y elige **Banner ads**.
+El módulo Banner ads gestiona campañas de banner y espacios publicitarios. Un espacio publicitario es el hueco de una página. Una campaña proporciona el medio del banner y la URL de destino. Abre **Módulos** en el menú principal y elige **Gestión de anuncios/banners**.
 
 ![Backend de Banner ads con Create new campaign, Create ad place y las pestañas Campaign y Banner ads format](/img/manual/es/ads/01-ads.webp)
 
 ## Crear un espacio publicitario {/* #create-an-ad-place */}
 
-1. Abre **Modules** > **Banner ads**.
-2. Haz clic en **Create ad place**.
-3. Introduce el **Ad place title**.
-4. Selecciona un **Banner ads format**, por ejemplo Leaderboard o Banner. El tamaño en píxeles procede del formato.
-5. Rellena **HTML prefix** y **HTML suffix** cuando la salida necesite marcado de envoltorio.
-6. Mantén **Activated** activado y haz clic en **Save & close**.
-7. Copia el **banner code** y pégalo en un artículo o plantilla donde deba aparecer el banner.
+1. Abre **Módulos** > **Gestión de anuncios/banners**.
+2. Haz clic en **Crear espacio publicitario**.
+3. Introduce el **Título del espacio publicitario**.
+4. Selecciona un **Formato publicitario**, por ejemplo Leaderboard o Banner. El tamaño en píxeles procede del formato.
+5. Rellena **Prefijo HTML** y **Sufijo HTML** cuando la salida necesite marcado de envoltorio.
+6. Mantén **Activado** activado y haz clic en **Guardar & cerrar**.
+7. Copia el **Código de banner** y pégalo en un artículo o plantilla donde deba aparecer el banner.
 
 :::tip
 Para el código de banner, pégalo en la misma posición donde debe aparecer el anuncio.
@@ -26,20 +26,20 @@ Para el código de banner, pégalo en la misma posición donde debe aparecer el 
 
 ## Crear una campaña {/* #create-a-campaign */}
 
-1. Abre **Modules** > **Banner ads** y haz clic en **Create new campaign**.
-2. Introduce el **Title of campaign** y selecciona el **Ad place**.
-3. Introduce la **Target URL** y elige la ventana **Target**, por ejemplo `_blank`.
-4. Define el inicio en **When** y el fin en **To**.
-5. Introduce **Max. views**, **Max. clicks** y **Max. views/visitor** para limitar la entrega.
-6. Elige el **Ad type** y sube o introduce el medio.
-7. Rellena **ALT text**, **TITLE text**, **Background color** y **Border color** cuando sea necesario.
-8. Mantén **Activated** activado y haz clic en **Save & close**.
+1. Abre **Módulos** > **Gestión de anuncios/banners** y haz clic en **Crear nueva campaña**.
+2. Introduce el **Nombre de la campaña** y selecciona el **Espacio publicitario**.
+3. Introduce la **URL de destino** y elige la ventana **Objetivo**, por ejemplo `_blank`.
+4. Define el inicio en **Inicio** y el fin en **Fin**.
+5. Introduce **Impresiones máx.**, **Clics máx.** y **Impresiones máx./visitante** para limitar la entrega.
+6. Elige el **Tipo de banner** y sube o introduce el medio.
+7. Rellena **Texto ALT**, **Texto TITLE**, **Color de fondo** y **Color de borde** cuando sea necesario.
+8. Mantén **Activado** activado y haz clic en **Guardar & cerrar**.
 
 :::warning
 La subida y selección de archivos multimedia solo es posible cuando creas una campaña nueva.
 :::
 
-El formulario también almacena una nota **Annotations** y una opción de copia **Save entry as duplicate**.
+El formulario también almacena una nota **Anotaciones** y una opción de copia **Guardar entrada como duplicado**.
 
 ## Campos de campaña {/* #campaign-fields */}
 
@@ -50,10 +50,10 @@ El formulario también almacena una nota **Annotations** y una opción de copia 
 | Target URL | Destino del enlace del banner. |
 | Target | Ventana en la que se abre el enlace: `_blank`, `_top`, `_self` o `_parent`. |
 | When / To | Fecha y hora de inicio y fin de la entrega. |
-| Limit to | Límites de entrega: **Max. views**, **Max. clicks** y **Max. views/visitor** con conteo **Unique (cookie)**. |
-| Ad type | **Image**, **Video**, **HTML**, **HTML5 Package** o **Remote HTML**. |
+| Limit to | Límites de entrega: **Impresiones máx.**, **Clics máx.** y **Impresiones máx./visitante** con conteo **Único (Cookie)**. |
+| Ad type | **Imagen**, **Flash (obsoleto)**, **HTML**, **Capa Flash (obsoleto)** o **HTML remoto**. |
 | Media | Imagen (`gif`, `jpg`, `jpeg`, `png`, `webp`), vídeo (`mp4`, `webm`) o paquete zip HTML5 con archivo CSS opcional. |
-| HTML | HTML sin procesar para campañas **HTML** y **Remote HTML**. |
+| HTML | HTML sin procesar para campañas **HTML** y **HTML remoto**. |
 | ALT text / TITLE text | Atributos de imagen. |
 | Background color / Border color | Colores de la caja de envoltorio. |
 | Annotations | Nota interna. |
@@ -72,14 +72,14 @@ El formulario también almacena una nota **Annotations** y una opción de copia 
 
 ## Pestañas {/* #tabs */}
 
-- **Campaign** enumera todas las campañas con el título de campaña, el rango de fechas `from–to`, el espacio publicitario y las acciones.
-- **Banner ads format** enumera todos los espacios publicitarios con título, formato, tamaño, código de banner y acciones.
+- **Campaña** enumera todas las campañas con el título de campaña, el rango de fechas `from–to`, el espacio publicitario y las acciones.
+- **Formato publicitario** enumera todos los espacios publicitarios con título, formato, tamaño, código de banner y acciones.
 - Usa el campo de búsqueda y los botones de estado para filtrar entradas.
 - Duplicar una campaña copia sus ajustes y referencias de medios.
 - Eliminar una campaña la oculta y renombra sus archivos multimedia con un prefijo de eliminado.
 
 :::note
-El marcador de posición `{ADS_<id>}` activa la entrega del banner en el frontend. Cada espacio publicitario tiene su propio ID, mostrado en **banner code**.
+El marcador de posición `{ADS_<id>}` activa la entrega del banner en el frontend. Cada espacio publicitario tiene su propio ID, mostrado en **Código de banner**.
 :::
 
 :::note
@@ -95,7 +95,7 @@ Los contadores de vistas y clics se almacenan por visitante y campaña.
 :::
 
 :::note
-El seguimiento de clics reenvía al visitante a la **Target URL**.
+El seguimiento de clics reenvía al visitante a la **URL de destino**.
 :::
 
 :::note

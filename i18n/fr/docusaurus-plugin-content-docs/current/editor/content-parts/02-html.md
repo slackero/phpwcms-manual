@@ -11,10 +11,10 @@ Utilisez la partie de contenu **HTML** pour placer votre propre balisage HTML su
 ![Le formulaire de la partie de contenu HTML avec l'éditeur de source Plain html](/img/manual/fr/html/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
-1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.
+1. Ouvrez **Articles** dans le menu principal et choisissez **Centre d’articles**.
 2. Développez le niveau et cliquez sur le bouton crayon de la ligne de l'article.
-3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
-4. Remplissez le formulaire et cliquez sur **Save & close**.
+3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Ajouter un nouvel élément de contenu**.
+4. Remplissez le formulaire et cliquez sur **Enregistrer & fermer**.
 
 ## Champs {/* #fields */}
 | Champ | Rôle |
@@ -23,7 +23,7 @@ Utilisez la partie de contenu **HTML** pour placer votre propre balisage HTML su
 | Plain html | Saisissez le balisage HTML. Le champ ouvre un éditeur de code avec coloration syntaxique HTML. |
 
 ## Exemple {/* #example */}
-Saisissez directement le balisage dans le champ **Plain html** :
+Saisissez directement le balisage dans le champ **HTML brut** :
 
 ```html
 <div class="notice">

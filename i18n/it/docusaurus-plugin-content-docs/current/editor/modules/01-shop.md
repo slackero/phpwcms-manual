@@ -6,13 +6,13 @@ sidebar_position: 1
 
 # Shop/Prodotti
 
-Il modulo Shop/Prodotti aggiunge un piccolo negozio online a phpwcms. Contiene prodotti e categorie, un carrello e il checkout, email di ordine e un backend degli ordini. Apri **Modules** nel menu principale e scegli **Shop/Products**. Il modulo è disponibile quando il tuo gruppo di utenti dispone dell'accesso allo shop.
+Il modulo Shop/Prodotti aggiunge un piccolo negozio online a phpwcms. Contiene prodotti e categorie, un carrello e il checkout, email di ordine e un backend degli ordini. Apri **Moduli** nel menu principale e scegli **Negozio/Prodotti**. Il modulo è disponibile quando il tuo gruppo di utenti dispone dell'accesso allo shop.
 
 ![Backend Shop/Products con le schede Orders, Products, Categories e Preferences](/img/manual/it/shop/01-shop.webp)
 
 ## Schede del backend {/* #backend-tabs */}
 
-La pagina del modulo si chiama **Shop/Products** e ha quattro schede. La scheda **Orders** si apre per prima.
+La pagina del modulo si chiama **Negozio/Prodotti** e ha quattro schede. La scheda **Ordini** si apre per prima.
 
 | Scheda | Scopo |
 | --- | --- |
@@ -28,15 +28,15 @@ Prodotti, categorie, ordini e preferenze restano nella stessa pagina del modulo.
 ## Nozioni di base sul frontend {/* #frontend-basics */}
 
 1. Crea le pagine per lo shop, l'elenco dei prodotti e il carrello.
-2. Apri **Articles** e modifica l'articolo che mostra lo shop.
+2. Apri **Articoli** e modifica l'articolo che mostra lo shop.
 3. Aggiungi il content part **Plug-in** e seleziona il modulo shop.
-4. Scegli la **Shop action** per la pagina: **Category list**, **Single category**, **Product list**, **Cart / order** o **Small cart**.
-5. Imposta **Shop target** e **Cart target** nella scheda **Preferences** sugli ID di pagina o gli URL delle pagine dello shop e del carrello.
+4. Scegli la **Azione del negozio** per la pagina: **Elenco categorie**, **Categoria singola**, **Elenco prodotti**, **Carrello / ordine** o **Carrello piccolo**.
+5. Imposta **Destinazione negozio** e **Destinazione carrello** nella scheda **Preferenze** sugli ID di pagina o gli URL delle pagine dello shop e del carrello.
 
 Una pagina dello shop mostra il menu delle categorie, un elenco o il dettaglio di un prodotto oppure il carrello e il checkout. Più content part dello shop nella stessa pagina usano il template e le impostazioni del primo.
 
 :::note
-I link alle categorie e ai prodotti usano la pagina **Shop target**. I link del carrello usano la pagina **Cart target**.
+I link alle categorie e ai prodotti usano la pagina **Destinazione negozio**. I link del carrello usano la pagina **Destinazione carrello**.
 :::
 
 :::note
@@ -45,19 +45,19 @@ Il carrello è conservato nella sessione del visitatore e viene cancellato al te
 
 ## Metodi di pagamento {/* #payment-methods */}
 
-Il checkout offre i metodi di pagamento abilitati nella scheda **Preferences**. Per impostazione predefinita sono abilitati tutti e sei:
+Il checkout offre i metodi di pagamento abilitati nella scheda **Preferenze**. Per impostazione predefinita sono abilitati tutti e sei:
 
 - **PayPal**
-- **Credit card**
-- **Advance payment**
-- **Cash on delivery**
-- **On account**
-- **Cash**
+- **Carta di credito**
+- **Pagamento anticipato**
+- **Contrassegno**
+- **Fattura**
+- **Contanti**
 
 Il modulo non dispone di un gateway di pagamento. Registra il metodo selezionato nell'ordine e lo include nelle email dell'ordine. Qualsiasi pagamento online con carta o PayPal richiede un'integrazione separata.
 
 :::note
-I numeri d'ordine e i valori di stato vengono impostati quando viene creato un ordine e modificati nella scheda **Orders**.
+I numeri d'ordine e i valori di stato vengono impostati quando viene creato un ordine e modificati nella scheda **Ordini**.
 :::
 
 ## Passi successivi {/* #next-steps */}

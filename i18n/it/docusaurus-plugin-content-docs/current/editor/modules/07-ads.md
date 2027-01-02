@@ -6,19 +6,19 @@ sidebar_position: 7
 
 # Banner pubblicitari
 
-Il modulo Banner ads gestisce campagne di banner e spazi pubblicitari. Uno spazio pubblicitario è la posizione in una pagina. Una campagna fornisce il contenuto multimediale del banner e l'URL di destinazione. Apri **Modules** nel menu principale e scegli **Banner ads**.
+Il modulo Banner ads gestisce campagne di banner e spazi pubblicitari. Uno spazio pubblicitario è la posizione in una pagina. Una campagna fornisce il contenuto multimediale del banner e l'URL di destinazione. Apri **Moduli** nel menu principale e scegli **Gestione annunci/banner**.
 
 ![Backend Banner ads con Create new campaign, Create ad place e le schede Campaign e Banner ads format](/img/manual/it/ads/01-ads.webp)
 
 ## Creare uno spazio pubblicitario {/* #create-an-ad-place */}
 
-1. Apri **Modules** > **Banner ads**.
-2. Fai clic su **Create ad place**.
-3. Inserisci l'**Ad place title**.
-4. Seleziona un **Banner ads format**, ad esempio Leaderboard o Banner. La dimensione in pixel proviene dal formato.
-5. Compila **HTML prefix** e **HTML suffix** quando l'output richiede markup di contorno.
-6. Mantieni attivo **Activated** e fai clic su **Save & close**.
-7. Copia il **banner code** e incollalo in un articolo o in un template dove deve comparire il banner.
+1. Apri **Moduli** > **Gestione annunci/banner**.
+2. Fai clic su **Crea spazio pubblicitario**.
+3. Inserisci l'**Titolo dello spazio pubblicitario**.
+4. Seleziona un **Formato pubblicitario**, ad esempio Leaderboard o Banner. La dimensione in pixel proviene dal formato.
+5. Compila **Prefisso HTML** e **Suffisso HTML** quando l'output richiede markup di contorno.
+6. Mantieni attivo **Attivato** e fai clic su **Salva & chiudi**.
+7. Copia il **Codice banner** e incollalo in un articolo o in un template dove deve comparire il banner.
 
 :::tip
 Per il banner code, incollalo nella stessa posizione in cui deve comparire l'annuncio.
@@ -26,20 +26,20 @@ Per il banner code, incollalo nella stessa posizione in cui deve comparire l'ann
 
 ## Creare una campagna {/* #create-a-campaign */}
 
-1. Apri **Modules** > **Banner ads** e fai clic su **Create new campaign**.
-2. Inserisci il **Title of campaign** e seleziona l'**Ad place**.
-3. Inserisci il **Target URL** e scegli la finestra **Target**, ad esempio `_blank`.
-4. Imposta l'inizio in **When** e la fine in **To**.
-5. Inserisci **Max. views**, **Max. clicks** e **Max. views/visitor** per limitare la consegna.
-6. Scegli l'**Ad type** e carica o inserisci il contenuto multimediale.
-7. Compila **ALT text**, **TITLE text**, **Background color** e **Border color** quando necessari.
-8. Mantieni attivo **Activated** e fai clic su **Save & close**.
+1. Apri **Moduli** > **Gestione annunci/banner** e fai clic su **Crea nuova campagna**.
+2. Inserisci il **Nome della campagna** e seleziona l'**Spazio pubblicitario**.
+3. Inserisci il **URL di destinazione** e scegli la finestra **Obiettivo**, ad esempio `_blank`.
+4. Imposta l'inizio in **Inizio** e la fine in **Fine**.
+5. Inserisci **Visualizzazioni max.**, **Click max.** e **Visualizzazioni max./visitatore** per limitare la consegna.
+6. Scegli l'**Tipo di banner** e carica o inserisci il contenuto multimediale.
+7. Compila **Testo ALT**, **Testo TITLE**, **Colore di sfondo** e **Colore del bordo** quando necessari.
+8. Mantieni attivo **Attivato** e fai clic su **Salva & chiudi**.
 
 :::warning
 Il caricamento e la selezione dei file multimediali sono possibili solo quando crei una nuova campagna.
 :::
 
-Il modulo memorizza anche una nota **Annotations** e un'opzione di copia **Save entry as duplicate**.
+Il modulo memorizza anche una nota **Annotazioni** e un'opzione di copia **Salva voce come duplicato**.
 
 ## Campi della campagna {/* #campaign-fields */}
 
@@ -50,10 +50,10 @@ Il modulo memorizza anche una nota **Annotations** e un'opzione di copia **Save 
 | Target URL | Destinazione del link del banner. |
 | Target | Finestra in cui si apre il link: `_blank`, `_top`, `_self` o `_parent`. |
 | When / To | Data e ora di inizio e fine della consegna. |
-| Limit to | Limiti di consegna: **Max. views**, **Max. clicks** e **Max. views/visitor** con conteggio **Unique (cookie)**. |
-| Ad type | **Image**, **Video**, **HTML**, **HTML5 Package** o **Remote HTML**. |
+| Limit to | Limiti di consegna: **Visualizzazioni max.**, **Click max.** e **Visualizzazioni max./visitatore** con conteggio **Unico (Cookie)**. |
+| Ad type | **Immagine**, **Flash (obsoleto)**, **HTML**, **Livello Flash (obsoleto)** o **HTML remoto**. |
 | Media | Immagine (`gif`, `jpg`, `jpeg`, `png`, `webp`), video (`mp4`, `webm`) o pacchetto zip HTML5 con file CSS facoltativo. |
-| HTML | HTML non elaborato per campagne **HTML** e **Remote HTML**. |
+| HTML | HTML non elaborato per campagne **HTML** e **HTML remoto**. |
 | ALT text / TITLE text | Attributi dell'immagine. |
 | Background color / Border color | Colori della casella di contorno. |
 | Annotations | Nota interna. |
@@ -72,14 +72,14 @@ Il modulo memorizza anche una nota **Annotations** e un'opzione di copia **Save 
 
 ## Schede {/* #tabs */}
 
-- **Campaign** elenca tutte le campagne con titolo della campagna, intervallo di date `from–to`, spazio pubblicitario e azioni.
-- **Banner ads format** elenca tutti gli spazi pubblicitari con titolo, formato, dimensione, codice del banner e azioni.
+- **Campagna** elenca tutte le campagne con titolo della campagna, intervallo di date `from–to`, spazio pubblicitario e azioni.
+- **Formato pubblicitario** elenca tutti gli spazi pubblicitari con titolo, formato, dimensione, codice del banner e azioni.
 - Usa il campo di ricerca e i pulsanti di stato per filtrare le voci.
 - Duplicare una campagna copia le sue impostazioni e i riferimenti ai contenuti multimediali.
 - Eliminare una campagna la nasconde e rinomina i suoi file multimediali con un prefisso di eliminazione.
 
 :::note
-Il segnaposto `{ADS_<id>}` attiva la consegna del banner nel frontend. Ogni spazio pubblicitario ha il proprio ID, mostrato nel **banner code**.
+Il segnaposto `{ADS_<id>}` attiva la consegna del banner nel frontend. Ogni spazio pubblicitario ha il proprio ID, mostrato nel **Codice banner**.
 :::
 
 :::note
@@ -95,7 +95,7 @@ I contatori di visualizzazioni e clic sono memorizzati per visitatore e campagna
 :::
 
 :::note
-Il tracciamento dei clic inoltra il visitatore al **Target URL**.
+Il tracciamento dei clic inoltra il visitatore al **URL di destinazione**.
 :::
 
 :::note

@@ -6,30 +6,30 @@ sidebar_position: 5
 
 # Calendario
 
-Il modulo calendario memorizza eventi con data, ora, luogo, descrizione e immagine. Il backend mostra gli eventi in una vista mensile. Apri **Modules** nel menu principale e scegli **calendar/events**.
+Il modulo calendario memorizza eventi con data, ora, luogo, descrizione e immagine. Il backend mostra gli eventi in una vista mensile. Apri **Moduli** nel menu principale e scegli **Calendario/Eventi**.
 
 ![Panoramica del calendario con navigazione mensile, numeri delle settimane, righe dei giorni e pulsanti di aggiunta per giorno](/img/manual/it/calendar/01-calendar.webp)
 
 ## Panoramica del backend {/* #backend-overview */}
 
-Il titolo della pagina è **calendar** e il pannello principale è **calendar overview**. Mostra il mese corrente con una riga per giorno e i numeri delle settimane nella colonna di sinistra.
+Il titolo della pagina è **Calendario** e il pannello principale è **Panoramica calendario**. Mostra il mese corrente con una riga per giorno e i numeri delle settimane nella colonna di sinistra.
 
 - Fai clic sulla freccia sinistra o destra per cambiare mese.
-- Fai clic su **today** per tornare al mese corrente.
+- Fai clic su **Oggi** per tornare al mese corrente.
 - Fai clic sul pulsante calendario con più nella riga di un giorno per creare un evento in quel giorno.
 - Fai clic sul pulsante matita di un evento per modificarlo e sul pulsante di eliminazione per rimuoverlo.
 
 ## Creare un evento {/* #create-an-event */}
 
-1. Apri **Modules** > **calendar/events**.
+1. Apri **Moduli** > **Calendario/Eventi**.
 2. Fai clic sul pulsante calendario con più nella riga del giorno.
-3. Compila **what** e la data in **when**.
-4. Imposta **to** per la data e ora di fine.
-5. Attiva **all day** quando l'evento non ha un orario.
-6. Scegli la regola di ripetizione in **repeats** e imposta **time period** e **till** quando si ripete.
-7. Compila **where**, **calendar** e il link facoltativo.
-8. Aggiungi **teaser text**, **description** e un'**image**.
-9. Attiva **Activated** e fai clic su **Save & close**.
+3. Compila **Cosa** e la data in **Quando**.
+4. Imposta **A** per la data e ora di fine.
+5. Attiva **tutto il giorno** quando l'evento non ha un orario.
+6. Scegli la regola di ripetizione in **Ripetizione** e imposta **Periodo** e **fino a** quando si ripete.
+7. Compila **Dove**, **Calendario** e il link facoltativo.
+8. Aggiungi **Testo teaser**, **Descrizione** e un'**Immagine**.
+9. Attiva **Attivato** e fai clic su **Salva & chiudi**.
 
 ## Campi {/* #fields */}
 
@@ -39,15 +39,15 @@ Il titolo della pagina è **calendar** e il pannello principale è **calendar ov
 | when | Data e ora di inizio. |
 | to | Data e ora di fine. Predefinita a un'ora dopo l'inizio. |
 | all day | Nasconde i campi orario e contrassegna l'evento come tutto il giorno. |
-| repeats | Regola di ripetizione. Scegli **Does not repeat**, **Daily**, **Weekly**, **Monthly**, **Yearly** o una regola per giorno della settimana. |
+| repeats | Regola di ripetizione. Scegli **Non si ripete**, **Giornaliero**, **Settimanale**, **Mensile**, **Annuale** o una regola per giorno della settimana. |
 | time period / till | Data di inizio e di fine dell'intervallo di ripetizione. Mostrato quando è selezionata una regola di ripetizione. |
 | where | Luogo dell'evento. Usato anche come valore del filtro per luogo nel frontend. |
 | calendar | Tag separati da virgole per filtrare gli eventi. |
 | AID/alias/url | Destinazione nel frontend per il link dell'evento. Genera il seguente link nel frontend. |
 | teaser text | Testo breve per le viste di elenco. |
 | description | Testo completo dell'evento nell'editor WYSIWYG. |
-| Image | Immagine dell'evento con opzioni **Enlarge**, **Lightbox**, **Caption** e link. |
-| Status | **Activated** mostra l'evento nel frontend. |
+| Image | Immagine dell'evento con opzioni **Enlarge**, **Lightbox**, **Titolo** e link. |
+| Status | **Attivato** mostra l'evento nel frontend. |
 | Save entry as duplicate | Memorizza di nuovo l'evento come nuova copia. |
 
 :::note
@@ -63,7 +63,7 @@ Le regole di ripetizione includono daily, weekdays only, Monday to Friday, singl
 :::
 
 :::note
-Le date di ripetizione si applicano solo all'interno di **time period** e **till**.
+Le date di ripetizione si applicano solo all'interno di **Periodo** e **fino a**.
 :::
 
 :::note

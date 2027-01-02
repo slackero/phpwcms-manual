@@ -6,7 +6,7 @@ sidebar_position: 1
 
 # Crea y diseña partes de contenido personalizadas
 
-Una parte de contenido personalizada es una estructura de datos reutilizable que los editores rellenan mediante la parte de contenido **Custom CP**. Como administrador creas la definición en **Design → Custom Content Parts**: le das un nombre, eliges si muestra un registro o una lista y defines los campos. Como integrador diseñas la salida en un archivo de plantilla o empiezas desde el código de plantilla generado.
+Una parte de contenido personalizada es una estructura de datos reutilizable que los editores rellenan mediante la parte de contenido **Custom CP**. Como administrador creas la definición en **Diseño → Custom Content Parts**: le das un nombre, eliges si muestra un registro o una lista y defines los campos. Como integrador diseñas la salida en un archivo de plantilla o empiezas desde el código de plantilla generado.
 
 ![La lista de Custom Content Parts en el menú Design](/img/manual/es/custom-content-parts/01-list.webp)
 
@@ -17,18 +17,18 @@ Una parte de contenido personalizada es una estructura de datos reutilizable que
 
 ## Abrir el constructor {/* #open-the-builder */}
 
-1. En el backend, abre **Design** → **Custom Content Parts**.
-2. La lista muestra cada definición configurada con las columnas **Status**, **Title**, **Identifier Key**, **Mode**, **Fields** y **Actions**.
-3. Haz clic en **New Custom Content Part** para añadir una definición, o en el botón de lápiz de una fila para editar una.
+1. En el backend, abre **Diseño** → **Custom Content Parts**.
+2. La lista muestra cada definición configurada con las columnas **Estado**, **Título**, **Identifier Key**, **Modo**, **Fields** y **Acciones**.
+3. Haz clic en **Nuevo Custom Content Part** para añadir una definición, o en el botón de lápiz de una fila para editar una.
 
 La lista también muestra definiciones que vienen de otros lugares y no se pueden editar en el backend:
 
 | Insignia | Significado |
 | --- | --- |
-| **Preset** | Un archivo JSON de preajuste incluido o colocado en la carpeta de preajustes; se enumera para su uso, solo lectura |
+| **Preajuste** | Un archivo JSON de preajuste incluido o colocado en la carpeta de preajustes; se enumera para su uso, solo lectura |
 | **Legacy** | Una definición registrada mediante un array de configuración heredado; se enumera para su uso, solo lectura |
 
-Las entradas de solo lectura muestran **Read-only (File)** en lugar de botones de acción.
+Las entradas de solo lectura muestran **Solo lectura (Archivo)** en lugar de botones de acción.
 
 ## Ajustes de la definición {/* #definition-settings */}
 
@@ -38,7 +38,7 @@ Las entradas de solo lectura muestran **Read-only (File)** en lugar de botones d
 | --- | --- |
 | Title / Display Name | Nombre que se muestra a los editores en la lista de tipos de contenido como `Custom CP: <title>`. Admite tokens de idioma `@@…@@` |
 | Identifier Key / Alias | Clave en minúsculas para URL, plantillas y JSON. Caracteres permitidos: `a-z`, `0-9`, `-` y `_`. Debe ser única |
-| Mode | **Repeater (List)** muestra uno o más registros ordenables (el valor predeterminado); **Single Item** muestra exactamente un registro |
+| Mode | **Repetidor (Lista)** muestra uno o más registros ordenables (el valor predeterminado); **Elemento único** muestra exactamente un registro |
 | Description | Línea de instrucción breve que se muestra bajo el título en la lista de administración **Custom Content Parts** |
 | Icon | Clase de FontAwesome que se muestra junto al título en la lista de administración, por ejemplo `fa-cube` o `fa-star` |
 | Active | Las definiciones inactivas permanecen en la lista pero no se ofrecen a los editores |
@@ -53,7 +53,7 @@ Un título sin clave deriva la clave del título. Dos definiciones no pueden com
 
 ## Definiciones de campos {/* #field-definitions */}
 
-La tarjeta **Field Definitions** contiene la tabla de campos. Haz clic en **Add Field** para añadir una fila, arrastra el asa para reordenar las filas y haz clic en el botón de papelera para eliminar una. El orden de las filas es el orden que ven los editores.
+La tarjeta **Definiciones de campos** contiene la tabla de campos. Haz clic en **Añadir campo** para añadir una fila, arrastra el asa para reordenar las filas y haz clic en el botón de papelera para eliminar una. El orden de las filas es el orden que ven los editores.
 
 | Columna | Finalidad |
 | --- | --- |
@@ -84,7 +84,7 @@ La tarjeta **Field Definitions** contiene la tabla de campos. Haz clic en **Add 
 
 El formulario expone solo los valores de opción y el valor predeterminado. Las definiciones JSON importadas también pueden incluir `class`, `attributes`, `wrapper_class` y `label_class` para un campo; `attributes` se insertan literalmente y deben provenir solo de configuración de confianza.
 
-Para **Dropdown** y **Radio**, rellena **Options / Config** con una opción por línea como `key:Label`. También se acepta el separador `=`, y una línea sin separador usa el mismo texto como clave y etiqueta. Un valor de texto con dos puntos se divide solo en los primeros dos puntos.
+Para **Dropdown** y **Radio**, rellena **Opciones / Configuración** con una opción por línea como `key:Label`. También se acepta el separador `=`, y una línea sin separador usa el mismo texto como clave y etiqueta. Un valor de texto con dos puntos se divide solo en los primeros dos puntos.
 
 `{FIELD_KEY}` renderiza la **clave** de la opción almacenada, no su etiqueta. Para cada opción, el renderizador también rellena una etiqueta condicional llamada `[FIELD_KEY_OPTKEY]…[/FIELD_KEY_OPTKEY]`, donde `OPTKEY` es la clave de opción en mayúsculas. Usa estos bloques para imprimir etiquetas o marcado por cada elección:
 
@@ -122,8 +122,8 @@ La forma de carpeta prevalece cuando existen tanto `default.tmpl` como un archiv
 ### Crear una plantilla inicial {/* #create-a-starter-template */}
 
 1. Guarda la definición para que exista la clave.
-2. En el formulario de edición, mantén activado el interruptor **Automatically create starter template file** para escribir el código de plantilla al guardar. Cuando el archivo ya existe, el interruptor se etiqueta como **Overwrite template file** y está desactivado de forma predeterminada.
-3. Alternativamente, copia el área de texto **Starter Template Boilerplate** con **Copy to Clipboard** y guárdala manualmente en la ruta mostrada arriba.
+2. En el formulario de edición, mantén activado el interruptor **Crear automáticamente archivo de plantilla:** para escribir el código de plantilla al guardar. Cuando el archivo ya existe, el interruptor se etiqueta como **Sobrescribir archivo de plantilla:** y está desactivado de forma predeterminada.
+3. Alternativamente, copia el área de texto **Plantilla de inicio (Scaffold)** con **Copiar al portapapeles** y guárdala manualmente en la ruta mostrada arriba.
 
 El formulario muestra una insignia verde con la ruta una vez que existe el archivo de plantilla.
 
@@ -145,7 +145,7 @@ El código de plantilla generado muestra las etiquetas que admite el renderizado
 | `{ANCHOR}`, `{ID}` | Interruptor de anclaje e ID de la parte de contenido |
 | `{CPT_KEY}`, `{CPT_TITLE}`, `{CPT_DESC}` | Clave de definición, título y descripción de la parte de contenido |
 
-En modo **Repeater (List)**, la plantilla también usa secciones de registro:
+En modo **Repetidor (Lista)**, la plantilla también usa secciones de registro:
 
 | Sección | Envuelve |
 | --- | --- |
@@ -177,8 +177,8 @@ Las plantillas personalizadas en `template/inc_cntpart/custom/` son archivos de 
 
 ## Importar y exportar {/* #import-and-export */}
 
-- **Export JSON** en una fila de la lista descarga la definición como `custom_cpt_<key>.json`.
-- **Import JSON** en la página de lista acepta un archivo subido o JSON pegado. La importación crea una definición nueva e ignora el ID almacenado; una definición con la misma clave no se sobrescribe.
+- **Exportar JSON** en una fila de la lista descarga la definición como `custom_cpt_<key>.json`.
+- **Importar JSON** en la página de lista acepta un archivo subido o JSON pegado. La importación crea una definición nueva e ignora el ID almacenado; una definición con la misma clave no se sobrescribe.
 - El JSON no válido se rechaza con un mensaje y no se guarda nada.
 
 Usa la exportación y la importación para mover una definición entre instalaciones. Envía con ella el archivo de plantilla y comprueba las claves de campo y las opciones en la copia importada.

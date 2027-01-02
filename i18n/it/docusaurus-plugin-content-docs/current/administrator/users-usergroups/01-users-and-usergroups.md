@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Un account utente contiene le credenziali di accesso e appartiene al frontend, al backend o a entrambi. I gruppi di utenti raggruppano gli utenti per elenchi di appartenenza e per i permessi di amministrazione.
 
-Apri **Admin → User administration** per gestire gli account e **Admin → User groups** per gestire i gruppi.
+Apri **Amministrazione → Amministrazione utenti** per gestire gli account e **Amministrazione → Gruppi utenti** per gestire i gruppi.
 
 ![Panoramica utenti con gli account del backend e del frontend](/img/manual/it/users-and-usergroups/01-users.webp)
 
@@ -16,7 +16,7 @@ Apri **Admin → User administration** per gestire gli account e **Admin → Use
 
 ## Utenti del backend e del frontend {/* #backend-and-frontend-users */}
 
-Usa **Login section** nel modulo utente per scegliere dove l'account può accedere:
+Usa **Sezione di login** nel modulo utente per scegliere dove l'account può accedere:
 
 | Opzione | Effetto |
 | --- | --- |
@@ -24,33 +24,33 @@ Usa **Login section** nel modulo utente per scegliere dove l'account può accede
 | Backend | L'account accede solo al backend di phpwcms. |
 | Frontend and backend | L'account può accedere a entrambe le aree. |
 
-**Login section** decide dove un account può accedere: solo gli account con **Backend** o **Frontend and backend** possono accedere al backend. L'interruttore **User is admin** concede i diritti del pannello di amministrazione; non controlla l'accesso al backend. Un account con **Frontend and backend** e l'interruttore amministratore vede il backend e può anche entrare nei livelli protetti del frontend.
+**Sezione di login** decide dove un account può accedere: solo gli account con **Backend** o **Frontend e backend** possono accedere al backend. L'interruttore **L’utente è amministratore** concede i diritti del pannello di amministrazione; non controlla l'accesso al backend. Un account con **Frontend e backend** e l'interruttore amministratore vede il backend e può anche entrare nei livelli protetti del frontend.
 
 ## Creare un utente {/* #create-a-user */}
 
-1. Apri **Admin → User administration**.
-2. Fai clic su **Create new user**.
-3. Inserisci **Username**, **Password**, **Email** e **Real name**.
-4. Seleziona la **Login section**. Scegli **Backend** o **Frontend and backend** per l'accesso al backend.
-5. Imposta **Set user active** in modo che l'account possa accedere.
-6. Abilita **User is admin** quando l'account necessita dei diritti del pannello di amministrazione.
-7. Facoltativamente abilita **Send an email to new user with the account information**.
-8. Fai clic su **Send user data**.
+1. Apri **Amministrazione → Amministrazione utenti**.
+2. Fai clic su **Crea nuovo utente**.
+3. Inserisci **Nome utente**, **Password**, **Email** e **Nome vero**.
+4. Seleziona la **Sezione di login**. Scegli **Backend** o **Frontend e backend** per l'accesso al backend.
+5. Imposta **Attiva utente** in modo che l'account possa accedere.
+6. Abilita **L’utente è amministratore** quando l'account necessita dei diritti del pannello di amministrazione.
+7. Facoltativamente abilita **Manda un e-mail al nuovo utente con le informazioni dell’account**.
+8. Fai clic su **Invia i dati dell’utente**.
 
 ## Modificare un utente {/* #edit-a-user */}
 
-1. Apri **Admin → User administration**.
+1. Apri **Amministrazione → Amministrazione utenti**.
 2. Usa il campo di filtro per trovare l'account.
-3. Fai clic su **Edit user** nella riga dell'utente.
+3. Fai clic su **Edita utente** nella riga dell'utente.
 4. Modifica i campi. Lascia vuoto il campo della password per mantenere la password attuale.
-5. Facoltativamente apri la scheda **Select content parts** per limitare i tipi di content part che questo utente può inserire. Tutti i tipi sono consentiti quando tutte le caselle sono selezionate.
-6. Fai clic su **Update user data**.
+5. Facoltativamente apri la scheda **Seleziona parti di contenuto** per limitare i tipi di content part che questo utente può inserire. Tutti i tipi sono consentiti quando tutte le caselle sono selezionate.
+6. Fai clic su **Aggiorna dati utente**.
 
 Nel modulo di modifica puoi anche reimpostare o disabilitare l'autenticazione a due fattori per l'account.
 
 ### Schede del modulo di modifica {/* #edit-form-tabs */}
 
-Il modulo di modifica di un utente esistente ha quattro schede. Il modulo di creazione ha solo le schede **Send user data** e **Select content parts**.
+Il modulo di modifica di un utente esistente ha quattro schede. Il modulo di creazione ha solo le schede **Invia i dati dell’utente** e **Seleziona parti di contenuto**.
 
 | Scheda | Contenuto |
 | --- | --- |
@@ -63,7 +63,7 @@ Il modulo di modifica di un utente esistente ha quattro schede. Il modulo di cre
 
 ![Modulo di modifica utente con la scheda Users online che elenca gli accessi recenti](/img/manual/it/users-and-usergroups/04-edit-user-log-tab.webp)
 
-La scheda **User groups** è una panoramica rapida; aggiungi o rimuovi membri in **Admin → User groups** come descritto di seguito.
+La scheda **Gruppi utenti** è una panoramica rapida; aggiungi o rimuovi membri in **Amministrazione → Gruppi utenti** come descritto di seguito.
 
 ## Campi utente {/* #user-fields */}
 
@@ -83,14 +83,14 @@ Eliminare un utente rimuove l'account dalla circolazione. L'account non compare 
 
 ## Gestire i gruppi {/* #manage-groups */}
 
-1. Apri **Admin → User groups**.
-2. Fai clic su **Add group**.
-3. Inserisci **Name** e **Description**.
-4. Usa gli elenchi **Selection** per spostare gli utenti nel gruppo.
-5. Imposta l'account **Active**.
-6. Fai clic su **Update** o **Create**.
+1. Apri **Amministrazione → Gruppi utenti**.
+2. Fai clic su **Aggiungi gruppo**.
+3. Inserisci **Nome** e **Descrizione**.
+4. Usa gli elenchi **Selezione** per spostare gli utenti nel gruppo.
+5. Imposta l'account **Attivo**.
+6. Fai clic su **Aggiorna contenuto** o **Crea contenuto**.
 
-La panoramica elenca ogni gruppo con il numero di membri. Usa **Edit permissions** per modificare un gruppo, l'icona occhio per attivare o disattivare lo stato o l'icona cestino per eliminare il gruppo. Disattivare o eliminare un gruppo non modifica i suoi account utente.
+La panoramica elenca ogni gruppo con il numero di membri. Usa **Modifica permessi** per modificare un gruppo, l'icona occhio per attivare o disattivare lo stato o l'icona cestino per eliminare il gruppo. Disattivare o eliminare un gruppo non modifica i suoi account utente.
 
 ## Permessi {/* #permissions */}
 
@@ -108,7 +108,7 @@ I permessi degli editori vengono concessi tramite lo stesso editor dei gruppi. L
 | Livelli della struttura | `artstruc` |
 | Centro articoli | `artcent` |
 | Creare articoli | `artnew` |
-| Pagina **News** nel menu Articles | `artnews` |
+| Pagina **Notizie** nel menu Articles | `artnews` |
 | Centro file | `filecent` |
 | Caricamento file | `fileupload` |
 | Azioni sui file | `fileaction` |
@@ -137,7 +137,7 @@ La visibilità delle pagine di amministrazione segue questi permessi:
 | Security Check | Solo super amministratori |
 | Configuration | Solo super amministratori |
 
-Il menu **System** viene renderizzato solo per i super amministratori. Gli altri amministratori possono comunque eseguire direttamente le due azioni di manutenzione quando dispongono del permesso corrispondente: **Flush image cache** richiede il permesso admin (`adm`) e **Remove delete files** richiede il permesso admin (`adm`) o file delete (`filedelete`).
+Il menu **Sistema** viene renderizzato solo per i super amministratori. Gli altri amministratori possono comunque eseguire direttamente le due azioni di manutenzione quando dispongono del permesso corrispondente: **Svuota cache immagini** richiede il permesso admin (`adm`) e **Rimuovi i file eliminati** richiede il permesso admin (`adm`) o file delete (`filedelete`).
 
 :::warning
 Gli amministratori ignorano la proprietà degli articoli. Gli account senza diritti di amministrazione possono modificare solo gli articoli di cui sono proprietari, a meno che non appartengano al permesso article-all.

@@ -214,7 +214,7 @@ Tworzone przez kreator instalacji obok głównego katalogu dokumentów. Niedost�
 | `upload/` | Pliki umieszczone przez FTP | Nie jest przechowywaniem centrum plików |
 
 :::tip
-Czyszcząc wygenerowane obrazy, opróżnij `content/images/`, ale pozostaw `index.html` na miejscu. Nigdy nie usuwaj `filearchive/`; zawiera oryginalne pliki. Działanie backendu **System → Flush image cache** robi to samo w czysty sposób.
+Czyszcząc wygenerowane obrazy, opróżnij `content/images/`, ale pozostaw `index.html` na miejscu. Nigdy nie usuwaj `filearchive/`; zawiera oryginalne pliki. Działanie backendu **System → Opróżnij pamięć podręczną grafik** robi to samo w czysty sposób.
 :::
 
 ## Czego się nauczyłeś {/* #what-you-learned */}

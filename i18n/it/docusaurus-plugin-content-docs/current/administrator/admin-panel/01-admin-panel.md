@@ -6,9 +6,9 @@ sidebar_position: 1
 
 # Pannello di amministrazione
 
-Il pannello di amministrazione è l'area di amministrazione del backend di phpwcms. È suddiviso in menu. Il menu **Admin** contiene le pagine di amministrazione di utenti e contenuti. Il menu **Design** contiene le pagine di layout e template. Il menu **System** contiene le azioni di manutenzione e l'editor della configurazione.
+Il pannello di amministrazione è l'area di amministrazione del backend di phpwcms. È suddiviso in menu. Il menu **Amministrazione** contiene le pagine di amministrazione di utenti e contenuti. Il menu **Design** contiene le pagine di layout e template. Il menu **Sistema** contiene le azioni di manutenzione e l'editor della configurazione.
 
-Ogni voce di menu appare solo se il tuo account dispone del permesso corrispondente. Il menu **System** è visibile solo ai super amministratori.
+Ogni voce di menu appare solo se il tuo account dispone del permesso corrispondente. Il menu **Sistema** è visibile solo ai super amministratori.
 
 ![La pagina Configuration in System con i gruppi di impostazioni e i parametri mancanti](/img/manual/it/admin-panel/01-configuration.webp)
 
@@ -28,7 +28,7 @@ Il menu **Design** offre Page layout, Templates, Template Translations e Custom 
 
 ## Menu System {/* #system-menu */}
 
-Il menu **System** contiene queste voci:
+Il menu **Sistema** contiene queste voci:
 
 | Voce | Azione |
 | --- | --- |
@@ -39,18 +39,18 @@ Il menu **System** contiene queste voci:
 | Configuration | Confronta la configurazione con il valore predefinito fornito e modifica i valori. |
 | phpinfo() | Mostra la versione di PHP, le estensioni caricate e i valori dell'ambiente in sola lettura. |
 
-Usa **Repair safe findings** nella pagina Security Check per creare directory private e file deny mancanti. Non elimina né sposta mai i dati utente.
+Usa **Ripara le risultanze sicure** nella pagina Security Check per creare directory private e file deny mancanti. Non elimina né sposta mai i dati utente.
 
 ## Configuration {/* #configuration */}
 
-**System → Configuration** mostra la configurazione attuale accanto al valore predefinito fornito. La pagina segnala le modifiche prima di scrivere, controlla la sintassi e conserva un backup di ogni scrittura.
+**Sistema → Configurazione** mostra la configurazione attuale accanto al valore predefinito fornito. La pagina segnala le modifiche prima di scrivere, controlla la sintassi e conserva un backup di ogni scrittura.
 
 ### Modificare un valore {/* #edit-a-value */}
 
-1. Apri **System → Configuration**.
+1. Apri **Sistema → Configurazione**.
 2. Espandi il gruppo di impostazioni che contiene il valore.
 3. Modifica il campo o attiva/disattiva l'interruttore.
-4. Fai clic su **Save values**.
+4. Fai clic su **Salva valori**.
 
 La pagina rifiuta il salvataggio se la configurazione è stata modificata da qualcun altro dopo l'apertura. Ricarica la pagina, controlla di nuovo il confronto e invia una seconda volta.
 
@@ -58,9 +58,9 @@ La pagina rifiuta il salvataggio se la configurazione è stata modificata da qua
 
 | Sezione | Azione |
 | --- | --- |
-| Missing parameters | Elenca le impostazioni presenti nella configurazione predefinita ma non nella tua. Fai clic su **Add to conf.inc.php** per inserirle. |
-| No longer in the default file | Elenca le impostazioni presenti solo nella tua configurazione. Seleziona le voci e fai clic su **Remove selected**. |
-| Values | Mostra tutte le impostazioni modificabili in gruppi comprimibili. Fai clic su **Save values** per scrivere le modifiche. |
+| Missing parameters | Elenca le impostazioni presenti nella configurazione predefinita ma non nella tua. Fai clic su **Aggiungi a conf.inc.php** per inserirle. |
+| No longer in the default file | Elenca le impostazioni presenti solo nella tua configurazione. Seleziona le voci e fai clic su **Rimuovi selezionati**. |
+| Values | Mostra tutte le impostazioni modificabili in gruppi comprimibili. Fai clic su **Salva valori** per scrivere le modifiche. |
 
 ### Gruppi di impostazioni {/* #setting-groups */}
 
@@ -91,9 +91,9 @@ La pagina rifiuta il salvataggio se la configurazione è stata modificata da qua
 
 :::note
 - I campi segreti sono vuoti al caricamento della pagina. Lascia vuoto un campo segreto per mantenere il valore memorizzato.
-- Seleziona **Remove license** e salva per eliminare la chiave di licenza whitelabel memorizzata.
-- La sezione **Send Test Email** invia un messaggio di prova tramite le impostazioni email salvate. Tra un invio di prova e l'altro si applica una breve attesa.
-- **Flush image cache** e **Remove delete files** chiedono conferma prima di essere eseguiti.
+- Seleziona **Rimuovi licenza** e salva per eliminare la chiave di licenza whitelabel memorizzata.
+- La sezione **Invia email di prova** invia un messaggio di prova tramite le impostazioni email salvate. Tra un invio di prova e l'altro si applica una breve attesa.
+- **Svuota cache immagini** e **Rimuovi i file eliminati** chiedono conferma prima di essere eseguiti.
 :::
 
 :::tip

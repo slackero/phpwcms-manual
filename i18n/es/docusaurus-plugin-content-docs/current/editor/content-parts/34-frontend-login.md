@@ -6,16 +6,16 @@ sidebar_position: 34
 
 # Inicio de sesión del frontend
 
-Usa la parte de contenido **Frontend login** para añadir inicio de sesión, cierre de sesión, recordatorio de contraseña, registro y gestión de perfil para los visitantes. Úsala para proteger artículos y niveles de estructura para usuarios registrados del frontend.
+Usa la parte de contenido **Inicio de sesión frontend** para añadir inicio de sesión, cierre de sesión, recordatorio de contraseña, registro y gestión de perfil para los visitantes. Úsala para proteger artículos y niveles de estructura para usuarios registrados del frontend.
 
 ![Ajustes de Frontend login en el editor de artículos](/img/manual/es/frontend-login/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 
-1. Abre **Articles** en el menú principal y elige **Article center**.
+1. Abre **Artículos** en el menú principal y elige **Centro de artículos**.
 2. Despliega el nivel y haz clic en el botón de lápiz de la fila del artículo.
-3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
-4. Rellena el formulario y haz clic en **Save & close**.
+3. Elige el tipo de contenido en la lista desplegable y haz clic en **Añadir nueva parte de contenido**.
+4. Rellena el formulario y haz clic en **Guardar & cerrar**.
 
 ## Campos {/* #fields */}
 
@@ -25,8 +25,8 @@ Usa la parte de contenido **Frontend login** para añadir inicio de sesión, cie
 | Cookie expire | Duración del inicio de sesión Remember en segundos. Este valor solo se aplica cuando el visitante selecciona Remember. |
 | Date format | Formato de fecha usado en el editor de perfil. |
 | Locale | Idioma y región para las fechas del editor de perfil, como `de` o `de_DE`. |
-| Validate login against | **User profile database**: acepta perfiles de usuario del frontend. **Backend user database**: acepta usuarios del backend. **Accept email as login**: permite la dirección de correo en el campo de inicio de sesión. |
-| Frontend user profile | **Registration**: permite a los visitantes crear un perfil. **Managed by user**: permite a los visitantes editar su perfil. |
+| Validate login against | **Base de datos de perfiles de usuario**: acepta perfiles de usuario del frontend. **Base de datos de usuarios backend**: acepta usuarios del backend. **Aceptar correo electrónico como nombre de usuario**: permite la dirección de correo en el campo de inicio de sesión. |
+| Frontend user profile | **Registro**: permite a los visitantes crear un perfil. **Gestionado por el usuario**: permite a los visitantes editar su perfil. |
 | Alias, aid=ID, id=ID | Página para el enlace de gestión de perfil. Introduce un alias, `aid=ID` o `id=ID`, o usa el botón del explorador de artículos. |
 
 ### Formularios y estados {/* #forms-and-states */}
@@ -39,11 +39,11 @@ Usa la parte de contenido **Frontend login** para añadir inicio de sesión, cie
 ## Notas {/* #notes */}
 
 :::note
-El campo de inicio de sesión acepta un nombre de inicio de sesión. Activa **Accept email as login** para aceptar también direcciones de correo.
+El campo de inicio de sesión acepta un nombre de inicio de sesión. Activa **Aceptar correo electrónico como nombre de usuario** para aceptar también direcciones de correo.
 :::
 
 :::note
-El enlace de gestión de perfil abre la página de redirección configurada cuando **Managed by user** está habilitado.
+El enlace de gestión de perfil abre la página de redirección configurada cuando **Gestionado por el usuario** está habilitado.
 :::
 
 :::note
@@ -59,7 +59,7 @@ El registro y la edición de perfil necesitan una configuración de formulario d
 :::
 
 :::tip
-Desactiva **Registration** o **Managed by user** para ocultar el enlace correspondiente del bloque de perfil.
+Desactiva **Registro** o **Gestionado por el usuario** para ocultar el enlace correspondiente del bloque de perfil.
 :::
 
 :::warning

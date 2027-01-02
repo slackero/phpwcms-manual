@@ -6,15 +6,15 @@ sidebar_position: 5
 
 # Lista
 
-Użyj części treści **List**, aby dodać płaską listę punktowaną. Wpisujesz jeden wpis na linię, a phpwcms renderuje każdą linię jako element listy przez wybrany szablon; lista nie ma poziomów zagnieżdżenia i nie zawiera łączy.
+Użyj części treści **Lista (jako tabela)**, aby dodać płaską listę punktowaną. Wpisujesz jeden wpis na linię, a phpwcms renderuje każdą linię jako element listy przez wybrany szablon; lista nie ma poziomów zagnieżdżenia i nie zawiera łączy.
 
 ![Formularz części treści List z polem tekstowym List](/img/manual/pl/list/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
-1. Otwórz **Articles** w menu głównym i wybierz **Article center**.
+1. Otwórz **Artykuły** w menu głównym i wybierz **Centrum artykułów**.
 2. Rozwiń poziom i kliknij przycisk ołówka w wierszu artykułu.
-3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
-4. Wypełnij formularz i kliknij **Save & close**.
+3. Wybierz typ treści z listy rozwijanej i kliknij **Dodaj nową treść**.
+4. Wypełnij formularz i kliknij **Zapisz i zamknij**.
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |
@@ -23,7 +23,7 @@ Użyj części treści **List**, aby dodać płaską listę punktowaną. Wpisuje
 | List (table) | Wpisz jeden wpis listy na linię. |
 
 ## Przykład {/* #example */}
-Wpisz jeden wpis na linię w polu **List (table)**:
+Wpisz jeden wpis na linię w polu **Lista (jako tablica)**:
 
 ```text
 First entry
@@ -47,7 +47,7 @@ Szablon kontroluje opakowanie listy i znaczniki każdego elementu listy. Dostarc
 :::
 
 :::note
-Backend opisuje zarówno tę część treści, jak i **List (HTML list)** jako **List**. Sprawdź pola formularza, aby je odróżnić.
+Backend opisuje zarówno tę część treści, jak i **Lista** jako **Lista (jako tabela)**. Sprawdź pola formularza, aby je odróżnić.
 :::
 
 :::note

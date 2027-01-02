@@ -6,15 +6,15 @@ sidebar_position: 8
 
 # Linkliste
 
-Verwenden Sie den Content Part **Link list**, um eine Liste von Links hinzuzufügen. Sie geben einen Eintrag pro Zeile in einfachem Text ein, mit einem Namen, einer URL und einem optionalen Tooltip-Titel; das gewählte Template definiert, wie jeder Link gerendert wird.
+Verwenden Sie den Content Part **Linkliste**, um eine Liste von Links hinzuzufügen. Sie geben einen Eintrag pro Zeile in einfachem Text ein, mit einem Namen, einer URL und einem optionalen Tooltip-Titel; das gewählte Template definiert, wie jeder Link gerendert wird.
 
 ![Das Formular des Content Parts Link list mit dem Textbereich Link list](/img/manual/de/linklist/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
-1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.
+1. Öffnen Sie **Artikelverwaltung** im Hauptmenü und wählen Sie **Artikelübersicht**.
 2. Klappen Sie die Ebene auf und klicken Sie auf die Stift-Schaltfläche in der Artikelzeile.
-3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
-4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
+3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Neuen Inhaltsabschnitt hinzufügen**.
+4. Füllen Sie das Formular aus und klicken Sie auf **Sichern**.
 
 ## Felder {/* #fields */}
 | Feld | Zweck |

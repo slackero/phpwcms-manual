@@ -6,15 +6,15 @@ sidebar_position: 23
 
 # Contenu externe
 
-Utilisez la partie de contenu **Ext. content** pour intégrer le contenu d'un fichier ou d'une adresse web dans l'article. Vous pouvez choisir un fichier parmi les fichiers de page ou saisir un chemin ou une URL personnalisée.
+Utilisez la partie de contenu **Contenu ext.** pour intégrer le contenu d'un fichier ou d'une adresse web dans l'article. Vous pouvez choisir un fichier parmi les fichiers de page ou saisir un chemin ou une URL personnalisée.
 
 ![Formulaire de la partie de contenu Ext. content](/img/manual/fr/ext-content/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
-1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.
+1. Ouvrez **Articles** dans le menu principal et choisissez **Centre d’articles**.
 2. Développez le niveau et cliquez sur le bouton crayon de la ligne de l'article.
-3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
-4. Remplissez le formulaire et cliquez sur **Save & close**.
+3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Ajouter un nouvel élément de contenu**.
+4. Remplissez le formulaire et cliquez sur **Enregistrer & fermer**.
 
 ## Champs {/* #fields */}
 | Champ | Rôle |
@@ -25,10 +25,10 @@ Utilisez la partie de contenu **Ext. content** pour intégrer le contenu d'un fi
 | Select file | Liste de fichiers des fichiers de page disponibles. Cliquez sur un bouton radio pour choisir un fichier. Les fichiers acceptés sont les fichiers HTML, texte, modèle et PHP. |
 
 ## Configurer la source {/* #configure-the-source */}
-1. Choisissez **File from structure** pour utiliser un fichier de la liste des fichiers de page.
-2. Cliquez sur le bouton radio à côté d'un fichier sous **Select file**. Le fichier sélectionné est stocké directement ; le champ **File/URL** n'est pas utilisé dans ce mode.
-3. Ou choisissez **Custom path/file or URL** et saisissez un chemin ou une adresse web dans le champ **File/URL**.
-4. Cliquez sur **Save & close**.
+1. Choisissez **Fichier de la structure** pour utiliser un fichier de la liste des fichiers de page.
+2. Cliquez sur le bouton radio à côté d'un fichier sous **Sélectionner le fichier**. Le fichier sélectionné est stocké directement ; le champ **Fichier/URL** n'est pas utilisé dans ce mode.
+3. Ou choisissez **Chemin/fichier ou URL personnalisée** et saisissez un chemin ou une adresse web dans le champ **Fichier/URL**.
+4. Cliquez sur **Enregistrer & fermer**.
 
 ## Remarques {/* #notes */}
 :::note
@@ -68,7 +68,7 @@ La partie de contenu affiche le même fichier à chaque requête de page. Utilis
 :::
 
 :::warning
-En mode **Custom path/file or URL**, l'adresse est vérifiée lors de l'enregistrement. Une adresse mal formée ou une adresse qui n'utilise pas HTTP ou HTTPS est refusée et le champ est vidé. Une adresse valide mais injoignable est conservée.
+En mode **Chemin/fichier ou URL personnalisée**, l'adresse est vérifiée lors de l'enregistrement. Une adresse mal formée ou une adresse qui n'utilise pas HTTP ou HTTPS est refusée et le champ est vidé. Une adresse valide mais injoignable est conservée.
 :::
 
 :::warning

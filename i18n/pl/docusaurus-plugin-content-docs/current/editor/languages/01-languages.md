@@ -12,7 +12,7 @@ Witryna phpwcms może udostępniać treść w kilku językach. Przypisujesz jęz
 
 ## Język poziomów struktury i artykułów {/* #language-of-structure-levels-and-articles */}
 1. Otwórz poziom struktury lub artykuł do edycji.
-2. Znajdź pole **Language**. Pojawia się, gdy witryna włącza więcej niż jeden język.
+2. Znajdź pole **Język**. Pojawia się, gdy witryna włącza więcej niż jeden język.
 3. Wybierz język poziomu lub artykułu.
 4. Powiąż wpis z jego odpowiednikiem w języku domyślnym za pomocą selektora: wybierz poziom lub artykuł w języku domyślnym.
 5. Przy artykule pokrewne tłumaczenia powiązanego wpisu są wymienione jako linki pod polem.
@@ -117,11 +117,11 @@ Znacznik zamykający powtarza kod języka, więc `[LANG:de]…[/LANG:de]` zamyka
 ## Tokeny tłumaczeń {/* #translation-tokens */}
 Otocz tekst, który chcesz tłumaczyć dla każdego języka frontendu, zapisem `@@custom_text@@`. Gdy tłumaczenie jest włączone, phpwcms zastępuje token tłumaczeniem w aktywnym języku frontendu. Tekst tokena jest przycinany przed użyciem.
 
-Tłumaczenia są przechowywane dla każdego języka frontendu i edytowane w **Design** → **Template Translations**. Pierwsze renderowanie nowego tokena tworzy wpis dla aktywnego języka z tekstem tokena jako domyślnym tłumaczeniem. Na liście:
+Tłumaczenia są przechowywane dla każdego języka frontendu i edytowane w **Wygląd** → **T\u0142umaczenia szablonów**. Pierwsze renderowanie nowego tokena tworzy wpis dla aktywnego języka z tekstem tokena jako domyślnym tłumaczeniem. Na liście:
 
-- Lista pokazuje kolumny **Token / Default Text** i **Translation**.
-- Użyj **Filter**, aby pokazać wszystkie tokeny (**All**), wpisy **Missing translation** lub **Translated**.
-- Wpisz tłumaczenie i zapisz je albo kliknij **Add Token**, aby ręcznie utworzyć wpis tokena.
+- Lista pokazuje kolumny **Token / Tekst domy\u015blny** i **T\u0142umaczenie**.
+- Użyj **Filtr**, aby pokazać wszystkie tokeny (**Wszystkie**), wpisy **Brakuj\u0105ce t\u0142umaczenie** lub **Przet\u0142umaczone**.
+- Wpisz tłumaczenie i zapisz je albo kliknij **Dodaj token**, aby ręcznie utworzyć wpis tokena.
 - Usuń token jego akcją usuwania.
 
 Limity chronią generowane pliki językowe:
@@ -136,7 +136,7 @@ Token tłumaczenia zawiera tylko zwykły tekst. Nie umieszczaj kodu, HTML ani da
 :::
 
 :::note
-Parsowanie bloków językowych i parsowanie tokenów tłumaczeń jest domyślnie włączone. Administrator może je wyłączyć w **System** → **Configuration**.
+Parsowanie bloków językowych i parsowanie tokenów tłumaczeń jest domyślnie włączone. Administrator może je wyłączyć w **System** → **Konfiguracja**.
 :::
 
 :::note

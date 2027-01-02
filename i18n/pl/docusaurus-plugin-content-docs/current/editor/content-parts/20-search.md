@@ -6,20 +6,20 @@ sidebar_position: 20
 
 # Wyszukiwanie
 
-Użyj części treści **Search**, aby wyświetlić formularz wyszukiwania i pasującą listę wyników. Ta sama część treści obsługuje oba stany: najpierw pokazuje formularz, a po wysłaniu wyszukiwania przez odwiedzającego — wyniki.
+Użyj części treści **Wyszukiwarka**, aby wyświetlić formularz wyszukiwania i pasującą listę wyników. Ta sama część treści obsługuje oba stany: najpierw pokazuje formularz, a po wysłaniu wyszukiwania przez odwiedzającego — wyniki.
 
 ![Formularz części treści Search](/img/manual/pl/search/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
-1. Otwórz **Articles** w menu głównym i wybierz **Article center**.
+1. Otwórz **Artykuły** w menu głównym i wybierz **Centrum artykułów**.
 2. Rozwiń poziom i kliknij przycisk ołówka w wierszu artykułu.
-3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
-4. Wypełnij formularz i kliknij **Save & close**.
+3. Wybierz typ treści z listy rozwijanej i kliknij **Dodaj nową treść**.
+4. Wypełnij formularz i kliknij **Zapisz i zamknij**.
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |
 | --- | --- |
-| Template | Layout formularza i listy wyników. **Default** używa szablonu aktywnego zestawu szablonów. |
+| Template | Layout formularza i listy wyników. **Domyślny** używa szablonu aktywnego zestawu szablonów. |
 | Per page (if empty show max. 25) | Liczba wyników na jednej stronie. Pozostaw pole puste, aby wyświetlić 25 wyników. |
 | Open new window | Otwieraj łącza wyników w nowym oknie przeglądarki. |
 | Max. words for summary | Długość podsumowania wyświetlanego dla każdego wyniku. |
@@ -27,13 +27,13 @@ Użyj części treści **Search**, aby wyświetlić formularz wyszukiwania i pas
 | Minimum number of chars of search input | Słowa krótsze niż ta długość nie są używane do podświetlania. Domyślnie 3. |
 | Hide search teaser text | Nie wyświetlaj wiersza podsumowania pod każdym wynikiem. |
 | Search start | Ogranicz wyszukiwanie do wybranych poziomów struktury. |
-| Search type | Wybierz **Or**, aby dopasować dowolne słowo wyszukiwania, lub **AND**, aby wymagać każdego słowa. |
-| No search for | Pomiń dopasowania w danych **Filename**, **Author**, **Caption** lub **Keywords**. |
+| Search type | Wybierz **Lub**, aby dopasować dowolne słowo wyszukiwania, lub **I**, aby wymagać każdego słowa. |
+| No search for | Pomiń dopasowania w danych **Nazwa pliku**, **Autor**, **Podpis** lub **Słowa kluczowe**. |
 | Search also | Uwzględnij w wyszukiwaniu wyniki z włączonych modułów. |
 | News | Wyszukuj także wpisy aktualności. |
 | Language | Ogranicz wyszukiwanie aktualności do wybranych języków. |
 | Tags | Ogranicz wyszukiwanie aktualności do wpisów z tymi tagami aktualności. |
-| Not | Wybierz sposób łączenia kilku tagów aktualności: **Or**, **AND** lub **Not**. |
+| Not | Wybierz sposób łączenia kilku tagów aktualności: **Lub**, **I** lub **Nie**. |
 | Target | Artykuł, który otwiera widok szczegółów aktualności. Podaj alias lub użyj przeglądarki artykułów. |
 | Input | Tekst etykiety pola wyszukiwania. |
 | CSS class | Klasa CSS pola wyszukiwania. |
@@ -41,27 +41,27 @@ Użyj części treści **Search**, aby wyświetlić formularz wyszukiwania i pas
 | CSS class | Klasa CSS przycisku wysyłania. |
 | Result | Tekst etykiety listy wyników. |
 | CSS class | Klasa CSS listy wyników. |
-| Search navi | Zaznacz **Show always**, **Top**, **Bottom**, **Previous (also if no link)** lub **Next (also if no link)**, aby sterować łączami stron. |
+| Search navi | Zaznacz **Pokaż zawsze**, **Góra**, **Dół**, **Poprzedni (także jeżeli nie link)** lub **Następny (także jeżeli nie link)**, aby sterować łączami stron. |
 | Search navi text | Własny wiersz łączy stron. Pozostaw pole puste, aby użyć wbudowanego wiersza. |
-| Align | Wyrównanie formularza wyszukiwania: **Left (default)**, **Right** lub **Center**. |
+| Align | Wyrównanie formularza wyszukiwania: **Po lewej (domyślnie)**, **Prawo** lub **śRodek**. |
 | Text / HTML | Wyświetlaj teksty wstępu, wyników i braku wyników jako HTML albo jako zwykły tekst. |
 | Intro | Tekst wyświetlany, gdy formularz jest otwarty i wyszukiwanie nie zostało jeszcze uruchomione. |
 | Result | Tekst wyświetlany nad listą wyników po udanym wyszukiwaniu. |
 | No result | Tekst wyświetlany, gdy żaden wpis nie pasuje do wyszukiwania. |
 
 ## Konfiguracja wyszukiwania {/* #configure-the-search */}
-1. Wybierz **Template** dla formularza i listy wyników. Pozostaw **Default**, aby użyć szablonu aktywnego zestawu szablonów.
-2. Opcjonalnie: zmień **Per page (if empty show max. 25)** i **Max. words for summary**.
-3. Opcjonalnie: włącz **Open new window** i **Highlight** oraz ustaw **Minimum number of chars of search input**.
-4. Opcjonalnie: ogranicz wyszukiwanie za pomocą **Search start**, wybierz **Search type** i wyklucz dane w **No search for**.
-5. Opcjonalnie: włącz **News** i ustaw pola **Language**, **Tags**, **Not** oraz **Target** dla wpisów aktualności.
-6. Opcjonalnie: w **Search also** wybierz moduły, których wyniki mają pojawić się na liście.
-7. Wpisz etykiety **Input** i **Button text** oraz ich klasy CSS, a także teksty **Intro**, **Result** i **No result**.
-8. Skonfiguruj przełączniki **Search navi** i opcjonalny własny wiersz stron, a następnie kliknij **Save & close**.
+1. Wybierz **Szablon** dla formularza i listy wyników. Pozostaw **Domyślny**, aby użyć szablonu aktywnego zestawu szablonów.
+2. Opcjonalnie: zmień **Na stronę (jeśli puste, pokazuje wszystkie)** i **Maks. Słów dla podsumowania**.
+3. Opcjonalnie: włącz **W nowym oknie** i **Podświetlenie** oraz ustaw **Minimalna liczba znaków w zapytaniu**.
+4. Opcjonalnie: ogranicz wyszukiwanie za pomocą **Zacznij szukać**, wybierz **Domyślny typ wyszukiwania** i wyklucz dane w **Nie szukaj**.
+5. Opcjonalnie: włącz **Aktualności** i ustaw pola **Język**, **Tag/Hasło**, **Nie** oraz **Cel** dla wpisów aktualności.
+6. Opcjonalnie: w **Szukaj również** wybierz moduły, których wyniki mają pojawić się na liście.
+7. Wpisz etykiety **Wybierz** i **Tekst przycisku** oraz ich klasy CSS, a także teksty **Nagłówek**, **Rezultat** i **Brak rezultatów**.
+8. Skonfiguruj przełączniki **Nawig. wyszukiwania** i opcjonalny własny wiersz stron, a następnie kliknij **Zapisz i zamknij**.
 
 ## Uwagi {/* #notes */}
 :::note
-Wyniki są sortowane według częstotliwości występowania słów wyszukiwania. Gdy **Search type** ma wartość **AND**, wyświetlane są tylko wyniki zawierające każde słowo.
+Wyniki są sortowane według częstotliwości występowania słów wyszukiwania. Gdy **Domyślny typ wyszukiwania** ma wartość **I**, wyświetlane są tylko wyniki zawierające każde słowo.
 :::
 
 :::note
@@ -73,7 +73,7 @@ Wiersz paginacji obsługuje symbole zastępcze `{PREV:Back}`, `{NEXT:Next}`, `#`
 :::
 
 :::warning
-Artykuły oznaczone **No search** i poziomy struktury oznaczone **No search** nigdy nie są znajdowane.
+Artykuły oznaczone **Nie szukaj** i poziomy struktury oznaczone **Nie szukaj** nigdy nie są znajdowane.
 :::
 
 ## Zobacz także {/* #see-also */}

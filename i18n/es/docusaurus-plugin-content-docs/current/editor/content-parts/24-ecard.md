@@ -6,29 +6,29 @@ sidebar_position: 24
 
 # E-card
 
-Usa la parte de contenido **E-card** para mostrar un formulario de tarjeta de felicitación para elegir y enviar. Un visitante elige una imagen, introduce los datos del remitente y del destinatario y un mensaje opcional, y el sitio envía la tarjeta al destinatario por correo.
+Usa la parte de contenido **Tarjeta virtual** para mostrar un formulario de tarjeta de felicitación para elegir y enviar. Un visitante elige una imagen, introduce los datos del remitente y del destinatario y un mensaje opcional, y el sitio envía la tarjeta al destinatario por correo.
 
 ![Formulario de la parte de contenido E-card](/img/manual/es/ecard/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 
-1. Abre **Articles** en el menú principal y elige **Article center**.
+1. Abre **Artículos** en el menú principal y elige **Centro de artículos**.
 2. Despliega el nivel y haz clic en el botón de lápiz de la fila del artículo.
-3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
-4. Rellena el formulario y haz clic en **Save & close**.
+3. Elige el tipo de contenido en la lista desplegable y haz clic en **Añadir nueva parte de contenido**.
+4. Rellena el formulario y haz clic en **Guardar & cerrar**.
 
 ## Campos {/* #fields */}
 
 | Campo | Finalidad |
 | --- | --- |
 | Subject | Línea de asunto del correo de la e-card. Déjala vacía para usar el pie de foto de la imagen. |
-| Selector | Cómo elige una tarjeta el visitante: **Radio button** muestra un botón de opción debajo de cada imagen; **JavaScript functionality** usa tu código de hover y clic en el pie de foto. |
+| Selector | Cómo elige una tarjeta el visitante: **Botón de opción** muestra un botón de opción debajo de cada imagen; **Funcionalidad JavaScript** usa tu código de hover y clic en el pie de foto. |
 | onMouseOver | Código que se ejecuta cuando el visitante apunta a un pie de foto de tarjeta. Solo se usa en modo JavaScript. |
 | onClick | Código que se ejecuta cuando el visitante hace clic en un pie de foto de tarjeta. Solo se usa en modo JavaScript. |
 | onMouseOut | Código que se ejecuta cuando el visitante sale de un pie de foto de tarjeta. Solo se usa en modo JavaScript. |
-| Image | Imágenes ofrecidas como tarjetas. Selecciónalas en el explorador de imágenes y ordénalas con **Move up** y **Move down**. |
-| Alignment | Alineación del selector de tarjetas: **Left (default)**, **Center** o **Right**. |
-| Size | Tamaño de imagen de la tarjeta. Define **Max. width** y **Max. height** en píxeles. Deja un valor en 0 para mantener la imagen proporcional. |
+| Image | Imágenes ofrecidas como tarjetas. Selecciónalas en el explorador de imágenes y ordénalas con **Desplazar hacia arriba** y **Desplazar hacia abajo**. |
+| Alignment | Alineación del selector de tarjetas: **Izquierdo (default)**, **Centro** o **Derecha**. |
+| Size | Tamaño de imagen de la tarjeta. Define **Ancho máx.** y **Altura máx.** en píxeles. Deja un valor en 0 para mantener la imagen proporcional. |
 | Column | Número de imágenes de tarjeta por fila, de 1 a 25. |
 | Image space | Espacio horizontal entre imágenes de tarjeta en píxeles. |
 | Click enlarge | Se almacena con la parte de contenido, pero el renderizador de e-card no lo usa; la opción no tiene efecto. |
@@ -39,14 +39,14 @@ Usa la parte de contenido **E-card** para mostrar un formulario de tarjeta de fe
 
 ## Configurar la e-card {/* #configure-the-e-card */}
 
-1. Opcional: introduce el **Subject** del correo. Déjalo vacío para usar el pie de foto de la imagen como asunto.
-2. Elige el **Selector**: **Radio button** o **JavaScript functionality**. Rellena **onMouseOver**, **onClick** y **onMouseOut** solo para el modo JavaScript.
-3. Selecciona las imágenes de tarjeta con el explorador de imágenes y ordénalas con **Move up** y **Move down**.
-4. Define **Alignment**, **Size** (**Max. width** y **Max. height**), **Column** e **Image space**.
-5. **Click enlarge** no tiene efecto en las e-cards; déjalo desactivado.
-6. Introduce una línea de pie de foto por imagen en **Title/e-card**. Una línea que empieza por `~` se muestra solo como pie de foto y no se ofrece como tarjeta.
-7. Opcional: edita los layouts **Form tmpl**, **Sent tmpl** y **Mail tmpl**.
-8. Haz clic en **Save & close**.
+1. Opcional: introduce el **Asunto** del correo. Déjalo vacío para usar el pie de foto de la imagen como asunto.
+2. Elige el **Selector**: **Botón de opción** o **Funcionalidad JavaScript**. Rellena **onMouseOver**, **onClick** y **onMouseOut** solo para el modo JavaScript.
+3. Selecciona las imágenes de tarjeta con el explorador de imágenes y ordénalas con **Desplazar hacia arriba** y **Desplazar hacia abajo**.
+4. Define **Alineación**, **Tamaño** (**Ancho máx.** y **Altura máx.**), **Columna** e **Espacio de imagen**.
+5. **Clic para ampliar** no tiene efecto en las e-cards; déjalo desactivado.
+6. Introduce una línea de pie de foto por imagen en **Título/e-card**. Una línea que empieza por `~` se muestra solo como pie de foto y no se ofrece como tarjeta.
+7. Opcional: edita los layouts **Plantilla de formulario**, **Plantilla de enviado** y **Plantilla de correo**.
+8. Haz clic en **Guardar & cerrar**.
 
 ## Notas {/* #notes */}
 

@@ -32,7 +32,7 @@ Un bloque personalizado se define por layout de página y lo rellenan las partes
 
 1. Añade el nombre del bloque en el campo de bloques personalizados del layout de página.
 2. Usa `{BLOCKNAME}` en la sección de la plantilla de layout para ese bloque.
-3. En cada parte de contenido, elige el bloque en el campo **Display**.
+3. En cada parte de contenido, elige el bloque en el campo **Mostrar**.
 
 Las partes de contenido asignadas a un bloque personalizado solo se renderizan dentro de un layout de página que define el bloque. Un nombre de bloque ausente del layout de página, por tanto, no muestra salida y no aparece en la lista de visualización de la parte de contenido.
 
@@ -43,8 +43,8 @@ Para bloques plegables como FAQ o acordeones, prefiere las partes de contenido [
 Los bloques de la plantilla de layout pueden cargar su contenido desde archivos en lugar de la base de datos. Esto facilita el versionado de layouts grandes.
 
 1. Coloca el marcado en un archivo bajo `template/inc_cntpart/template-sections/<section>/`, por ejemplo `template/inc_cntpart/template-sections/main/default.html`.
-2. Abre **Design → Templates** y edita la plantilla de layout.
-3. Selecciona el archivo en el selector de archivo junto al área de texto del bloque, por ejemplo **Main**.
+2. Abre **Diseño → Plantillas** y edita la plantilla de layout.
+3. Selecciona el archivo en el selector de archivo junto al área de texto del bloque, por ejemplo **Principal**.
 4. Guarda la plantilla.
 
 Las secciones disponibles son `head`, `header`, `main`, `footer`, `left`, `right` y `error`. Los archivos en `template-sections/` del conjunto de plantillas activo se resuelven como alternativa; los archivos del sitio prevalecen. Un bloque con un archivo seleccionado ignora el texto del campo de la base de datos, así que mantén el área de texto vacía para evitar confusión.
@@ -96,7 +96,7 @@ La [referencia de etiquetas de layout](../integrator/layout-tags/01-layout-tags.
 phpwcms crea automáticamente las etiquetas de título, descripción, palabras clave, URL canónica, Open Graph y Twitter Card.
 
 - Rellena los campos de título, descripción y palabras clave en niveles de estructura y artículos. Los valores del artículo sobrescriben los valores del nivel.
-- Elimina las etiquetas `<title>`, `description` o `keywords` codificadas a mano del campo **HTML head** de la plantilla de layout. Las etiquetas automáticas solo se añaden cuando la plantilla no las define ya.
+- Elimina las etiquetas `<title>`, `description` o `keywords` codificadas a mano del campo **Cabecera HTML** de la plantilla de layout. Las etiquetas automáticas solo se añaden cuando la plantilla no las define ya.
 - Sobrescribe o añade metaetiquetas desde un script de renderizado con `set_meta()`:
 
 ```php
@@ -168,7 +168,7 @@ No actives etiquetas obsoletas para hacer funcionar etiquetas de navegación ant
 ## Plantillas multilingües y múltiples dominios {/* #multilingual-templates-and-multiple-domains */}
 
 - Da a cada árbol de idioma su propio nivel y selecciona el idioma para niveles y artículos. Los bloques `[LANG:de]…[/LANG:de]` de las plantillas muestran texto solo para ese idioma del frontend.
-- Los tokens `@@Text@@` se resuelven mediante **Design → Template Translations**; consulta [Idiomas](../editor/languages/01-languages.md).
+- Los tokens `@@Text@@` se resuelven mediante **Diseño → Traducciones de plantillas**; consulta [Idiomas](../editor/languages/01-languages.md).
 - El idioma de un nivel define automáticamente el atributo `lang` de la página.
 - El idioma del frontend se elige con `?lang=de`, el idioma del contenido, la sesión, una cookie o el idioma del navegador.
 - Para redirecciones basadas en navegador o dominio, activa los ejemplos incluidos `lang.init.php`, `lang_redirect.php` y `domaincheck.php`. Asignan dominios o ID de nivel superior a URL de inicio de idioma y usan redirecciones 301. Consulta [Redirigir visitantes a su idioma](../editor/languages/01-languages.md#redirect-visitors-to-their-language).

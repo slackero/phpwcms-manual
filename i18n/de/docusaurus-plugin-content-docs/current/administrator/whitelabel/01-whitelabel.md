@@ -19,19 +19,19 @@ Der Whitelabel-Modus ersetzt den Namen und die Identität von phpwcms im Backend
 Der Lizenzschlüssel enthält den Namen des Lizenznehmers, das Domänenmuster, den Markennamen und ein optionales Ablaufdatum. Ein abgelaufener Schlüssel deaktiviert den Whitelabel-Modus. Das Domänenmuster akzeptiert jeden Host, eine exakte Domain oder eine Wildcard-Domain.
 
 ## Lizenz aktivieren {/* #activate-a-license */}
-1. Öffnen Sie **System → Configuration**.
-2. Klappen Sie **White Label Branding** auf.
+1. Öffnen Sie **System → Konfiguration**.
+2. Klappen Sie **White-Label-Branding** auf.
 3. Geben Sie den Lizenzschlüssel in `whitelabel_key` ein.
-4. Klicken Sie auf **Save values**.
+4. Klicken Sie auf **Werte speichern**.
 
 Die Seite speichert den Schlüssel, prüft ihn und zeigt eine Warnung an, wenn der Schlüssel für diese Installation nicht gültig ist. Der Schlüssel wird als Geheimnis gespeichert. Lassen Sie das Feld leer, um den aktuellen Schlüssel zu behalten.
 
-Um einen gespeicherten Schlüssel zu entfernen, wählen Sie **Remove license**, bestätigen Sie den Dialog und klicken Sie auf **Save values**.
+Um einen gespeicherten Schlüssel zu entfernen, wählen Sie **Lizenz entfernen**, bestätigen Sie den Dialog und klicken Sie auf **Werte speichern**.
 
 Der Einrichtungsassistent validiert einen eingefügten Schlüssel vor der Installation und zeigt Lizenznehmer, Domain und Ablaufdatum an.
 
 ## Brand-Einstellungen {/* #brand-settings */}
-Brand-Felder erscheinen in der Gruppe **White Label Branding**, sobald eine gültige Lizenz aktiv ist. Konfigurationswerte haben Vorrang vor Werten aus dem Lizenzinhalt, wenn beide gesetzt sind.
+Brand-Felder erscheinen in der Gruppe **White-Label-Branding**, sobald eine gültige Lizenz aktiv ist. Konfigurationswerte haben Vorrang vor Werten aus dem Lizenzinhalt, wenn beide gesetzt sind.
 
 | Einstellung | Standard | Wirkung |
 | --- | --- | --- |

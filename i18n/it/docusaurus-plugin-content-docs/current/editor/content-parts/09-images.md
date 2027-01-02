@@ -6,14 +6,14 @@ sidebar_position: 9
 
 # Immagini
 
-Usa il content part **Images** per mostrare una galleria di immagini dal file center. Scegli le immagini, le disponi in colonne, aggiungi una riga di didascalia per immagine e puoi ingrandire le immagini al clic in un popup o in una lightbox e ritagliare le anteprime a una dimensione fissa.
+Usa il content part **Immagini** per mostrare una galleria di immagini dal file center. Scegli le immagini, le disponi in colonne, aggiungi una riga di didascalia per immagine e puoi ingrandire le immagini al clic in un popup o in una lightbox e ritagliare le anteprime a una dimensione fissa.
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 
-1. Apri **Articles** nel menu principale e scegli **Article center**.
+1. Apri **Articoli** nel menu principale e scegli **Amministrazione articoli**.
 2. Espandi il livello e fai clic sul pulsante matita nella riga dell'articolo.
-3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
-4. Compila il modulo e fai clic su **Save & close**.
+3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Aggiungi nuova parte di contenuto**.
+4. Compila il modulo e fai clic su **Salva & chiudi**.
 
 ![Modulo del content part Images con elenco delle immagini e opzioni della galleria](/img/manual/it/images/01-editor.webp)
 
@@ -21,50 +21,50 @@ Usa il content part **Images** per mostrare una galleria di immagini dal file ce
 
 | Campo | Scopo |
 | --- | --- |
-| Template | Seleziona il template della galleria. L'opzione **default** usa il template del set di template attivo. |
+| Template | Seleziona il template della galleria. L'opzione **Standard** usa il template del set di template attivo. |
 | Images | Seleziona le immagini dal file center. Usa i pulsanti freccia per cambiarne l'ordine e il pulsante di rimozione per togliere un'immagine. L'ordine dell'elenco è l'ordine di visualizzazione. |
 | Position | Posiziona la galleria in alto a sinistra, in alto al centro, in alto a destra, in basso a sinistra, in basso al centro, in basso a destra, float a sinistra o float a destra del flusso dell'articolo. |
 | Table | Produce le immagini in una tabella HTML invece che in contenitori `div`. Attivalo quando ti serve un layout a tabella. |
 | Max width | Imposta la larghezza massima dell'anteprima in pixel. |
 | Max height | Imposta l'altezza massima dell'anteprima in pixel. |
 | Crop thumbnail | Ritaglia le anteprime alla dimensione indicata invece di scalarle proporzionalmente. |
-| Images max. | Mostra solo le prime immagini dell'elenco. Scegli **All** per mostrare ogni immagine. |
-| Select images randomly | Mescola le immagini prima di mostrarle. Combinalo con **Images max.** per un teaser casuale. |
+| Images max. | Mostra solo le prime immagini dell'elenco. Scegli **Tutti** per mostrare ogni immagine. |
+| Select images randomly | Mescola le immagini prima di mostrarle. Combinalo con **Immagini max.** per un teaser casuale. |
 | Column | Imposta quante immagini compaiono per riga. |
 | Image space | Imposta la spaziatura in pixel tra le colonne di immagini in modalità tabella. |
 | Click enlarge | Collega ogni anteprima a una versione più grande dell'immagine. |
-| Gallery image | Raggruppa le immagini per la lightbox. Questa opzione attiva anche **Click enlarge**. |
+| Gallery image | Raggruppa le immagini per la lightbox. Questa opzione attiva anche **Clicca per fare allargare**. |
 | Hide caption for thumbnails | Non mostra le didascalie sotto le anteprime. |
 | Caption | Inserisci una riga per immagine. Il numero della riga corrisponde al numero dell'immagine. Separa le parti con una barra verticale: `caption \| alt \| link target \| title \| copyright`. |
 
 ## Note {/* #notes */}
 
 :::note
-Le immagini compaiono nello stesso ordine dell'elenco **Images**.
+Le immagini compaiono nello stesso ordine dell'elenco **Immagini**.
 :::
 
 :::note
-Quando **Gallery image** è attivo, tutte le immagini del content part si aprono in un unico gruppo lightbox.
+Quando **Immagine galleria** è attivo, tutte le immagini del content part si aprono in un unico gruppo lightbox.
 :::
 
 :::note
-**Max width** e **Max height** impostano la dimensione dell'anteprima. L'immagine originale resta invariata nel file center.
+**Max. larghezza** e **Max. altezza** impostano la dimensione dell'anteprima. L'immagine originale resta invariata nel file center.
 :::
 
 :::note
-**Click enlarge** senza **Gallery image** apre l'immagine ingrandita in una finestra popup.
+**Clicca per fare allargare** senza **Immagine galleria** apre l'immagine ingrandita in una finestra popup.
 :::
 
 :::note
-**Gallery image** apre l'immagine ingrandita in una lightbox e consente ai visitatori di spostarsi tra tutte le immagini della galleria.
+**Immagine galleria** apre l'immagine ingrandita in una lightbox e consente ai visitatori di spostarsi tra tutte le immagini della galleria.
 :::
 
 :::tip
-**Images max.** e **Select images randomly** funzionano insieme. Ad esempio, seleziona 20 immagini, attiva **Select images randomly** e imposta **Images max.** a 3 per mostrare 3 immagini casuali.
+**Immagini max.** e **Seleziona immagini in modo casuale** funzionano insieme. Ad esempio, seleziona 20 immagini, attiva **Seleziona immagini in modo casuale** e imposta **Immagini max.** a 3 per mostrare 3 immagini casuali.
 :::
 
 :::tip
-**Image space** influisce sulla spaziatura solo quando **Table** è attivo. Senza **Table**, la spaziatura è controllata dal template.
+**Spazio immagine** influisce sulla spaziatura solo quando **Tabella** è attivo. Senza **Tabella**, la spaziatura è controllata dal template.
 :::
 
 :::warning
@@ -72,7 +72,7 @@ Se una riga di didascalia contiene una destinazione di link, fare clic sull'imma
 :::
 
 :::warning
-**Select images randomly** viene eseguito a ogni caricamento della pagina. L'ordine può cambiare tra una visita e l'altra.
+**Seleziona immagini in modo casuale** viene eseguito a ogni caricamento della pagina. L'ordine può cambiare tra una visita e l'altra.
 :::
 
 ## Vedi anche {/* #see-also */}

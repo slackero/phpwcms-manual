@@ -9,7 +9,7 @@ sidebar_position: 0
 I content part sono gli elementi costitutivi di un articolo: ogni voce nella pila dell'articolo contiene un pezzo di ciò che i visitatori vedono nella pagina, come testo, immagini, un modulo o un elenco di articoli. Le pagine seguenti seguono l'ordine dell'elenco dei tipi di contenuto nell'editor degli articoli.
 
 :::tip
-Per aggiungere un content part, apri l'articolo in **Article center**, scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**. Vedi [Modificare e pubblicare un articolo](../articles/02-edit-and-publish.md).
+Per aggiungere un content part, apri l'articolo in **Amministrazione articoli**, scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Aggiungi nuova parte di contenuto**. Vedi [Modificare e pubblicare un articolo](../articles/02-edit-and-publish.md).
 :::
 
 - [Testo semplice](00-plaintext.md)

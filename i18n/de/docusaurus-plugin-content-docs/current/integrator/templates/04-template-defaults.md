@@ -26,12 +26,12 @@ phpwcms baut `$template_default` in dieser Reihenfolge; spätere Dateien übersc
 1. Ihre `conf.template_default.inc.php` (initialisiert aus `dist.conf.template_default.inc.php`). Fehlt diese Datei, fällt phpwcms auf die mitgelieferte `dist.conf.template_default.inc.php` zurück.
 2. Kernklassen und -attribute aus `$phpwcms['default_template_classes']` und `$phpwcms['default_template_attributes']`, zusammengeführt mit allen `$template_default['classes']` und `$template_default['attributes']`, die Sie definieren. `data-gallery` ist standardmäßig `gallery`.
 3. Das aktive Template-Set: `template/sets/<slug>/template_default.php`, dann `template/sets/<slug>/custom/template_default.php`, wenn vorhanden.
-4. Die im Layout-Template ausgewählte **Settings**-Datei: `template/inc_settings/template_default/<file>`, mit Fallback auf die Einstellungsdatei des Sets.
-5. Die auf der Strukturebene ausgewählte **Settings**-Datei, auf dieselbe Weise aufgelöst.
+4. Die im Layout-Template ausgewählte **Einstellungen**-Datei: `template/inc_settings/template_default/<file>`, mit Fallback auf die Einstellungsdatei des Sets.
+5. Die auf der Strukturebene ausgewählte **Einstellungen**-Datei, auf dieselbe Weise aufgelöst.
 
 Quellen: `include/inc_front/content.func.inc.php:498-530`, `include/inc_lib/template_sets.inc.php:532-550`.
 
-Die **Settings**-Auswahllisten des Layout-Templates und der Strukturebene listen nur `.php`-Dateien aus `template/inc_settings/template_default/`; eine Overwrite-Datei muss die Endung `.php` haben, um dort zu erscheinen. Der gespeicherte Wert ist der einfache Dateiname; phpwcms entfernt Schrägstriche aus dem Wert, bevor es ihn auflöst. Eine nicht gefundene Datei wird still übersprungen.
+Die **Einstellungen**-Auswahllisten des Layout-Templates und der Strukturebene listen nur `.php`-Dateien aus `template/inc_settings/template_default/`; eine Overwrite-Datei muss die Endung `.php` haben, um dort zu erscheinen. Der gespeicherte Wert ist der einfache Dateiname; phpwcms entfernt Schrägstriche aus dem Wert, bevor es ihn auflöst. Eine nicht gefundene Datei wird still übersprungen.
 
 :::warning
 Eine Overwrite-Datei ist reines PHP, das zur Render-Zeit eingebunden wird. Sie kann jeden Schlüssel von `$template_default` ändern, einschließlich Schlüssel, auf die sich ein anderes Template verlässt. Halten Sie Overwrite-Dateien auf die Schlüssel fokussiert, die das Layout oder die Ebene benötigt.
@@ -150,7 +150,7 @@ if (!defined('PHPWCMS_ROOT')) {
 $template_default['body']['class'] = 'theme-dark';
 ```
 
-Geben Sie dann `theme-dark.php` im Feld **Settings** des Layout-Templates ein. Nur Seiten, die dieses Template verwenden, erhalten die Klasse.
+Geben Sie dann `theme-dark.php` im Feld **Einstellungen** des Layout-Templates ein. Nur Seiten, die dieses Template verwenden, erhalten die Klasse.
 
 Ändern Sie die Standard-Bildgröße für jede Seite in `include/config/conf.template_default.inc.php` (Template-Sets überschreiben die Bild-Standardwerte von `article` nicht):
 

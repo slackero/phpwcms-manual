@@ -35,7 +35,7 @@ Las contraseñas de usuario del frontend son independientes. Los usuarios de la 
 phpwcms 2.x tiene un gestor de redirecciones, así que los scripts de redirección PHP antiguos ya no son necesarios.
 
 1. Define `$phpwcms['log_404error'] = true;` en `include/config/conf.inc.php` para registrar URL faltantes.
-2. Deja que los visitantes visiten las direcciones antiguas y después abre **Admin → Link & Redirect** en el backend.
+2. Deja que los visitantes visiten las direcciones antiguas y después abre **Administración → Enlace & Redirección** en el backend.
 3. Crea entradas de redirección con estado `301` para cambios permanentes, `302` o `307` para temporales. Los destinos pueden ser un nivel de estructura, artículo, alias o URL libre.
 4. Vuelve a desactivar `log_404error` cuando termines.
 
@@ -53,7 +53,7 @@ Para permitir que phpwcms canonicice URL duplicadas, usa `force301_id2alias` (la
 
 phpwcms 2.x renderiza cada página en cada solicitud. No hay tabla de caché de páginas. Los ajustes de caché solo controlan las cabeceras de caché HTTP, y con los valores predeterminados los navegadores no almacenan nada en caché.
 
-- **En todo el sitio:** `cache_timeout` en **System → Configuration**, bajo **Cache**. `0` no envía cabeceras de caché; un valor en segundos envía `Cache-Control: public, max-age=…`, `Expires`, `Last-Modified` y `Pragma`.
+- **En todo el sitio:** `cache_timeout` en **Sistema → Configuración**, bajo **Caché**. `0` no envía cabeceras de caché; un valor en segundos envía `Cache-Control: public, max-age=…`, `Expires`, `Last-Modified` y `Pragma`.
 - **Por nivel de estructura:** el ajuste de caché del nivel sobrescribe el valor predeterminado global, o desactiva la caché para ese nivel.
 - **Por artículo:** el ajuste de caché del artículo sobrescribe de nuevo.
 
@@ -63,16 +63,16 @@ Las páginas con inicio de sesión del frontend, formularios u otros datos de se
 Si los visitantes siguen viendo contenido antiguo tras una edición, los navegadores o un proxy conservan una copia en caché. Comprueba primero las cabeceras de respuesta; define `cache_timeout` en `0` salvo que publiques intencionalmente páginas cacheables.
 :::
 
-La caché de imágenes es diferente: las miniaturas generadas son archivos en `content/images/`. **System → Flush image cache** las elimina; se reconstruyen en la siguiente solicitud. Consulta [Caché y rendimiento](../administrator/cache-performance/01-cache-performance.md).
+La caché de imágenes es diferente: las miniaturas generadas son archivos en `content/images/`. **Sistema → Vaciar caché de imágenes** las elimina; se reconstruyen en la siguiente solicitud. Consulta [Caché y rendimiento](../administrator/cache-performance/01-cache-performance.md).
 
 ## Entrega de correo y SMTP {/* #mail-delivery-and-smtp */}
 
-Abre **System → Configuration**, grupo **Email**, y usa **Send Test Email** después de cada cambio.
+Abre **Sistema → Configuración**, grupo **Correo electrónico**, y usa **Enviar correo de prueba** después de cada cambio.
 
 1. **From / Reply-To Email** debe pertenecer a tu dominio; en caso contrario los proveedores rechazan o reescriben el correo. Configura SPF y DKIM para el dominio.
 2. **PHP mail()** funciona solo cuando el host lo permite. **SMTP Server** es la opción fiable.
 3. Para SMTP, pide a tu proveedor el host exacto. Combinaciones comunes:
-   - Puerto `25`, cifrado **None** — pruébalo primero; funciona en muchos hosts.
+   - Puerto `25`, cifrado **Ninguno** — pruébalo primero; funciona en muchos hosts.
    - Puerto `587`, cifrado **STARTTLS (TLS)**
    - Puerto `465`, cifrado **SMTPS (SSL)**
 4. Activa **Use SMTP Authentication** cuando el servidor requiera inicio de sesión e introduce usuario y contraseña.
@@ -92,14 +92,14 @@ El antiguo [generador de formularios de correo (antiguo)](../editor/content-part
 
 ## Protección contra spam {/* #spam-protection */}
 
-- **Formularios:** añade un campo de protección a cada formulario. **Math spam protect** y los dos tipos de campo captcha son locales y no necesitan servicio de terceros; reCAPTCHA necesita claves. Consulta [Formulario](../editor/content-parts/25-form.md).
+- **Formularios:** añade un campo de protección a cada formulario. **Protección contra spam matemático** y los dos tipos de campo captcha son locales y no necesitan servicio de terceros; reCAPTCHA necesita claves. Consulta [Formulario](../editor/content-parts/25-form.md).
 - **Seguimiento de formularios:** guarda remitente, hora y duración en una tabla separada y rechaza repeticiones sospechosas. Almacena datos personales; desactívalo por formulario cuando no lo necesites. `enable_GDPR` está activado de forma predeterminada y anonimiza las direcciones IP almacenadas.
 - **Direcciones de correo en contenido:** activa el script de renderizado incluido `makeEmailSpamSave.php`. Ofusca los enlaces `mailto:` y las direcciones de correo escritas. La antigua etiqueta de reemplazo `{NOSPAM_EMAIL}` no existe en 2.x.
 - **Libro de visitas:** las comprobaciones de inundación y tiempo forman parte de los ajustes de la parte de contenido; consulta [Libro de visitas](../editor/content-parts/28-guestbook.md).
 
 ## Mantenimiento de imágenes {/* #image-maintenance */}
 
-**System → Flush image cache** elimina cada archivo de imagen generado en `content/images/` e informa del recuento. Los originales en `filearchive/` permanecen intactos; las imágenes se regeneran en la siguiente solicitud.
+**Sistema → Vaciar caché de imágenes** elimina cada archivo de imagen generado en `content/images/` e informa del recuento. Los originales en `filearchive/` permanecen intactos; las imágenes se regeneran en la siguiente solicitud.
 
 - Cambiar la calidad JPEG o WebP, los tamaños de vista previa o el motor gráfico requiere vaciar la caché. En caso contrario los archivos antiguos con los ajustes anteriores siguen sirviéndose.
 - Los ajustes de calidad se aplican tanto a GD2 como a Imagick y las herramientas de línea de comandos.
@@ -111,7 +111,7 @@ Si la lista del centro de archivos deja de cargarse tras subir una imagen, desac
 ## Archivos de rastreadores y sitemap {/* #crawler-files-and-sitemap */}
 
 - Copia `example.robots.txt` en `robots.txt` y adáptalo. Excluye el backend y las rutas internas. Las URL de descarga bajo `download.php` no se indexan intencionalmente; para que los archivos se indexen tendrías que exponer `filearchive/`, lo que no se recomienda.
-- El mapa del sitio XML lo genera `sitemap.php`. Solo aparecen los niveles y artículos con el interruptor **Sitemap** activado. Envía `https://<your-site>/sitemap.php` a los motores de búsqueda.
+- El mapa del sitio XML lo genera `sitemap.php`. Solo aparecen los niveles y artículos con el interruptor **Mapa del sitio** activado. Envía `https://<your-site>/sitemap.php` a los motores de búsqueda.
 - El mapa del sitio se almacena en caché durante 12 horas en la carpeta `cache/` del almacenamiento privado. Elimina el archivo de caché allí para forzar una actualización tras cambios grandes.
 - Las URL estáticas adicionales van en `include/config/sitemap.custom.ini` y `sitemap.custom.php`.
 
@@ -128,7 +128,7 @@ $phpwcms['reserved_alias'] = ['myreserved-alias', 'blocked'];
 ## Rutina de seguridad {/* #security-routine */}
 
 1. Mantén phpwcms y PHP actualizados. Consulta [Actualizaciones](../administrator/updates/01-updates.md).
-2. Después de cada actualización abre **System → Security Check** y ejecuta *Repair safe findings*. Las actualizaciones omiten `content/`, `upload/`, `filearchive/` e `include/config/`, así que los archivos de protección de esas carpetas no se actualizan automáticamente.
+2. Después de cada actualización abre **Sistema → Comprobación de seguridad** y ejecuta *Repair safe findings*. Las actualizaciones omiten `content/`, `upload/`, `filearchive/` e `include/config/`, así que los archivos de protección de esas carpetas no se actualizan automáticamente.
 3. Elimina el directorio `setup/` después de la instalación; consulta [Instalar phpwcms](../getting-started/01-install.md).
 4. Informa de vulnerabilidades mediante la política de seguridad del proyecto: [SECURITY.md](https://github.com/slackero/phpwcms/blob/v2-dev/SECURITY.md) y los avisos publicados.
 

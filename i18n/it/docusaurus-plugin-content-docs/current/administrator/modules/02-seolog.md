@@ -12,20 +12,20 @@ Il modulo SEO Log elenca i visitatori arrivati dai risultati dei motori di ricer
 
 ## Visualizzare il log {/* #view-the-log */}
 
-1. Apri **Modules** nel menu principale e scegli **SEO Log**.
+1. Apri **Moduli** nel menu principale e scegli **Log SEO**.
 2. Leggi la tabella. Le righe sono ordinate per numero di accessi, dal più alto.
 3. Fai clic su un dominio per aprire l'URL completo del referrer in una nuova finestra.
-4. Inserisci uno o più termini di ricerca nel campo **Search...** per filtrare l'elenco.
+4. Inserisci uno o più termini di ricerca nel campo **Ricerca** per filtrare l'elenco.
 5. Fai clic sul pulsante di filtro per applicare il filtro.
 6. Usa il campo pagina e i pulsanti freccia per passare tra le pagine.
 7. Seleziona un valore nell'elenco delle righe per pagina per cambiare il numero di voci per pagina.
 
 ## Filtrare e paginare {/* #filter-and-paginate */}
 
-1. Inserisci una parola o una frase, ad esempio un termine di ricerca o un nome di dominio, nel campo **Search...**.
-2. Fai clic sul pulsante **Filter**. L'elenco mostra le righe il cui dominio o query contiene uno qualsiasi dei termini inseriti.
+1. Inserisci una parola o una frase, ad esempio un termine di ricerca o un nome di dominio, nel campo **Ricerca**.
+2. Fai clic sul pulsante **Filtro**. L'elenco mostra le righe il cui dominio o query contiene uno qualsiasi dei termini inseriti.
 3. Inserisci più termini separati da spazi per trovare le righe che contengono uno qualsiasi dei termini.
-4. Svuota il campo e fai clic di nuovo su **Filter** per mostrare tutte le righe.
+4. Svuota il campo e fai clic di nuovo su **Filtro** per mostrare tutte le righe.
 5. Cambia il valore nell'elenco delle righe per pagina per regolare la dimensione della pagina.
 6. Inserisci un numero di pagina nel campo pagina o fai clic sui pulsanti freccia per cambiare pagina.
 
@@ -46,8 +46,8 @@ Il modulo SEO Log elenca i visitatori arrivati dai risultati dei motori di ricer
 - Il filtro resta attivo finché non lo svuoti o non termini la sessione.
 - Il log non ha una pulizia automatica. Le voci restano finché non vengono rimosse dal database.
 - Il modulo non dispone di un pulsante di eliminazione per le voci del log.
-- Gli accessi ripetuti per lo stesso dominio e la stessa query sono raggruppati in una riga. La colonna **Count** mostra il numero totale di quegli accessi.
-- La scheda **SEO Log** del modulo Statistiche mostra gli stessi dati con date e posizioni.
+- Gli accessi ripetuti per lo stesso dominio e la stessa query sono raggruppati in una riga. La colonna **Numero** mostra il numero totale di quegli accessi.
+- La scheda **Log SEO** del modulo Statistiche mostra gli stessi dati con date e posizioni.
 - L'accesso al modulo segue le impostazioni del gruppo di moduli nell'editor dei gruppi di utenti.
 :::
 

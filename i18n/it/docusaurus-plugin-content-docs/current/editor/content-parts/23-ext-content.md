@@ -6,16 +6,16 @@ sidebar_position: 23
 
 # Contenuto esterno
 
-Usa il content part **Ext. content** per richiamare il contenuto di un file o di un indirizzo web nell'articolo. Puoi scegliere un file dai file di pagina oppure inserire un percorso o un URL personalizzato.
+Usa il content part **Contenuto est.** per richiamare il contenuto di un file o di un indirizzo web nell'articolo. Puoi scegliere un file dai file di pagina oppure inserire un percorso o un URL personalizzato.
 
 ![Modulo del content part Ext. content](/img/manual/it/ext-content/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 
-1. Apri **Articles** nel menu principale e scegli **Article center**.
+1. Apri **Articoli** nel menu principale e scegli **Amministrazione articoli**.
 2. Espandi il livello e fai clic sul pulsante matita nella riga dell'articolo.
-3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
-4. Compila il modulo e fai clic su **Save & close**.
+3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Aggiungi nuova parte di contenuto**.
+4. Compila il modulo e fai clic su **Salva & chiudi**.
 
 ## Campi {/* #fields */}
 
@@ -28,10 +28,10 @@ Usa il content part **Ext. content** per richiamare il contenuto di un file o di
 
 ## Configurare la sorgente {/* #configure-the-source */}
 
-1. Scegli **File from structure** per usare un file dall'elenco dei file di pagina.
-2. Fai clic sul pulsante di opzione accanto a un file in **Select file**. Il file selezionato viene memorizzato direttamente; il campo **File/URL** non viene usato in questa modalità.
-3. Oppure scegli **Custom path/file or URL** e digita un percorso o un indirizzo web nel campo **File/URL**.
-4. Fai clic su **Save & close**.
+1. Scegli **File dalla struttura** per usare un file dall'elenco dei file di pagina.
+2. Fai clic sul pulsante di opzione accanto a un file in **Seleziona file**. Il file selezionato viene memorizzato direttamente; il campo **File/URL** non viene usato in questa modalità.
+3. Oppure scegli **Percorso/file personalizzato o URL** e digita un percorso o un indirizzo web nel campo **File/URL**.
+4. Fai clic su **Salva & chiudi**.
 
 ## Note {/* #notes */}
 
@@ -72,7 +72,7 @@ Il content part mostra lo stesso file a ogni richiesta della pagina. Usa l'opzio
 :::
 
 :::warning
-In modalità **Custom path/file or URL**, l'indirizzo viene controllato al salvataggio. Un indirizzo malformato o che non usa HTTP o HTTPS viene rifiutato e il campo viene svuotato. Un indirizzo valido che non può essere raggiunto viene conservato.
+In modalità **Percorso/file personalizzato o URL**, l'indirizzo viene controllato al salvataggio. Un indirizzo malformato o che non usa HTTP o HTTPS viene rifiutato e il campo viene svuotato. Un indirizzo valido che non può essere raggiunto viene conservato.
 :::
 
 :::warning

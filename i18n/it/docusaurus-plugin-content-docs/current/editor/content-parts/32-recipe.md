@@ -6,16 +6,16 @@ sidebar_position: 32
 
 # Ricetta
 
-Usa il content part **Recipe** per memorizzare una ricetta con ingredienti, tempi, valori nutrizionali, difficoltà e passaggi di preparazione. Usa le parole chiave e i campi per filtrare o elencare ricette.
+Usa il content part **Ricetta** per memorizzare una ricetta con ingredienti, tempi, valori nutrizionali, difficoltà e passaggi di preparazione. Usa le parole chiave e i campi per filtrare o elencare ricette.
 
 ![Impostazioni Recipe nell'editor degli articoli](/img/manual/it/recipe/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 
-1. Apri **Articles** nel menu principale e scegli **Article center**.
+1. Apri **Articoli** nel menu principale e scegli **Amministrazione articoli**.
 2. Espandi il livello e fai clic sul pulsante matita nella riga dell'articolo.
-3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
-4. Compila il modulo e fai clic su **Save & close**.
+3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Aggiungi nuova parte di contenuto**.
+4. Compila il modulo e fai clic su **Salva & chiudi**.
 
 ## Campi {/* #fields */}
 
@@ -24,8 +24,8 @@ Usa il content part **Recipe** per memorizzare una ricetta con ingredienti, temp
 | Keywords | Parole chiave separate da virgole per categorie e filtri. Riutilizza le parole chiave delle ricette precedenti con il selettore di parole chiave. |
 | Template | Layout della ricetta. |
 | Zutaten (Ingredients) | Righe degli ingredienti. Una riga che inizia con `*` avvia un titolo di gruppo. Un `\|` separa quantità e ingrediente. |
-| Zuber.Zeit (Preparation time) | Tempo di preparazione in minuti, più un testo **Addition** facoltativo. |
-| Nährwert (Nutritional value) | Valore energetico in kJ, più un testo **Addition** facoltativo. |
+| Zuber.Zeit (Preparation time) | Tempo di preparazione in minuti, più un testo **Aggiunta** facoltativo. |
+| Nährwert (Nutritional value) | Valore energetico in kJ, più un testo **Aggiunta** facoltativo. |
 | Schwierigkeit (Difficulty) | Difficoltà da 1 a 5. |
 | Zubereitung (Preparation) | Istruzioni passo per passo nell'editor di testo formattato. |
 

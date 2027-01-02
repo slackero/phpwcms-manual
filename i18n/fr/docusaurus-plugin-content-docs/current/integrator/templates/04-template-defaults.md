@@ -28,12 +28,12 @@ phpwcms construit `$template_default` dans cet ordre ; les fichiers plus tardifs
 1. Votre `conf.template_default.inc.php` (initialisé depuis `dist.conf.template_default.inc.php`). Lorsque ce fichier est absent, phpwcms revient au fichier fourni `dist.conf.template_default.inc.php`.
 2. Les classes et attributs du cœur issus de `$phpwcms['default_template_classes']` et `$phpwcms['default_template_attributes']`, fusionnés avec tout `$template_default['classes']` et `$template_default['attributes']` que vous définissez. `data-gallery` vaut `gallery` par défaut.
 3. Le jeu de modèles actif : `template/sets/<slug>/template_default.php`, puis `template/sets/<slug>/custom/template_default.php` lorsqu'il existe.
-4. Le fichier **Settings** sélectionné dans le modèle de mise en page : `template/inc_settings/template_default/<file>`, avec repli sur le fichier de paramètres du jeu.
-5. Le fichier **Settings** sélectionné sur le niveau de structure, résolu de la même manière.
+4. Le fichier **Paramètres** sélectionné dans le modèle de mise en page : `template/inc_settings/template_default/<file>`, avec repli sur le fichier de paramètres du jeu.
+5. Le fichier **Paramètres** sélectionné sur le niveau de structure, résolu de la même manière.
 
 Sources : `include/inc_front/content.func.inc.php:498-530`, `include/inc_lib/template_sets.inc.php:532-550`.
 
-Les listes déroulantes **Settings** du modèle de mise en page et du niveau de structure ne listent que les fichiers `.php` de `template/inc_settings/template_default/` ; un fichier de remplacement doit utiliser l'extension `.php` pour apparaître là. La valeur stockée est le nom de fichier simple ; phpwcms supprime les barres obliques de la valeur avant de la résoudre. Un fichier introuvable est ignoré silencieusement.
+Les listes déroulantes **Paramètres** du modèle de mise en page et du niveau de structure ne listent que les fichiers `.php` de `template/inc_settings/template_default/` ; un fichier de remplacement doit utiliser l'extension `.php` pour apparaître là. La valeur stockée est le nom de fichier simple ; phpwcms supprime les barres obliques de la valeur avant de la résoudre. Un fichier introuvable est ignoré silencieusement.
 
 :::warning
 Un fichier de remplacement est du PHP simple inclus au moment du rendu. Il peut modifier n'importe quelle clé de `$template_default`, y compris des clés dont un autre modèle dépend. Gardez les fichiers de remplacement concentrés sur les clés dont la mise en page ou le niveau a besoin.
@@ -160,7 +160,7 @@ if (!defined('PHPWCMS_ROOT')) {
 $template_default['body']['class'] = 'theme-dark';
 ```
 
-Saisissez ensuite `theme-dark.php` dans le champ **Settings** du modèle de mise en page. Seules les pages qui utilisent ce modèle reçoivent la classe.
+Saisissez ensuite `theme-dark.php` dans le champ **Paramètres** du modèle de mise en page. Seules les pages qui utilisent ce modèle reçoivent la classe.
 
 Changer la taille d'image par défaut pour chaque page, dans `include/config/conf.template_default.inc.php` (les jeux de modèles ne remplacent pas les valeurs par défaut d'image de `article`) :
 

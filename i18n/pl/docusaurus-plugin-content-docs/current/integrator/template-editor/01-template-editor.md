@@ -11,22 +11,22 @@ Edytor szablonów edytuje szablon layoutu. Szablon layoutu zawiera szkielet HTML
 ![Edytor szablonów w backendzie phpwcms](/img/manual/pl/template-editor/01-editor.webp)
 
 ## Otwarcie edytora szablonów {/* #open-the-template-editor */}
-1. W backendzie otwórz **Design** → **Templates**.
+1. W backendzie otwórz **Wygląd** → **Szablony**.
 2. Lista pokazuje wszystkie szablony layoutu.
-3. Kliknij nazwę szablonu, aby go edytować, lub kliknij **Create new**, aby dodać szablon.
-4. Edytor pokazuje pola wybranego szablonu layoutu w czterech zakładkach: **Layout** (ustawienia podstawowe), **Blocks** (teksty bloków), **HTML head** (znaczniki nagłówka i biblioteka JavaScript) oraz **Tracking & Cookie Consent** (szablony zgody na pliki cookie i brama zgody dla kodów śledzących). Odpowiadające sekcje poniżej są w tej samej kolejności; pola **Tracking** należą do zakładki **Tracking & Cookie Consent** i są opisane obok ustawień zgody na pliki cookie.
+3. Kliknij nazwę szablonu, aby go edytować, lub kliknij **Utwórz nowy/ą**, aby dodać szablon.
+4. Edytor pokazuje pola wybranego szablonu layoutu w czterech zakładkach: **Układ strony** (ustawienia podstawowe), **Bloki** (teksty bloków), **Nagłówek html** (znaczniki nagłówka i biblioteka JavaScript) oraz **Tracking & Cookie Consent** (szablony zgody na pliki cookie i brama zgody dla kodów śledzących). Odpowiadające sekcje poniżej są w tej samej kolejności; pola **Tracking** należą do zakładki **Tracking & Cookie Consent** i są opisane obok ustawień zgody na pliki cookie.
 
 ## Ustawienia podstawowe {/* #base-settings */}
 | Pole | Przeznaczenie |
 | --- | --- |
-| **Name** | Etykieta pokazywana na liście szablonów |
-| **Default** | Używany dla poziomów struktury bez wybranego szablonu |
-| **Layout** | Layout strony używany do składania bloków |
-| **Template set** | Szablony zapasowe i zasoby frameworka z `template/sets/<slug>/` |
-| **Treat as OnePage template** | Łączy wszystkie poziomy struktury jako kotwice `#<alias>` na jednej stronie |
-| **Settings** | Plik z `template/inc_settings/template_default/`, który nadpisuje wartości domyślne szablonów |
-| **CSS file** | Wielokrotny wybór plików z `template/inc_css/`; każdy plik renderuje się jako link arkusza stylów |
-| **FE login url** | Cel przekierowania dla poziomów tylko dla zarejestrowanych; `{SITE}` jest zastępowane adresem URL witryny |
+| **Nazwa** | Etykieta pokazywana na liście szablonów |
+| **Domyślny** | Używany dla poziomów struktury bez wybranego szablonu |
+| **Układ strony** | Layout strony używany do składania bloków |
+| **Zestaw szablonów** | Szablony zapasowe i zasoby frameworka z `template/sets/<slug>/` |
+| **Traktuj jako szablon OnePage** | Łączy wszystkie poziomy struktury jako kotwice `#<alias>` na jednej stronie |
+| **Ustawienia** | Plik z `template/inc_settings/template_default/`, który nadpisuje wartości domyślne szablonów |
+| **Plik css** | Wielokrotny wybór plików z `template/inc_css/`; każdy plik renderuje się jako link arkusza stylów |
+| **FE url logowania** | Cel przekierowania dla poziomów tylko dla zarejestrowanych; `{SITE}` jest zastępowane adresem URL witryny |
 
 Zmiana layoutu strony może zmienić dostępne bloki. Edytor pokazuje ostrzeżenie i prosi o potwierdzenie, gdy istnieją różnice istotne dla bloków.
 
@@ -59,12 +59,12 @@ Teksty bloków akceptują też tagi nawigacji takie jak `{NAV_LIST_UL:…}`, tag
 ## Nagłówek HTML i JavaScript {/* #html-head-and-javascript */}
 | Pole | Przeznaczenie |
 | --- | --- |
-| **HTML head** | Znaczniki emitowane do nagłówka strony zgodnie z zapisem, takie jak tagi meta, linki i skrypty |
-| **JS Library** | Bazowa biblioteka JavaScript dla szablonu |
-| **Always load** | Ładuje bibliotekę bazową na każdej stronie |
-| **Use CDN** | Ładuje bibliotekę JavaScript z CDN, gdy jest dostępna |
-| **Js onload** | Wywołania JavaScript scalane z blokiem DOM-ready |
-| **Load frontend.js (more for historical reasons)** | Zawsze ładuje `template/inc_js/frontend.js` |
+| **Nagłówek html** | Znaczniki emitowane do nagłówka strony zgodnie z zapisem, takie jak tagi meta, linki i skrypty |
+| **Biblioteka JS** | Bazowa biblioteka JavaScript dla szablonu |
+| **Zawsze ładuj** | Ładuje bibliotekę bazową na każdej stronie |
+| **Użyj CDN** | Ładuje bibliotekę JavaScript z CDN, gdy jest dostępna |
+| **Skrypt przy otwarciu** | Wywołania JavaScript scalane z blokiem DOM-ready |
+| **łAduj frontend.js (więcej z przyczyn historycznych)** | Zawsze ładuje `template/inc_js/frontend.js` |
 
 Nieprawidłowa wartość biblioteki powoduje powrót do `jquery-3.8-migrate`.
 
@@ -73,7 +73,7 @@ Edytor oferuje przełączniki włączania i pola ID dla Google Analytics z gtag.
 
 | Usługa | Wymagane wartości |
 | --- | --- |
-| Google Analytics | Przełącznik włączania, **Tracking ID** (starszy symbol zastępczy `UA-XXXXX-Y`), opcjonalne opcje anonimizacji IP i plików cookie |
+| Google Analytics | Przełącznik włączania, **ŚLedzenie ID** (starszy symbol zastępczy `UA-XXXXX-Y`), opcjonalne opcje anonimizacji IP i plików cookie |
 | Google Tag Manager | Przełącznik włączania i ID kontenera |
 | Matomo / Piwik | Przełącznik włączania, adres URL hosta bez protokołu i ID witryny |
 
@@ -91,12 +91,12 @@ Kategorie wersji 3 to General, Necessary, Functional, Analytics, Marketing, Soci
 
 | Opcja | Przeznaczenie |
 | --- | --- |
-| **Deactivate tracking code without consent** | Wstrzymuje skrypty śledzenia do momentu, gdy istnieje plik cookie zgody o skonfigurowanej nazwie i wartości. Renderowanie innych skryptów nie jest dotknięte. |
+| **Dezaktywuj kod śledzący bez zgody** | Wstrzymuje skrypty śledzenia do momentu, gdy istnieje plik cookie zgody o skonfigurowanej nazwie i wartości. Renderowanie innych skryptów nie jest dotknięte. |
 
 ## Zapisywanie, kopiowanie i usuwanie {/* #save-copy-and-delete */}
-1. Kliknij **Save template**, aby zapisać szablon layoutu.
+1. Kliknij **Zapisz szablon**, aby zapisać szablon layoutu.
 2. Edytor aktualizuje pamięć podręczną backendu, więc widoki list i formularze struktury widzą zmianę natychmiast.
-3. Użyj **Copy template**, aby utworzyć nowy szablon z tymi samymi ustawieniami.
+3. Użyj **Skopiuj szablon**, aby utworzyć nowy szablon z tymi samymi ustawieniami.
 4. Usuń szablon layoutu z listy szablonów.
 
 Edytor szablonów scala przy wczytywaniu zapisane wartości z bieżącymi wartościami domyślnymi. Nowe opcje dodane w aktualizacji phpwcms pozostają dostępne dla starych szablonów.

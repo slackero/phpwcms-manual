@@ -6,16 +6,16 @@ sidebar_position: 35
 
 # Schede
 
-Usa il content part **Tabs** per mostrare più sezioni con titolo che cambiano senza ricaricare la pagina, per dettagli di prodotto, istruzioni o domande. Puoi anche raggruppare content part separati in un blocco a schede o a fisarmonica.
+Usa il content part **Schede (tab)** per mostrare più sezioni con titolo che cambiano senza ricaricare la pagina, per dettagli di prodotto, istruzioni o domande. Puoi anche raggruppare content part separati in un blocco a schede o a fisarmonica.
 
 ![Impostazioni del content part Tabs nell'editor degli articoli](/img/manual/it/tabs/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 
-1. Apri **Articles** nel menu principale e scegli **Article center**.
+1. Apri **Articoli** nel menu principale e scegli **Amministrazione articoli**.
 2. Espandi il livello e fai clic sul pulsante matita nella riga dell'articolo.
-3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
-4. Compila il modulo e fai clic su **Save & close**.
+3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Aggiungi nuova parte di contenuto**.
+4. Compila il modulo e fai clic su **Salva & chiudi**.
 
 ## Campi {/* #fields */}
 
@@ -27,7 +27,7 @@ Usa il content part **Tabs** per mostrare più sezioni con titolo che cambiano s
 | Tab | Titolo mostrato sulla scheda o sull'intestazione della fisarmonica. |
 | Headline | Titolo facoltativo sopra il corpo della scheda. |
 | Link | Link facoltativo di approfondimento per la scheda. |
-| Text (multi-line) | Corpo della scheda. L'etichetta è **WYSIWYG HTML** quando **Disable WYSIWYG editor** è selezionato, e **Text (multi-line)** quando l'editor è abilitato. |
+| Text (multi-line) | Corpo della scheda. L'etichetta è **WYSIWYG HTML** quando **Disabilita l’editor WYSIWYG** è selezionato, e **Testo (multi-riga)** quando l'editor è abilitato. |
 | Pulsante occhio | Mostra o nasconde la scheda nel frontend. Una scheda nascosta conserva il proprio contenuto. |
 | Custom fields | Campi aggiuntivi definiti dal template selezionato compaiono per ogni scheda. |
 
@@ -42,7 +42,7 @@ Il pulsante occhio attivo mostra la scheda. Un occhio barrato nasconde la scheda
 :::
 
 :::note
-Aggiungi una **Headline** quando il corpo della scheda necessita di un proprio titolo. Questo titolo è separato dal titolo della scheda.
+Aggiungi una **Titolo** quando il corpo della scheda necessita di un proprio titolo. Questo titolo è separato dal titolo della scheda.
 :::
 
 :::note
@@ -59,15 +59,15 @@ Titoli delle schede e testo personalizzato accettano i tag di lingua `@@...@@`. 
 
 ## Raggruppare i content part con Subsection {/* #group-content-parts-with-subsection */}
 
-Usa l'impostazione **Subsection** nelle impostazioni comuni del content part per combinare più content part in un blocco a schede o a fisarmonica.
+Usa l'impostazione **Sottosezione** nelle impostazioni comuni del content part per combinare più content part in un blocco a schede o a fisarmonica.
 
-1. Imposta **Display** di ogni content part sulla stessa area, di solito **Main column**.
-2. Imposta **Subsection** su **Tabs** o **Group (accordion)**.
-3. Inserisci lo stesso **Number** per tutti i content part che appartengono insieme.
-4. Inserisci un **Subsection title** quando il blocco necessita di un titolo.
+1. Imposta **Visualizzazione** di ogni content part sulla stessa area, di solito **Colonna principale**.
+2. Imposta **Sottosezione** su **Schede (tab)** o **Gruppo (accordion)**.
+3. Inserisci lo stesso **Numero** per tutti i content part che appartengono insieme.
+4. Inserisci un **Titolo sottosezione** quando il blocco necessita di un titolo.
 5. Salva i content part. Compaiono insieme in un blocco nell'ordine dell'articolo.
 
-I content part con valori **Number** diversi formano blocchi a schede o a fisarmonica separati.
+I content part con valori **Numero** diversi formano blocchi a schede o a fisarmonica separati.
 
 ## Vedi anche {/* #see-also */}
 

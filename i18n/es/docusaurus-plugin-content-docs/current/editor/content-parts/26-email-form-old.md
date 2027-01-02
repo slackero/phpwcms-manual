@@ -16,10 +16,10 @@ Esta parte de contenido está obsoleta. Usa [Form](25-form.md) para formularios 
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 
-1. Abre **Articles** en el menú principal y elige **Article center**.
+1. Abre **Artículos** en el menú principal y elige **Centro de artículos**.
 2. Despliega el nivel y haz clic en el botón de lápiz de la fila del artículo.
-3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
-4. Rellena el formulario y haz clic en **Save & close**.
+3. Elige el tipo de contenido en la lista desplegable y haz clic en **Añadir nueva parte de contenido**.
+4. Rellena el formulario y haz clic en **Guardar & cerrar**.
 
 ## Campos {/* #fields */}
 
@@ -28,7 +28,7 @@ Esta parte de contenido está obsoleta. Usa [Form](25-form.md) para formularios 
 | Subject | Línea de asunto del correo. |
 | Recipient | Dirección de destinatario almacenada. El correo se entrega siempre al destinatario global del formulario definido por el administrador. |
 | Button text | Texto del botón de envío. Por defecto es **Send**. |
-| Send as | Formato del correo: **Text** o **HTML**. |
+| Send as | Formato del correo: **Texto** o **HTML**. |
 | Form fields | Definiciones de campo, un campo por línea, con el formato `TYPE\|name\|required\|label\|length,maxheight\|value or options\|width`. |
 
 ## Códigos de campo {/* #field-codes */}

@@ -6,14 +6,14 @@ sidebar_position: 11
 
 # Imágenes especiales
 
-Usa la parte de contenido **Images special** para mostrar una galería donde cada imagen es una entrada con sus propios ajustes. Cada entrada puede tener una imagen de miniatura y una imagen ampliada separadas, un pie de foto, un texto de información, una URL y campos personalizados, de modo que puedes mostrar un archivo como vista previa pequeña y otro archivo como vista ampliada.
+Usa la parte de contenido **Imágenes especial** para mostrar una galería donde cada imagen es una entrada con sus propios ajustes. Cada entrada puede tener una imagen de miniatura y una imagen ampliada separadas, un pie de foto, un texto de información, una URL y campos personalizados, de modo que puedes mostrar un archivo como vista previa pequeña y otro archivo como vista ampliada.
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 
-1. Abre **Articles** en el menú principal y elige **Article center**.
+1. Abre **Artículos** en el menú principal y elige **Centro de artículos**.
 2. Despliega el nivel y haz clic en el botón de lápiz de la fila del artículo.
-3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
-4. Rellena el formulario y haz clic en **Save & close**.
+3. Elige el tipo de contenido en la lista desplegable y haz clic en **Añadir nueva parte de contenido**.
+4. Rellena el formulario y haz clic en **Guardar & cerrar**.
 
 ![Formulario de la parte de contenido Images special con opciones globales y entradas de imagen](/img/manual/es/images-special/01-editor.webp)
 
@@ -21,7 +21,7 @@ Usa la parte de contenido **Images special** para mostrar una galería donde cad
 
 | Campo | Finalidad |
 | --- | --- |
-| Template | Selecciona la plantilla de la galería. La opción **default** usa la plantilla del conjunto de plantillas activo. |
+| Template | Selecciona la plantilla de la galería. La opción **Estándar** usa la plantilla del conjunto de plantillas activo. |
 | Image alignment | Centra las imágenes horizontalmente, verticalmente o en ambos sentidos. La opción solo está disponible cuando el tamaño de miniatura está definido. |
 | Column | Define cuántas imágenes aparecen por fila. |
 | Image space | Define el valor de espaciado que usa la plantilla entre imágenes. |
@@ -32,7 +32,7 @@ Usa la parte de contenido **Images special** para mostrar una galería donde cad
 | Zoom Height | Define la altura de la vista ampliada en píxeles. |
 | Zoom Crop image | Recorta la vista ampliada al tamaño dado en lugar de escalarla proporcionalmente. |
 | Click enlarge | Enlaza cada miniatura a su vista ampliada. |
-| Gallery image | Agrupa las imágenes para la caja de luz. Esta opción también activa **Click enlarge**. |
+| Gallery image | Agrupa las imágenes para la caja de luz. Esta opción también activa **Clic para ampliar**. |
 | Hide caption for thumbnails | No muestra los pies de foto de las miniaturas. |
 | Effect 1 | Activa el primer bloque de efecto opcional de la plantilla. |
 | Effect 2 | Activa el segundo bloque de efecto opcional de la plantilla. |
@@ -57,11 +57,11 @@ Los tres interruptores de efecto solo funcionan cuando la plantilla seleccionada
 :::
 
 :::tip
-Para hacer clicable la imagen, define el destino del enlace en la línea **Caption**. El campo **URL** está disponible para la plantilla como enlace y no envuelve la imagen en sí.
+Para hacer clicable la imagen, define el destino del enlace en la línea **Descripción**. El campo **URL** está disponible para la plantilla como enlace y no envuelve la imagen en sí.
 :::
 
 :::warning
-Una entrada con **Active** desactivado permanece en el backend pero no se muestra en el sitio web.
+Una entrada con **Activo** desactivado permanece en el backend pero no se muestra en el sitio web.
 :::
 
 :::warning

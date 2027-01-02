@@ -16,8 +16,8 @@ Ein Custom Content Part ist eine wiederverwendbare Datenstruktur, die Redakteure
 
 ## Builder öffnen {/* #open-the-builder */}
 1. Öffnen Sie im Backend **Design** → **Custom Content Parts**.
-2. Die Liste zeigt jede konfigurierte Definition mit den Spalten **Status**, **Title**, **Identifier Key**, **Mode**, **Fields** und **Actions**.
-3. Klicken Sie auf **New Custom Content Part**, um eine Definition anzulegen, oder auf die Stift-Schaltfläche in einer Zeile, um eine zu bearbeiten.
+2. Die Liste zeigt jede konfigurierte Definition mit den Spalten **Status**, **Titel**, **Identifier Key**, **Modus**, **Fields** und **Aktionen**.
+3. Klicken Sie auf **Neuer Custom Content Part**, um eine Definition anzulegen, oder auf die Stift-Schaltfläche in einer Zeile, um eine zu bearbeiten.
 
 Die Liste zeigt außerdem Definitionen, die von anderer Stelle stammen und im Backend nicht bearbeitet werden können:
 
@@ -26,7 +26,7 @@ Die Liste zeigt außerdem Definitionen, die von anderer Stelle stammen und im Ba
 | **Preset** | Eine JSON-Datei als Voreinstellung, mitgeliefert oder in den Voreinstellungsordner abgelegt; zur Verwendung gelistet, schreibgeschützt |
 | **Legacy** | Eine über ein Legacy-Konfigurationsarray registrierte Definition; zur Verwendung gelistet, schreibgeschützt |
 
-Schreibgeschützte Einträge zeigen **Read-only (File)** statt Aktionsschaltflächen.
+Schreibgeschützte Einträge zeigen **Schreibgeschützt (Datei)** statt Aktionsschaltflächen.
 
 ## Einstellungen der Definition {/* #definition-settings */}
 ![Bearbeiten der Definition Team Members mit Feldtabelle und Schalter für Starter-Template](/img/manual/de/custom-content-parts/02-edit.webp)
@@ -35,7 +35,7 @@ Schreibgeschützte Einträge zeigen **Read-only (File)** statt Aktionsschaltflä
 | --- | --- |
 | Title / Display Name | Name, der Redakteuren in der Liste der Content-Part-Typen als `Custom CP: <title>` angezeigt wird. Unterstützt Sprach-Tokens nach dem Muster `@@…@@` |
 | Identifier Key / Alias | Schlüssel in Kleinbuchstaben für URLs, Templates und JSON. Erlaubte Zeichen: `a-z`, `0-9`, `-` und `_`. Muss eindeutig sein |
-| Mode | **Repeater (List)** zeigt einen oder mehrere sortierbare Datensätze (Standard); **Single Item** zeigt genau einen Datensatz |
+| Mode | **Repeater (Liste)** zeigt einen oder mehrere sortierbare Datensätze (Standard); **Einzelnes Element** zeigt genau einen Datensatz |
 | Description | Kurze Hinweiszeile, die unter dem Titel in der Admin-Liste **Custom Content Parts** angezeigt wird |
 | Icon | FontAwesome-Klasse, die in der Admin-Liste neben dem Titel angezeigt wird, zum Beispiel `fa-cube` oder `fa-star` |
 | Active | Inaktive Definitionen bleiben in der Liste, werden Redakteuren aber nicht angeboten |
@@ -49,7 +49,7 @@ Bei einem Titel ohne Schlüssel wird der Schlüssel vom Titel abgeleitet. Zwei D
 :::
 
 ## Felddefinitionen {/* #field-definitions */}
-Die Karte **Field Definitions** enthält die Feldtabelle. Klicken Sie auf **Add Field**, um eine Zeile hinzuzufügen, ziehen Sie den Griff, um Zeilen umzusortieren, und klicken Sie auf die Papierkorb-Schaltfläche, um eine zu entfernen. Die Reihenfolge der Zeilen ist die Reihenfolge, die Redakteure sehen.
+Die Karte **Felddefinitionen** enthält die Feldtabelle. Klicken Sie auf **Feld hinzufügen**, um eine Zeile hinzuzufügen, ziehen Sie den Griff, um Zeilen umzusortieren, und klicken Sie auf die Papierkorb-Schaltfläche, um eine zu entfernen. Die Reihenfolge der Zeilen ist die Reihenfolge, die Redakteure sehen.
 
 | Spalte | Zweck |
 | --- | --- |
@@ -79,7 +79,7 @@ Die Karte **Field Definitions** enthält die Feldtabelle. Klicken Sie auf **Add 
 
 Das Formular zeigt nur die Optionswerte und den Standardwert. Importierte JSON-Definitionen können für ein Feld zusätzlich `class`, `attributes`, `wrapper_class` und `label_class` enthalten; `attributes` werden unverändert eingefügt und dürfen nur aus vertrauenswürdiger Konfiguration stammen.
 
-Füllen Sie für **Dropdown** und **Radio** das Feld **Options / Config** mit einer Option pro Zeile im Format `key:Label`. Das Trennzeichen `=` wird ebenfalls akzeptiert, und eine Zeile ohne Trennzeichen verwendet denselben Text als Schlüssel und Bezeichnung. Ein Textwert mit einem Doppelpunkt wird nur am ersten Doppelpunkt getrennt.
+Füllen Sie für **Dropdown** und **Radio** das Feld **Optionen / Konfiguration** mit einer Option pro Zeile im Format `key:Label`. Das Trennzeichen `=` wird ebenfalls akzeptiert, und eine Zeile ohne Trennzeichen verwendet denselben Text als Schlüssel und Bezeichnung. Ein Textwert mit einem Doppelpunkt wird nur am ersten Doppelpunkt getrennt.
 
 `{FIELD_KEY}` rendert den gespeicherten Options-**Schlüssel**, nicht dessen Bezeichnung. Für jede Option füllt der Renderer außerdem ein bedingtes Tag namens `[FIELD_KEY_OPTKEY]…[/FIELD_KEY_OPTKEY]`, wobei `OPTKEY` der Optionsschlüssel in Großbuchstaben ist. Verwenden Sie diese Blöcke, um Bezeichnungen oder Markup pro Auswahl auszugeben:
 
@@ -114,8 +114,8 @@ Die Ordnervariante hat Vorrang, wenn sowohl `default.tmpl` als auch eine flache 
 
 ### Starter-Template erstellen {/* #create-a-starter-template */}
 1. Speichern Sie die Definition, damit der Schlüssel existiert.
-2. Lassen Sie im Bearbeitungsformular den Schalter **Automatically create starter template file** eingeschaltet, um das Boilerplate beim Speichern zu schreiben. Existiert die Datei bereits, heißt der Schalter **Overwrite template file** und ist standardmäßig ausgeschaltet.
-3. Alternativ kopieren Sie das Textfeld **Starter Template Boilerplate** mit **Copy to Clipboard** und speichern es manuell unter dem oben angegebenen Pfad.
+2. Lassen Sie im Bearbeitungsformular den Schalter **Automatisch Vorlagendatei anlegen:** eingeschaltet, um das Boilerplate beim Speichern zu schreiben. Existiert die Datei bereits, heißt der Schalter **Vorlagendatei überschreiben:** und ist standardmäßig ausgeschaltet.
+3. Alternativ kopieren Sie das Textfeld **Template-Vorlage** mit **In Zwischenablage kopieren** und speichern es manuell unter dem oben angegebenen Pfad.
 
 Das Formular zeigt eine grüne Kennzeichnung mit dem Pfad an, sobald die Template-Datei existiert.
 
@@ -136,7 +136,7 @@ Das generierte Boilerplate zeigt die Tags, die der Renderer unterstützt. Jedes 
 | `{ANCHOR}`, `{ID}` | Anchor-Schalter und ID des Content Parts |
 | `{CPT_KEY}`, `{CPT_TITLE}`, `{CPT_DESC}` | Schlüssel, Titel und Beschreibung der Definition des Content Parts |
 
-Im Modus **Repeater (List)** verwendet das Template außerdem Datensatzabschnitte:
+Im Modus **Repeater (Liste)** verwendet das Template außerdem Datensatzabschnitte:
 
 | Abschnitt | Umschließt |
 | --- | --- |
@@ -167,8 +167,8 @@ Benutzerdefinierte Templates in `template/inc_cntpart/custom/` sind Installation
 :::
 
 ## Import und Export {/* #import-and-export */}
-- **Export JSON** in einer Listenzeile lädt die Definition als `custom_cpt_<key>.json` herunter.
-- **Import JSON** auf der Listenseite akzeptiert eine hochgeladene Datei oder eingefügtes JSON. Der Import erstellt eine neue Definition und ignoriert die gespeicherte ID; eine Definition mit demselben Schlüssel wird nicht überschrieben.
+- **JSON exportieren** in einer Listenzeile lädt die Definition als `custom_cpt_<key>.json` herunter.
+- **JSON importieren** auf der Listenseite akzeptiert eine hochgeladene Datei oder eingefügtes JSON. Der Import erstellt eine neue Definition und ignoriert die gespeicherte ID; eine Definition mit demselben Schlüssel wird nicht überschrieben.
 - Ungültiges JSON wird mit einer Meldung abgelehnt und nichts gespeichert.
 
 Verwenden Sie Export und Import, um eine Definition zwischen Installationen zu übertragen. Liefern Sie die Template-Datei mit und prüfen Sie Feldschlüssel und Optionen in der importierten Kopie.

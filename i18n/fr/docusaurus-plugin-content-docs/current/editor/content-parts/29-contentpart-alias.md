@@ -6,15 +6,15 @@ sidebar_position: 29
 
 # Alias de partie de contenu
 
-Utilisez la partie de contenu **Contentpart alias** pour afficher une partie de contenu existante sur un autre article. Elle utilise le même contenu, les modifications de la partie de contenu d'origine apparaissent donc partout où l'alias est utilisé.
+Utilisez la partie de contenu **Alias de la partie de contenu** pour afficher une partie de contenu existante sur un autre article. Elle utilise le même contenu, les modifications de la partie de contenu d'origine apparaissent donc partout où l'alias est utilisé.
 
 ![Paramètres de Contentpart alias dans l'éditeur d'article](/img/manual/fr/contentpart-alias/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
-1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.
+1. Ouvrez **Articles** dans le menu principal et choisissez **Centre d’articles**.
 2. Développez le niveau et cliquez sur le bouton crayon de la ligne de l'article.
-3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
-4. Remplissez le formulaire et cliquez sur **Save & close**.
+3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Ajouter un nouvel élément de contenu**.
+4. Remplissez le formulaire et cliquez sur **Enregistrer & fermer**.
 
 ## Champs {/* #fields */}
 | Champ | Rôle |
@@ -32,7 +32,7 @@ Chaque case de reprise suit la même règle :
 - Coché : la partie de contenu d'origine conserve sa propre valeur.
 - Décoché : la valeur de cette partie de contenu alias s'applique.
 
-Pour **Visibility of contentpart alias**, la case cochée ajoute une condition : la partie de contenu d'origine doit être visible, sinon l'alias n'affiche rien.
+Pour **Visibilité de l’alias de contenu**, la case cochée ajoute une condition : la partie de contenu d'origine doit être visible, sinon l'alias n'affiche rien.
 
 ## Remarques {/* #notes */}
 :::note
@@ -40,7 +40,7 @@ La partie de contenu alias ne crée aucun contenu propre. Modifiez la partie de 
 :::
 
 :::note
-Lorsque l'alias a une cible valide, un bouton de modification à côté de **Alias ID** ouvre la partie de contenu d'origine.
+Lorsque l'alias a une cible valide, un bouton de modification à côté de **ID alias** ouvre la partie de contenu d'origine.
 :::
 
 :::note

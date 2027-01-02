@@ -11,10 +11,10 @@ Verwenden Sie den Content Part **Poll**, um eine Einfachauswahl-Abstimmung hinzu
 ![Umfrageeinstellungen im Artikelersteller](/img/manual/de/poll/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
-1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.
+1. Öffnen Sie **Artikelverwaltung** im Hauptmenü und wählen Sie **Artikelübersicht**.
 2. Klappen Sie die Ebene auf und klicken Sie auf die Stift-Schaltfläche in der Artikelzeile.
-3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
-4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
+3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Neuen Inhaltsabschnitt hinzufügen**.
+4. Füllen Sie das Formular aus und klicken Sie auf **Sichern**.
 
 ## Felder {/* #fields */}
 | Feld | Zweck |
@@ -23,7 +23,7 @@ Verwenden Sie den Content Part **Poll**, um eine Einfachauswahl-Abstimmung hinzu
 | Button text | Text auf der Abstimm-Schaltfläche. |
 | Choices | Antwortmöglichkeiten, eine pro Zeile. Jede Zeile ist mit dem Bild an derselben Position gepaart. |
 | Image | Optionales Bild für jede Wahl. Wählen Sie Bilder aus dem Dateizentrum und verwenden Sie die Pfeilschaltflächen, um die Reihenfolge festzulegen. |
-| Size | **Max. width** und **Max. height** begrenzen die Wahlbilder in Pixeln. **Click enlarge** legt die Vergrößerungsoption für ausgewählte Bilder fest. |
+| Size | **Max. Breite** und **Max. Höhe** begrenzen die Wahlbilder in Pixeln. **Klick vergrößern** legt die Vergrößerungsoption für ausgewählte Bilder fest. |
 
 ### Beispielmöglichkeiten {/* #example-choices */}
 ```text
@@ -50,7 +50,7 @@ Das Ergebnis zeigt jede Wahl, ihr Bild, einen Prozentsatz und einen Balken.
 :::
 
 :::note
-**Max. width** begrenzt die Wahlbilder. Lassen Sie **Max. height** auf 0, um die Bildproportionen zu erhalten.
+**Max. Breite** begrenzt die Wahlbilder. Lassen Sie **Max. Höhe** auf 0, um die Bildproportionen zu erhalten.
 :::
 
 :::note
@@ -58,7 +58,7 @@ Abstimmungsformular und Ergebnis verwenden dieselben Bildgrößenbeschränkungen
 :::
 
 :::note
-**Click enlarge** wird mit den Bildern gespeichert, ändert aber in dieser Version die Umfragebilder nicht.
+**Klick vergrößern** wird mit den Bildern gespeichert, ändert aber in dieser Version die Umfragebilder nicht.
 :::
 
 :::note

@@ -56,7 +56,7 @@ Wskazówki migracji w repozytorium obejmują aktualizację bazy danych i plików
 | `enable_deprecated = true` do przywracania funkcji | Nie włączaj; migruj na bieżące tagi |
 
 ## Moduły i dodatki {/* #modules-and-add-ons */}
-Moduły społeczności i dodatki z wiki z ery 1.x nie są zgodne z 2.x. Dostarczone moduły — sklep, kalendarz, newsletter, reklamy, książka adresowa, słownik, dziennik SEO, statystyki i import kanałów — są konfigurowane w backendzie w sekcji **Modules**; zobacz [Moduły administratora](../administrator/modules/index.md).
+Moduły społeczności i dodatki z wiki z ery 1.x nie są zgodne z 2.x. Dostarczone moduły — sklep, kalendarz, newsletter, reklamy, książka adresowa, słownik, dziennik SEO, statystyki i import kanałów — są konfigurowane w backendzie w sekcji **Moduły**; zobacz [Moduły administratora](../administrator/modules/index.md).
 
 ## Przykłady skryptów frontendu {/* #frontend-script-examples */}
 Stare fragmenty z wiki i forum, które wrzucały plik do `include/inc_script/frontend_init/` lub `frontend_render/`, nadal opisują właściwy pomysł. W 2.x:

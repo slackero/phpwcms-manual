@@ -6,9 +6,9 @@ sidebar_position: 1
 
 # Panel de administración
 
-El panel de administración es el área de administración del backend de phpwcms. Está dividido en menús. El menú **Admin** contiene las páginas de administración de usuarios y contenido. El menú **Design** contiene las páginas de layout de página y plantillas. El menú **System** contiene las acciones de mantenimiento y el editor de configuración.
+El panel de administración es el área de administración del backend de phpwcms. Está dividido en menús. El menú **Administración** contiene las páginas de administración de usuarios y contenido. El menú **Diseño** contiene las páginas de layout de página y plantillas. El menú **Sistema** contiene las acciones de mantenimiento y el editor de configuración.
 
-Cada entrada del menú aparece solo cuando tu cuenta tiene el permiso correspondiente. El menú **System** solo es visible para superadministradores.
+Cada entrada del menú aparece solo cuando tu cuenta tiene el permiso correspondiente. El menú **Sistema** solo es visible para superadministradores.
 
 ![La página Configuration en System con grupos de ajustes y parámetros faltantes](/img/manual/es/admin-panel/01-configuration.webp)
 
@@ -23,10 +23,10 @@ Cada entrada del menú aparece solo cuando tu cuenta tiene el permiso correspond
 | Alias | Reconstruir alias de estructura y de artículos. |
 | Link & Redirect | Gestionar entradas de enlaces y redirecciones, y redirecciones 404. |
 
-El menú **Design** ofrece Page layout, Templates, Template Translations y Custom Content Parts.
+El menú **Diseño** ofrece Page layout, Templates, Template Translations y Custom Content Parts.
 
 ## Menú System {/* #system-menu */}
-El menú **System** contiene estas entradas:
+El menú **Sistema** contiene estas entradas:
 
 | Entrada | Acción |
 | --- | --- |
@@ -37,25 +37,25 @@ El menú **System** contiene estas entradas:
 | Configuration | Compara la configuración con el valor predeterminado incluido y edita los valores. |
 | phpinfo() | Muestra la versión de PHP, las extensiones cargadas y los valores del entorno en modo de solo lectura. |
 
-Usa **Repair safe findings** en la página Security Check para crear los directorios privados y los archivos deny que falten. Nunca elimina ni mueve datos de usuario.
+Usa **Reparar los hallazgos seguros** en la página Security Check para crear los directorios privados y los archivos deny que falten. Nunca elimina ni mueve datos de usuario.
 
 ## Configuración {/* #configuration */}
-**System → Configuration** muestra la configuración actual junto al valor predeterminado incluido. La página informa de los cambios antes de escribirlos, comprueba la sintaxis y guarda una copia de seguridad de cada escritura.
+**Sistema → Configuración** muestra la configuración actual junto al valor predeterminado incluido. La página informa de los cambios antes de escribirlos, comprueba la sintaxis y guarda una copia de seguridad de cada escritura.
 
 ### Editar un valor {/* #edit-a-value */}
-1. Abre **System → Configuration**.
+1. Abre **Sistema → Configuración**.
 2. Despliega el grupo de ajustes que contiene el valor.
 3. Cambia el campo o alterna el interruptor.
-4. Haz clic en **Save values**.
+4. Haz clic en **Guardar valores**.
 
 La página rechaza el guardado cuando otra persona ha cambiado la configuración desde que la abriste. Recarga la página, vuelve a comprobar la comparación y envía otra vez.
 
 ### Comparación de ajustes {/* #settings-comparison */}
 | Sección | Acción |
 | --- | --- |
-| Missing parameters | Enumera los ajustes presentes en la configuración predeterminada pero no en la tuya. Haz clic en **Add to conf.inc.php** para insertarlos. |
-| No longer in the default file | Enumera los ajustes presentes solo en tu configuración. Selecciona entradas y haz clic en **Remove selected**. |
-| Values | Muestra todos los ajustes editables en grupos plegables. Haz clic en **Save values** para escribir los cambios. |
+| Missing parameters | Enumera los ajustes presentes en la configuración predeterminada pero no en la tuya. Haz clic en **Añadir a conf.inc.php** para insertarlos. |
+| No longer in the default file | Enumera los ajustes presentes solo en tu configuración. Selecciona entradas y haz clic en **Eliminar seleccionados**. |
+| Values | Muestra todos los ajustes editables en grupos plegables. Haz clic en **Guardar valores** para escribir los cambios. |
 
 ### Grupos de ajustes {/* #setting-groups */}
 | Grupo | Ajustes típicos |
@@ -85,9 +85,9 @@ La página rechaza el guardado cuando otra persona ha cambiado la configuración
 
 :::note
 - Los campos secretos están vacíos al cargar la página. Deja un campo secreto en blanco para conservar el valor almacenado.
-- Selecciona **Remove license** y guarda para eliminar la clave de licencia whitelabel almacenada.
-- La sección **Send Test Email** envía un mensaje de prueba mediante los ajustes de correo guardados. Se aplica una breve espera entre envíos de prueba.
-- **Flush image cache** y **Remove delete files** piden confirmación antes de ejecutarse.
+- Selecciona **Eliminar licencia** y guarda para eliminar la clave de licencia whitelabel almacenada.
+- La sección **Enviar correo de prueba** envía un mensaje de prueba mediante los ajustes de correo guardados. Se aplica una breve espera entre envíos de prueba.
+- **Vaciar caché de imágenes** y **Mover archivos marcados para eliminar** piden confirmación antes de ejecutarse.
 :::
 
 :::tip

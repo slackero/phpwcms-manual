@@ -6,15 +6,15 @@ sidebar_position: 4
 
 # Préférences de la boutique
 
-L'onglet **Preferences** contient tous les paramètres partagés du module Shop/Products : devise, taux de TVA, adresses e-mail, paliers de livraison, suppléments, remises, méthodes de paiement, conditions et accès API. Ouvrez **Modules** > **Shop/Products** et choisissez l'onglet **Preferences**.
+L'onglet **Préférences** contient tous les paramètres partagés du module Shop/Products : devise, taux de TVA, adresses e-mail, paliers de livraison, suppléments, remises, méthodes de paiement, conditions et accès API. Ouvrez **Modules** > **Boutique/Produits** et choisissez l'onglet **Préférences**.
 
 ![Onglet Preferences avec les paramètres de devise, TVA, livraison, remises, méthodes de paiement et conditions](/img/manual/fr/shop-options/01-preferences.webp)
 
 ## Modifier les préférences {/* #edit-preferences */}
-1. Ouvrez **Modules** > **Shop/Products** et choisissez **Preferences**.
+1. Ouvrez **Modules** > **Boutique/Produits** et choisissez **Préférences**.
 2. Modifiez les paramètres dont vous avez besoin.
-3. Cliquez sur **Save & close**. Le bouton devient actif après la première modification.
-4. Cliquez sur **Reset button** pour abandonner les modifications non enregistrées.
+3. Cliquez sur **Enregistrer & fermer**. Le bouton devient actif après la première modification.
+4. Cliquez sur **Bouton reset** pour abandonner les modifications non enregistrées.
 
 ## Champs {/* #fields */}
 | Champ | Rôle |
@@ -28,31 +28,31 @@ L'onglet **Preferences** contient tous les paramètres partagés du module Shop/
 | Shop target | ID de page ou URL de la page de démarrage de la boutique pour les liens de catégorie et de produit. |
 | Cart target | ID de page ou URL de la page du panier. |
 | Shipping | Mode de livraison et paliers de frais. Voir **Shipping modes** ci-dessous. |
-| Self pickup | Autorise le retrait sur place lors du paiement. Activez **free shipping** pour supprimer les frais de livraison des commandes de retrait. |
+| Self pickup | Autorise le retrait sur place lors du paiement. Activez **Livraison gratuite** pour supprimer les frais de livraison des commandes de retrait. |
 | Starting address | Adresse de base pour la livraison à la distance. |
 | Low order | Ajoute un supplément aux commandes inférieures au montant net donné. Définissez le seuil, le supplément et la TVA. |
-| Inventory | **do NOT reduce inventory on order** arrête la soustraction du stock après une commande. |
-| Discount | Jusqu'à trois paliers, chacun avec pourcentage, montant net minimum et **free shipping**. Le palier correspondant le plus élevé s'applique. |
+| Inventory | **Ne PAS diminuer le stock lors de la commande** arrête la soustraction du stock après une commande. |
+| Discount | Jusqu'à trois paliers, chacun avec pourcentage, montant net minimum et **Livraison gratuite**. Le palier correspondant le plus élevé s'applique. |
 | Payment method | Active les méthodes de paiement lors du paiement. Voir **Payment methods** ci-dessous. |
-| Terms & conditions | Texte des conditions pour le paiement. Choisissez **TEXT** ou **HTML** comme format. |
-| API | **enable access** active l'API de commandes JSON. L'**API key** protège les requêtes. |
+| Terms & conditions | Texte des conditions pour le paiement. Choisissez **Texte brut** ou **HTML** comme format. |
+| API | **Autoriser l'accès** active l'API de commandes JSON. L'**Clé d’API** protège les requêtes. |
 
 ## Modes de livraison {/* #shipping-modes */}
 Choisissez un bouton radio. Chaque mode comporte cinq lignes de palier :
 
 - **Weight, max.** définit les frais selon le poids du panier en kilogrammes.
 - **Price, Net** définit les frais selon le sous-total de la commande.
-- **Distance (km)** définit les frais selon la distance entre l'**Starting address** et l'adresse de livraison. Saisissez un titre par palier. Ce mode nécessite une connexion Internet pour rechercher les adresses.
+- **Distance (km)** définit les frais selon la distance entre l'**Adresse d'origine** et l'adresse de livraison. Saisissez un titre par palier. Ce mode nécessite une connexion Internet pour rechercher les adresses.
 
 ## Méthodes de paiement {/* #payment-methods */}
 Activez les méthodes proposées lors du paiement :
 
-- **Advance payment**
-- **Cash on delivery**
-- **On account**
-- **Cash**
+- **Paiement d'avance**
+- **Paiement à la livraison**
+- **Facture**
+- **Comptant**
 
-Le formulaire liste aussi **PayPal** et **Credit card** avec **PayPal email** et les marques de cartes prises en charge. Le module stocke ces choix et enregistre la sélection dans la commande, mais il n'a pas de passerelle de paiement. Aucun paiement par carte ou PayPal n'est débité.
+Le formulaire liste aussi **PayPal** et **Carte de crédit** avec **E-mail PayPal** et les marques de cartes prises en charge. Le module stocke ces choix et enregistre la sélection dans la commande, mais il n'a pas de passerelle de paiement. Aucun paiement par carte ou PayPal n'est débité.
 
 ## Options de produit {/* #product-options */}
 Saisissez les options dans la zone de texte de l'option 1 ou de l'option 2 du formulaire de produit. Chaque zone de texte contient une option par ligne :
@@ -81,17 +81,17 @@ Dans la partie de contenu **Plug-in**, choisissez le module de boutique et rempl
 | Paramètre | Rôle |
 | --- | --- |
 | Shop template | Fichier de modèle pour la sortie de la boutique. Laissez vide pour le modèle par défaut. |
-| Shop action | **Category list**, **Single category**, **Product list**, **Cart / order** ou **Small cart**. |
+| Shop action | **Liste des catégories**, **Catégorie unique**, **Liste des produits**, **Panier / commande** ou **Petit panier**. |
 | Action settings | Options pour l'action sélectionnée. |
-| Configuration | **Custom INI overrides** pour le modèle choisi. |
+| Configuration | **Surcharges INI personnalisées** pour le modèle choisi. |
 
-Le panneau **Action settings** change avec l'action sélectionnée :
+Le panneau **Options de l’action** change avec l'action sélectionnée :
 
-- Actions de catégorie : **All products label**, position, **Show product count**, **List products under category** et **Sort products by**.
-- **Single category** ajoute **Category ID** pour la racine du menu.
-- **Product list** ajoute **Thumbnail size**, **Crop thumbnail** et **Thumbnail lightbox**.
-- **Cart / order** ajoute **Order number format**, par exemple `EN%05s` ou `RANDOM`.
-- **Small cart** ajoute **Custom Cart URL**.
+- Actions de catégorie : **Libellé « Tous les produits »**, position, **Afficher le nombre de produits**, **Lister les produits sous la catégorie** et **Trier les produits par**.
+- **Catégorie unique** ajoute **ID de catégorie** pour la racine du menu.
+- **Liste des produits** ajoute **Taille de vignette**, **Recadrer** et **Lightbox de la vignette**.
+- **Panier / commande** ajoute **Format du numéro de commande**, par exemple `EN%05s` ou `RANDOM`.
+- **Petit panier** ajoute **URL personnalisée du panier**.
 
 ## Étapes suivantes {/* #next-steps */}
 - Lire la présentation du module : [Boutique/Produits](01-shop.md).

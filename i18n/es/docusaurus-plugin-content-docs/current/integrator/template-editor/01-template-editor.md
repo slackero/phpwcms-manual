@@ -12,23 +12,23 @@ El editor de plantillas edita una plantilla de layout. Una plantilla de layout c
 
 ## Abrir el editor de plantillas {/* #open-the-template-editor */}
 
-1. En el backend, abre **Design** → **Templates**.
+1. En el backend, abre **Diseño** → **Plantillas**.
 2. La lista muestra todas las plantillas de layout.
-3. Haz clic en el nombre de una plantilla para editarla, o en **Create new** para añadir una plantilla.
-4. El editor muestra los campos de la plantilla de layout seleccionada en cuatro pestañas: **Layout** (ajustes básicos), **Blocks** (textos de bloque), **HTML head** (marcado de cabecera y biblioteca de JavaScript) y **Tracking & Cookie Consent** (plantillas de consentimiento de cookies y la puerta de consentimiento para códigos de seguimiento). Las secciones correspondientes de abajo siguen ese orden; los campos **Tracking** pertenecen a la pestaña **Tracking & Cookie Consent** y se documentan junto a los ajustes de consentimiento de cookies.
+3. Haz clic en el nombre de una plantilla para editarla, o en **Crear una nueva** para añadir una plantilla.
+4. El editor muestra los campos de la plantilla de layout seleccionada en cuatro pestañas: **Composición** (ajustes básicos), **Bloques** (textos de bloque), **Cabecera HTML** (marcado de cabecera y biblioteca de JavaScript) y **Tracking & Cookie Consent** (plantillas de consentimiento de cookies y la puerta de consentimiento para códigos de seguimiento). Las secciones correspondientes de abajo siguen ese orden; los campos **Tracking** pertenecen a la pestaña **Tracking & Cookie Consent** y se documentan junto a los ajustes de consentimiento de cookies.
 
 ## Ajustes básicos {/* #base-settings */}
 
 | Campo | Finalidad |
 | --- | --- |
-| **Name** | Etiqueta mostrada en la lista de plantillas |
-| **Default** | Se usa para niveles de estructura sin una plantilla seleccionada |
-| **Layout** | Layout de página usado para ensamblar los bloques |
-| **Template set** | Plantillas alternativas y recursos de framework de `template/sets/<slug>/` |
-| **Treat as OnePage template** | Enlaza todos los niveles de estructura como anclas `#<alias>` en una página |
-| **Settings** | Archivo de `template/inc_settings/template_default/` que sobrescribe los valores predeterminados de plantilla |
-| **CSS file** | Selección múltiple de archivos de `template/inc_css/`; cada archivo se renderiza como un enlace de hoja de estilos |
-| **FE login url** | Destino de redirección para niveles solo registrados; `{SITE}` se sustituye por la URL del sitio |
+| **Nombre** | Etiqueta mostrada en la lista de plantillas |
+| **Estándar** | Se usa para niveles de estructura sin una plantilla seleccionada |
+| **Composición** | Layout de página usado para ensamblar los bloques |
+| **Conjunto de plantillas** | Plantillas alternativas y recursos de framework de `template/sets/<slug>/` |
+| **Tratar como plantilla de OnePage** | Enlaza todos los niveles de estructura como anclas `#<alias>` en una página |
+| **Configuración** | Archivo de `template/inc_settings/template_default/` que sobrescribe los valores predeterminados de plantilla |
+| **Archivo css** | Selección múltiple de archivos de `template/inc_css/`; cada archivo se renderiza como un enlace de hoja de estilos |
+| **URL de inicio de sesión FE** | Destino de redirección para niveles solo registrados; `{SITE}` se sustituye por la URL del sitio |
 
 Cambiar el layout de página puede cambiar los bloques disponibles. El editor muestra un aviso y pide confirmación cuando existen diferencias relevantes para los bloques.
 
@@ -64,12 +64,12 @@ Los textos de bloque también aceptan etiquetas de navegación como `{NAV_LIST_U
 
 | Campo | Finalidad |
 | --- | --- |
-| **HTML head** | Marcado emitido en la cabecera de la página tal como se escribe, como metaetiquetas, enlaces y scripts |
-| **JS Library** | Biblioteca base de JavaScript para la plantilla |
-| **Always load** | Carga la biblioteca base en cada página |
-| **Use CDN** | Carga la biblioteca de JavaScript desde un CDN cuando está disponible |
+| **Cabecera HTML** | Marcado emitido en la cabecera de la página tal como se escribe, como metaetiquetas, enlaces y scripts |
+| **Biblioteca JS** | Biblioteca base de JavaScript para la plantilla |
+| **Cargar siempre** | Carga la biblioteca base en cada página |
+| **Utilizar CDN** | Carga la biblioteca de JavaScript desde un CDN cuando está disponible |
 | **Js onload** | Llamadas de JavaScript combinadas en el bloque DOM-ready |
-| **Load frontend.js (more for historical reasons)** | Carga siempre `template/inc_js/frontend.js` |
+| **Cargar frontend.js (más por razones históricas)** | Carga siempre `template/inc_js/frontend.js` |
 
 Un valor de biblioteca no válido vuelve a `jquery-3.8-migrate`.
 
@@ -79,7 +79,7 @@ El editor ofrece interruptores de habilitación y campos de ID para Google Analy
 
 | Servicio | Valores necesarios |
 | --- | --- |
-| Google Analytics | Interruptor de habilitación, **Tracking ID** (marcador de posición heredado `UA-XXXXX-Y`), opciones opcionales de anonimizar IP y cookies |
+| Google Analytics | Interruptor de habilitación, **ID de seguimiento** (marcador de posición heredado `UA-XXXXX-Y`), opciones opcionales de anonimizar IP y cookies |
 | Google Tag Manager | Interruptor de habilitación e ID de contenedor |
 | Matomo / Piwik | Interruptor de habilitación, URL del host sin esquema e ID de sitio |
 
@@ -98,13 +98,13 @@ Las categorías de la versión 3 son General, Necessary, Functional, Analytics, 
 
 | Opción | Finalidad |
 | --- | --- |
-| **Deactivate tracking code without consent** | Suprime los scripts de seguimiento hasta que exista la cookie de consentimiento con el nombre y valor configurados. El renderizado de otros scripts no se ve afectado. |
+| **Desactivar el código de seguimiento sin consentimiento** | Suprime los scripts de seguimiento hasta que exista la cookie de consentimiento con el nombre y valor configurados. El renderizado de otros scripts no se ve afectado. |
 
 ## Guardar, copiar y eliminar {/* #save-copy-and-delete */}
 
-1. Haz clic en **Save template** para almacenar la plantilla de layout.
+1. Haz clic en **Guardar plantilla** para almacenar la plantilla de layout.
 2. El editor actualiza la caché del backend, así que las vistas de lista y los formularios de estructura ven el cambio de inmediato.
-3. Usa **Copy template** para crear una plantilla nueva con los mismos ajustes.
+3. Usa **Copiar plantilla** para crear una plantilla nueva con los mismos ajustes.
 4. Elimina una plantilla de layout desde la lista de plantillas.
 
 El editor de plantillas combina los valores almacenados con los valores predeterminados actuales al cargar. Las opciones nuevas añadidas en una actualización de phpwcms siguen disponibles para plantillas antiguas.

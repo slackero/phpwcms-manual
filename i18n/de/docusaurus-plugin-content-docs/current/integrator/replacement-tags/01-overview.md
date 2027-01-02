@@ -12,7 +12,7 @@ Replacement Tags sind `{NAME}`- oder `{NAME:parameter}`-Marker, die phpwcms in g
 Alles, was der Renderer erzeugt, landet in einem zusammengesetzten Seitenstring, und der Replacement-Durchlauf arbeitet über diesen String. Tags wirken daher überall dort, wo Sie Template-Text schreiben können:
 
 - **Layout-Templates** — das Seitengerüst, das im Admin-Bereich verwaltet wird.
-- **Content-Part-Templates** — Templates im aktiven Template-Set, eigene Templates und die mitgelieferten Standardwerte.
+- **Inhaltsabschnitt-Vorlagen** — Templates im aktiven Template-Set, eigene Templates und die mitgelieferten Standardwerte.
 - **Admin-Header- und Footer-Code eines Templates** — die Blockfelder `HEADER` und `FOOTER`, die im Template-Datensatz gespeichert sind.
 - **Eigene Blöcke** — zusätzliche Blöcke, die ein Layout-Template definiert.
 - **Felder von Strukturebenen und Artikeln** — zum Beispiel Schlüsselwörter der Ebene oder ein eigener kanonischer Wert.

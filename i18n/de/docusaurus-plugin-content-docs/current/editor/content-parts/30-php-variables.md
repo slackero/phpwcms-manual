@@ -6,15 +6,15 @@ sidebar_position: 30
 
 # PHP-Variablen
 
-Verwenden Sie den Content Part **PHP variables**, um benutzerdefinierte Werte für die Seite zu speichern. Er zeigt nichts auf der Seite an; Website-Skripte und Replacement Tags lesen die Werte, sodass Sie Optionen für jeden Artikel festlegen können, ohne Code zu ändern.
+Verwenden Sie den Content Part **PHP Variablen**, um benutzerdefinierte Werte für die Seite zu speichern. Er zeigt nichts auf der Seite an; Website-Skripte und Replacement Tags lesen die Werte, sodass Sie Optionen für jeden Artikel festlegen können, ohne Code zu ändern.
 
 ![PHP-Variablen-Block im Artikelersteller](/img/manual/de/php-variables/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
-1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.
+1. Öffnen Sie **Artikelverwaltung** im Hauptmenü und wählen Sie **Artikelübersicht**.
 2. Klappen Sie die Ebene auf und klicken Sie auf die Stift-Schaltfläche in der Artikelzeile.
-3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
-4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
+3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Neuen Inhaltsabschnitt hinzufügen**.
+4. Füllen Sie das Formular aus und klicken Sie auf **Sichern**.
 
 ## Felder {/* #fields */}
 | Feld | Zweck |

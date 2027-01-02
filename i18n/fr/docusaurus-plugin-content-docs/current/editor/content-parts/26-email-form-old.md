@@ -15,10 +15,10 @@ Cette partie de contenu est obsolète. Utilisez [Formulaire](25-form.md) pour le
 ![Formulaire de la partie de contenu Email form generator (old)](/img/manual/fr/email-form-old/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
-1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.
+1. Ouvrez **Articles** dans le menu principal et choisissez **Centre d’articles**.
 2. Développez le niveau et cliquez sur le bouton crayon de la ligne de l'article.
-3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
-4. Remplissez le formulaire et cliquez sur **Save & close**.
+3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Ajouter un nouvel élément de contenu**.
+4. Remplissez le formulaire et cliquez sur **Enregistrer & fermer**.
 
 ## Champs {/* #fields */}
 | Champ | Rôle |
@@ -26,7 +26,7 @@ Cette partie de contenu est obsolète. Utilisez [Formulaire](25-form.md) pour le
 | Subject | Ligne d'objet de l'e-mail. |
 | Recipient | Adresse du destinataire stockée. L'e-mail est toujours envoyé au destinataire global du formulaire défini par l'administrateur. |
 | Button text | Texte du bouton de soumission. Par défaut **Send**. |
-| Send as | Format de l'e-mail : **Text** ou **HTML**. |
+| Send as | Format de l'e-mail : **Texte brut** ou **HTML**. |
 | Form fields | Définitions des champs, un champ par ligne, au format `TYPE\|name\|required\|label\|length,maxheight\|value or options\|width`. |
 
 ## Codes de champ {/* #field-codes */}

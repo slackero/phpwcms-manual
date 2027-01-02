@@ -6,22 +6,22 @@ sidebar_position: 27
 
 # Newsletter
 
-Użyj części treści **Newsletter**, aby dodać formularz zapisu. Odwiedzający wpisuje adres e-mail i opcjonalne imię, wybiera jedną lub więcej list i potwierdza zapis przez e-mail weryfikacyjny; moduł newslettera używa potwierdzonych adresów do wysyłki.
+Użyj części treści **Nowości**, aby dodać formularz zapisu. Odwiedzający wpisuje adres e-mail i opcjonalne imię, wybiera jedną lub więcej list i potwierdza zapis przez e-mail weryfikacyjny; moduł newslettera używa potwierdzonych adresów do wysyłki.
 
 ![Ustawienia formularza zapisu do newslettera w edytorze artykułu](/img/manual/pl/newsletter-cp/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
-1. Otwórz **Articles** w menu głównym i wybierz **Article center**.
+1. Otwórz **Artykuły** w menu głównym i wybierz **Centrum artykułów**.
 2. Rozwiń poziom i kliknij przycisk ołówka w wierszu artykułu.
-3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
-4. Wypełnij formularz i kliknij **Save & close**.
+3. Wybierz typ treści z listy rozwijanej i kliknij **Dodaj nową treść**.
+4. Wypełnij formularz i kliknij **Zapisz i zamknij**.
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |
 | --- | --- |
-| Subscription | Listy oferowane w formularzu. Przenieś listy z prawej kolumny do lewej. Wybierz **All subscriptions**, aby zaoferować wszystkie listy. |
+| Subscription | Listy oferowane w formularzu. Przenieś listy z prawej kolumny do lewej. Wybierz **Wszystkie subskrypcje**, aby zaoferować wszystkie listy. |
 | Label email | Etykieta pola e-mail. |
-| Table align | Wyrównanie formularza: **Default**, **Left**, **Center** lub **Right**. |
+| Table align | Wyrównanie formularza: **Domyślny**, **Lewo**, **śRodek** lub **Prawo**. |
 | Label name | Etykieta pola opcjonalnego imienia. |
 | Button text | Tekst przycisku wysyłania. |
 | Label subscr. | Legenda nad polami wyboru list. |
@@ -30,7 +30,7 @@ Użyj części treści **Newsletter**, aby dodać formularz zapisu. Odwiedzając
 | Success text | Wiadomość wyświetlana po prawidłowym przesłaniu. `{NEWSLETTER_EMAIL}` jest zastępowane adresem subskrybenta. |
 | URL 1 | Strona otwierana po potwierdzeniu adresu przez subskrybenta. |
 | URL 2 | Strona otwierana po usunięciu adresu przez subskrybenta. |
-| ReCAPTCHA | Ochrona przed botami: **Off**, **Invisible reCAPTCHA** lub **ReCAPTCHA v2**. |
+| ReCAPTCHA | Ochrona przed botami: **Wył**, **ReCAPTCHA niewidoczny** lub **ReCAPTCHA v2**. |
 | Settings | Klucz witryny, klucz tajny i opcje wyświetlania dla wybranego typu reCAPTCHA. |
 | Regist.email | E-mail weryfikacyjny dla nowych subskrybentów. |
 | Logoff.email | E-mail dla istniejących subskrybentów, którzy zmieniają adres. |

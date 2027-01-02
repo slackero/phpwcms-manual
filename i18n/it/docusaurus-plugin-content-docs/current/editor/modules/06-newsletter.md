@@ -6,7 +6,7 @@ sidebar_position: 6
 
 # Newsletter
 
-Gli strumenti della newsletter fanno parte del core di phpwcms e si trovano in **Communication** nel menu principale, non in **Modules**. Le pagine della newsletter richiedono i diritti di super amministratore. Il menu **Communication** richiede anche permessi per la newsletter nel tuo gruppo di utenti.
+Gli strumenti della newsletter fanno parte del core di phpwcms e si trovano in **Messaggi** nel menu principale, non in **Moduli**. Le pagine della newsletter richiedono i diritti di super amministratore. Il menu **Messaggi** richiede anche permessi per la newsletter nel tuo gruppo di utenti.
 
 - [Newsletter](../messaging/01-newsletter.md): crea numeri, compila il contenuto e inviali.
 - [Iscritti alla newsletter](../messaging/02-subscribers.md): visualizza, filtra, importa, esporta e verifica indirizzi.
@@ -14,9 +14,9 @@ Gli strumenti della newsletter fanno parte del core di phpwcms e si trovano in *
 
 ## Informazioni chiave {/* #key-facts */}
 
-- Inserisci segnaposto come `###RECIPIENT_NAME###` nel campo **HTML newletter content** o **TEXT newletter content** del modulo del numero. Fai clic su un'etichetta di segnaposto per inserirla nell'ultimo campo attivo.
-- Attiva **Newsletter active** e salva il numero per costruire la coda. La vista di invio si apre dall'icona aereo di carta nella riga della panoramica. L'icona compare per un numero attivo che dispone di una coda.
-- Quando il numero ha un corpo **TEXT newletter content**, il mailer lo usa come alternativa in testo semplice. Senza un corpo testuale, il mailer converte il contenuto HTML in testo semplice.
+- Inserisci segnaposto come `###RECIPIENT_NAME###` nel campo **Contenuto HTML newsletter** o **Contenuto TESTO newsletter** del modulo del numero. Fai clic su un'etichetta di segnaposto per inserirla nell'ultimo campo attivo.
+- Attiva **Newsletter attiva** e salva il numero per costruire la coda. La vista di invio si apre dall'icona aereo di carta nella riga della panoramica. L'icona compare per un numero attivo che dispone di una coda.
+- Quando il numero ha un corpo **Contenuto TESTO newsletter**, il mailer lo usa come alternativa in testo semplice. Senza un corpo testuale, il mailer converte il contenuto HTML in testo semplice.
 
 :::note
 Il modulo del numero non ha un pulsante di invio né una casella di controllo per salvare come duplicato. Le azioni della riga nella panoramica sono modifica (matita), duplicato (copia) ed eliminazione (cestino).

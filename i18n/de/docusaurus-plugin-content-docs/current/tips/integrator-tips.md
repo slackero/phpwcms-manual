@@ -30,7 +30,7 @@ Ein benutzerdefinierter Block wird pro Seitenlayout definiert und von Content Pa
 
 1. Fügen Sie den Blocknamen im Feld für benutzerdefinierte Blöcke des Seitenlayouts hinzu.
 2. Verwenden Sie `{BLOCKNAME}` im Layout-Template-Abschnitt für diesen Block.
-3. Wählen Sie in jedem Content Part den Block im Feld **Display** aus.
+3. Wählen Sie in jedem Content Part den Block im Feld **Anzeigen** aus.
 
 Content Parts, die einem benutzerdefinierten Block zugewiesen sind, werden nur in einem Seitenlayout gerendert, das den Block definiert. Ein Blockname, der im Seitenlayout fehlt, zeigt daher keine Ausgabe und erscheint nicht in der Anzeigeliste des Content Parts.
 
@@ -40,8 +40,8 @@ Für aufklappbare Blöcke wie FAQs oder Akkordeons bevorzugen Sie die Content Pa
 Layout-Template-Blöcke können ihren Inhalt aus Dateien statt aus der Datenbank laden. Das macht große Layouts leichter versionierbar.
 
 1. Legen Sie das Markup in eine Datei unter `template/inc_cntpart/template-sections/<section>/`, zum Beispiel `template/inc_cntpart/template-sections/main/default.html`.
-2. Öffnen Sie **Design → Templates** und bearbeiten Sie das Layout-Template.
-3. Wählen Sie die Datei im Dateiauswähler neben dem Block-Textbereich, zum Beispiel **Main**.
+2. Öffnen Sie **Design → Vorlagen** und bearbeiten Sie das Layout-Template.
+3. Wählen Sie die Datei im Dateiauswähler neben dem Block-Textbereich, zum Beispiel **Haupt**.
 4. Speichern Sie das Template.
 
 Die verfügbaren Abschnitte sind `head`, `header`, `main`, `footer`, `left`, `right` und `error`. Dateien im `template-sections/` des aktiven Template-Sets werden als Fallback aufgelöst; Website-Dateien haben Vorrang. Ein Block mit ausgewählter Datei ignoriert den Text im Datenbankfeld, lassen Sie den Textbereich daher leer, um Verwirrung zu vermeiden.
@@ -90,7 +90,7 @@ Die [Layout-Tags-Referenz](../integrator/layout-tags/01-layout-tags.md#comments-
 phpwcms erzeugt Titel-, Description-, Keywords-, Canonical-URL-, Open-Graph- und Twitter-Card-Tags automatisch.
 
 - Füllen Sie die Felder Titel, Beschreibung und Schlüsselwörter auf Strukturebenen und Artikeln. Artikelwerte überschreiben Ebenenwerte.
-- Entfernen Sie fest codierte `<title>`, `description`- oder `keywords`-Tags aus dem Feld **HTML head** des Layout-Templates. Automatische Tags werden nur hinzugefügt, wenn das Template sie nicht bereits definiert.
+- Entfernen Sie fest codierte `<title>`, `description`- oder `keywords`-Tags aus dem Feld **HTML Kopf** des Layout-Templates. Automatische Tags werden nur hinzugefügt, wenn das Template sie nicht bereits definiert.
 - Überschreiben oder ergänzen Sie Meta-Tags aus einem Render-Skript mit `set_meta()`:
 
 ```php
@@ -158,7 +158,7 @@ Aktivieren Sie keine veralteten Tags, um alte Navigations-Tags wie `{NAV_TABLE_C
 
 ## Mehrsprachige Templates und mehrere Domains {/* #multilingual-templates-and-multiple-domains */}
 - Geben Sie jedem Sprachbaum eine eigene Ebene und wählen Sie die Sprache für Ebenen und Artikel aus. Blöcke `[LANG:de]…[/LANG:de]` in Templates zeigen Text nur für diese Frontend-Sprache.
-- `@@Text@@`-Tokens werden über **Design → Template Translations** aufgelöst; siehe [Sprachen](../editor/languages/01-languages.md).
+- `@@Text@@`-Tokens werden über **Design → Template-Übersetzungen** aufgelöst; siehe [Sprachen](../editor/languages/01-languages.md).
 - Die Sprache einer Ebene setzt automatisch das Attribut `lang` der Seite.
 - Die Frontend-Sprache wird durch `?lang=de`, die Inhaltssprache, die Sitzung, ein Cookie oder die Browsersprache gewählt.
 - Für browser- oder domainbasierte Weiterleitungen aktivieren Sie die mitgelieferten Beispiele `lang.init.php`, `lang_redirect.php` und `domaincheck.php`. Sie ordnen Domains oder IDs der obersten Ebene den Sprach-Start-URLs zu und verwenden 301-Weiterleitungen. Siehe [Besucher auf ihre Sprache umleiten](../editor/languages/01-languages.md#redirect-visitors-to-their-language).

@@ -6,16 +6,16 @@ sidebar_position: 8
 
 # Lista de enlaces
 
-Usa la parte de contenido **Link list** para añadir una lista de enlaces. Introduces una entrada por línea en texto plano, con un nombre, una URL y un título de información sobre herramientas opcional; la plantilla elegida define cómo se renderiza cada enlace.
+Usa la parte de contenido **Lista de links** para añadir una lista de enlaces. Introduces una entrada por línea en texto plano, con un nombre, una URL y un título de información sobre herramientas opcional; la plantilla elegida define cómo se renderiza cada enlace.
 
 ![El formulario de la parte de contenido Link list con el área de texto Link list](/img/manual/es/linklist/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 
-1. Abre **Articles** en el menú principal y elige **Article center**.
+1. Abre **Artículos** en el menú principal y elige **Centro de artículos**.
 2. Despliega el nivel y haz clic en el botón de lápiz de la fila del artículo.
-3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
-4. Rellena el formulario y haz clic en **Save & close**.
+3. Elige el tipo de contenido en la lista desplegable y haz clic en **Añadir nueva parte de contenido**.
+4. Rellena el formulario y haz clic en **Guardar & cerrar**.
 
 ## Campos {/* #fields */}
 

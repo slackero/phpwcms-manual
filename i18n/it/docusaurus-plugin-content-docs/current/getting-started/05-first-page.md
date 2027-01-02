@@ -9,7 +9,7 @@ sidebar_position: 5
 Questo tutorial illustra l'intero flusso di lavoro del redattore su un piccolo esempio: aggiungi una nuova sezione al sito, scrivi un articolo, lo pubblichi e controlli il risultato nel frontend.
 
 ## Cosa farai {/* #what-you-will-do */}
-- Creare un livello della struttura chiamato **News**.
+- Creare un livello della struttura chiamato **Notizie**.
 - Creare un articolo al suo interno.
 - Aggiungere un content part con del testo.
 - Visualizzare la pagina in anteprima e pubblicarla.
@@ -19,42 +19,42 @@ Questo tutorial illustra l'intero flusso di lavoro del redattore su un piccolo e
 - L'account dispone dei permessi per articoli e livelli della struttura.
 
 ## 1. Creare un livello della struttura {/* #1-create-a-structure-level */}
-1. Apri **Articles** nel menu principale e scegli **Article center**.
-2. Fai clic su **Actions** nella riga **Home** e scegli **Insert structure level**.
-3. Compila **Category title** con `News`.
-4. Fai clic su **Save & close**.
+1. Apri **Articoli** nel menu principale e scegli **Amministrazione articoli**.
+2. Fai clic su **Azioni** nella riga **Home** e scegli **Inserisci livello di struttura**.
+3. Compila **Titolo della categoria** con `News`.
+4. Fai clic su **Salva & chiudi**.
 
 Il nuovo livello compare nella struttura ad albero sotto la home page.
 
 ![Struttura ad albero con il nuovo livello News sotto Home](/img/manual/it/structure-tree/01-structure-tree.webp)
 
 ## 2. Creare un articolo {/* #2-create-an-article */}
-1. Fai clic su **Actions** nella riga **News** e scegli **Create new article**.
-2. Si apre il modulo **Article basis information** nella scheda **Content**.
-3. Compila **Article title** con `Welcome to our news`.
-4. Facoltativo: compila **Subtitle** e **Article alias**.
-5. Fai clic su **Create** per salvare l'articolo e rimanere nel modulo.
+1. Fai clic su **Azioni** nella riga **Notizie** e scegli **Crea articolo nuovo**.
+2. Si apre il modulo **Informazioni articolo** nella scheda **Contenuto**.
+3. Compila **Titolo articolo** con `Welcome to our news`.
+4. Facoltativo: compila **Sottotitolo** e **Alias articolo**.
+5. Fai clic su **Crea contenuto** per salvare l'articolo e rimanere nel modulo.
 
 ![Nuovo modulo articolo nella scheda Content con il livello News preselezionato](/img/manual/it/create-article/01-article-basis.webp)
 
 ## 3. Aggiungere contenuti {/* #3-add-content */}
-1. Chiudi il modulo dell'articolo con **Save & close**, poi riapri l'articolo dal **Article center** con il pulsante a matita nella sua riga.
-2. In **Add new content part**, scegli un tipo di contenuto dall'elenco a discesa, per esempio **Plain text** o **Text w/image**, e fai clic su **Add new content part**.
+1. Chiudi il modulo dell'articolo con **Salva & chiudi**, poi riapri l'articolo dal **Amministrazione articoli** con il pulsante a matita nella sua riga.
+2. In **Aggiungi nuova parte di contenuto**, scegli un tipo di contenuto dall'elenco a discesa, per esempio **Testo semplice** o **Testo c/immagine**, e fai clic su **Aggiungi nuova parte di contenuto**.
 3. Inserisci il testo nel modulo del content part.
-4. Fai clic su **Save & close**.
+4. Fai clic su **Salva & chiudi**.
 
 Il content part compare ora nella pila dei content part dell'articolo.
 
 ![Articolo con un content part nel blocco Main column](/img/manual/it/edit-and-publish/01-article-stack.webp)
 
 ## 4. Visualizzare in anteprima e pubblicare {/* #4-preview-and-publish */}
-1. Fai clic su **Preview** nell'intestazione dell'articolo per aprirlo nel frontend.
+1. Fai clic su **Anteprima** nell'intestazione dell'articolo per aprirlo nel frontend.
 2. Per pubblicare, fai clic sul pulsante a matita accanto al titolo dell'articolo per riaprire i dettagli di base.
-3. Passa alla scheda **Settings** e assicurati che **Active** sia attivato.
-4. Facoltativo: imposta una data **From** per pianificare l'inizio, o una data **Ends** per nascondere l'articolo in seguito.
-5. Fai clic su **Save & close**.
+3. Passa alla scheda **Impostazioni** e assicurati che **Attivo** sia attivato.
+4. Facoltativo: imposta una data **Da** per pianificare l'inizio, o una data **Finisce** per nascondere l'articolo in seguito.
+5. Fai clic su **Salva & chiudi**.
 
-La pagina è ora visibile ai visitatori sotto il livello **News**.
+La pagina è ora visibile ai visitatori sotto il livello **Notizie**.
 
 :::tip
 Apri di nuovo la struttura ad albero e fai clic sul nome del livello per controllarlo nel frontend. Il livello e i suoi articoli compaiono non appena il livello è attivo.
@@ -63,8 +63,8 @@ Apri di nuovo la struttura ad albero e fai clic sul nome del livello per control
 ## Cosa hai imparato {/* #what-you-learned */}
 - I livelli della struttura organizzano il sito e contengono gli articoli.
 - Un articolo ha dettagli di base, immagini, meta dati e impostazioni, più una pila di content part.
-- L'interruttore **Active** nelle impostazioni dell'articolo controlla se i visitatori vedono l'articolo.
-- **Preview** mostra il risultato senza uscire dal backend.
+- L'interruttore **Attivo** nelle impostazioni dell'articolo controlla se i visitatori vedono l'articolo.
+- **Anteprima** mostra il risultato senza uscire dal backend.
 
 ## Passi successivi {/* #next-steps */}
 - Approfondisci i termini: [Come funziona phpwcms](04-concepts.md).

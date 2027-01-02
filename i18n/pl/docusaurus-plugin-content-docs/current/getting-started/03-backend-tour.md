@@ -13,22 +13,22 @@ Backend to miejsce, w którym tworzysz treść, przesyłasz pliki i zarządzasz 
 ## Menu główne {/* #main-menu */}
 | Menu | Użycie |
 | ---- | --- |
-| **Dashboard** | Twoja strona startowa z ostatnio edytowanymi artykułami i częściami treści. |
-| **Articles** | Drzewo struktury, centrum artykułów, edytor artykułów i części treści. |
-| **Files** | Centrum plików, działania na plikach i przesyłanie wielu plików. |
-| **Modules** | Zainstalowane moduły, takie jak reklamy banerowe, import kanałów, glosariusz, sklep, dziennik SEO, statystyki i kalendarz. |
-| **Communication** | Newsletter, subskrybenci newslettera i subskrypcje newslettera. |
-| **Design** | Układy stron, szablony, tłumaczenia szablonów i własne części treści. |
-| **Admin** | Administracja użytkownikami, grupy użytkowników, szablony e-mail i ustawienia aliasów. |
+| **Panel główny** | Twoja strona startowa z ostatnio edytowanymi artykułami i częściami treści. |
+| **Artykuły** | Drzewo struktury, centrum artykułów, edytor artykułów i części treści. |
+| **Pliki** | Centrum plików, działania na plikach i przesyłanie wielu plików. |
+| **Moduły** | Zainstalowane moduły, takie jak reklamy banerowe, import kanałów, glosariusz, sklep, dziennik SEO, statystyki i kalendarz. |
+| **Wiadomości** | Newsletter, subskrybenci newslettera i subskrypcje newslettera. |
+| **Wygląd** | Układy stron, szablony, tłumaczenia szablonów i własne części treści. |
+| **Administracja** | Administracja użytkownikami, grupy użytkowników, szablony e-mail i ustawienia aliasów. |
 | **System** | Opróżnianie pamięci podręcznej obrazów, usuwanie usuniętych plików, aktualizacja systemu, kontrola bezpieczeństwa, konfiguracja i phpinfo. |
 
 Widoczne menu zależy od uprawnień twojej grupy użytkowników.
 
 ## Elementy nagłówka {/* #header-controls */}
-- **Preview** otwiera twoją witrynę we frontendzie.
-- **Start search** otwiera pole wyszukiwania i filtruje dwie listy pulpitu. Dopasowuje wyszukiwane słowo do tytułów, podtytułów i podsumowań artykułów oraz do tytułów, podtytułów, tekstów i HTML części treści. Nie przeszukuje plików, użytkowników ani konfiguracji.
-- **Profile** otwiera ustawienia twojego własnego konta.
-- **Logout** kończy sesję.
+- **Podgląd** otwiera twoją witrynę we frontendzie.
+- **Rozpocznij wyszukiwanie** otwiera pole wyszukiwania i filtruje dwie listy pulpitu. Dopasowuje wyszukiwane słowo do tytułów, podtytułów i podsumowań artykułów oraz do tytułów, podtytułów, tekstów i HTML części treści. Nie przeszukuje plików, użytkowników ani konfiguracji.
+- **Profil** otwiera ustawienia twojego własnego konta.
+- **Wyloguj** kończy sesję.
 
 ## Dokąd dalej {/* #where-to-go-next */}
 - Redaktorzy: zacznijcie od [Drzewa struktury](../editor/structure/01-structure-tree.md) i [Tworzenia artykułu](../editor/articles/01-create-article.md).

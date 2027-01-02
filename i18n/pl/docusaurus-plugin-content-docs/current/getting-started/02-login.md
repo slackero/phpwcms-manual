@@ -11,14 +11,14 @@ Użyj strony logowania, aby zalogować się do backendu phpwcms. Po zalogowaniu 
 ![Strona logowania do backendu phpwcms](/img/manual/pl/login/01-login.webp)
 
 1. Otwórz w przeglądarce `http://<your-site>/login.php`.
-2. Wpisz **Username** i **Password**.
-3. Wybierz **Backend language** na liście rozwijanej. Możesz ją później zmienić w swoim profilu. Lista **Theme** obok przełącza backend między Automatic, Bright i Dark.
-4. Kliknij **Login**.
+2. Wpisz **Nazwa użytkownika** i **Hasło**.
+3. Wybierz **Wybierz język** na liście rozwijanej. Możesz ją później zmienić w swoim profilu. Lista **Motyw** obok przełącza backend między Automatic, Bright i Dark.
+4. Kliknij **Zaloguj**.
 
-Jeśli zapomnisz hasła, użyj **Forgot password?** na stronie logowania i postępuj zgodnie z instrukcjami w e-mailu.
+Jeśli zapomnisz hasła, użyj **Nie pamiętasz hasła?** na stronie logowania i postępuj zgodnie z instrukcjami w e-mailu.
 
 ## Języki backendu {/* #backend-languages */}
-phpwcms dostarcza 47 języków backendu. Lista na liście rozwijanej **Backend language** pochodzi z folderów w `include/inc_lang/backend/`; każdy plik języka zawiera własną nazwę ojczystą, więc lista rozwijana pokazuje nazwę w tym języku.
+phpwcms dostarcza 47 języków backendu. Lista na liście rozwijanej **Wybierz język** pochodzi z folderów w `include/inc_lang/backend/`; każdy plik języka zawiera własną nazwę ojczystą, więc lista rozwijana pokazuje nazwę w tym języku.
 
 | Kod | Etykieta listy | Nazwa angielska | Kod | Etykieta listy | Nazwa angielska | Kod | Etykieta listy | Nazwa angielska |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -44,4 +44,4 @@ Strona logowania wymienia tylko języki backendu, które mają plik `lang.inc.ph
 :::
 
 ## Co widzisz po zalogowaniu {/* #what-you-see-after-login */}
-Backend otwiera się na twoim pulpicie. Menu główne jest po lewej stronie, a górny pasek zawiera **Preview**, **Start search**, **Profile** i **Logout**. Kontynuuj z [Przeglądem backendu](03-backend-tour.md).
+Backend otwiera się na twoim pulpicie. Menu główne jest po lewej stronie, a górny pasek zawiera **Podgląd**, **Rozpocznij wyszukiwanie**, **Profil** i **Wyloguj**. Kontynuuj z [Przeglądem backendu](03-backend-tour.md).

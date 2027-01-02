@@ -14,9 +14,9 @@ phpwcms separa el layout de página del contenido. Cada página del frontend se 
 
 | Pieza | Finalidad | Gestionada en |
 | --- | --- | --- |
-| Plantilla de layout | Contiene el esqueleto HTML, los textos de bloque, CSS, JavaScript y ajustes de seguimiento | **Design** → **Templates** |
-| Layout de página | Define cómo se ensamblan los bloques y cuán ancho o estilizado es cada bloque | **Design** → **Page layout** |
-| Conjunto de plantillas | Proporciona plantillas alternativas y CSS/JS de framework para toda una plantilla de layout | Selector **Template set** de la plantilla de layout |
+| Plantilla de layout | Contiene el esqueleto HTML, los textos de bloque, CSS, JavaScript y ajustes de seguimiento | **Diseño** → **Plantillas** |
+| Layout de página | Define cómo se ensamblan los bloques y cuán ancho o estilizado es cada bloque | **Diseño** → **Composición de página** |
+| Conjunto de plantillas | Proporciona plantillas alternativas y CSS/JS de framework para toda una plantilla de layout | Selector **Conjunto de plantillas** de la plantilla de layout |
 | Plantilla de parte de contenido | Controla el marcado de una parte de contenido | Selector de plantilla del diálogo de parte de contenido |
 
 Se requieren tanto una plantilla de layout como un layout de página. Si no existe ningún layout de página, el frontend no puede ensamblar la página.
@@ -78,9 +78,9 @@ Las instalaciones nuevas crean plantillas de layout a partir de los preajustes d
 
 ## Comprobar la asignación de una página {/* #check-the-assignment-of-a-page */}
 
-1. Abre **Design** → **Page layout** y verifica que existe un layout de página predeterminado.
-2. Abre **Design** → **Templates** y selecciona la plantilla de layout.
-3. Comprueba los campos **Layout** y **Template set**.
+1. Abre **Diseño** → **Composición de página** y verifica que existe un layout de página predeterminado.
+2. Abre **Diseño** → **Plantillas** y selecciona la plantilla de layout.
+3. Comprueba los campos **Composición** y **Conjunto de plantillas**.
 4. Abre el nivel de estructura y comprueba la plantilla seleccionada.
 5. Abre un artículo y verifica el bloque y la plantilla de cada parte de contenido.
 

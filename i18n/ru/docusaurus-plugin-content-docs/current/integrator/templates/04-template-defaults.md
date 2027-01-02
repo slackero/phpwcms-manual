@@ -26,12 +26,12 @@ phpwcms строит `$template_default` в следующем порядке; �
 1. Ваш `conf.template_default.inc.php` (инициализируется из `dist.conf.template_default.inc.php`). Если этот файл отсутствует, phpwcms возвращается к поставляемому `dist.conf.template_default.inc.php`.
 2. Основные классы и атрибуты из `$phpwcms['default_template_classes']` и `$phpwcms['default_template_attributes']`, объединённые с любыми определёнными вами `$template_default['classes']` и `$template_default['attributes']`. `data-gallery` по умолчанию равен `gallery`.
 3. Активный набор шаблонов: `template/sets/<slug>/template_default.php`, затем `template/sets/<slug>/custom/template_default.php`, если он присутствует.
-4. Файл **Settings**, выбранный в шаблоне макета: `template/inc_settings/template_default/<file>`, с резервным переходом к файлу настроек набора.
-5. Файл **Settings**, выбранный на уровне структуры, разрешаемый таким же образом.
+4. Файл **Настройки**, выбранный в шаблоне макета: `template/inc_settings/template_default/<file>`, с резервным переходом к файлу настроек набора.
+5. Файл **Настройки**, выбранный на уровне структуры, разрешаемый таким же образом.
 
 Источники: `include/inc_front/content.func.inc.php:498-530`, `include/inc_lib/template_sets.inc.php:532-550`.
 
-Выпадающие списки **Settings** в шаблоне макета и на уровне структуры перечисляют только файлы `.php` из `template/inc_settings/template_default/`; файл переопределения должен иметь расширение `.php`, чтобы появиться там. Сохраняемое значение — простое имя файла; phpwcms удаляет косые черты из значения перед его разрешением. Файл, который не найден, пропускается без сообщения.
+Выпадающие списки **Настройки** в шаблоне макета и на уровне структуры перечисляют только файлы `.php` из `template/inc_settings/template_default/`; файл переопределения должен иметь расширение `.php`, чтобы появиться там. Сохраняемое значение — простое имя файла; phpwcms удаляет косые черты из значения перед его разрешением. Файл, который не найден, пропускается без сообщения.
 
 :::warning
 Файл переопределения — это обычный PHP, подключаемый во время рендеринга. Он может изменить любой ключ `$template_default`, включая ключи, на которые опирается другой шаблон. Держите файлы переопределения сосредоточенными на ключах, нужных макету или уровню.
@@ -132,7 +132,7 @@ $template_default['settings']['tabs_custom_fields']['fieldgroup1'] = array(
 - Теги полей используют префикс части контента, например `[TAB_STRING1]{TAB_STRING1}[/TAB_STRING1]` для поля с именем `string1` в группе tabs. Закомментированные примеры в `dist.conf.template_default.inc.php` показывают теги для каждой части контента.
 
 :::note
-Custom Content Parts, созданным в **Design → Custom Content Parts**, больше не нужен `customctp_custom_fields`. Ключ остаётся для установок, которые всё ещё используют группы полей на основе файлов; `customctp_custom_fields` служит резервом, когда у Custom CP нет соответствующей строки определения.
+Custom Content Parts, созданным в **Дизайн → Custom Content Parts**, больше не нужен `customctp_custom_fields`. Ключ остаётся для установок, которые всё ещё используют группы полей на основе файлов; `customctp_custom_fields` служит резервом, когда у Custom CP нет соответствующей строки определения.
 :::
 
 ### `tracking` {/* #tracking */}
@@ -150,7 +150,7 @@ if (!defined('PHPWCMS_ROOT')) {
 $template_default['body']['class'] = 'theme-dark';
 ```
 
-Затем введите `theme-dark.php` в поле **Settings** шаблона макета. Класс получат только страницы, использующие этот шаблон.
+Затем введите `theme-dark.php` в поле **Настройки** шаблона макета. Класс получат только страницы, использующие этот шаблон.
 
 Изменить размер изображения по умолчанию для каждой страницы в `include/config/conf.template_default.inc.php` (наборы шаблонов не переопределяют значения по умолчанию для изображений `article`):
 

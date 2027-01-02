@@ -13,7 +13,7 @@ Piccole ricette che rendono più rapido il lavoro quotidiano sui contenuti: coll
 Ogni content part può portare un'ancora. I link a uno specifico paragrafo funzionano quindi anche da altre pagine.
 
 1. Apri l'articolo e modifica il content part.
-2. Seleziona **Anchor** nelle impostazioni del content part e salva.
+2. Seleziona **Ancora** nelle impostazioni del content part e salva.
 3. Il content part renderizza ora un elemento ancora con id `cpid<ID>`, ad esempio `cpid123`. L'elenco dei content part mostra la destinazione dell'ancora corrispondente nel suo suggerimento.
 
 Collegalo con l'alias della pagina seguito dall'ancora:
@@ -31,7 +31,7 @@ I nomi delle ancore sono in minuscolo (`cpid123`, non `CPID123`). Passa sul link
 
 Gli articoli lunghi possono dividere i propri content part su più pagine.
 
-1. Apri le impostazioni dell'articolo e seleziona **Paginate content parts**.
+1. Apri le impostazioni dell'articolo e seleziona **Impagina parti di contenuto**.
 2. Aggiungi i tag di paginazione al template di riepilogo dell'articolo (il ripiego del set di template attivo, un template di riepilogo personalizzato o una variante di paginazione). Una versione minima:
 
 ```html
@@ -104,8 +104,8 @@ Il [content part Search](../editor/content-parts/20-search.md) cerca solo nei li
 
 Il [content part Form](../editor/content-parts/25-form.md) gestisce i casi comuni senza codice:
 
-- **On success** e **On error** possono mostrare un testo, HTML o reindirizzare a un URL.
-- La protezione antispam è un tipo di campo: **Captcha code**, **Captcha image**, **Math spam protect** o reCAPTCHA. Usa un campo di protezione per modulo.
+- **In caso di successo** e **In caso di errore** possono mostrare un testo, HTML o reindirizzare a un URL.
+- La protezione antispam è un tipo di campo: **Codice captcha**, **Immagine captcha**, **Protezione spam matematico** o reCAPTCHA. Usa un campo di protezione per modulo.
 - Il tracciamento dei moduli registra mittente, ora e durata per i controlli anti-bot; disattivalo per modulo quando non lo usi.
 
 Per un oggetto della mail costruito dal titolo della pagina, aggiungi un campo nascosto il cui valore è `[%GLOBAL_FORM_SUBJECT%]` e attiva lo script di esempio fornito `email_subject.php` descritto in [Ricette per script frontend](frontend-scripts.md).
@@ -113,7 +113,7 @@ Per un oggetto della mail costruito dal titolo della pagina, aggiungi un campo n
 ## Contenuti multilingue {/* #multilingual-content */}
 
 - Assegna a ogni lingua il proprio albero della struttura oppure usa il campo lingua su livelli e articoli, poi collega le traduzioni nella scheda lingua. Vedi [Lingue](../editor/languages/01-languages.md).
-- I testi dei template cambiano con i blocchi `[LANG:de]…[/LANG:de]`. Le etichette ripetute come i testi dei pulsanti diventano token `@@Edit@@` e vengono tradotte in **Design → Template Translations**.
+- I testi dei template cambiano con i blocchi `[LANG:de]…[/LANG:de]`. Le etichette ripetute come i testi dei pulsanti diventano token `@@Edit@@` e vengono tradotte in **Design → Traduzioni dei template**.
 - I visitatori scelgono la lingua del frontend con `?lang=de` su qualsiasi URL oppure tramite un menu di selezione della lingua.
 
 ## Cosa hai imparato {/* #what-you-learned */}

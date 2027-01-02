@@ -6,14 +6,14 @@ sidebar_position: 3
 
 # Bestellungen
 
-Der Tab **Orders** listet alle offenen Bestellungen des Moduls Shop/Produkte auf. Öffnen Sie eine Bestellung, um die Kundenadresse, die bestellten Produkte, die Summen, die ausgewählte Zahlungsmethode und beide gespeicherten Bestell-E-Mails zu sehen. Der Tab öffnet sich zuerst, wenn Sie **Modules** > **Shop/Products** auswählen.
+Der Tab **Bestellungen** listet alle offenen Bestellungen des Moduls Shop/Produkte auf. Öffnen Sie eine Bestellung, um die Kundenadresse, die bestellten Produkte, die Summen, die ausgewählte Zahlungsmethode und beide gespeicherten Bestell-E-Mails zu sehen. Der Tab öffnet sich zuerst, wenn Sie **Module** > **Shop/Produkte** auswählen.
 
 ![Seite Shop/Produkte mit geöffnetem Tab Orders und leerer Bestellliste](/img/manual/de/shop-ordering/01-orders.webp)
 
 ## Bestellungen anzeigen und bearbeiten {/* #view-and-handle-orders */}
-1. Öffnen Sie **Modules** > **Shop/Products**. Der Tab **Orders** ist aktiv.
+1. Öffnen Sie **Module** > **Shop/Produkte**. Der Tab **Bestellungen** ist aktiv.
 2. Lesen Sie die Bestellliste. Bestellungen sind nach Datum sortiert, die neueste zuerst.
-3. Klicken Sie auf die Stift-Schaltfläche in einer Bestellzeile, um **Order details** zu öffnen.
+3. Klicken Sie auf die Stift-Schaltfläche in einer Bestellzeile, um **Bestelldetails** zu öffnen.
 4. Prüfen Sie die Adresse, die Bestellpositionen, die Summen und die gespeicherten E-Mails.
 5. Verwenden Sie die Status-Schaltflächen, um die Bestellung zu aktualisieren.
 
@@ -46,14 +46,14 @@ Verwenden Sie die Status-Schaltflächen, um die Bestellung zu markieren:
 | Completed | Bestellung ist abgeschlossen. |
 | Return | Ware ist zurückgekommen. |
 
-Eine neue Bestellung beginnt mit dem Status **NEW-ORDER**. Status-Schaltflächen kombinieren ihre Flags, sodass eine Bestellung gleichzeitig bezahlt und versendet sein kann. Die Meldung **Order status changed.** bestätigt die Aktualisierung.
+Eine neue Bestellung beginnt mit dem Status **NEW-ORDER**. Status-Schaltflächen kombinieren ihre Flags, sodass eine Bestellung gleichzeitig bezahlt und versendet sein kann. Die Meldung **Der Status der Bestellung wurde geändert.** bestätigt die Aktualisierung.
 
 ## Kassen-Schritte {/* #checkout-steps */}
-Der Content Part **Cart / order** durchläuft drei Schritte:
+Der Content Part **Warenkorb / Bestellung** durchläuft drei Schritte:
 
 1. Der Besucher prüft den Warenkorb und öffnet die Kasse.
 2. Der Besucher füllt Rechnungsadresse, E-Mail, Telefon und Zahlungsmethode aus.
-3. Der Besucher akzeptiert die **Terms & conditions** und sendet die Bestellung ab.
+3. Der Besucher akzeptiert die **AGB** und sendet die Bestellung ab.
 
 Nach erfolgreichem Absenden sieht der Kunde die Bestätigung, und beide Bestell-E-Mails werden erstellt. Bei einem Fehler sieht der Kunde einen Fehlerbereich mit einer E-Mail-Ausweichlösung.
 
@@ -62,7 +62,7 @@ Der Warenkorb lebt in der Besuchersitzung. Er hat keine Backend-Ansicht.
 :::
 
 :::note
-Die Bestellnummer ist zufällig oder folgt dem im Warenkorb-Content-Part festgelegten **Order number format**, zum Beispiel `EN%05s`.
+Die Bestellnummer ist zufällig oder folgt dem im Warenkorb-Content-Part festgelegten **Bestellnummernformat**, zum Beispiel `EN%05s`.
 :::
 
 :::note
@@ -70,19 +70,19 @@ Geschlossene und archivierte Bestellungen erscheinen nicht in der Liste.
 :::
 
 :::note
-Bestandszahlen sinken bei einer erfolgreichen Bestellung, sofern **do NOT reduce inventory on order** in den Einstellungen nicht aktiv ist.
+Bestandszahlen sinken bei einer erfolgreichen Bestellung, sofern **Bei Bestellung NICHT um die Bestellmenge verringern** in den Einstellungen nicht aktiv ist.
 :::
 
 :::note
-Versandkosten, Rabatte und der Zuschlag für kleine Bestellungen stammen aus dem Tab **Preferences**.
+Versandkosten, Rabatte und der Zuschlag für kleine Bestellungen stammen aus dem Tab **Einstellungen**.
 :::
 
 :::note
-Die Kasse bietet alle im Tab **Preferences** aktivierten Zahlungsmethoden an. Standardmäßig sind alle sechs aktiviert: **PayPal**, **Credit card**, **Advance payment**, **Cash on delivery**, **On account** und **Cash**. Das Modul hat kein Zahlungs-Gateway.
+Die Kasse bietet alle im Tab **Einstellungen** aktivierten Zahlungsmethoden an. Standardmäßig sind alle sechs aktiviert: **PayPal**, **Kreditkarte**, **Vorauskasse**, **Nachnahme**, **Rechnung** und **Bar**. Das Modul hat kein Zahlungs-Gateway.
 :::
 
 :::note
-Die Bestell-E-Mails verwenden die im Shop-Template festgelegten Betreffzeilen und senden von der Adresse **Email sender (From)** in den Einstellungen.
+Die Bestell-E-Mails verwenden die im Shop-Template festgelegten Betreffzeilen und senden von der Adresse **E-Mail Absender** in den Einstellungen.
 :::
 
 ## Nächste Schritte {/* #next-steps */}

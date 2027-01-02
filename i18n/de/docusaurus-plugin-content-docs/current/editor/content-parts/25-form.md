@@ -6,15 +6,15 @@ sidebar_position: 25
 
 # Formular
 
-Verwenden Sie den Content Part **Form**, um ein Formular aus konfigurierbaren Feldern zu erstellen. phpwcms prüft die Eingaben, mailt die Werte an einen oder mehrere Empfänger und kann jede Übermittlung zum Download speichern.
+Verwenden Sie den Content Part **Formular**, um ein Formular aus konfigurierbaren Feldern zu erstellen. phpwcms prüft die Eingaben, mailt die Werte an einen oder mehrere Empfänger und kann jede Übermittlung zum Download speichern.
 
 ![Das Formular des Content Parts Form](/img/manual/de/form/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
-1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.
+1. Öffnen Sie **Artikelverwaltung** im Hauptmenü und wählen Sie **Artikelübersicht**.
 2. Klappen Sie die Ebene auf und klicken Sie auf die Stift-Schaltfläche in der Artikelzeile.
-3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
-4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
+3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Neuen Inhaltsabschnitt hinzufügen**.
+4. Füllen Sie das Formular aus und klicken Sie auf **Sichern**.
 
 ## Felder {/* #fields */}
 Das Formular hat fünf Registerkarten.
@@ -26,7 +26,7 @@ Das Formular hat fünf Registerkarten.
 | Recipient | E-Mail-Adresse oder Adressen, getrennt durch `;`, oder ein E-Mail-Formularfeld, dessen Wert zum Empfänger wird. |
 | From email | Als Absender verwendete Adresse: eine Adresse, die Systemadresse oder ein E-Mail-Formularfeld. |
 | From name | Als Absender verwendeter Name: Ihr Text, der Systemname oder ein Formularfeld. |
-| Copy to | Senden Sie auch eine Kopie. Wählen Sie ein Formularfeld, das die Kopie erhält, oder geben Sie feste Adressen getrennt durch `;` ein. Ein Feld **Checkbox (email copy on/off)** lässt den Besucher die Kopie ablehnen. |
+| Copy to | Senden Sie auch eine Kopie. Wählen Sie ein Formularfeld, das die Kopie erhält, oder geben Sie feste Adressen getrennt durch `;` ein. Ein Feld **Checkbox (E-Mail Kopie an/aus)** lässt den Besucher die Kopie ablehnen. |
 | Email of recipient must be different from sender | Lehnen Sie die Übermittlung ab, wenn die Kopieadresse einer Empfängeradresse entspricht. |
 
 ### Texts {/* #texts */}
@@ -46,18 +46,18 @@ Das Formular hat fünf Registerkarten.
 | Error class | CSS-Klasse für Feldfehlermeldungen. |
 | Novalidate | Schalten Sie die integrierten Formularprüfungen des Browsers aus. |
 | PHP validation | Name einer benutzerdefinierten Validierungsfunktion. |
-| Form fields | Ihre Felder. Verwenden Sie **Add Field**, um eine Feldkarte hinzuzufügen, und **Expand all** oder **Collapse all**, um alle Karten zu öffnen oder zu schließen. |
+| Form fields | Ihre Felder. Verwenden Sie **Feld hinzufügen**, um eine Feldkarte hinzuzufügen, und **Alle aufklappen** oder **Alle zuklappen**, um alle Karten zu öffnen oder zu schließen. |
 
-Jede Feldkarte hat **Type**, **Name**, **Label**, Größen- und Max-Einstellungen, **Required**, **Delete**, **Value**, **Placeholder**, **Error text**, **CSS class**, **CSS style** und einen Sortiergriff.
+Jede Feldkarte hat **Typ**, **Name**, **Label**, Größen- und Max-Einstellungen, **Zwingend**, **Löschen**, **Wert**, **Platzhalter**, **Fehlertext**, **CSS Klasse**, **CSS Stil** und einen Sortiergriff.
 
-Verfügbare Feldtypen sind **Text (single-line)**, **Email**, **Telephone**, **URL (web address)**, **Number**, **Date**, **Time**, **Color picker**, **Range slider**, **Text (multi-line)**, **Text (spezial)**, **Hidden**, **Password**, **Select email menu**, **Select menu**, **Select country menu**, **List menu**, **Newsletter**, **Checkbox**, **Checkbox (email copy on/off)**, **Radio button**, **File**, **ReCAPTCHA**, **Invisible reCAPTCHA**, **Captcha code**, **Captcha image**, **Math spam protect**, **Send button**, **Reset button**, **Break** und **Break text**.
+Verfügbare Feldtypen sind **Text (einzeilig)**, **E-Mail**, **Telefon**, **URL (Webadresse)**, **Nummer**, **Datum**, **Uhrzeit**, **Farbauswahl**, **Schieberegler**, **Text (mehrzeilig)**, **Text (spezial)**, **Versteckt**, **Passwort**, **E-Mail Ausklappmenü**, **Ausklappmenü**, **Länder-Ausklappmenü**, **Liste**, **Newsletter**, **Checkbox**, **Checkbox (E-Mail Kopie an/aus)**, **Radio Button**, **Datei**, **ReCAPTCHA**, **Unsichtbares reCAPTCHA**, **Captcha Code**, **Captcha Bild**, **Mathe Spam Schutz**, **Sende-Taste**, **Zurücksetzen**, **Trenner** und **Zwischentext**.
 
 Geben Sie bei Menü-, Kontrollkästchen-, Options- und Listenfeldern eine Option pro Zeile als `label-|-value` ein. Der Wert ist optional und standardmäßig die Beschriftung.
 
 ### Template {/* #template */}
 | Feld | Zweck |
 | --- | --- |
-| Custom HTML | Vollständiges Layout für den Ausrichtungsmodus **Custom**. Das Platzhaltermenü fügt die Tags `{Field}`, `{ERROR:Field}` und `{LABEL:Field}` ein. |
+| Custom HTML | Vollständiges Layout für den Ausrichtungsmodus **Eigener**. Das Platzhaltermenü fügt die Tags `{Field}`, `{ERROR:Field}` und `{LABEL:Field}` ein. |
 | Recipient template | Text der E-Mail an den Empfänger. Wählen Sie Text oder HTML. |
 | Copy template | Text der Kopie-E-Mail. Aktivieren Sie das Kontrollkästchen, um die Empfänger-E-Mail wiederzuverwenden. |
 
@@ -65,7 +65,7 @@ Geben Sie bei Menü-, Kontrollkästchen-, Options- und Listenfeldern eine Option
 | Feld | Zweck |
 | --- | --- |
 | Save form results | Speichern Sie jede erfolgreiche Übermittlung, damit Sie sie herunterladen können. |
-| Save user profile data | Zeigen Sie die Auswahl **Save to field** auf Feldern an und speichern Sie Werte in Frontend-Benutzerprofilen. |
+| Save user profile data | Zeigen Sie die Auswahl **Sichern im Feld** auf Feldern an und speichern Sie Werte in Frontend-Benutzerprofilen. |
 | Disable form tracking | Lassen Sie das Formular-Tracking-Token weg. Empfohlen für „Freund empfehlen“-Formulare. |
 | Download | Laden Sie alle gespeicherten Übermittlungen dieses Formulars herunter. Die Schaltfläche zeigt die Anzahl der gespeicherten Zeilen. |
 | Delete all results of this form | Löschen Sie alle gespeicherten Übermittlungen. Nur für Administratoren. |
@@ -81,15 +81,15 @@ Upload-Felder akzeptieren Dateien bis zur angegebenen Größe und speichern sie 
 :::
 
 :::note
-Captcha-Felder, **Math spam protect** und reCAPTCHA-Felder sind jeweils einmal pro Formular erlaubt.
+Captcha-Felder, **Mathe Spam Schutz** und reCAPTCHA-Felder sind jeweils einmal pro Formular erlaubt.
 :::
 
 :::note
-Im Text **On success** können Sie den Wert eines beliebigen Formularfelds mit `{Field}`, die anonymisierte Adresse des Besuchers mit `{REMOTE_IP}` und einen Kopieadressblock mit `[EMAIL_COPY]…[/EMAIL_COPY]` einfügen. Unbekannte Platzhalter werden entfernt. Der Text **On error** ersetzt keine Formularfeldwerte.
+Im Text **Bei Erfolg** können Sie den Wert eines beliebigen Formularfelds mit `{Field}`, die anonymisierte Adresse des Besuchers mit `{REMOTE_IP}` und einen Kopieadressblock mit `[EMAIL_COPY]…[/EMAIL_COPY]` einfügen. Unbekannte Platzhalter werden entfernt. Der Text **Bei Fehler** ersetzt keine Formularfeldwerte.
 :::
 
 :::note
-In den E-Mail-Texten **Recipient template** und **Copy template** können Sie den Wert eines beliebigen Formularfelds mit `{Field}`, die anonymisierte Adresse des Besuchers mit `{REMOTE_IP}`, die Seitenadresse mit `{FORM_URL}` und das Datum mit `{DATE:format}` einfügen. Unbekannte Platzhalter werden entfernt.
+In den E-Mail-Texten **Recipient template** und **Vorlage kopieren** können Sie den Wert eines beliebigen Formularfelds mit `{Field}`, die anonymisierte Adresse des Besuchers mit `{REMOTE_IP}`, die Seitenadresse mit `{FORM_URL}` und das Datum mit `{DATE:format}` einfügen. Unbekannte Platzhalter werden entfernt.
 :::
 
 :::note
@@ -97,15 +97,15 @@ Im benutzerdefinierten HTML-Layout fügen die Tags `{Field}`, `{LABEL:Field}` un
 :::
 
 :::tip
-Fügen Sie am Ende des Formulars ein Feld **Send button** hinzu, damit Besucher es absenden können.
+Fügen Sie am Ende des Formulars ein Feld **Sende-Taste** hinzu, damit Besucher es absenden können.
 :::
 
 :::tip
-Bei aktiviertem **Save form results** verwenden Sie **Download** auf der Registerkarte **Result**, um die gespeicherten Übermittlungen zu exportieren.
+Bei aktiviertem **Formularergebnis speichern** verwenden Sie **Download** auf der Registerkarte **Ergebnis**, um die gespeicherten Übermittlungen zu exportieren.
 :::
 
 :::tip
-**Allow download** erstellt einen öffentlichen Link mit dem API-Schlüssel. Verwenden Sie **Reset**, um einen neuen Schlüssel zu erstellen, und kopieren Sie dann den Link.
+**Download gestatten** erstellt einen öffentlichen Link mit dem API-Schlüssel. Verwenden Sie **Zurücksetzen**, um einen neuen Schlüssel zu erstellen, und kopieren Sie dann den Link.
 :::
 
 ## Siehe auch {/* #see-also */}

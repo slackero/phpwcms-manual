@@ -28,12 +28,12 @@ phpwcms costruisce `$template_default` in questo ordine; i file successivi sovra
 1. Il tuo `conf.template_default.inc.php` (inizializzato da `dist.conf.template_default.inc.php`). Quando quel file manca, phpwcms ripiega sul file fornito `dist.conf.template_default.inc.php`.
 2. Classi e attributi core da `$phpwcms['default_template_classes']` e `$phpwcms['default_template_attributes']`, uniti a qualsiasi `$template_default['classes']` e `$template_default['attributes']` tu definisca. `data-gallery` è per impostazione predefinita `gallery`.
 3. Il set di template attivo: `template/sets/<slug>/template_default.php`, poi `template/sets/<slug>/custom/template_default.php` quando presente.
-4. Il file **Settings** selezionato nel template di layout: `template/inc_settings/template_default/<file>`, con ripiego sul file delle impostazioni del set.
-5. Il file **Settings** selezionato sul livello della struttura, risolto allo stesso modo.
+4. Il file **Impostazioni** selezionato nel template di layout: `template/inc_settings/template_default/<file>`, con ripiego sul file delle impostazioni del set.
+5. Il file **Impostazioni** selezionato sul livello della struttura, risolto allo stesso modo.
 
 Fonti: `include/inc_front/content.func.inc.php:498-530`, `include/inc_lib/template_sets.inc.php:532-550`.
 
-Gli elenchi a discesa **Settings** del template di layout e del livello della struttura elencano solo file `.php` da `template/inc_settings/template_default/`; un file di sovrascrittura deve usare l'estensione `.php` per comparire lì. Il valore memorizzato è il nome semplice del file; phpwcms rimuove le barre dal valore prima di risolverlo. Un file non trovato viene saltato silenziosamente.
+Gli elenchi a discesa **Impostazioni** del template di layout e del livello della struttura elencano solo file `.php` da `template/inc_settings/template_default/`; un file di sovrascrittura deve usare l'estensione `.php` per comparire lì. Il valore memorizzato è il nome semplice del file; phpwcms rimuove le barre dal valore prima di risolverlo. Un file non trovato viene saltato silenziosamente.
 
 :::warning
 Un file di sovrascrittura è PHP semplice incluso al momento del rendering. Può cambiare qualsiasi chiave di `$template_default`, comprese chiavi su cui si basa un altro template. Mantieni i file di sovrascrittura concentrati sulle chiavi necessarie al layout o al livello.
@@ -160,7 +160,7 @@ if (!defined('PHPWCMS_ROOT')) {
 $template_default['body']['class'] = 'theme-dark';
 ```
 
-Poi inserisci `theme-dark.php` nel campo **Settings** del template di layout. Solo le pagine che usano quel template ricevono la classe.
+Poi inserisci `theme-dark.php` nel campo **Impostazioni** del template di layout. Solo le pagine che usano quel template ricevono la classe.
 
 Cambiare la dimensione predefinita delle immagini per ogni pagina, in `include/config/conf.template_default.inc.php` (i set di template non sovrascrivono i valori predefiniti delle immagini di `article`):
 

@@ -12,10 +12,10 @@ Usa la parte de contenido **HTML** para colocar tu propio marcado HTML en una p�
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 
-1. Abre **Articles** en el menú principal y elige **Article center**.
+1. Abre **Artículos** en el menú principal y elige **Centro de artículos**.
 2. Despliega el nivel y haz clic en el botón de lápiz de la fila del artículo.
-3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
-4. Rellena el formulario y haz clic en **Save & close**.
+3. Elige el tipo de contenido en la lista desplegable y haz clic en **Añadir nueva parte de contenido**.
+4. Rellena el formulario y haz clic en **Guardar & cerrar**.
 
 ## Campos {/* #fields */}
 
@@ -26,7 +26,7 @@ Usa la parte de contenido **HTML** para colocar tu propio marcado HTML en una p�
 
 ## Ejemplo {/* #example */}
 
-Introduce el marcado directamente en el campo **Plain html**:
+Introduce el marcado directamente en el campo **HTML simple**:
 
 ```html
 <div class="notice">

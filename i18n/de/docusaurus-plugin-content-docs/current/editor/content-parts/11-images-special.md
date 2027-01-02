@@ -6,20 +6,20 @@ sidebar_position: 11
 
 # Bilder spezial
 
-Verwenden Sie den Content Part **Images special**, um eine Galerie anzuzeigen, in der jedes Bild ein Eintrag mit eigenen Einstellungen ist. Jeder Eintrag kann ein separates Vorschaubild und Zoom-Bild, eine Bildunterschrift, einen Infotext, eine URL und benutzerdefinierte Felder haben, sodass Sie eine Datei als kleine Vorschau und eine andere Datei als vergrößerte Ansicht zeigen können.
+Verwenden Sie den Content Part **Bilder spezial**, um eine Galerie anzuzeigen, in der jedes Bild ein Eintrag mit eigenen Einstellungen ist. Jeder Eintrag kann ein separates Vorschaubild und Zoom-Bild, eine Bildunterschrift, einen Infotext, eine URL und benutzerdefinierte Felder haben, sodass Sie eine Datei als kleine Vorschau und eine andere Datei als vergrößerte Ansicht zeigen können.
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
-1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.
+1. Öffnen Sie **Artikelverwaltung** im Hauptmenü und wählen Sie **Artikelübersicht**.
 2. Klappen Sie die Ebene auf und klicken Sie auf die Stift-Schaltfläche in der Artikelzeile.
-3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
-4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
+3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Neuen Inhaltsabschnitt hinzufügen**.
+4. Füllen Sie das Formular aus und klicken Sie auf **Sichern**.
 
 ![Das Formular des Content Parts Images special mit globalen Optionen und Bildeinträgen](/img/manual/de/images-special/01-editor.webp)
 
 ## Felder {/* #fields */}
 | Feld | Zweck |
 | --- | --- |
-| Template | Wählen Sie das Galerie-Template. Die Option **default** verwendet das Template des aktiven Template-Sets. |
+| Template | Wählen Sie das Galerie-Template. Die Option **Standard** verwendet das Template des aktiven Template-Sets. |
 | Image alignment | Zentrieren Sie die Bilder horizontal, vertikal oder beides. Die Option ist nur verfügbar, wenn die Vorschaubildgröße gesetzt ist. |
 | Column | Legen Sie fest, wie viele Bilder pro Zeile erscheinen. |
 | Image space | Legen Sie den Abstandswert fest, den das Template zwischen Bildern verwendet. |
@@ -30,7 +30,7 @@ Verwenden Sie den Content Part **Images special**, um eine Galerie anzuzeigen, i
 | Zoom Height | Legen Sie die Höhe der vergrößerten Ansicht in Pixeln fest. |
 | Zoom Crop image | Schneiden Sie die vergrößerte Ansicht auf die angegebene Größe zu, statt sie proportional zu skalieren. |
 | Click enlarge | Verlinken Sie jedes Vorschaubild mit seiner vergrößerten Ansicht. |
-| Gallery image | Gruppieren Sie die Bilder für die Lightbox. Diese Option aktiviert auch **Click enlarge**. |
+| Gallery image | Gruppieren Sie die Bilder für die Lightbox. Diese Option aktiviert auch **Klick vergrößern**. |
 | Hide caption for thumbnails | Zeigen Sie keine Bildunterschriften für die Vorschaubilder an. |
 | Effect 1 | Aktivieren Sie den ersten optionalen Template-Effektblock. |
 | Effect 2 | Aktivieren Sie den zweiten optionalen Template-Effektblock. |
@@ -54,11 +54,11 @@ Die drei Effektschalter funktionieren nur, wenn das ausgewählte Template einen 
 :::
 
 :::tip
-Um das Bild klickbar zu machen, setzen Sie das Linkziel in der Zeile **Caption**. Das Feld **URL** steht dem Template als Link zur Verfügung und umschließt das Bild selbst nicht.
+Um das Bild klickbar zu machen, setzen Sie das Linkziel in der Zeile **Bildunterzeile**. Das Feld **URL** steht dem Template als Link zur Verfügung und umschließt das Bild selbst nicht.
 :::
 
 :::warning
-Ein Eintrag mit deaktiviertem **Active** bleibt im Backend, wird aber auf der Website nicht angezeigt.
+Ein Eintrag mit deaktiviertem **Aktiv** bleibt im Backend, wird aber auf der Website nicht angezeigt.
 :::
 
 :::warning

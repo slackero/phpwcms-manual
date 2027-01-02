@@ -6,16 +6,16 @@ sidebar_position: 6
 
 # Lista (lista HTML)
 
-Usa la parte de contenido **List (HTML list)** para crear una lista anidada a partir de texto plano. Introduces una entrada por línea y las virgulillas iniciales marcan la profundidad de anidamiento; también eliges si la lista es desordenada, numerada o una lista de definición.
+Usa la parte de contenido **Lista** para crear una lista anidada a partir de texto plano. Introduces una entrada por línea y las virgulillas iniciales marcan la profundidad de anidamiento; también eliges si la lista es desordenada, numerada o una lista de definición.
 
 ![El formulario de la parte de contenido List (HTML list) con las opciones de tipo de lista y el área de texto](/img/manual/es/list-ul/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 
-1. Abre **Articles** en el menú principal y elige **Article center**.
+1. Abre **Artículos** en el menú principal y elige **Centro de artículos**.
 2. Despliega el nivel y haz clic en el botón de lápiz de la fila del artículo.
-3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
-4. Rellena el formulario y haz clic en **Save & close**.
+3. Elige el tipo de contenido en la lista desplegable y haz clic en **Añadir nueva parte de contenido**.
+4. Rellena el formulario y haz clic en **Guardar & cerrar**.
 
 ## Campos {/* #fields */}
 
@@ -26,7 +26,7 @@ Usa la parte de contenido **List (HTML list)** para crear una lista anidada a pa
 
 ## Ejemplo {/* #example */}
 
-Introduce la lista en el campo **List**:
+Introduce la lista en el campo **Lista punteada**:
 
 ```text
 ~ First level entry
@@ -59,7 +59,7 @@ Si una línea no tiene virgulilla inicial, phpwcms añade una automáticamente.
 :::
 
 :::note
-El campo **List** acepta BBCode básico como `[b]`, `[i]`, `[u]`, `[s]`, `[strong]`, `[em]` y `[nowrap]`, y conserva los saltos de línea simples.
+El campo **Lista punteada** acepta BBCode básico como `[b]`, `[i]`, `[u]`, `[s]`, `[strong]`, `[em]` y `[nowrap]`, y conserva los saltos de línea simples.
 :::
 
 :::note

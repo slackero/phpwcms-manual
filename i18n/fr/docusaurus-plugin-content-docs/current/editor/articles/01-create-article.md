@@ -14,21 +14,21 @@ Les articles contiennent le contenu d'une page. Chaque article appartient à un 
 
 ![Onglet Content du formulaire Article basis information pour un nouvel article](/img/manual/fr/create-article/01-article-basis.webp)
 
-1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.
-2. Cliquez sur **Actions** sur le niveau où l'article doit apparaître et choisissez **Create new article**.
-   Vous pouvez aussi utiliser **New article** dans le menu principal, puis choisir le niveau dans le champ **Category** du formulaire.
-3. Le formulaire **Article basis information** s'ouvre avec quatre onglets : **Content**, **Images**, **Meta data** et **Settings**.
-4. Dans l'onglet **Content**, **Category** indique le niveau de structure de l'article. Modifiez-le pour déplacer l'article vers un autre niveau.
-5. Renseignez au moins **Article title**. Ce champ est obligatoire.
+1. Ouvrez **Articles** dans le menu principal et choisissez **Centre d’articles**.
+2. Cliquez sur **Actions** sur le niveau où l'article doit apparaître et choisissez **Créer un nouvel article**.
+   Vous pouvez aussi utiliser **Ajouter un article** dans le menu principal, puis choisir le niveau dans le champ **Catégorie** du formulaire.
+3. Le formulaire **Information de base de l’article** s'ouvre avec quatre onglets : **Contenu**, **Galerie d’images**, **Métadonnées** et **Paramètres**.
+4. Dans l'onglet **Contenu**, **Catégorie** indique le niveau de structure de l'article. Modifiez-le pour déplacer l'article vers un autre niveau.
+5. Renseignez au moins **Titre de l’article**. Ce champ est obligatoire.
 6. Champs facultatifs du même onglet :
-   - **Subtitle** : une deuxième ligne sous le titre.
-   - **Article alias** : la partie de l'adresse web de cet article. Les boutons **Article alias**, **Parental alias** et **Site structure** proposent un alias à partir du titre, du niveau parent ou du chemin complet de la structure.
-   - **Hide** : masque le titre dans le frontend.
-   - **Language** : disponible lorsque votre installation utilise plusieurs langues. Utilisez le sélecteur pour relier l'article à son homologue dans la langue par défaut.
-   - **Alias ID** : l'ID d'un autre article dont cet article affiche le contenu et les métadonnées.
-   - **Use this article's header data** : conserve les données d'en-tête de cet article lorsque **Alias ID** est défini.
+   - **Sous-titre** : une deuxième ligne sous le titre.
+   - **Alias d’URL de l’article** : la partie de l'adresse web de cet article. Les boutons **Alias d’URL de l’article**, **Alias parent** et **Structure du site** proposent un alias à partir du titre, du niveau parent ou du chemin complet de la structure.
+   - **Cacher** : masque le titre dans le frontend.
+   - **Langue** : disponible lorsque votre installation utilise plusieurs langues. Utilisez le sélecteur pour relier l'article à son homologue dans la langue par défaut.
+   - **ID alias** : l'ID d'un autre article dont cet article affiche le contenu et les métadonnées.
+   - **Utiliser les données de l’entête de cet article** : conserve les données d'en-tête de cet article lorsque **ID alias** est défini.
    - L'éditeur situé sous les champs contient le texte de résumé de l'article.
-7. Utilisez **Create** pour enregistrer l'article et rester sur le formulaire, ou **Save & close** pour enregistrer et revenir à l'arborescence de structure. **Cancel** quitte sans enregistrer.
+7. Utilisez **Créer le bloc de contenu** pour enregistrer l'article et rester sur le formulaire, ou **Enregistrer & fermer** pour enregistrer et revenir à l'arborescence de structure. **Annuler** quitte sans enregistrer.
 
 Après l'enregistrement, l'article apparaît sous son niveau dans l'arborescence de structure. L'étape suivante consiste à ajouter du contenu : voir [Modifier et publier un article](02-edit-and-publish.md).
 

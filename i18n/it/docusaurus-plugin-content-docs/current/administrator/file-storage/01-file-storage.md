@@ -6,13 +6,13 @@ sidebar_position: 1
 
 # Archivio file
 
-Tutti i file caricati sono memorizzati in una directory dell'archivio file sul server. Il database associa ogni file al nome con cui è memorizzato. I valori dell'archivio file sono impostazioni di configurazione. Modificali in **System → Configuration** nei gruppi **Paths**, **Content**, **Content defaults** e **Images & media**.
+Tutti i file caricati sono memorizzati in una directory dell'archivio file sul server. Il database associa ogni file al nome con cui è memorizzato. I valori dell'archivio file sono impostazioni di configurazione. Modificali in **Sistema → Configurazione** nei gruppi **Percorsi**, **Contenuto**, **Valori predefiniti contenuto** e **Immagini e media**.
 
 ![Il gruppo di impostazioni Paths nella pagina Configuration](/img/manual/it/file-storage/01-paths.webp)
 
 ## Impostazioni di archiviazione {/* #storage-settings */}
 
-Apri **System → Configuration** ed espandi **Paths** per visualizzare queste impostazioni:
+Apri **Sistema → Configurazione** ed espandi **Percorsi** per visualizzare queste impostazioni:
 
 | Impostazione | Predefinito | Effetto |
 | --- | --- | --- |
@@ -20,9 +20,9 @@ Apri **System → Configuration** ed espandi **Paths** per visualizzare queste i
 | `file_path` | `filearchive` | Nome della directory dell'archivio file sotto il document root. |
 | `templates` | `template` | Nome della directory dei template sotto il document root. |
 | `storage_path` | `../phpwcms-storage` | Directory privata di archiviazione fuori dal document root. Contiene backup, file temporanei, file di cache e log. |
-| `ftp_path` | `upload` | Directory letta dalla sezione **Select previously uploaded files** in **Files → Multiple file upload**. Non iniziare o terminare il valore con una barra. |
+| `ftp_path` | `upload` | Directory letta dalla sezione **Seleziona i file precedentemente caricati** in **File → Caricamento multiplo file**. Non iniziare o terminare il valore con una barra. |
 
-Apri i gruppi **Content**, **Content defaults** e **Images & media** per le impostazioni di caricamento e download:
+Apri i gruppi **Contenuto**, **Valori predefiniti contenuto** e **Immagini e media** per le impostazioni di caricamento e download:
 
 | Impostazione | Predefinito | Gruppo | Effetto |
 | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ Apri i gruppi **Content**, **Content defaults** e **Images & media** per le impo
 | `sanitize_dlname` | `0` | Content defaults | Riscrive i caratteri speciali nei nomi dei file scaricati quando un browser ha problemi con essi. |
 | `inline_download` | `1` | Content defaults | Apre i file supportati nel browser invece di forzare il download. Qualificano immagini, PDF, testo semplice, CSV, audio e video. Gli altri tipi vengono sempre scaricati. |
 
-Modifica il valore e fai clic su **Save values**. Alcuni valori risiedono in `conf.inc.php` sul server. Modificali lì quando l'impostazione non è mostrata nella pagina Configuration.
+Modifica il valore e fai clic su **Salva valori**. Alcuni valori risiedono in `conf.inc.php` sul server. Modificali lì quando l'impostazione non è mostrata nella pagina Configuration.
 
 ## Valori a livello di server {/* #server-level-values */}
 
@@ -62,7 +62,7 @@ Anche i limiti PHP `upload_max_filesize` e `post_max_size` limitano ogni caricam
 ## Selezionare file caricati in precedenza {/* #select-previously-uploaded-files */}
 
 1. Carica i file via FTP nella directory `ftp_path`.
-2. Apri **Files → Multiple file upload** nel backend e usa la sezione **Select previously uploaded files**.
+2. Apri **File → Caricamento multiplo file** nel backend e usa la sezione **Seleziona i file precedentemente caricati**.
 3. Seleziona i file da importare.
 4. Scegli una cartella file di destinazione.
 5. Invia il modulo.
@@ -74,7 +74,7 @@ Ogni file importato riceve un nome memorizzato e una voce nel database. Ogni fil
 | Voce | Significato |
 | --- | --- |
 | File memorizzati | Originali caricati con i loro nomi memorizzati. |
-| `can_be_deleted/` | Cartella di eliminazione per i file spostati da **Remove delete files**. Non viene mai svuotata automaticamente. Elimina manualmente il suo contenuto. |
+| `can_be_deleted/` | Cartella di eliminazione per i file spostati da **Rimuovi i file eliminati**. Non viene mai svuotata automaticamente. Elimina manualmente il suo contenuto. |
 | Immagine segnaposto | Mostrata quando un'immagine referenziata è mancante. |
 | Immagine di memoria | Mostrata quando la memoria PHP è troppo bassa per ridimensionare un'immagine. |
 
@@ -86,7 +86,7 @@ I download passano attraverso lo script di download di phpwcms con supporto agli
 :::
 
 :::tip
-- Dopo aver modificato `trash_delete_files`, esegui **System → Remove delete files** per gestire i file già contrassegnati come eliminati.
+- Dopo aver modificato `trash_delete_files`, esegui **Sistema → Rimuovi i file eliminati** per gestire i file già contrassegnati come eliminati.
 - Svuota la cache delle immagini dopo aver modificato le impostazioni delle immagini. Vedi [Elaborazione immagini](../image-processing/01-image-processing.md).
 :::
 

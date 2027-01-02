@@ -6,20 +6,20 @@ sidebar_position: 11
 
 # Obrazy specjalne
 
-Użyj części treści **Images special**, aby wyświetlić galerię, w której każdy obraz jest wpisem z własnymi ustawieniami. Każdy wpis może mieć osobny obraz miniatury i obraz powiększony, podpis, tekst informacyjny, adres URL i pola własne, więc możesz pokazać jeden plik jako mały podgląd, a inny plik jako widok powiększony.
+Użyj części treści **Obrazy specjalne**, aby wyświetlić galerię, w której każdy obraz jest wpisem z własnymi ustawieniami. Każdy wpis może mieć osobny obraz miniatury i obraz powiększony, podpis, tekst informacyjny, adres URL i pola własne, więc możesz pokazać jeden plik jako mały podgląd, a inny plik jako widok powiększony.
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
-1. Otwórz **Articles** w menu głównym i wybierz **Article center**.
+1. Otwórz **Artykuły** w menu głównym i wybierz **Centrum artykułów**.
 2. Rozwiń poziom i kliknij przycisk ołówka w wierszu artykułu.
-3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
-4. Wypełnij formularz i kliknij **Save & close**.
+3. Wybierz typ treści z listy rozwijanej i kliknij **Dodaj nową treść**.
+4. Wypełnij formularz i kliknij **Zapisz i zamknij**.
 
 ![Formularz części treści Images special z opcjami globalnymi i wpisami obrazów](/img/manual/pl/images-special/01-editor.webp)
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |
 | --- | --- |
-| Template | Wybierz szablon galerii. Opcja **default** używa szablonu aktywnego zestawu szablonów. |
+| Template | Wybierz szablon galerii. Opcja **Domyślny** używa szablonu aktywnego zestawu szablonów. |
 | Image alignment | Wyśrodkuj obrazy w poziomie, w pionie lub obu kierunkach. Opcja jest dostępna tylko wtedy, gdy ustawiony jest rozmiar miniatury. |
 | Column | Ustaw, ile obrazów pojawia się w wierszu. |
 | Image space | Ustaw wartość odstępu, której szablon używa między obrazami. |
@@ -30,7 +30,7 @@ Użyj części treści **Images special**, aby wyświetlić galerię, w której 
 | Zoom Height | Ustaw wysokość powiększonego widoku w pikselach. |
 | Zoom Crop image | Przytnij powiększony widok do podanego rozmiaru zamiast skalować go proporcjonalnie. |
 | Click enlarge | Połącz każdą miniaturę z jej powiększonym widokiem. |
-| Gallery image | Grupuj obrazy dla lightboxa. Ta opcja włącza też **Click enlarge**. |
+| Gallery image | Grupuj obrazy dla lightboxa. Ta opcja włącza też **Włącz powiększanie**. |
 | Hide caption for thumbnails | Nie pokazuj podpisów miniatur. |
 | Effect 1 | Włącz pierwszy opcjonalny blok efektu szablonu. |
 | Effect 2 | Włącz drugi opcjonalny blok efektu szablonu. |
@@ -54,11 +54,11 @@ Trzy przełączniki efektów działają tylko wtedy, gdy wybrany szablon zawiera
 :::
 
 :::tip
-Aby obraz był klikalny, ustaw cel łącza w linii **Caption**. Pole **URL** jest dostępne dla szablonu jako łącze i nie opakowuje samego obrazu.
+Aby obraz był klikalny, ustaw cel łącza w linii **Podpis**. Pole **URL** jest dostępne dla szablonu jako łącze i nie opakowuje samego obrazu.
 :::
 
 :::warning
-Wpis z wyłączonym **Active** pozostaje w backendzie, ale nie jest pokazywany na stronie.
+Wpis z wyłączonym **Aktywny** pozostaje w backendzie, ale nie jest pokazywany na stronie.
 :::
 
 :::warning

@@ -6,7 +6,7 @@ sidebar_position: 3
 
 # Konfiguration und Umgebung
 
-Die meisten phpwcms-Einstellungen werden im Backend unter **System → Configuration** bearbeitet. Einige Dinge liegen stattdessen in Dateien: die generierte Konfigurationsdatei, die installationseigenen Template-Einstellungen, das private Speicherverzeichnis und die Webserver-Regeln. Diese Seite erklärt, wie diese Teile zusammenpassen.
+Die meisten phpwcms-Einstellungen werden im Backend unter **System → Konfiguration** bearbeitet. Einige Dinge liegen stattdessen in Dateien: die generierte Konfigurationsdatei, die installationseigenen Template-Einstellungen, das private Speicherverzeichnis und die Webserver-Regeln. Diese Seite erklärt, wie diese Teile zusammenpassen.
 
 ## Was Sie tun werden {/* #what-you-will-do */}
 - Verstehen, welche Konfigurationsdateien existieren und welche davon Ihnen gehören.
@@ -17,7 +17,7 @@ Die meisten phpwcms-Einstellungen werden im Backend unter **System → Configura
 ## Wo die Konfiguration liegt {/* #where-configuration-lives */}
 | Ort | Was dort hineingehört | Wer es ändert |
 | --- | --- | --- |
-| **System → Configuration** | Alltägliche Einstellungen: Site-Werte, Pfade, Cache, Bilder, E-Mail, SEO und Redakteurs-Standardwerte | Administratoren im Backend |
+| **System → Konfiguration** | Alltägliche Einstellungen: Site-Werte, Pfade, Cache, Bilder, E-Mail, SEO und Redakteurs-Standardwerte | Administratoren im Backend |
 | `include/config/conf.inc.php` | Die vollständige, vom Einrichtungsassistenten generierte Konfiguration. Sie hält jeden Wert aus dem Backend und zusätzliche Schalter ohne Backend-Feld | Einrichtungsassistent, danach bei Bedarf manuelle Bearbeitung |
 | `include/config/dist.conf.inc.php` | Das mitgelieferte Template der Konfiguration; dokumentiert jeden Schlüssel und Standardwert | Nur phpwcms-Releases |
 | `include/config/conf.template_default.inc.php` | Klassen, Markup und Datumsformate, die von Templates verwendet werden | Installationskopie; bearbeiten für eine site-weite Markup-Änderung |
@@ -41,7 +41,7 @@ Diese Dateien werden einmal vom Einrichtungsassistenten aus den daneben mitgelie
 
 `iptc.inc.php` ist optional und wird nicht vom Assistenten erstellt. Kopieren Sie `include/config/dist.iptc.inc.php` selbst nach `include/config/iptc.inc.php`, wenn Sie IPTC-Metadaten-Standardwerte benötigen; die Laufzeit lädt nur genau diesen Namen.
 
-Um Template-Standardwerte für ein einzelnes Layout oder eine einzelne Strukturebene zu ändern, bearbeiten Sie nicht die globale Datei. Verwenden Sie stattdessen eine Überschreibungsdatei. Das Site-Verzeichnis `template/inc_settings/template_default/` wird vor den Einstellungen des Template-Sets durchsucht, und Einstellungen pro Strukturebene werden im Feld **Settings** der Strukturebene ausgewählt. Siehe [Template-Standardwerte](../integrator/templates/04-template-defaults.md) für die Ladereihenfolge, die Schlüssel und das Array `settings`.
+Um Template-Standardwerte für ein einzelnes Layout oder eine einzelne Strukturebene zu ändern, bearbeiten Sie nicht die globale Datei. Verwenden Sie stattdessen eine Überschreibungsdatei. Das Site-Verzeichnis `template/inc_settings/template_default/` wird vor den Einstellungen des Template-Sets durchsucht, und Einstellungen pro Strukturebene werden im Feld **Einstellungen** der Strukturebene ausgewählt. Siehe [Template-Standardwerte](../integrator/templates/04-template-defaults.md) für die Ladereihenfolge, die Schlüssel und das Array `settings`.
 
 ## Privater Speicher {/* #private-storage */}
 Das private Speicherverzeichnis liegt außerhalb des Dokumenten-Stammverzeichnisses. Sein Standardort ist `../phpwcms-storage` neben Ihrem Web-Verzeichnis; der Assistent erstellt diese Baumstruktur mit restriktiven Berechtigungen, und die mitgelieferten Server-Regeln blockieren den Web-Zugriff.
@@ -54,7 +54,7 @@ Das private Speicherverzeichnis liegt außerhalb des Dokumenten-Stammverzeichnis
 | `backup/` | Datenbank-Dumps und Datei-Backups, die vom eingebauten Updater erstellt werden |
 | `form/` | Dateien, die über Formulare hochgeladen wurden und nur über signierte Links bereitgestellt werden |
 
-Ändern Sie den Ort unter **System → Configuration** im Abschnitt **Paths** oder in `$phpwcms['storage_path']`. Das Verzeichnis muss außerhalb des Dokumenten-Stammverzeichnisses bleiben und für den PHP-Benutzer beschreibbar sein. Richten Sie es niemals auf `content/`.
+Ändern Sie den Ort unter **System → Konfiguration** im Abschnitt **Pfade** oder in `$phpwcms['storage_path']`. Das Verzeichnis muss außerhalb des Dokumenten-Stammverzeichnisses bleiben und für den PHP-Benutzer beschreibbar sein. Richten Sie es niemals auf `content/`.
 
 :::warning
 Alte Anleitungen für phpwcms 1.x erwähnen `content/tmp`, `content/log` und `content/cache`. Diese Pfade gehören zum 1.x-Layout. In 2.x liegt all das im privaten Speicherverzeichnis.
@@ -63,7 +63,7 @@ Alte Anleitungen für phpwcms 1.x erwähnen `content/tmp`, `content/log` und `co
 ## Grundlagen der Serverumgebung {/* #server-environment-basics */}
 - **PHP 8.5 oder neuer** wird benötigt. Ältere Versionen werden von der 2.x-Reihe nicht unterstützt.
 - **Datenbank:** MySQL 5.5+ oder MariaDB 10.4+ mit einer `utf8mb4`-Datenbank. Der Assistent erstellt eine fehlende Datenbank und setzt die Sortierung auf `utf8mb4_unicode_ci`.
-- **Bild-Engine:** Imagick wird empfohlen. ImageMagick, GraphicsMagick, GD2 und NetPBM funktionieren als Alternativen. Wählen Sie die Engine unter **System → Configuration** im Abschnitt **Images & media**; eine Änderung erfordert das Leeren des Bild-Caches.
+- **Bild-Engine:** Imagick wird empfohlen. ImageMagick, GraphicsMagick, GD2 und NetPBM funktionieren als Alternativen. Wählen Sie die Engine unter **System → Konfiguration** im Abschnitt **Bilder & Medien**; eine Änderung erfordert das Leeren des Bild-Caches.
 - **Speicherlimit:** Die GD2-Skalierung benötigt mehrere Bytes pro Pixel. Erhöhen Sie für große Uploads `memory_limit` oder wechseln Sie zu Imagick. Der Schalter `gd_memcheck_off` überspringt die Speicher-Vorprüfung; verwenden Sie ihn nur, wenn Sie wissen, dass der Server genug Speicher hat.
 - **Sitzungen:** Die PHP-eigene Sitzungsverwaltung wird verwendet. Frontend-Sitzungen sind aus, es sei denn, Frontend-Login wird verwendet.
 - **HTTPS:** Liefern Sie das Backend über HTTPS aus und halten Sie das URL-Schema der Site konsistent. Gemischte Schemata brechen Backend-Aktionen mit einem CSRF-Fehler.
@@ -99,7 +99,7 @@ Viele Schalter haben kein Backend-Feld. Bearbeiten Sie sie in `include/config/co
 | `log_404error`, `db_errorlog` | Protokolliert 404-Treffer für den Weiterleitungs-Editor und protokolliert Datenbankabfragen und -fehler in den privaten Log-Ordner. Schalten Sie beides nach der Diagnose aus. |
 | `parse_html_mode` | Steuert, wann die Text-Markup-Schicht und benutzerdefinierte Replacement-Paare laufen: `before` (Standard), `after` oder `before+after`. |
 | `enable_GDPR` | Anonymisiert gespeicherte IP-Adressen und unterstützt die Einwilligungsverwaltung. Standardmäßig aktiviert. |
-| `SMTP_*` | Mail-Transport, einschließlich OAuth2 für Microsoft 365 und Google. Bevorzugen Sie die Gruppe **Email** unter **System → Configuration**; siehe [Administrator-Tipps und Fehlerbehebung](../tips/administrator-tips.md). |
+| `SMTP_*` | Mail-Transport, einschließlich OAuth2 für Microsoft 365 und Google. Bevorzugen Sie die Gruppe **E-Mail** unter **System → Konfiguration**; siehe [Administrator-Tipps und Fehlerbehebung](../tips/administrator-tips.md). |
 
 ### Frontend-Bearbeitungsmodus {/* #frontend-edit-mode */}
 Mit `frontend_edit = 1` in `conf.inc.php` fügt phpwcms kleine Bearbeitungslinks im Frontend hinzu, während ein Backend-Benutzer im selben Browser angemeldet ist. Der Link trägt ein CSRF-Token und öffnet die passende Backend-Seite in einem neuen Fenster (`target="backend"`).
@@ -122,7 +122,7 @@ Aktivieren Sie `enable_deprecated`, `allow_cntPHP_rt` oder `enable_inline_php` n
 5. Entfernen Sie danach temporäre Debug-Zeilen und bewahren Sie das Backup mit den Site-Daten auf, nicht im Web-Root.
 
 :::note
-Die meisten Einstellungen können im Backend geändert werden. Verwenden Sie zuerst **System → Configuration** und bearbeiten Sie die Datei nur für Schlüssel ohne Feld. Backend-Änderungen werden ebenfalls in `conf.inc.php` gespeichert, daher halten Sie Ihr Backup aktuell, bevor Sie die Datei von Hand bearbeiten.
+Die meisten Einstellungen können im Backend geändert werden. Verwenden Sie zuerst **System → Konfiguration** und bearbeiten Sie die Datei nur für Schlüssel ohne Feld. Backend-Änderungen werden ebenfalls in `conf.inc.php` gespeichert, daher halten Sie Ihr Backup aktuell, bevor Sie die Datei von Hand bearbeiten.
 :::
 
 ## Was Sie gelernt haben {/* #what-you-learned */}

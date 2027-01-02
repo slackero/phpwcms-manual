@@ -13,7 +13,7 @@ Un sitio web de phpwcms puede servir contenido en varios idiomas. Asignas un idi
 ## Idioma de niveles de estructura y artículos {/* #language-of-structure-levels-and-articles */}
 
 1. Abre un nivel de estructura o un artículo para editarlo.
-2. Localiza el campo **Language**. Aparece cuando el sitio habilita más de un idioma.
+2. Localiza el campo **Idioma**. Aparece cuando el sitio habilita más de un idioma.
 3. Selecciona el idioma del nivel o del artículo.
 4. Vincula la entrada con su equivalente en el idioma predeterminado mediante el selector: elige un nivel o un artículo del idioma predeterminado.
 5. En un artículo, las traducciones hermanas de la entrada vinculada se enumeran como enlaces debajo del campo.
@@ -125,11 +125,11 @@ La etiqueta de cierre repite el código de idioma, así que `[LANG:de]…[/LANG:
 
 Escribe `@@custom_text@@` alrededor de un texto que quieras traducir por idioma del frontend. Cuando la traducción está habilitada, phpwcms sustituye el token por la traducción del idioma activo del frontend. El texto del token se recorta antes de usarlo.
 
-Las traducciones se almacenan por idioma del frontend y se editan en **Design** → **Template Translations**. El primer renderizado de un token nuevo crea una entrada para el idioma activo con el texto del token como traducción predeterminada. En la lista:
+Las traducciones se almacenan por idioma del frontend y se editan en **Diseño** → **Traducciones de plantillas**. El primer renderizado de un token nuevo crea una entrada para el idioma activo con el texto del token como traducción predeterminada. En la lista:
 
-- La lista muestra las columnas **Token / Default Text** y **Translation**.
-- Usa **Filter** para mostrar token **All**, entradas **Missing translation** o **Translated**.
-- Introduce una traducción y guárdala, o haz clic en **Add Token** para crear una entrada de token a mano.
+- La lista muestra las columnas **Token / Texto por defecto** y **Traducción**.
+- Usa **Filtro** para mostrar token **Todos**, entradas **Traducción faltante** o **Traducido**.
+- Introduce una traducción y guárdala, o haz clic en **Añadir token** para crear una entrada de token a mano.
 - Elimina un token con su acción de eliminación.
 
 Los límites protegen los archivos de idioma generados:
@@ -144,7 +144,7 @@ Un token de traducción es solo texto plano. No coloques código, HTML ni datos 
 :::
 
 :::note
-El análisis de bloques de idioma y de tokens de traducción está habilitado de forma predeterminada. Un administrador puede desactivarlos en **System** → **Configuration**.
+El análisis de bloques de idioma y de tokens de traducción está habilitado de forma predeterminada. Un administrador puede desactivarlos en **Sistema** → **Configuración**.
 :::
 
 :::note

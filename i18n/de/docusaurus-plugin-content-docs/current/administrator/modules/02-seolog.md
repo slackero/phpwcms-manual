@@ -11,16 +11,16 @@ Das Modul SEO-Log listet Besucher auf, die über Suchergebnisse von Suchmaschine
 ![Auflistung des Moduls SEO-Log mit Suchfilter und leerer Ergebnistabelle](/img/manual/de/seolog/01-seolog.webp)
 
 ## Protokoll anzeigen {/* #view-the-log */}
-1. Öffnen Sie **Modules** im Hauptmenü und wählen Sie **SEO Log**.
+1. Öffnen Sie **Module** im Hauptmenü und wählen Sie **SEO-Log**.
 2. Lesen Sie die Tabelle. Zeilen sind nach Trefferzahl sortiert, die höchste zuerst.
 3. Klicken Sie auf eine Domain, um die vollständige Referrer-URL in einem neuen Fenster zu öffnen.
-4. Geben Sie einen oder mehrere Suchbegriffe in das Feld **Search...** ein, um die Liste zu filtern.
+4. Geben Sie einen oder mehrere Suchbegriffe in das Feld **Suche** ein, um die Liste zu filtern.
 5. Klicken Sie auf die Filter-Schaltfläche, um den Filter anzuwenden.
 6. Verwenden Sie das Seitenfeld und die Pfeilschaltflächen, um zwischen Seiten zu wechseln.
 7. Wählen Sie einen Wert in der Liste der Zeilen pro Seite, um die Anzahl der Einträge pro Seite zu ändern.
 
 ## Filtern und Blättern {/* #filter-and-paginate */}
-1. Geben Sie ein Wort oder eine Wendung, zum Beispiel einen Suchbegriff oder einen Domainnamen, in das Feld **Search...** ein.
+1. Geben Sie ein Wort oder eine Wendung, zum Beispiel einen Suchbegriff oder einen Domainnamen, in das Feld **Suche** ein.
 2. Klicken Sie auf die Schaltfläche **Filter**. Die Liste zeigt Zeilen, in denen Domain oder Suchanfrage einen der eingegebenen Begriffe enthalten.
 3. Geben Sie mehrere Begriffe durch Leerzeichen getrennt ein, um Zeilen mit einem der Begriffe zu finden.
 4. Leeren Sie das Feld und klicken Sie erneut auf **Filter**, um alle Zeilen anzuzeigen.
@@ -43,8 +43,8 @@ Das Modul SEO-Log listet Besucher auf, die über Suchergebnisse von Suchmaschine
 - Der Filter bleibt aktiv, bis Sie ihn leeren oder Ihre Sitzung beenden.
 - Das Protokoll hat keine automatische Bereinigung. Einträge bleiben, bis sie aus der Datenbank entfernt werden.
 - Das Modul hat keine Löschschaltfläche für Protokolleinträge.
-- Wiederholte Treffer für dieselbe Domain und Suchanfrage werden in einer Zeile gruppiert. Die Spalte **Count** zeigt die Gesamtzahl dieser Treffer.
-- Der Tab **SEO Log** des Moduls Statistik zeigt dieselben Daten mit Datum und Positionen.
+- Wiederholte Treffer für dieselbe Domain und Suchanfrage werden in einer Zeile gruppiert. Die Spalte **Anzahl** zeigt die Gesamtzahl dieser Treffer.
+- Der Tab **SEO-Log** des Moduls Statistik zeigt dieselben Daten mit Datum und Positionen.
 - Der Zugriff auf das Modul folgt den Moduleinstellungen der Modulgruppe im Benutzergruppen-Editor.
 :::
 

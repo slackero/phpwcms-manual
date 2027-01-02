@@ -12,11 +12,11 @@ El módulo Estadísticas informa sobre datos que otras partes de phpwcms ya alma
 
 ## Abrir un informe {/* #open-a-report */}
 
-1. Abre **Modules** en el menú principal y elige **Statistics**.
-2. Se abre la pestaña **Overview**.
+1. Abre **Módulos** en el menú principal y elige **Estadísticas**.
+2. Se abre la pestaña **Vista general**.
 3. Elige una pestaña en la parte superior de la página.
-4. Algunas pestañas aparecen solo cuando existen datos coincidentes. La pestaña **User** solo es visible para administradores.
-5. En las pestañas **Downloads** y **SEO Log**, usa el campo **Search...** y el botón de filtro para buscar.
+4. Algunas pestañas aparecen solo cuando existen datos coincidentes. La pestaña **Usuario** solo es visible para administradores.
+5. En las pestañas **Descargas** y **Registro SEO**, usa el campo **Buscar** y el botón de filtro para buscar.
 6. Selecciona un valor en la lista de filas por página, o usa el campo de página y las flechas, para recorrer listas largas.
 
 ## Campos {/* #fields */}
@@ -33,29 +33,29 @@ El módulo Estadísticas informa sobre datos que otras partes de phpwcms ya alma
 
 ## Pestaña Overview {/* #overview-tab */}
 
-- La tarjeta **Overview** muestra los artículos activos y los recuentos de estado de artículos: fecha de inicio no alcanzada, fecha de fin alcanzada, alias ausente y descripción ausente.
-- Haz clic en **Add missing aliases or descriptions** para abrir la página de mantenimiento de alias y descripciones ausentes.
-- La tarjeta **Image aliases** muestra las imágenes del centro de archivos y las imágenes sin alias.
-- La tarjeta **Content parts used** cuenta las partes de contenido activas por tipo. Haz clic en el nombre de una parte de contenido para listar los artículos que la usan.
-- La tarjeta **Expired articles** enumera los artículos cuya fecha de fin ha pasado y los artículos activos sin fecha de fin. Haz clic en una fila o en el botón de lápiz para abrir el artículo.
+- La tarjeta **Vista general** muestra los artículos activos y los recuentos de estado de artículos: fecha de inicio no alcanzada, fecha de fin alcanzada, alias ausente y descripción ausente.
+- Haz clic en **Completar alias o descripciones que faltan** para abrir la página de mantenimiento de alias y descripciones ausentes.
+- La tarjeta **Alias de imágenes** muestra las imágenes del centro de archivos y las imágenes sin alias.
+- La tarjeta **Contenidos utilizados** cuenta las partes de contenido activas por tipo. Haz clic en el nombre de una parte de contenido para listar los artículos que la usan.
+- La tarjeta **Artículos caducados** enumera los artículos cuya fecha de fin ha pasado y los artículos activos sin fecha de fin. Haz clic en una fila o en el botón de lápiz para abrir el artículo.
 
 ## Pestaña Newsletter {/* #newsletter-tab */}
 
-- La tarjeta **Newsletter** enumera las listas de suscripción con recuentos de suscriptores.
-- La tarjeta **Activations** muestra los suscriptores activados y desactivados.
-- La tarjeta **Subscriber mutations** enumera los cambios recientes de suscriptores. La leyenda explica los números de acción: 1 = Re-subscribed, 2 = First time subscribed, 3 = Subscription confirmed, 4 = Unsubscribed.
+- La tarjeta **Boletín** enumera las listas de suscripción con recuentos de suscriptores.
+- La tarjeta **Activaciones** muestra los suscriptores activados y desactivados.
+- La tarjeta **Mutaciones de suscriptores** enumera los cambios recientes de suscriptores. La leyenda explica los números de acción: 1 = Re-subscribed, 2 = First time subscribed, 3 = Subscription confirmed, 4 = Unsubscribed.
 - Haz clic en el botón de papelera para eliminar una entrada del registro.
 - Haz clic en el botón de prohibición para añadir la dirección del suscriptor a la lista negra.
 - Haz clic en el botón de estado para cambiar una dirección entre verificada y no verificada.
 
 :::note
-- La pestaña **Downloads** aparece solo cuando los archivos tienen tráfico de descargas.
-- La pestaña **Newsletter** aparece solo cuando existen direcciones de boletín.
-- La pestaña **Polls** aparece solo cuando existen partes de contenido de encuesta activas.
-- La pestaña **Guestbook** aparece solo cuando existen partes de contenido de libro de visitas activas.
-- La pestaña **SEO Log** usa su propio filtro, independiente del módulo SEO Log.
-- La lista **Downloads** se puede ordenar por nombre de archivo, inicios de descarga, descargas completadas o fecha de subida.
-- Las vistas de informes no cambian los datos de contenido. Las acciones de la pestaña **Newsletter** cambian los datos de direcciones de boletín.
+- La pestaña **Descargas** aparece solo cuando los archivos tienen tráfico de descargas.
+- La pestaña **Boletín** aparece solo cuando existen direcciones de boletín.
+- La pestaña **Encuestas** aparece solo cuando existen partes de contenido de encuesta activas.
+- La pestaña **Libro de visitas** aparece solo cuando existen partes de contenido de libro de visitas activas.
+- La pestaña **Registro SEO** usa su propio filtro, independiente del módulo SEO Log.
+- La lista **Descargas** se puede ordenar por nombre de archivo, inicios de descarga, descargas completadas o fecha de subida.
+- Las vistas de informes no cambian los datos de contenido. Las acciones de la pestaña **Boletín** cambian los datos de direcciones de boletín.
 - El acceso al módulo sigue los ajustes del grupo de módulos del editor de grupos de usuarios.
 :::
 

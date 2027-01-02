@@ -6,15 +6,15 @@ sidebar_position: 7
 
 # Lien et e-mail
 
-Utilisez la partie de contenu **Link & email** pour afficher un lien sur la page. Le lien peut être une URL externe ou une adresse e-mail, et le texte du lien et sa cible sont la même valeur, une URL externe est donc affichée comme sa propre adresse.
+Utilisez la partie de contenu **Lien +email** pour afficher un lien sur la page. Le lien peut être une URL externe ou une adresse e-mail, et le texte du lien et sa cible sont la même valeur, une URL externe est donc affichée comme sa propre adresse.
 
 ![Le formulaire de la partie de contenu Link & email avec les champs Direct link et Target](/img/manual/fr/link-email/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
-1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.
+1. Ouvrez **Articles** dans le menu principal et choisissez **Centre d’articles**.
 2. Développez le niveau et cliquez sur le bouton crayon de la ligne de l'article.
-3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
-4. Remplissez le formulaire et cliquez sur **Save & close**.
+3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Ajouter un nouvel élément de contenu**.
+4. Remplissez le formulaire et cliquez sur **Enregistrer & fermer**.
 
 ## Champs {/* #fields */}
 | Champ | Rôle |
@@ -58,7 +58,7 @@ La sortie est enveloppée par les valeurs par défaut de mise en page de votre m
 :::
 
 :::note
-La sélection **Template** n'a aucun effet sur cette partie de contenu car son balisage est fixe.
+La sélection **Gabarit** n'a aucun effet sur cette partie de contenu car son balisage est fixe.
 :::
 
 :::tip

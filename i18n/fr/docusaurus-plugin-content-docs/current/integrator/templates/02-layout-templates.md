@@ -12,28 +12,28 @@ Une mise en page contrôle la façon dont le frontend assemble les blocs d'une p
 
 ## Ouvrir la liste des mises en page {/* #open-the-page-layout-list */}
 
-1. Dans le backend, ouvrez **Design** → **Page layout**.
+1. Dans le backend, ouvrez **Design** → **Mise en page**.
 2. La liste affiche les mises en page existantes. Une installation standard fournit **Default Pagelayout (Default)**.
-3. Cliquez sur **Create new pagelayout** pour ajouter une mise en page, ou sur un nom de mise en page pour la modifier.
+3. Cliquez sur **Créer une nouvelle mise en page** pour ajouter une mise en page, ou sur un nom de mise en page pour la modifier.
 
 ## Créer une mise en page {/* #create-a-page-layout */}
 
-1. Cliquez sur **Create new pagelayout**.
-2. Saisissez un **Layout name**.
-3. Sélectionnez le mode **Rendering** : **Table**, **CSS div** ou **Custom**.
+1. Cliquez sur **Créer une nouvelle mise en page**.
+2. Saisissez un **Nom de la mise en page**.
+3. Sélectionnez le mode **Rendu** : **Tableau**, **CSS div** ou **Personnalisé**.
 4. Sélectionnez le style de colonnes pour le rendu table ou div.
 5. Sélectionnez l'indicateur par défaut lorsque cette mise en page doit être utilisée pour les modèles de mise en page sans mise en page. Une seule mise en page porte l'indicateur par défaut.
-6. Définissez des blocs personnalisés dans le champ **Custom** lorsque vous avez besoin de noms de bloc au-delà des blocs prédéfinis.
+6. Définissez des blocs personnalisés dans le champ **Personnalisé** lorsque vous avez besoin de noms de bloc au-delà des blocs prédéfinis.
 7. Remplissez les dimensions, couleurs, arrière-plans et classes des blocs que vous utilisez.
-8. Cliquez sur **Save page layout**.
+8. Cliquez sur **Sauvegarder la mise en page**.
 
 ## Modes de rendu {/* #rendering-modes */}
 
 | Mode | Comportement |
 | --- | --- |
-| **Table** | Enveloppe header, left, content, right et footer dans une structure de tableau classique |
+| **Tableau** | Enveloppe header, left, content, right et footer dans une structure de tableau classique |
 | **CSS div** | Enveloppe les mêmes blocs dans une structure de colonnes à base de div |
-| **Custom** | Utilise les textes de bloc du modèle de mise en page tels quels ; le modèle de mise en page contrôle le balisage |
+| **Personnalisé** | Utilise les textes de bloc du modèle de mise en page tels quels ; le modèle de mise en page contrôle le balisage |
 
 Les modes table et div ajoutent les champs de page classiques : alignement, marges, arrière-plan, couleurs de texte et de lien, style de colonnes et dimensions des blocs. Le mode custom masque ces champs.
 
@@ -43,22 +43,22 @@ Toutes les mises en page proposent les blocs fixes header, main, left, right, fo
 
 | Champ de bloc | Rôle |
 | --- | --- |
-| **Width** / **Height** | Dimension du bloc en pixels ou en pourcentage |
-| **Color** | Couleur d'arrière-plan du bloc |
-| **Background** | Image d'arrière-plan du bloc |
-| **Class** | Classe CSS appliquée au conteneur du bloc |
-| **Header** | Bloc header |
-| **Footer** | Bloc footer |
-| **Main** | Bloc de contenu principal |
-| **Left** / **Right** | Blocs latéraux |
-| **Left space** / **Right space** | Blocs d'espacement dans les modes de rendu classiques |
-| **Top space** / **Bottom space** | Blocs d'espacement haut et bas dans les modes de rendu classiques |
+| **Largeur** / **Hauteur** | Dimension du bloc en pixels ou en pourcentage |
+| **Couleur** | Couleur d'arrière-plan du bloc |
+| **Arrière plan** | Image d'arrière-plan du bloc |
+| **Classe** | Classe CSS appliquée au conteneur du bloc |
+| **Entête** | Bloc header |
+| **Pied** | Bloc footer |
+| **Principal** | Bloc de contenu principal |
+| **À gauche** / **À droite** | Blocs latéraux |
+| **Esp. gauche** / **Esp. droit** | Blocs d'espacement dans les modes de rendu classiques |
+| **Esp. haut** / **Esp. bas** | Blocs d'espacement haut et bas dans les modes de rendu classiques |
 
-Les styles de colonnes classiques sont **3 Column layout**, **2 Column layout (main column right, nav column left)**, **2 Column layout (main column left, nav column right)** et **1 Column layout**.
+Les styles de colonnes classiques sont **Mise en page 3 colonnes**, **Mise en page 2 colonnes (colonne principale à droite, navigation à gauche)**, **Mise en page 2 colonnes (colonne principale à gauche, navigation à droite)** et **Mise en page 1 colonne**.
 
 ## Blocs personnalisés {/* #custom-blocks */}
 
-Saisissez des noms de bloc séparés par des virgules dans le champ **Custom** pour créer des blocs supplémentaires pour les parties de contenu.
+Saisissez des noms de bloc séparés par des virgules dans le champ **Personnalisé** pour créer des blocs supplémentaires pour les parties de contenu.
 
 - Les noms de bloc sont mis en majuscules et les espaces sont normalisés.
 - Chaque nom est limité à 20 caractères.
@@ -70,9 +70,9 @@ Une partie de contenu affectée à un bloc personnalisé est rendue à la balise
 
 | Champ | Rôle |
 | --- | --- |
-| **Page title** | Titre de base utilisé lorsqu'aucun titre de niveau ou d'article ne le remplace |
-| **Add to title** | Ordre du titre de page, du nom de niveau et du nom d'article dans le titre composé |
-| **Break** | Séparateur entre les parties du titre, par défaut espace, barre verticale, espace |
+| **Titre du site** | Titre de base utilisé lorsqu'aucun titre de niveau ou d'article ne le remplace |
+| **Ajouter au titre** | Ordre du titre de page, du nom de niveau et du nom d'article dans le titre composé |
+| **Séparateur** | Séparateur entre les parties du titre, par défaut espace, barre verticale, espace |
 
 Le titre est composé automatiquement. Il n'existe pas de balise de mise en page `{TITLE}`.
 
@@ -107,9 +107,9 @@ Des balises telles que `{CONTENT_LEFT}` ou `{CONTENT_TOP}` n'existent pas. Utili
 
 ## Affecter une mise en page {/* #assign-a-page-layout */}
 
-1. Ouvrez **Design** → **Templates**.
+1. Ouvrez **Design** → **Gabarits**.
 2. Modifiez le modèle de mise en page qui doit utiliser la mise en page.
-3. Sélectionnez la mise en page dans le champ **Layout**.
+3. Sélectionnez la mise en page dans le champ **Mise en page**.
 4. Enregistrez le modèle.
 
 Un modèle de mise en page stocke une seule mise en page. Plusieurs modèles de mise en page peuvent partager la même mise en page.

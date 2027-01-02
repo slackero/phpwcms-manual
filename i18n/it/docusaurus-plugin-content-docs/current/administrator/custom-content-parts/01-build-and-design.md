@@ -18,17 +18,17 @@ Un content part personalizzato è una struttura dati riutilizzabile che gli edit
 ## Aprire il builder {/* #open-the-builder */}
 
 1. Nel backend, apri **Design** → **Custom Content Parts**.
-2. L'elenco mostra ogni definizione configurata con le colonne **Status**, **Title**, **Identifier Key**, **Mode**, **Fields** e **Actions**.
-3. Fai clic su **New Custom Content Part** per aggiungere una definizione oppure sul pulsante matita di una riga per modificarne una.
+2. L'elenco mostra ogni definizione configurata con le colonne **Stato**, **Titolo**, **Identifier Key**, **Modalità**, **Fields** e **Azioni**.
+3. Fai clic su **Nuovo Custom Content Part** per aggiungere una definizione oppure sul pulsante matita di una riga per modificarne una.
 
 L'elenco mostra anche definizioni che provengono da altrove e non possono essere modificate nel backend:
 
 | Etichetta | Significato |
 | --- | --- |
-| **Preset** | Un preset di file JSON fornito o inserito nella cartella dei preset; elencato per l'uso, in sola lettura |
+| **Preimpostato** | Un preset di file JSON fornito o inserito nella cartella dei preset; elencato per l'uso, in sola lettura |
 | **Legacy** | Una definizione registrata tramite un array di configurazione legacy; elencata per l'uso, in sola lettura |
 
-Le voci in sola lettura mostrano **Read-only (File)** invece dei pulsanti di azione.
+Le voci in sola lettura mostrano **Sola lettura (File)** invece dei pulsanti di azione.
 
 ## Impostazioni della definizione {/* #definition-settings */}
 
@@ -38,7 +38,7 @@ Le voci in sola lettura mostrano **Read-only (File)** invece dei pulsanti di azi
 | --- | --- |
 | Title / Display Name | Nome mostrato agli editori nell'elenco dei tipi di contenuto come `Custom CP: <title>`. Supporta i token di lingua `@@…@@` |
 | Identifier Key / Alias | Chiave minuscola per URL, template e JSON. Caratteri consentiti: `a-z`, `0-9`, `-` e `_`. Deve essere univoca |
-| Mode | **Repeater (List)** mostra uno o più record ordinabili (predefinito); **Single Item** mostra esattamente un record |
+| Mode | **Ripetitore (Elenco)** mostra uno o più record ordinabili (predefinito); **Elemento singolo** mostra esattamente un record |
 | Description | Breve riga di istruzioni mostrata sotto il titolo nell'elenco di amministrazione **Custom Content Parts** |
 | Icon | Classe FontAwesome mostrata accanto al titolo nell'elenco di amministrazione, ad esempio `fa-cube` o `fa-star` |
 | Active | Le definizioni inattive restano nell'elenco ma non vengono offerte agli editori |
@@ -53,7 +53,7 @@ Un titolo senza chiave fa derivare la chiave dal titolo. Due definizioni non pos
 
 ## Definizioni dei campi {/* #field-definitions */}
 
-La scheda **Field Definitions** contiene la tabella dei campi. Fai clic su **Add Field** per aggiungere una riga, trascina la maniglia di spostamento per riordinare le righe e fai clic sul pulsante cestino per rimuoverne una. L'ordine delle righe è l'ordine che vedono gli editori.
+La scheda **Definizioni campi** contiene la tabella dei campi. Fai clic su **Aggiungi campo** per aggiungere una riga, trascina la maniglia di spostamento per riordinare le righe e fai clic sul pulsante cestino per rimuoverne una. L'ordine delle righe è l'ordine che vedono gli editori.
 
 | Colonna | Scopo |
 | --- | --- |
@@ -84,7 +84,7 @@ La scheda **Field Definitions** contiene la tabella dei campi. Fai clic su **Add
 
 Il modulo espone solo i valori delle opzioni e il valore predefinito. Le definizioni JSON importate possono anche contenere `class`, `attributes`, `wrapper_class` e `label_class` per un campo; `attributes` vengono inseriti alla lettera e devono provenire solo da configurazione affidabile.
 
-Per **Dropdown** e **Radio**, compila **Options / Config** con un'opzione per riga nella forma `key:Label`. È accettato anche il separatore `=`, e una riga senza separatore usa lo stesso testo come chiave e come etichetta. Un valore di testo con due punti viene diviso solo in corrispondenza del primo due punti.
+Per **Dropdown** e **Radio**, compila **Opzioni / Configurazione** con un'opzione per riga nella forma `key:Label`. È accettato anche il separatore `=`, e una riga senza separatore usa lo stesso testo come chiave e come etichetta. Un valore di testo con due punti viene diviso solo in corrispondenza del primo due punti.
 
 `{FIELD_KEY}` renderizza la **chiave** dell'opzione memorizzata, non la sua etichetta. Per ogni opzione il renderer compila anche un tag condizionale chiamato `[FIELD_KEY_OPTKEY]…[/FIELD_KEY_OPTKEY]`, dove `OPTKEY` è la chiave dell'opzione in maiuscolo. Usa questi blocchi per stampare etichette o markup per ogni scelta:
 
@@ -122,8 +122,8 @@ La forma con cartella prevale quando esistono sia `default.tmpl` sia un file pia
 ### Creare un template iniziale {/* #create-a-starter-template */}
 
 1. Salva la definizione in modo che la chiave esista.
-2. Nel modulo di modifica, mantieni attivo l'interruttore **Automatically create starter template file** per scrivere il boilerplate al salvataggio. Quando il file esiste già, l'interruttore è etichettato **Overwrite template file** ed è disattivato per impostazione predefinita.
-3. In alternativa copia l'area di testo **Starter Template Boilerplate** con **Copy to Clipboard** e salvala manualmente nel percorso mostrato sopra.
+2. Nel modulo di modifica, mantieni attivo l'interruttore **Crea automaticamente il file template:** per scrivere il boilerplate al salvataggio. Quando il file esiste già, l'interruttore è etichettato **Sovrascrivi file template:** ed è disattivato per impostazione predefinita.
+3. In alternativa copia l'area di testo **Template di base** con **Copia negli appunti** e salvala manualmente nel percorso mostrato sopra.
 
 Il modulo mostra un'etichetta verde con il percorso quando il file template esiste.
 
@@ -145,7 +145,7 @@ Il boilerplate generato mostra i tag supportati dal renderer. Ogni tag di sezion
 | `{ANCHOR}`, `{ID}` | Interruttore anchor e ID del content part |
 | `{CPT_KEY}`, `{CPT_TITLE}`, `{CPT_DESC}` | Chiave, titolo e descrizione della definizione del content part |
 
-In modalità **Repeater (List)** il template usa anche sezioni dei record:
+In modalità **Ripetitore (Elenco)** il template usa anche sezioni dei record:
 
 | Sezione | Racchiude |
 | --- | --- |
@@ -177,8 +177,8 @@ I template personalizzati in `template/inc_cntpart/custom/` sono file dell'insta
 
 ## Importazione ed esportazione {/* #import-and-export */}
 
-- **Export JSON** in una riga dell'elenco scarica la definizione come `custom_cpt_<key>.json`.
-- **Import JSON** nella pagina dell'elenco accetta un file caricato o JSON incollato. L'importazione crea una nuova definizione e ignora l'ID memorizzato; una definizione con la stessa chiave non viene sovrascritta.
+- **Esporta JSON** in una riga dell'elenco scarica la definizione come `custom_cpt_<key>.json`.
+- **Importa JSON** nella pagina dell'elenco accetta un file caricato o JSON incollato. L'importazione crea una nuova definizione e ignora l'ID memorizzato; una definizione con la stessa chiave non viene sovrascritta.
 - Un JSON non valido viene rifiutato con un messaggio e nulla viene salvato.
 
 Usa esportazione e importazione per spostare una definizione tra installazioni. Invia con essa il file template e controlla chiavi dei campi e opzioni nella copia importata.

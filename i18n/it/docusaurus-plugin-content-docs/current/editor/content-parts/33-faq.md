@@ -12,10 +12,10 @@ Usa il content part **FAQ** per mostrare una domanda con la sua risposta e aggiu
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 
-1. Apri **Articles** nel menu principale e scegli **Article center**.
+1. Apri **Articoli** nel menu principale e scegli **Amministrazione articoli**.
 2. Espandi il livello e fai clic sul pulsante matita nella riga dell'articolo.
-3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
-4. Compila il modulo e fai clic su **Save & close**.
+3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Aggiungi nuova parte di contenuto**.
+4. Compila il modulo e fai clic su **Salva & chiudi**.
 
 ## Campi {/* #fields */}
 
@@ -25,7 +25,7 @@ Usa il content part **FAQ** per mostrare una domanda con la sua risposta e aggiu
 | Question | Domanda in testo semplice. È mostrata come titolo. |
 | Answer | Risposta formattata nell'editor di testo formattato. |
 | Image | Immagine facoltativa selezionata dal file center. Usa il pulsante di eliminazione per rimuoverla. |
-| Size | **Max. width** e **Max. height** limitano l'immagine in pixel. **Click enlarge** collega l'immagine a una vista più grande. |
+| Size | **Max. larghezza** e **Max. altezza** limitano l'immagine in pixel. **Clicca per fare allargare** collega l'immagine a una vista più grande. |
 | Caption | Testo sotto l'immagine. La prima riga è mostrata come testo della didascalia. Le righe successive impostano link e titolo della didascalia. |
 
 ### Immagine e didascalia {/* #image-and-caption */}
@@ -33,7 +33,7 @@ Usa il content part **FAQ** per mostrare una domanda con la sua risposta e aggiu
 - Seleziona un'immagine dal file center. L'anteprima compare accanto al campo della didascalia.
 - La prima riga della didascalia viene stampata sotto l'immagine.
 - Le righe successive della didascalia impostano link e titolo dell'immagine.
-- Un link della didascalia sostituisce il link **Click enlarge**.
+- Un link della didascalia sostituisce il link **Clicca per fare allargare**.
 
 ## Note {/* #notes */}
 
@@ -42,7 +42,7 @@ Il campo Question è testo semplice. Usa il campo Answer per formattazione, elen
 :::
 
 :::note
-L'elenco **Template** offre i template del set di template attivo (ad esempio `bootstrap-5:accordion.tmpl`) più `default.tmpl`. Quando non è memorizzato alcun template, phpwcms ripiega su `faq.tmpl` del set di template attivo, che stampa titolo e sottotitolo del content part quando sono compilati. Solo il ripiego integrato e `default.tmpl` li nascondono.
+L'elenco **Modello** offre i template del set di template attivo (ad esempio `bootstrap-5:accordion.tmpl`) più `default.tmpl`. Quando non è memorizzato alcun template, phpwcms ripiega su `faq.tmpl` del set di template attivo, che stampa titolo e sottotitolo del content part quando sono compilati. Solo il ripiego integrato e `default.tmpl` li nascondono.
 :::
 
 :::note
@@ -58,27 +58,27 @@ Il template controlla se la domanda compare come titolo o come pulsante.
 :::
 
 :::note
-**Max. width** e **Max. height** limitano l'immagine mostrata con la risposta.
+**Max. larghezza** e **Max. altezza** limitano l'immagine mostrata con la risposta.
 :::
 
 :::note
-Il campo **Answer** accetta la stessa formattazione di testo formattato degli altri campi di testo formattato.
+Il campo **Risposta** accetta la stessa formattazione di testo formattato degli altri campi di testo formattato.
 :::
 
 :::note
-Un link nella didascalia ha priorità su **Click enlarge**.
+Un link nella didascalia ha priorità su **Clicca per fare allargare**.
 :::
 
 :::tip
-Aggiungi un content part per ogni domanda. Usa lo stesso **Template** per tutte le voci di un elenco FAQ.
+Aggiungi un content part per ogni domanda. Usa lo stesso **Modello** per tutte le voci di un elenco FAQ.
 :::
 
 :::tip
-Usa il pulsante di eliminazione accanto a **Image** per rimuovere un'immagine prima di salvare.
+Usa il pulsante di eliminazione accanto a **Immagine** per rimuovere un'immagine prima di salvare.
 :::
 
 :::tip
-Controlla l'elenco FAQ nel frontend dopo aver cambiato il **Template** di una voce.
+Controlla l'elenco FAQ nel frontend dopo aver cambiato il **Modello** di una voce.
 :::
 
 :::tip

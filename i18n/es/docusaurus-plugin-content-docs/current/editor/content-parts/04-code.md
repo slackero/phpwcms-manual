@@ -6,16 +6,16 @@ sidebar_position: 4
 
 # Código
 
-Usa la parte de contenido **Code** para mostrar código fuente como código fuente: phpwcms escapa el texto y lo muestra dentro de un bloque de código. El fragmento nunca se ejecuta, y los marcadores como las etiquetas de reemplazo se muestran literalmente.
+Usa la parte de contenido **Código** para mostrar código fuente como código fuente: phpwcms escapa el texto y lo muestra dentro de un bloque de código. El fragmento nunca se ejecuta, y los marcadores como las etiquetas de reemplazo se muestran literalmente.
 
 ![El formulario de la parte de contenido Code con el editor de código fuente](/img/manual/es/code/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 
-1. Abre **Articles** en el menú principal y elige **Article center**.
+1. Abre **Artículos** en el menú principal y elige **Centro de artículos**.
 2. Despliega el nivel y haz clic en el botón de lápiz de la fila del artículo.
-3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
-4. Rellena el formulario y haz clic en **Save & close**.
+3. Elige el tipo de contenido en la lista desplegable y haz clic en **Añadir nueva parte de contenido**.
+4. Rellena el formulario y haz clic en **Guardar & cerrar**.
 
 ## Campos {/* #fields */}
 
@@ -26,7 +26,7 @@ Usa la parte de contenido **Code** para mostrar código fuente como código fuen
 
 ## Ejemplo {/* #example */}
 
-Introduce el fragmento directamente en el campo **Code**:
+Introduce el fragmento directamente en el campo **Código**:
 
 ```php
 <?php

@@ -115,7 +115,7 @@ El almacenamiento privado se encuentra fuera de la raíz del documento para que 
 1. Elimina todo el directorio `setup` del servidor o bloquea el acceso a él a nivel de servidor web. La última página del asistente te lo recuerda.
 2. Comprueba que `include/config/conf.inc.php` no se pueda leer desde el navegador. Las reglas del servidor incluidas lo bloquean; abre la URL una vez para comprobarlo.
 3. Abre `https://<your-site>/login.php` e inicia sesión con la cuenta de administrador que creaste.
-4. Ejecuta **System → Security Check** y corrige cualquier hallazgo seguro que se ofrezca allí.
+4. Ejecuta **Sistema → Comprobación de seguridad** y corrige cualquier hallazgo seguro que se ofrezca allí.
 5. Continúa con [Iniciar sesión en el backend](02-login.md) y el [Recorrido por el backend](03-backend-tour.md).
 
 :::warning

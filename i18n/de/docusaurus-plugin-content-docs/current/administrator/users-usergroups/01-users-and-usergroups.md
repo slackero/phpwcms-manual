@@ -8,14 +8,14 @@ sidebar_position: 1
 
 Ein Benutzerkonto enthält Zugangsdaten zur Anmeldung und gehört entweder zum Frontend, zum Backend oder zu beiden. Benutzergruppen bündeln Benutzer für Mitgliederlisten und für Admin-Berechtigungen.
 
-Öffnen Sie **Admin → User administration**, um Konten zu verwalten, und **Admin → User groups**, um Gruppen zu verwalten.
+Öffnen Sie **Einstellungen → Benutzerverwaltung**, um Konten zu verwalten, und **Einstellungen → Benutzergruppen**, um Gruppen zu verwalten.
 
 ![Benutzerübersicht mit Backend- und Frontend-Konten](/img/manual/de/users-and-usergroups/01-users.webp)
 
 ![Die Seite User groups mit der Gruppenübersichtsliste](/img/manual/de/users-and-usergroups/02-usergroups.webp)
 
 ## Backend- und Frontend-Benutzer {/* #backend-and-frontend-users */}
-Wählen Sie mit **Login section** im Benutzerformular, wo sich das Konto anmelden kann:
+Wählen Sie mit **Login-Bereich** im Benutzerformular, wo sich das Konto anmelden kann:
 
 | Option | Wirkung |
 | --- | --- |
@@ -23,30 +23,30 @@ Wählen Sie mit **Login section** im Benutzerformular, wo sich das Konto anmelde
 | Backend | Das Konto meldet sich nur am phpwcms-Backend an. |
 | Frontend and backend | Das Konto kann sich in beiden Bereichen anmelden. |
 
-Die **Login section** legt fest, wo sich ein Konto anmelden kann: Nur Konten mit **Backend** oder **Frontend and backend** können auf das Backend zugreifen. Der Schalter **User is admin** gewährt Administratorrechte; er steuert nicht den Backend-Zugriff. Ein Konto mit **Frontend and backend** und Admin-Schalter sieht das Backend und kann zusätzlich geschützte Frontend-Ebenen betreten.
+Die **Login-Bereich** legt fest, wo sich ein Konto anmelden kann: Nur Konten mit **Backend** oder **Frontend und Backend** können auf das Backend zugreifen. Der Schalter **Administrator** gewährt Administratorrechte; er steuert nicht den Backend-Zugriff. Ein Konto mit **Frontend und Backend** und Admin-Schalter sieht das Backend und kann zusätzlich geschützte Frontend-Ebenen betreten.
 
 ## Benutzer erstellen {/* #create-a-user */}
-1. Öffnen Sie **Admin → User administration**.
-2. Klicken Sie auf **Create new user**.
-3. Geben Sie **Username**, **Password**, **Email** und **Real name** ein.
-4. Wählen Sie die **Login section**. Wählen Sie **Backend** oder **Frontend and backend** für den Backend-Zugriff.
-5. Setzen Sie **Set user active**, damit sich das Konto anmelden kann.
-6. Aktivieren Sie **User is admin**, wenn das Konto Administratorrechte benötigt.
-7. Aktivieren Sie optional **Send an email to new user with the account information**.
-8. Klicken Sie auf **Send user data**.
+1. Öffnen Sie **Einstellungen → Benutzerverwaltung**.
+2. Klicken Sie auf **Benutzer erstellen**.
+3. Geben Sie **Benutzer**, **Passwort**, **E-Mail** und **Wahrer Name** ein.
+4. Wählen Sie die **Login-Bereich**. Wählen Sie **Backend** oder **Frontend und Backend** für den Backend-Zugriff.
+5. Setzen Sie **Aktivieren**, damit sich das Konto anmelden kann.
+6. Aktivieren Sie **Administrator**, wenn das Konto Administratorrechte benötigt.
+7. Aktivieren Sie optional **E-Mail mit den Anmeldedaten an den neuen Benutzer senden**.
+8. Klicken Sie auf **Benutzerdaten speichern**.
 
 ## Benutzer bearbeiten {/* #edit-a-user */}
-1. Öffnen Sie **Admin → User administration**.
+1. Öffnen Sie **Einstellungen → Benutzerverwaltung**.
 2. Verwenden Sie das Filterfeld, um das Konto zu finden.
-3. Klicken Sie in der Benutzerzeile auf **Edit user**.
+3. Klicken Sie in der Benutzerzeile auf **Benutzerdaten bearbeiten**.
 4. Ändern Sie die Felder. Lassen Sie das Passwortfeld leer, um das aktuelle Passwort zu behalten.
-5. Öffnen Sie optional den Tab **Select content parts**, um die Content-Part-Typen einzuschränken, die dieser Benutzer einfügen darf. Alle Typen sind erlaubt, wenn jedes Kontrollkästchen aktiviert ist.
-6. Klicken Sie auf **Update user data**.
+5. Öffnen Sie optional den Tab **Inhaltsabschnitte wählen**, um die Content-Part-Typen einzuschränken, die dieser Benutzer einfügen darf. Alle Typen sind erlaubt, wenn jedes Kontrollkästchen aktiviert ist.
+6. Klicken Sie auf **Benutzerdaten aktualisieren**.
 
 Im Bearbeitungsformular können Sie für das Konto außerdem die Zwei-Faktor-Authentifizierung zurücksetzen oder deaktivieren.
 
 ### Tabs im Bearbeitungsformular {/* #edit-form-tabs */}
-Das Bearbeitungsformular eines bestehenden Benutzers hat vier Tabs. Das Erstellungsformular hat nur die Tabs **Send user data** und **Select content parts**.
+Das Bearbeitungsformular eines bestehenden Benutzers hat vier Tabs. Das Erstellungsformular hat nur die Tabs **Benutzerdaten speichern** und **Inhaltsabschnitte wählen**.
 
 | Tab | Inhalt |
 | --- | --- |
@@ -59,7 +59,7 @@ Das Bearbeitungsformular eines bestehenden Benutzers hat vier Tabs. Das Erstellu
 
 ![Benutzer-Bearbeitungsformular mit dem Tab Users online und den letzten Anmeldungen](/img/manual/de/users-and-usergroups/04-edit-user-log-tab.webp)
 
-Der Tab **User groups** ist eine schnelle Übersicht; Mitglieder fügen Sie wie unten beschrieben in **Admin → User groups** hinzu oder entfernen sie.
+Der Tab **Benutzergruppen** ist eine schnelle Übersicht; Mitglieder fügen Sie wie unten beschrieben in **Einstellungen → Benutzergruppen** hinzu oder entfernen sie.
 
 ## Benutzerfelder {/* #user-fields */}
 | Feld | Zweck |
@@ -77,14 +77,14 @@ Der Tab **User groups** ist eine schnelle Übersicht; Mitglieder fügen Sie wie 
 Das Löschen eines Benutzers entfernt das Konto aus dem Umlauf. Das Konto erscheint nicht mehr in Anmeldelisten.
 
 ## Gruppen verwalten {/* #manage-groups */}
-1. Öffnen Sie **Admin → User groups**.
-2. Klicken Sie auf **Add group**.
-3. Geben Sie **Name** und **Description** ein.
-4. Verwenden Sie die Listen **Selection**, um Benutzer in die Gruppe zu verschieben.
-5. Setzen Sie das Konto auf **Active**.
-6. Klicken Sie auf **Update** oder **Create**.
+1. Öffnen Sie **Einstellungen → Benutzergruppen**.
+2. Klicken Sie auf **Neue Benutzergruppe**.
+3. Geben Sie **Name** und **Beschreibung** ein.
+4. Verwenden Sie die Listen **Auswahl**, um Benutzer in die Gruppe zu verschieben.
+5. Setzen Sie das Konto auf **Aktiv**.
+6. Klicken Sie auf **Aktualisieren** oder **Erstellen**.
 
-Die Übersicht listet jede Gruppe mit ihrer Mitgliederzahl auf. Verwenden Sie **Edit permissions**, um eine Gruppe zu ändern, das Augensymbol, um den aktiven Zustand umzuschalten, oder das Papierkorb-Symbol, um die Gruppe zu löschen. Das Deaktivieren oder Löschen einer Gruppe berührt ihre Benutzerkonten nicht.
+Die Übersicht listet jede Gruppe mit ihrer Mitgliederzahl auf. Verwenden Sie **Berechtigungen bearbeiten**, um eine Gruppe zu ändern, das Augensymbol, um den aktiven Zustand umzuschalten, oder das Papierkorb-Symbol, um die Gruppe zu löschen. Das Deaktivieren oder Löschen einer Gruppe berührt ihre Benutzerkonten nicht.
 
 ## Berechtigungen {/* #permissions */}
 Gruppen steuern den Zugriff auf zwei Arten:
@@ -101,7 +101,7 @@ Redakteursberechtigungen werden über denselben Gruppen-Editor vergeben. Die Ber
 | Strukturebenen | `artstruc` |
 | Artikelzentrum | `artcent` |
 | Artikel erstellen | `artnew` |
-| Seite **News** im Menü Articles | `artnews` |
+| Seite **Newsverwaltung** im Menü Articles | `artnews` |
 | Dateizentrum | `filecent` |
 | Datei-Upload | `fileupload` |
 | Dateiaktionen | `fileaction` |
@@ -129,7 +129,7 @@ Die Sichtbarkeit der Adminseiten folgt diesen Berechtigungen:
 | Security Check | Nur Super-Admin |
 | Configuration | Nur Super-Admin |
 
-Das Menü **System** wird nur für Super-Admins gerendert. Andere Administratoren können die beiden Wartungsaktionen dennoch direkt ausführen, wenn sie die passende Berechtigung besitzen: **Flush image cache** erfordert die Berechtigung Admin (`adm`), und **Remove delete files** erfordert die Berechtigung Admin (`adm`) oder Datei löschen (`filedelete`).
+Das Menü **System** wird nur für Super-Admins gerendert. Andere Administratoren können die beiden Wartungsaktionen dennoch direkt ausführen, wenn sie die passende Berechtigung besitzen: **Bildcache leeren** erfordert die Berechtigung Admin (`adm`), und **Dateien final löschen** erfordert die Berechtigung Admin (`adm`) oder Datei löschen (`filedelete`).
 
 :::warning
 Administratoren umgehen die Artikel-Eigentümerschaft. Konten ohne Administratorrechte können nur die Artikel bearbeiten, die ihnen gehören, es sei denn, sie gehören zur Berechtigung für alle Artikel.

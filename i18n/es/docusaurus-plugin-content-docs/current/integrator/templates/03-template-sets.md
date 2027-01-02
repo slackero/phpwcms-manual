@@ -29,7 +29,7 @@ El conjunto predeterminado es Bootstrap 5. El conjunto legacy no tiene recursos 
 
 ## Plantillas de layout incluidas {/* #shipped-layout-templates */}
 
-En una instalación nueva, el asistente de configuración crea plantillas de layout a partir de los preajustes de layout de página de cada conjunto moderno. Con el conjunto predeterminado obtienes estas entradas en **Design** → **Templates**:
+En una instalación nueva, el asistente de configuración crea plantillas de layout a partir de los preajustes de layout de página de cada conjunto moderno. Con el conjunto predeterminado obtienes estas entradas en **Diseño** → **Plantillas**:
 
 - **Bootstrap 5 – Full width (Default)**
 - **Bootstrap 5 – Left sidebar**
@@ -39,9 +39,9 @@ La plantilla **Full width** renderiza solo contenido. **Left sidebar** añade un
 
 ## Asignar un conjunto de plantillas {/* #assign-a-template-set */}
 
-1. Abre **Design** → **Templates**.
+1. Abre **Diseño** → **Plantillas**.
 2. Haz clic en una plantilla de layout para editarla.
-3. Selecciona el conjunto en el campo **Template set**.
+3. Selecciona el conjunto en el campo **Conjunto de plantillas**.
 4. Guarda la plantilla.
 
 El conjunto seleccionado se aplica a toda la plantilla de layout, incluidas las plantillas explícitas de partes de contenido y la salida de impresión o PDF. El conjunto también controla los valores predeterminados de plantilla y las plantillas alternativas usadas por todas las páginas de la plantilla.
@@ -62,7 +62,7 @@ Cada conjunto reside en su propio directorio bajo `template/sets/<slug>/`:
 | `vendor/` | Archivos de framework incluidos y licencias |
 | `module/` | Anulaciones de plantillas de módulos |
 
-El manifiesto del conjunto enumera los recursos CSS y JS que phpwcms emite en la cabecera de la página. Los recursos del conjunto se cargan antes del CSS de plantilla del campo **CSS file** de la plantilla de layout. Los directorios `css/`, `js/`, `img/` y `vendor/` son públicos. Los directorios `tmpl/`, `custom/`, `module/` y los archivos de manifiesto PHP están bloqueados al acceso web directo.
+El manifiesto del conjunto enumera los recursos CSS y JS que phpwcms emite en la cabecera de la página. Los recursos del conjunto se cargan antes del CSS de plantilla del campo **Archivo css** de la plantilla de layout. Los directorios `css/`, `js/`, `img/` y `vendor/` son públicos. Los directorios `tmpl/`, `custom/`, `module/` y los archivos de manifiesto PHP están bloqueados al acceso web directo.
 
 Las plantillas hacen referencia a archivos locales del conjunto con `{SET}`. Se resuelve a la ruta del conjunto activo bajo `template/sets/<slug>/`. El marcador de posición está vacío para el conjunto `legacy`.
 
@@ -102,13 +102,13 @@ No hagas referencia a `template/lib/` desde un conjunto. Para un layout moderno,
 
 ## Cambiar el conjunto de plantillas {/* #switch-the-template-set */}
 
-1. Abre **Design** → **Templates**.
+1. Abre **Diseño** → **Plantillas**.
 2. Abre la plantilla de layout.
-3. Selecciona el conjunto nuevo en **Template set**.
+3. Selecciona el conjunto nuevo en **Conjunto de plantillas**.
 4. Guarda la plantilla.
-5. Comprueba la salida del frontend en busca de enlaces de framework duplicados en el campo **HTML head**.
+5. Comprueba la salida del frontend en busca de enlaces de framework duplicados en el campo **Cabecera HTML**.
 
-Cuando tu plantilla de layout todavía incluye Bootstrap o Bootstrap Icons manualmente en el campo **HTML head**, elimina esos enlaces después de seleccionar el conjunto Bootstrap 5. En caso contrario la página incluye los recursos dos veces.
+Cuando tu plantilla de layout todavía incluye Bootstrap o Bootstrap Icons manualmente en el campo **Cabecera HTML**, elimina esos enlaces después de seleccionar el conjunto Bootstrap 5. En caso contrario la página incluye los recursos dos veces.
 
 ## Proyectos relacionados {/* #related-projects */}
 

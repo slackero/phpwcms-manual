@@ -6,15 +6,15 @@ sidebar_position: 35
 
 # Karty
 
-Użyj części treści **Tabs**, aby wyświetlić kilka zatytułowanych sekcji przełączanych bez przeładowania strony, na przykład dla szczegółów produktu, instrukcji lub pytań. Możesz także zgrupować osobne części treści w bloku kart lub akordeonu.
+Użyj części treści **Karty**, aby wyświetlić kilka zatytułowanych sekcji przełączanych bez przeładowania strony, na przykład dla szczegółów produktu, instrukcji lub pytań. Możesz także zgrupować osobne części treści w bloku kart lub akordeonu.
 
 ![Ustawienia części treści Tabs w edytorze artykułu](/img/manual/pl/tabs/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
-1. Otwórz **Articles** w menu głównym i wybierz **Article center**.
+1. Otwórz **Artykuły** w menu głównym i wybierz **Centrum artykułów**.
 2. Rozwiń poziom i kliknij przycisk ołówka w wierszu artykułu.
-3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
-4. Wypełnij formularz i kliknij **Save & close**.
+3. Wybierz typ treści z listy rozwijanej i kliknij **Dodaj nową treść**.
+4. Wypełnij formularz i kliknij **Zapisz i zamknij**.
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |
@@ -25,7 +25,7 @@ Użyj części treści **Tabs**, aby wyświetlić kilka zatytułowanych sekcji p
 | Tab | Tytuł wyświetlany na karcie lub nagłówku akordeonu. |
 | Headline | Opcjonalny nagłówek nad treścią karty. |
 | Link | Opcjonalne łącze czytania dalej dla karty. |
-| Text (multi-line) | Treść karty. Etykieta to **WYSIWYG HTML**, gdy zaznaczono **Disable WYSIWYG editor**, oraz **Text (multi-line)**, gdy edytor jest włączony. |
+| Text (multi-line) | Treść karty. Etykieta to **WYSIWYG HTML**, gdy zaznaczono **Wyłącz edytor WYSIWYG**, oraz **Tekst (wielo-liniowy)**, gdy edytor jest włączony. |
 | Eye button | Pokazuje lub ukrywa kartę w frontendzie. Ukryta karta zachowuje swoją zawartość. |
 | Custom fields | Dodatkowe pola zdefiniowane przez wybrany szablon pojawiają się dla każdej karty. |
 
@@ -39,11 +39,11 @@ Aktywny przycisk oka pokazuje kartę. Przekreślone oko ukrywa kartę bez usuwan
 :::
 
 :::note
-Dodaj **Headline**, gdy treść karty potrzebuje własnego nagłówka. Ten nagłówek jest niezależny od tytułu karty.
+Dodaj **Nagłówek**, gdy treść karty potrzebuje własnego nagłówka. Ten nagłówek jest niezależny od tytułu karty.
 :::
 
 :::note
-**Link** dodaje do karty łącze czytania dalej. Nie zastępuje treści karty.
+**Odnośn.** dodaje do karty łącze czytania dalej. Nie zastępuje treści karty.
 :::
 
 :::note
@@ -55,15 +55,15 @@ Tytuły kart i tekst własny akceptują tagi językowe `@@...@@`. phpwcms zastę
 :::
 
 ## Grupowanie części treści za pomocą Subsection {/* #group-content-parts-with-subsection */}
-Użyj ustawienia **Subsection** we wspólnych ustawieniach części treści, aby połączyć kilka części treści w jeden blok kart lub akordeonu.
+Użyj ustawienia **Podrozdział** we wspólnych ustawieniach części treści, aby połączyć kilka części treści w jeden blok kart lub akordeonu.
 
-1. Ustaw **Display** każdej części treści na ten sam obszar, zwykle **Main column**.
-2. Ustaw **Subsection** na **Tabs** lub **Group (accordion)**.
-3. Wpisz ten sam **Number** dla wszystkich części treści, które należą do siebie.
-4. Wpisz **Subsection title**, gdy blok potrzebuje nagłówka.
+1. Ustaw **Wyświetl** każdej części treści na ten sam obszar, zwykle **Główna kolumna**.
+2. Ustaw **Podrozdział** na **Karty** lub **Grupa (accordion)**.
+3. Wpisz ten sam **Numer** dla wszystkich części treści, które należą do siebie.
+4. Wpisz **Tytuł podrozdziału**, gdy blok potrzebuje nagłówka.
 5. Zapisz części treści. Pojawiają się razem w jednym bloku w kolejności artykułu.
 
-Części treści z różnymi wartościami **Number** tworzą osobne bloki kart lub akordeonu.
+Części treści z różnymi wartościami **Numer** tworzą osobne bloki kart lub akordeonu.
 
 ## Zobacz także {/* #see-also */}
 - [FAQ](33-faq.md)

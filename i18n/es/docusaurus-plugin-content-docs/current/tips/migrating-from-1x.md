@@ -61,7 +61,7 @@ La guía de migración del repositorio cubre la actualización de la base de dat
 
 ## Módulos y complementos {/* #modules-and-add-ons */}
 
-Los módulos de la comunidad y complementos de wiki de la era 1.x no son compatibles con 2.x. Los módulos incluidos —tienda, calendario, newsletter, anuncios, agenda de direcciones, glosario, registro SEO, estadísticas e importación de feeds— se configuran en el backend bajo **Modules**; consulta [Módulos del administrador](../administrator/modules/index.md).
+Los módulos de la comunidad y complementos de wiki de la era 1.x no son compatibles con 2.x. Los módulos incluidos —tienda, calendario, newsletter, anuncios, agenda de direcciones, glosario, registro SEO, estadísticas e importación de feeds— se configuran en el backend bajo **Módulos**; consulta [Módulos del administrador](../administrator/modules/index.md).
 
 ## Ejemplos de scripts de frontend {/* #frontend-script-examples */}
 

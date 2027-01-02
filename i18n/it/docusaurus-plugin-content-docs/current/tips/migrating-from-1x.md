@@ -61,7 +61,7 @@ La guida alla migrazione nel repository copre l'aggiornamento di database e file
 
 ## Moduli e add-on {/* #modules-and-add-ons */}
 
-I moduli della community e gli add-on del wiki dell'era 1.x non sono compatibili con 2.x. I moduli forniti — shop, calendario, newsletter, annunci, rubrica indirizzi, glossario, SEO log, statistiche e importazione feed — si configurano nel backend in **Modules**; vedi [Moduli per l'amministratore](../administrator/modules/index.md).
+I moduli della community e gli add-on del wiki dell'era 1.x non sono compatibili con 2.x. I moduli forniti — shop, calendario, newsletter, annunci, rubrica indirizzi, glossario, SEO log, statistiche e importazione feed — si configurano nel backend in **Moduli**; vedi [Moduli per l'amministratore](../administrator/modules/index.md).
 
 ## Esempi di script frontend {/* #frontend-script-examples */}
 

@@ -6,16 +6,16 @@ sidebar_position: 31
 
 # Sondaggio
 
-Usa il content part **Poll** per aggiungere un voto a scelta singola. I visitatori selezionano una scelta e la inviano, poi vedono i risultati come barre percentuali; ogni visitatore può votare una volta per indirizzo IP.
+Usa il content part **Sondaggio** per aggiungere un voto a scelta singola. I visitatori selezionano una scelta e la inviano, poi vedono i risultati come barre percentuali; ogni visitatore può votare una volta per indirizzo IP.
 
 ![Impostazioni Poll nell'editor degli articoli](/img/manual/it/poll/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 
-1. Apri **Articles** nel menu principale e scegli **Article center**.
+1. Apri **Articoli** nel menu principale e scegli **Amministrazione articoli**.
 2. Espandi il livello e fai clic sul pulsante matita nella riga dell'articolo.
-3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
-4. Compila il modulo e fai clic su **Save & close**.
+3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Aggiungi nuova parte di contenuto**.
+4. Compila il modulo e fai clic su **Salva & chiudi**.
 
 ## Campi {/* #fields */}
 
@@ -25,7 +25,7 @@ Usa il content part **Poll** per aggiungere un voto a scelta singola. I visitato
 | Button text | Testo sul pulsante di voto. |
 | Choices | Scelte di risposta, una per riga. Ogni riga corrisponde all'immagine nella stessa posizione. |
 | Image | Immagine facoltativa per ogni scelta. Seleziona le immagini dal file center e usa i pulsanti freccia per impostarne l'ordine. |
-| Size | **Max. width** e **Max. height** limitano le immagini delle scelte in pixel. **Click enlarge** imposta l'opzione di ingrandimento per le immagini selezionate. |
+| Size | **Max. larghezza** e **Max. altezza** limitano le immagini delle scelte in pixel. **Clicca per fare allargare** imposta l'opzione di ingrandimento per le immagini selezionate. |
 
 ### Scelte di esempio {/* #example-choices */}
 
@@ -54,7 +54,7 @@ Il risultato mostra ogni scelta, la sua immagine, una percentuale e una barra.
 :::
 
 :::note
-**Max. width** limita le immagini delle scelte. Lascia **Max. height** a 0 per mantenere le proporzioni dell'immagine.
+**Max. larghezza** limita le immagini delle scelte. Lascia **Max. altezza** a 0 per mantenere le proporzioni dell'immagine.
 :::
 
 :::note
@@ -62,7 +62,7 @@ Il modulo di voto e il risultato usano gli stessi limiti di dimensione delle imm
 :::
 
 :::note
-**Click enlarge** è memorizzato con le immagini ma non cambia le immagini del sondaggio in questa versione.
+**Clicca per fare allargare** è memorizzato con le immagini ma non cambia le immagini del sondaggio in questa versione.
 :::
 
 :::note

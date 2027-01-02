@@ -6,15 +6,15 @@ sidebar_position: 7
 
 # Link & E-Mail
 
-Verwenden Sie den Content Part **Link & email**, um einen Link auf der Seite auszugeben. Der Link kann eine externe URL oder eine E-Mail-Adresse sein, und Linktext und Linkziel sind derselbe Wert, sodass eine externe URL als ihre eigene Adresse angezeigt wird.
+Verwenden Sie den Content Part **Link & E-Mail**, um einen Link auf der Seite auszugeben. Der Link kann eine externe URL oder eine E-Mail-Adresse sein, und Linktext und Linkziel sind derselbe Wert, sodass eine externe URL als ihre eigene Adresse angezeigt wird.
 
 ![Das Formular des Content Parts Link & email mit den Feldern Direct link und Target](/img/manual/de/link-email/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
-1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.
+1. Öffnen Sie **Artikelverwaltung** im Hauptmenü und wählen Sie **Artikelübersicht**.
 2. Klappen Sie die Ebene auf und klicken Sie auf die Stift-Schaltfläche in der Artikelzeile.
-3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
-4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
+3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Neuen Inhaltsabschnitt hinzufügen**.
+4. Füllen Sie das Formular aus und klicken Sie auf **Sichern**.
 
 ## Felder {/* #fields */}
 | Feld | Zweck |
@@ -58,7 +58,7 @@ Die Ausgabe wird von den Layout-Standardwerten Ihres Templates umschlossen, soda
 :::
 
 :::note
-Die Auswahl **Template** hat keinen Einfluss auf diesen Content Part, da sein Markup fest ist.
+Die Auswahl **Vorlage** hat keinen Einfluss auf diesen Content Part, da sein Markup fest ist.
 :::
 
 :::tip

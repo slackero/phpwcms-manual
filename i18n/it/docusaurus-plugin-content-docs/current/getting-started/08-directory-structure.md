@@ -214,7 +214,7 @@ Creata dalla procedura guidata di installazione accanto alla document root. Non 
 | `upload/` | File inseriti via FTP | Non è l'archiviazione del centro file |
 
 :::tip
-Quando svuoti le immagini generate, svuota `content/images/` ma lascia `index.html` al suo posto. Non eliminare mai `filearchive/`; contiene i file originali. L'azione del backend **System → Flush image cache** fa lo stesso in modo pulito.
+Quando svuoti le immagini generate, svuota `content/images/` ma lascia `index.html` al suo posto. Non eliminare mai `filearchive/`; contiene i file originali. L'azione del backend **Sistema → Svuota cache immagini** fa lo stesso in modo pulito.
 :::
 
 ## Cosa hai imparato {/* #what-you-learned */}

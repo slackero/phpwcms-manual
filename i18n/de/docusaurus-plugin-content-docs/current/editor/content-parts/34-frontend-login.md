@@ -6,15 +6,15 @@ sidebar_position: 34
 
 # Frontend-Login
 
-Verwenden Sie den Content Part **Frontend login**, um Anmeldung, Abmeldung, Passworterinnerung, Registrierung und Profilverwaltung für Besucher hinzuzufügen. Verwenden Sie ihn, um Artikel und Strukturebenen für registrierte Frontend-Benutzer zu schützen.
+Verwenden Sie den Content Part **Frontend Login**, um Anmeldung, Abmeldung, Passworterinnerung, Registrierung und Profilverwaltung für Besucher hinzuzufügen. Verwenden Sie ihn, um Artikel und Strukturebenen für registrierte Frontend-Benutzer zu schützen.
 
 ![Frontend-Login-Einstellungen im Artikelersteller](/img/manual/de/frontend-login/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
-1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.
+1. Öffnen Sie **Artikelverwaltung** im Hauptmenü und wählen Sie **Artikelübersicht**.
 2. Klappen Sie die Ebene auf und klicken Sie auf die Stift-Schaltfläche in der Artikelzeile.
-3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
-4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
+3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Neuen Inhaltsabschnitt hinzufügen**.
+4. Füllen Sie das Formular aus und klicken Sie auf **Sichern**.
 
 ## Felder {/* #fields */}
 | Feld | Zweck |
@@ -23,8 +23,8 @@ Verwenden Sie den Content Part **Frontend login**, um Anmeldung, Abmeldung, Pass
 | Cookie expire | Lebensdauer der „Remember“-Anmeldung in Sekunden. Dieser Wert gilt nur, wenn der Besucher Remember auswählt. |
 | Date format | Datumsformat im Profileditor. |
 | Locale | Sprache und Region für Daten im Profileditor, etwa `de` oder `de_DE`. |
-| Validate login against | **User profile database**: Frontend-Benutzerprofile akzeptieren. **Backend user database**: Backend-Benutzer akzeptieren. **Accept email as login**: die E-Mail-Adresse im Anmeldefeld erlauben. |
-| Frontend user profile | **Registration**: Besuchern erlauben, ein Profil zu erstellen. **Managed by user**: Besuchern erlauben, ihr Profil zu bearbeiten. |
+| Validate login against | **Benutzerprofil-Datenbank**: Frontend-Benutzerprofile akzeptieren. **Backendnutzer-Datenbank**: Backend-Benutzer akzeptieren. **E-Mail als Login akzeptieren**: die E-Mail-Adresse im Anmeldefeld erlauben. |
+| Frontend user profile | **Registrierung**: Besuchern erlauben, ein Profil zu erstellen. **Verwaltet vom Benutzer**: Besuchern erlauben, ihr Profil zu bearbeiten. |
 | Alias, aid=ID, id=ID | Seite für den Link zur Profilverwaltung. Geben Sie einen Alias, `aid=ID` oder `id=ID` ein oder verwenden Sie die Artikelbrowser-Schaltfläche. |
 
 ### Formulare und Zustände {/* #forms-and-states */}
@@ -35,11 +35,11 @@ Verwenden Sie den Content Part **Frontend login**, um Anmeldung, Abmeldung, Pass
 
 ## Hinweise {/* #notes */}
 :::note
-Das Anmeldefeld akzeptiert einen Anmeldenamen. Aktivieren Sie **Accept email as login**, um auch E-Mail-Adressen zu akzeptieren.
+Das Anmeldefeld akzeptiert einen Anmeldenamen. Aktivieren Sie **E-Mail als Login akzeptieren**, um auch E-Mail-Adressen zu akzeptieren.
 :::
 
 :::note
-Der Link zur Profilverwaltung öffnet die konfigurierte Weiterleitungsseite, wenn **Managed by user** aktiviert ist.
+Der Link zur Profilverwaltung öffnet die konfigurierte Weiterleitungsseite, wenn **Verwaltet vom Benutzer** aktiviert ist.
 :::
 
 :::note
@@ -55,7 +55,7 @@ Registrierung und Profilbearbeitung benötigen ein passendes Profilformular-Setu
 :::
 
 :::tip
-Deaktivieren Sie **Registration** oder **Managed by user**, um den passenden Link aus dem Profilblock auszublenden.
+Deaktivieren Sie **Registrierung** oder **Verwaltet vom Benutzer**, um den passenden Link aus dem Profilblock auszublenden.
 :::
 
 :::warning

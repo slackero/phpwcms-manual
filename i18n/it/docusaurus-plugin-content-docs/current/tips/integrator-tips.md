@@ -32,7 +32,7 @@ Un blocco personalizzato è definito per page layout e riempito dai content part
 
 1. Aggiungi il nome del blocco nel campo dei blocchi personalizzati del page layout.
 2. Usa `{BLOCKNAME}` nella sezione del template di layout per quel blocco.
-3. In ogni content part, scegli il blocco nel campo **Display**.
+3. In ogni content part, scegli il blocco nel campo **Visualizzazione**.
 
 I content part assegnati a un blocco personalizzato vengono renderizzati solo all'interno di un page layout che definisce il blocco. Un nome di blocco mancante nel page layout non mostra quindi alcun output e non compare nell'elenco display del content part.
 
@@ -43,8 +43,8 @@ Per blocchi comprimibili come FAQ o fisarmoniche, preferisci i content part [FAQ
 I blocchi del template di layout possono caricare il proprio contenuto da file invece che dal database. Questo rende più facile versionare i layout grandi.
 
 1. Metti il markup in un file sotto `template/inc_cntpart/template-sections/<section>/`, ad esempio `template/inc_cntpart/template-sections/main/default.html`.
-2. Apri **Design → Templates** e modifica il template di layout.
-3. Seleziona il file nel selettore di file accanto all'area di testo del blocco, ad esempio **Main**.
+2. Apri **Design → Modelli** e modifica il template di layout.
+3. Seleziona il file nel selettore di file accanto all'area di testo del blocco, ad esempio **Principale**.
 4. Salva il template.
 
 Le sezioni disponibili sono `head`, `header`, `main`, `footer`, `left`, `right` e `error`. I file in `template-sections/` del set di template attivo vengono risolti come ripiego; i file del sito prevalgono. Un blocco con un file selezionato ignora il testo nel campo del database, quindi lascia vuota l'area di testo per evitare confusione.
@@ -96,7 +96,7 @@ Il [riferimento dei tag di layout](../integrator/layout-tags/01-layout-tags.md#c
 phpwcms costruisce automaticamente titolo, descrizione, parole chiave, URL canonico e tag Open Graph e Twitter Card.
 
 - Compila i campi titolo, descrizione e parole chiave su livelli della struttura e articoli. I valori dell'articolo sovrascrivono i valori del livello.
-- Rimuovi i tag `<title>`, `description` o `keywords` codificati a mano dal campo **HTML head** del template di layout. I tag automatici vengono aggiunti solo quando il template non li definisce già.
+- Rimuovi i tag `<title>`, `description` o `keywords` codificati a mano dal campo **Head dell’html** del template di layout. I tag automatici vengono aggiunti solo quando il template non li definisce già.
 - Sovrascrivi o aggiungi meta tag da uno script render con `set_meta()`:
 
 ```php
@@ -168,7 +168,7 @@ Non abilitare i tag deprecati per far funzionare vecchi tag di navigazione come 
 ## Template multilingue e domini multipli {/* #multilingual-templates-and-multiple-domains */}
 
 - Assegna a ogni albero di lingua il proprio livello e seleziona la lingua per livelli e articoli. I blocchi `[LANG:de]…[/LANG:de]` nei template mostrano il testo solo per quella lingua del frontend.
-- I token `@@Text@@` si risolvono tramite **Design → Template Translations**; vedi [Lingue](../editor/languages/01-languages.md).
+- I token `@@Text@@` si risolvono tramite **Design → Traduzioni dei template**; vedi [Lingue](../editor/languages/01-languages.md).
 - La lingua di un livello imposta automaticamente l'attributo `lang` della pagina.
 - La lingua del frontend viene scelta da `?lang=de`, la lingua del contenuto, la sessione, un cookie o la lingua del browser.
 - Per reindirizzamenti basati su browser o dominio, attiva gli esempi forniti `lang.init.php`, `lang_redirect.php` e `domaincheck.php`. Associa domini o ID di primo livello a URL di home di lingua e usa reindirizzamenti 301. Vedi [Reindirizzare i visitatori alla loro lingua](../editor/languages/01-languages.md#redirect-visitors-to-their-language).

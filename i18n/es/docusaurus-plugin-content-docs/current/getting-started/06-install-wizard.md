@@ -113,7 +113,7 @@ Haz clic en **Save & Continue**.
 ![Los ajustes de URL del sitio, zona horaria y transporte de correo](/img/manual/install/07-site-email.webp)
 
 :::note
-La mayoría de los problemas de correo proceden del transporte de correo. Si tienes dudas, deja seleccionado `PHP mail()` y cambia a SMTP más adelante en **System → Configuration**, en **Email**. La página de configuración tiene una acción **Send Test Email**.
+La mayoría de los problemas de correo proceden del transporte de correo. Si tienes dudas, deja seleccionado `PHP mail()` y cambia a SMTP más adelante en **Sistema → Configuración**, en **Correo electrónico**. La página de configuración tiene una acción **Enviar correo de prueba**.
 :::
 
 ## 6. Rutas internas y almacenamiento {/* #6-internal-paths-and-storage */}

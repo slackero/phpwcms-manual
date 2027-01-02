@@ -11,9 +11,9 @@ phpwcms formatuje tekst za pomocą reguł zwykłego tekstu, MarkDown lub Textile
 ![Edytor części treści zwykłego tekstu w backendzie phpwcms](/img/manual/pl/text-formatting/01-plaintext-editor.webp)
 
 ## Część treści zwykłego tekstu {/* #plain-text-content-part */}
-1. Dodaj część treści **Plain text** do artykułu.
+1. Dodaj część treści **Czysty Tekst** do artykułu.
 2. Wybierz szablon części treści lub pozostaw go pusty, aby użyć domyślnego zestawu.
-3. Wybierz jedną z opcji formatu: **Plain text**, **MarkDown** lub **Textile**.
+3. Wybierz jedną z opcji formatu: **Czysty Tekst**, **MarkDown** lub **Textile**.
 4. Wprowadź tekst w edytorze.
 5. Zapisz część treści.
 
@@ -21,14 +21,14 @@ Tryb składni edytora odpowiada wybranemu formatowi: zwykły tekst, Markdown lub
 
 | Format | Wynik |
 | --- | --- |
-| **Plain text** | Koduje HTML, zamienia pojedyncze znaki nowej linii na `<br />`, tworzy akapity z pustych linii i renderuje podstawowy BBCode |
+| **Czysty Tekst** | Koduje HTML, zamienia pojedyncze znaki nowej linii na `<br />`, tworzy akapity z pustych linii i renderuje podstawowy BBCode |
 | **MarkDown** | Zamienia znaczniki Markdown na HTML |
 | **Textile** | Zamienia znaczniki Textile na HTML |
 
-Zagnieżdżona część treści **List** (CP 100) również formatuje swoje wpisy jako zwykły tekst. Płaska część treści **List** sterowana szablonem (CP 4, również oznaczona jako List) stosuje wybrany szablon i tylko koduje swoje wpisy jako HTML; nie renderuje BBCode.
+Zagnieżdżona część treści **Lista (jako tabela)** (CP 100) również formatuje swoje wpisy jako zwykły tekst. Płaska część treści **Lista (jako tabela)** sterowana szablonem (CP 4, również oznaczona jako List) stosuje wybrany szablon i tylko koduje swoje wpisy jako HTML; nie renderuje BBCode.
 
 ## Podstawowy BBCode w zwykłym tekście {/* #basic-bbcode-in-plain-text */}
-Zwykły tekst i wpisy zagnieżdżonej **List** (CP 100) renderują te tagi BBCode:
+Zwykły tekst i wpisy zagnieżdżonej **Lista (jako tabela)** (CP 100) renderują te tagi BBCode:
 
 | Tag | Wynik |
 | --- | --- |
@@ -53,7 +53,7 @@ A second paragraph with a [u]link[/u].
 Tagi BBCode działają bez MarkDown lub Textile. W trybie MarkDown lub Textile wybrany formater obsługuje wynik.
 
 ## Zagnieżdżone listy {/* #nested-lists */}
-Część treści **List** buduje zagnieżdżoną listę ze zwykłego tekstu. Wybierz typ listy `<ul>`, `<ol>` lub `<dl>`, a następnie wprowadź jeden wpis na linię. Początkowe tyldy ustawiają głębokość zagnieżdżenia.
+Część treści **Lista (jako tabela)** buduje zagnieżdżoną listę ze zwykłego tekstu. Wybierz typ listy `<ul>`, `<ol>` lub `<dl>`, a następnie wprowadź jeden wpis na linię. Początkowe tyldy ustawiają głębokość zagnieżdżenia.
 
 ```text
 ~ First level entry
@@ -107,7 +107,7 @@ Część treści **Custom CP** renderuje wartości pól przez plik szablonu. Pol
 Użyj pola textarea z trybem renderowania, gdy redaktorzy mają pisać sformatowany tekst wewnątrz ustrukturyzowanej części treści.
 
 ## Analiza języka backendu {/* #backend-language-parsing */}
-Ustawienie `be_lang_parse` w **System** → **Configuration**, grupa **Language & charset**, wybiera sposób analizy bloków językowych backendu:
+Ustawienie `be_lang_parse` w **System** → **Konfiguracja**, grupa **Język i kodowanie**, wybiera sposób analizy bloków językowych backendu:
 
 | Wartość | Znaczenie |
 | --- | --- |
@@ -115,7 +115,7 @@ Ustawienie `be_lang_parse` w **System** → **Configuration**, grupa **Language 
 | `BBCode` | Analiza bloków językowych backendu ze znacznikami języka w stylu BBCode |
 | `BraceCode` | Analiza bloków językowych backendu ze znacznikami języka w stylu nawiasów klamrowych |
 
-W bieżącym kodzie phpwcms 2.x ustawienie jest przechowywane i pokazywane w **Configuration**, ale żaden renderer tekstu backendu go nie odczytuje; domyślne `false` utrzymuje analizę bloków językowych backendu wyłączoną. Pozostaw je na `false`, chyba że uruchamiasz kod odczytujący to ustawienie.
+W bieżącym kodzie phpwcms 2.x ustawienie jest przechowywane i pokazywane w **Konfiguracja**, ale żaden renderer tekstu backendu go nie odczytuje; domyślne `false` utrzymuje analizę bloków językowych backendu wyłączoną. Pozostaw je na `false`, chyba że uruchamiasz kod odczytujący to ustawienie.
 
 ## Zobacz też {/* #see-also */}
 - [Część treści Plain text](../../editor/content-parts/00-plaintext.md)

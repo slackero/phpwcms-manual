@@ -9,7 +9,7 @@ sidebar_position: 0
 Las partes de contenido son los bloques que forman un artículo: cada elemento de la pila del artículo contiene una pieza de lo que los visitantes ven en la página, como texto, imágenes, un formulario o una lista de artículos. Las páginas siguientes siguen el orden de la lista de tipos de contenido del editor de artículos.
 
 :::tip
-Para añadir una parte de contenido, abre el artículo en **Article center**, elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**. Consulta [Editar y publicar un artículo](../articles/02-edit-and-publish.md).
+Para añadir una parte de contenido, abre el artículo en **Centro de artículos**, elige el tipo de contenido en la lista desplegable y haz clic en **Añadir nueva parte de contenido**. Consulta [Editar y publicar un artículo](../articles/02-edit-and-publish.md).
 :::
 
 - [Texto plano](00-plaintext.md)

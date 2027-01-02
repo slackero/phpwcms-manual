@@ -11,17 +11,17 @@ Verwenden Sie den Content Part **Newsletter**, um ein Anmeldeformular hinzuzufü
 ![Die Einstellungen des Newsletter-Anmeldeformulars im Artikelersteller](/img/manual/de/newsletter-cp/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
-1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.
+1. Öffnen Sie **Artikelverwaltung** im Hauptmenü und wählen Sie **Artikelübersicht**.
 2. Klappen Sie die Ebene auf und klicken Sie auf die Stift-Schaltfläche in der Artikelzeile.
-3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
-4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
+3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Neuen Inhaltsabschnitt hinzufügen**.
+4. Füllen Sie das Formular aus und klicken Sie auf **Sichern**.
 
 ## Felder {/* #fields */}
 | Feld | Zweck |
 | --- | --- |
-| Subscription | Im Formular angebotene Listen. Verschieben Sie Listen von der rechten in die linke Spalte. Wählen Sie **All subscriptions**, um alle Listen anzubieten. |
+| Subscription | Im Formular angebotene Listen. Verschieben Sie Listen von der rechten in die linke Spalte. Wählen Sie **Alle Abonnements**, um alle Listen anzubieten. |
 | Label email | Beschriftung für die E-Mail-Eingabe. |
-| Table align | Ausrichtung des Formulars: **Default**, **Left**, **Center** oder **Right**. |
+| Table align | Ausrichtung des Formulars: **Standard**, **Links**, **Zentriert** oder **Rechts**. |
 | Label name | Beschriftung für die optionale Namenseingabe. |
 | Button text | Text auf der Absenden-Schaltfläche. |
 | Label subscr. | Legende über den Listen-Kontrollkästchen. |
@@ -30,7 +30,7 @@ Verwenden Sie den Content Part **Newsletter**, um ein Anmeldeformular hinzuzufü
 | Success text | Nachricht, die nach einer gültigen Übermittlung angezeigt wird. `{NEWSLETTER_EMAIL}` wird durch die Abonnentenadresse ersetzt. |
 | URL 1 | Seite, die nach der Bestätigung der Adresse durch den Abonnenten geöffnet wird. |
 | URL 2 | Seite, die nach dem Löschen der Adresse durch den Abonnenten geöffnet wird. |
-| ReCAPTCHA | Bot-Schutz: **Off**, **Invisible reCAPTCHA** oder **ReCAPTCHA v2**. |
+| ReCAPTCHA | Bot-Schutz: **Aus**, **Unsichtbares reCAPTCHA** oder **ReCAPTCHA v2**. |
 | Settings | Site-Key, Secret-Key und Anzeigeoptionen für den ausgewählten reCAPTCHA-Typ. |
 | Regist.email | Bestätigungsmail für neue Abonnenten. |
 | Logoff.email | E-Mail für bestehende Abonnenten, die ihre Adresse aktualisieren. |

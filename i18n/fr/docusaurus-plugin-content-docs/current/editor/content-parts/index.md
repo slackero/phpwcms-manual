@@ -9,7 +9,7 @@ sidebar_position: 0
 Les parties de contenu sont les éléments constitutifs d'un article : chaque élément de la pile de l'article contient une partie de ce que voient les visiteurs sur la page, comme du texte, des images, un formulaire ou une liste d'articles. Les pages ci-dessous suivent l'ordre de la liste des types de contenu dans l'éditeur d'article.
 
 :::tip
-Pour ajouter une partie de contenu, ouvrez l'article dans **Article center**, choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**. Voir [Modifier et publier un article](../articles/02-edit-and-publish.md).
+Pour ajouter une partie de contenu, ouvrez l'article dans **Centre d’articles**, choisissez le type de contenu dans la liste déroulante et cliquez sur **Ajouter un nouvel élément de contenu**. Voir [Modifier et publier un article](../articles/02-edit-and-publish.md).
 :::
 
 - [Texte brut](00-plaintext.md)

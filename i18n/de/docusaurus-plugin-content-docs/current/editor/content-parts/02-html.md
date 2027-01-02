@@ -11,10 +11,10 @@ Verwenden Sie den Content Part **HTML**, um eigenes HTML-Markup auf einer Seite 
 ![Das Formular des Content Parts HTML mit dem Quell-Editor Plain html](/img/manual/de/html/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
-1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.
+1. Öffnen Sie **Artikelverwaltung** im Hauptmenü und wählen Sie **Artikelübersicht**.
 2. Klappen Sie die Ebene auf und klicken Sie auf die Stift-Schaltfläche in der Artikelzeile.
-3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
-4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
+3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Neuen Inhaltsabschnitt hinzufügen**.
+4. Füllen Sie das Formular aus und klicken Sie auf **Sichern**.
 
 ## Felder {/* #fields */}
 | Feld | Zweck |
@@ -23,7 +23,7 @@ Verwenden Sie den Content Part **HTML**, um eigenes HTML-Markup auf einer Seite 
 | Plain html | Geben Sie das HTML-Markup ein. Das Feld öffnet einen Code-Editor mit HTML-Syntaxhervorhebung. |
 
 ## Beispiel {/* #example */}
-Geben Sie das Markup direkt in das Feld **Plain html** ein:
+Geben Sie das Markup direkt in das Feld **Reines HTML** ein:
 
 ```html
 <div class="notice">

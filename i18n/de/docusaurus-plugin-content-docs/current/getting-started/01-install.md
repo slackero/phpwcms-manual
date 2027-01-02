@@ -115,7 +115,7 @@ Der private Speicher liegt außerhalb des Dokumenten-Stammverzeichnisses, damit 
 1. Löschen Sie das gesamte Verzeichnis `setup` vom Server oder blockieren Sie den Zugriff darauf auf Webserver-Ebene. Die letzte Seite des Assistenten erinnert Sie daran.
 2. Stellen Sie sicher, dass `include/config/conf.inc.php` nicht aus dem Browser lesbar ist. Die mitgelieferten Server-Regeln blockieren dies; öffnen Sie die URL einmal zur Kontrolle.
 3. Öffnen Sie `https://<your-site>/login.php` und melden Sie sich mit dem von Ihnen erstellten Administratorkonto an.
-4. Führen Sie **System → Security Check** aus und beheben Sie alle dort angebotenen sicheren Funde.
+4. Führen Sie **System → Sicherheitsprüfung** aus und beheben Sie alle dort angebotenen sicheren Funde.
 5. Fahren Sie fort mit [Am Backend anmelden](02-login.md) und der [Backend-Tour](03-backend-tour.md).
 
 :::warning

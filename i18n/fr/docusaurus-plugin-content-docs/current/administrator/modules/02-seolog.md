@@ -11,19 +11,19 @@ Le module SEO Log liste les visiteurs arrivés depuis les résultats d'un moteur
 ![Liste du module SEO Log avec le filtre de recherche et le tableau de résultats vide](/img/manual/fr/seolog/01-seolog.webp)
 
 ## Consulter le journal {/* #view-the-log */}
-1. Ouvrez **Modules** dans le menu principal et choisissez **SEO Log**.
+1. Ouvrez **Modules** dans le menu principal et choisissez **Journal SEO**.
 2. Lisez le tableau. Les lignes sont triées par nombre de visites, du plus élevé au plus faible.
 3. Cliquez sur un domaine pour ouvrir l'URL complète du référent dans une nouvelle fenêtre.
-4. Saisissez un ou plusieurs termes de recherche dans le champ **Search...** pour filtrer la liste.
+4. Saisissez un ou plusieurs termes de recherche dans le champ **Rechercher** pour filtrer la liste.
 5. Cliquez sur le bouton de filtre pour appliquer le filtre.
 6. Utilisez le champ de page et les boutons fléchés pour passer d'une page à l'autre.
 7. Sélectionnez une valeur dans la liste des lignes par page pour modifier le nombre d'entrées par page.
 
 ## Filtrer et paginer {/* #filter-and-paginate */}
-1. Saisissez un mot ou une expression, par exemple un terme de recherche ou un nom de domaine, dans le champ **Search...**.
-2. Cliquez sur le bouton **Filter**. La liste affiche les lignes dont le domaine ou la requête contient l'un des termes saisis.
+1. Saisissez un mot ou une expression, par exemple un terme de recherche ou un nom de domaine, dans le champ **Rechercher**.
+2. Cliquez sur le bouton **Filtrer**. La liste affiche les lignes dont le domaine ou la requête contient l'un des termes saisis.
 3. Saisissez plusieurs termes séparés par des espaces pour afficher les lignes correspondant à l'un quelconque des termes.
-4. Videz le champ et cliquez à nouveau sur **Filter** pour afficher toutes les lignes.
+4. Videz le champ et cliquez à nouveau sur **Filtrer** pour afficher toutes les lignes.
 5. Modifiez la valeur de la liste des lignes par page pour ajuster la taille de la page.
 6. Saisissez un numéro de page dans le champ de page ou cliquez sur les boutons fléchés pour changer de page.
 
@@ -43,8 +43,8 @@ Le module SEO Log liste les visiteurs arrivés depuis les résultats d'un moteur
 - Le filtre reste actif jusqu'à ce que vous le vidiez ou mettiez fin à votre session.
 - Le journal n'a pas de nettoyage automatique. Les entrées restent jusqu'à leur suppression de la base de données.
 - Le module n'a pas de bouton de suppression des entrées du journal.
-- Les visites répétées pour le même domaine et la même requête sont regroupées en une ligne. La colonne **Count** affiche le total de ces visites.
-- L'onglet **SEO Log** du module Statistics affiche les mêmes données avec les dates et les positions.
+- Les visites répétées pour le même domaine et la même requête sont regroupées en une ligne. La colonne **Nombre** affiche le total de ces visites.
+- L'onglet **Journal SEO** du module Statistics affiche les mêmes données avec les dates et les positions.
 - L'accès au module suit les paramètres du groupe de modules de l'éditeur de groupes d'utilisateurs.
 :::
 

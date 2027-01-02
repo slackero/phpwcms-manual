@@ -12,9 +12,9 @@ phpwcms formatea texto con reglas de texto plano, MarkDown o Textile. El texto p
 
 ## Parte de contenido de texto plano {/* #plain-text-content-part */}
 
-1. Añade una parte de contenido **Plain text** a un artículo.
+1. Añade una parte de contenido **Texto simple** a un artículo.
 2. Selecciona una plantilla de parte de contenido, o déjala vacía para usar la predeterminada del conjunto.
-3. Selecciona una de las opciones de formato: **Plain text**, **MarkDown** o **Textile**.
+3. Selecciona una de las opciones de formato: **Texto simple**, **MarkDown** o **Textile**.
 4. Introduce el texto en el editor.
 5. Guarda la parte de contenido.
 
@@ -22,15 +22,15 @@ El modo de sintaxis del editor sigue el formato seleccionado: texto plano, Markd
 
 | Formato | Resultado |
 | --- | --- |
-| **Plain text** | Escapa HTML, convierte los saltos de línea simples en `<br />`, crea párrafos a partir de líneas en blanco y renderiza BBCode básico |
+| **Texto simple** | Escapa HTML, convierte los saltos de línea simples en `<br />`, crea párrafos a partir de líneas en blanco y renderiza BBCode básico |
 | **MarkDown** | Convierte marcado Markdown en HTML |
 | **Textile** | Convierte marcado Textile en HTML |
 
-La parte de contenido anidada **List** (CP 100) también formatea sus entradas como texto plano. La parte de contenido plana **List** controlada por plantilla (CP 4, también etiquetada List) aplica su plantilla seleccionada y solo escapa sus entradas para HTML; no renderiza BBCode.
+La parte de contenido anidada **Lista punteada** (CP 100) también formatea sus entradas como texto plano. La parte de contenido plana **Lista punteada** controlada por plantilla (CP 4, también etiquetada List) aplica su plantilla seleccionada y solo escapa sus entradas para HTML; no renderiza BBCode.
 
 ## BBCode básico en texto plano {/* #basic-bbcode-in-plain-text */}
 
-Las entradas de texto plano y **List** anidada (CP 100) renderizan estas etiquetas BBCode:
+Las entradas de texto plano y **Lista punteada** anidada (CP 100) renderizan estas etiquetas BBCode:
 
 | Etiqueta | Resultado |
 | --- | --- |
@@ -56,7 +56,7 @@ Las etiquetas BBCode funcionan sin MarkDown ni Textile. En modo MarkDown o Texti
 
 ## Listas anidadas {/* #nested-lists */}
 
-La parte de contenido **List** crea una lista anidada a partir de texto plano. Selecciona el tipo de lista `<ul>`, `<ol>` o `<dl>` y después introduce una entrada por línea. Las virgulillas iniciales definen la profundidad de anidamiento.
+La parte de contenido **Lista punteada** crea una lista anidada a partir de texto plano. Selecciona el tipo de lista `<ul>`, `<ol>` o `<dl>` y después introduce una entrada por línea. Las virgulillas iniciales definen la profundidad de anidamiento.
 
 ```text
 ~ First level entry
@@ -114,7 +114,7 @@ Usa un campo textarea con un modo de renderizado cuando los editores deban escri
 
 ## Análisis de idioma del backend {/* #backend-language-parsing */}
 
-El ajuste `be_lang_parse` en **System** → **Configuration**, grupo **Language & charset**, selecciona cómo se analizan los bloques de idioma del backend:
+El ajuste `be_lang_parse` en **Sistema** → **Configuración**, grupo **Idioma y codificación**, selecciona cómo se analizan los bloques de idioma del backend:
 
 | Valor | Significado |
 | --- | --- |
@@ -122,7 +122,7 @@ El ajuste `be_lang_parse` en **System** → **Configuration**, grupo **Language 
 | `BBCode` | Análisis de bloques de idioma del backend con marcado de idioma estilo BBCode |
 | `BraceCode` | Análisis de bloques de idioma del backend con marcado de idioma estilo llaves |
 
-En el código actual de phpwcms 2.x, el ajuste se almacena y se muestra en **Configuration**, pero ningún renderizador de texto del backend lo lee; el valor predeterminado `false` mantiene desactivado el análisis de bloques de idioma del backend. Déjalo en `false` salvo que ejecutes código que lea el ajuste.
+En el código actual de phpwcms 2.x, el ajuste se almacena y se muestra en **Configuración**, pero ningún renderizador de texto del backend lo lee; el valor predeterminado `false` mantiene desactivado el análisis de bloques de idioma del backend. Déjalo en `false` salvo que ejecutes código que lea el ajuste.
 
 ## Véase también {/* #see-also */}
 

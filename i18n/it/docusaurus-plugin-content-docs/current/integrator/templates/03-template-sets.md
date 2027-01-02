@@ -29,7 +29,7 @@ Il set predefinito è Bootstrap 5. Il set legacy non ha asset del framework e no
 
 ## Template di layout forniti {/* #shipped-layout-templates */}
 
-Su una nuova installazione, la procedura guidata di installazione crea template di layout dai preset del page layout di ogni set moderno. Con il set predefinito ottieni queste voci in **Design** → **Templates**:
+Su una nuova installazione, la procedura guidata di installazione crea template di layout dai preset del page layout di ogni set moderno. Con il set predefinito ottieni queste voci in **Design** → **Modelli**:
 
 - **Bootstrap 5 – Full width (Default)**
 - **Bootstrap 5 – Left sidebar**
@@ -39,9 +39,9 @@ Il template **Full width** renderizza solo il contenuto. **Left sidebar** aggiun
 
 ## Assegnare un set di template {/* #assign-a-template-set */}
 
-1. Apri **Design** → **Templates**.
+1. Apri **Design** → **Modelli**.
 2. Fai clic su un template di layout per modificarlo.
-3. Seleziona il set nel campo **Template set**.
+3. Seleziona il set nel campo **Set di template**.
 4. Salva il template.
 
 Il set selezionato si applica all'intero template di layout, compresi i template espliciti dei content part e l'output di stampa o PDF. Il set controlla anche i valori predefiniti dei template e i template di ripiego usati da tutte le pagine del template.
@@ -62,7 +62,7 @@ Ogni set vive nella propria directory sotto `template/sets/<slug>/`:
 | `vendor/` | File del framework inclusi e licenze |
 | `module/` | Sostituzioni dei template dei moduli |
 
-Il manifest del set elenca gli asset CSS e JS che phpwcms emette nell'head della pagina. Gli asset del set vengono caricati prima del CSS del template dal campo **CSS file** del template di layout. Le directory `css/`, `js/`, `img/` e `vendor/` sono pubbliche. Le directory `tmpl/`, `custom/`, `module/` e i file manifest PHP sono bloccati dall'accesso web diretto.
+Il manifest del set elenca gli asset CSS e JS che phpwcms emette nell'head della pagina. Gli asset del set vengono caricati prima del CSS del template dal campo **File css** del template di layout. Le directory `css/`, `js/`, `img/` e `vendor/` sono pubbliche. Le directory `tmpl/`, `custom/`, `module/` e i file manifest PHP sono bloccati dall'accesso web diretto.
 
 I template fanno riferimento ai file locali del set con `{SET}`. Si risolve nel percorso del set attivo sotto `template/sets/<slug>/`. Il segnaposto è vuoto per il set `legacy`.
 
@@ -102,13 +102,13 @@ Non fare riferimento a `template/lib/` da un set. Per un layout moderno, usa gli
 
 ## Cambiare il set di template {/* #switch-the-template-set */}
 
-1. Apri **Design** → **Templates**.
+1. Apri **Design** → **Modelli**.
 2. Apri il template di layout.
-3. Seleziona il nuovo set in **Template set**.
+3. Seleziona il nuovo set in **Set di template**.
 4. Salva il template.
-5. Controlla l'output del frontend per link duplicati del framework nel campo **HTML head**.
+5. Controlla l'output del frontend per link duplicati del framework nel campo **Head dell’html**.
 
-Quando il tuo template di layout include ancora manualmente Bootstrap o Bootstrap Icons nel campo **HTML head**, rimuovi quei link dopo aver selezionato il set Bootstrap 5. Altrimenti la pagina include gli asset due volte.
+Quando il tuo template di layout include ancora manualmente Bootstrap o Bootstrap Icons nel campo **Head dell’html**, rimuovi quei link dopo aver selezionato il set Bootstrap 5. Altrimenti la pagina include gli asset due volte.
 
 ## Progetti correlati {/* #related-projects */}
 

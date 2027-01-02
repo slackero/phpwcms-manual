@@ -11,10 +11,10 @@ Użyj części treści **HTML**, aby umieścić na stronie własne znaczniki HTM
 ![Formularz części treści HTML z edytorem źródłowym Plain html](/img/manual/pl/html/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
-1. Otwórz **Articles** w menu głównym i wybierz **Article center**.
+1. Otwórz **Artykuły** w menu głównym i wybierz **Centrum artykułów**.
 2. Rozwiń poziom i kliknij przycisk ołówka w wierszu artykułu.
-3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
-4. Wypełnij formularz i kliknij **Save & close**.
+3. Wybierz typ treści z listy rozwijanej i kliknij **Dodaj nową treść**.
+4. Wypełnij formularz i kliknij **Zapisz i zamknij**.
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |
@@ -23,7 +23,7 @@ Użyj części treści **HTML**, aby umieścić na stronie własne znaczniki HTM
 | Plain html | Wpisz znaczniki HTML. Pole otwiera edytor kodu z podświetlaniem składni HTML. |
 
 ## Przykład {/* #example */}
-Wpisz znaczniki bezpośrednio w polu **Plain html**:
+Wpisz znaczniki bezpośrednio w polu **Czysty HTML**:
 
 ```html
 <div class="notice">

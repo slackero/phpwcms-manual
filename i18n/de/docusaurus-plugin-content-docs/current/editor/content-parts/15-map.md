@@ -6,13 +6,13 @@ sidebar_position: 15
 
 # Karte
 
-Verwenden Sie den Content Part **Map**, um eine Standortkarte auf einem statischen Kartenbild anzuzeigen, das vom Template bereitgestellt wird, wobei jeder Standort als Punkt auf diesem Bild platziert wird. Besucher sehen Marker und können einen anklicken, um Titel, PLZ, Stadt und Infotext des Standorts zu lesen; der Content Part ist dateibasiert und verbindet sich nicht mit Google Maps oder OpenStreetMap.
+Verwenden Sie den Content Part **Landkarte**, um eine Standortkarte auf einem statischen Kartenbild anzuzeigen, das vom Template bereitgestellt wird, wobei jeder Standort als Punkt auf diesem Bild platziert wird. Besucher sehen Marker und können einen anklicken, um Titel, PLZ, Stadt und Infotext des Standorts zu lesen; der Content Part ist dateibasiert und verbindet sich nicht mit Google Maps oder OpenStreetMap.
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
-1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.
+1. Öffnen Sie **Artikelverwaltung** im Hauptmenü und wählen Sie **Artikelübersicht**.
 2. Klappen Sie die Ebene auf und klicken Sie auf die Stift-Schaltfläche in der Artikelzeile.
-3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
-4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
+3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Neuen Inhaltsabschnitt hinzufügen**.
+4. Füllen Sie das Formular aus und klicken Sie auf **Sichern**.
 
 ![Das Formular des Content Parts Map mit Kartenbildauswahl und Standortliste](/img/manual/de/map/01-editor.webp)
 
@@ -36,7 +36,7 @@ Klicken Sie auf **open map** neben den Feldern **X** und **Y**, um die Position 
 :::
 
 :::note
-Die **Location list** wird mit der Schaltfläche **Save** des Content Parts gespeichert. Klicken Sie auf **Save & close**, nachdem Sie Standorte hinzugefügt oder bearbeitet haben.
+Die **Lage-Liste** wird mit der Schaltfläche **Speichern** des Content Parts gespeichert. Klicken Sie auf **Sichern**, nachdem Sie Standorte hinzugefügt oder bearbeitet haben.
 :::
 
 :::note
@@ -60,7 +60,7 @@ Die Karte und ihre Marker werden aus dem ausgewählten Bild und den gespeicherte
 :::
 
 :::note
-Ein Marker öffnet den Infoeintrag seines Standorts auf derselben Seite. Die Seite zeigt Titel, PLZ, Stadt und den Text von **Entry/info** für diesen Standort.
+Ein Marker öffnet den Infoeintrag seines Standorts auf derselben Seite. Die Seite zeigt Titel, PLZ, Stadt und den Text von **Eintrag/Info** für diesen Standort.
 :::
 
 :::note
@@ -68,7 +68,7 @@ Klicken Sie erneut auf einen Marker, um einen anderen Standort anzuzeigen. Die K
 :::
 
 :::note
-Die Einstellung **Template** steuert den Rahmen und die Infobox um die Karte. Die Liste zeigt die im Template-Set verfügbaren Karten-Template-Dateien.
+Die Einstellung **Vorlage** steuert den Rahmen und die Infobox um die Karte. Die Liste zeigt die im Template-Set verfügbaren Karten-Template-Dateien.
 :::
 
 :::note
@@ -80,15 +80,15 @@ Kartenbilder liegen im Kartenordner des Templates. Bitten Sie den Administrator,
 :::
 
 :::warning
-Sie müssen ein **Map**-Bild auswählen, bevor Sie Standorte hinzufügen können.
+Sie müssen ein **Landkarte**-Bild auswählen, bevor Sie Standorte hinzufügen können.
 :::
 
 :::warning
-Geben Sie einen **Location title** ein. Das Speichern eines Standorts ohne Titel schlägt mit einem Fehler fehl.
+Geben Sie einen **Lage-Titel** ein. Das Speichern eines Standorts ohne Titel schlägt mit einem Fehler fehl.
 :::
 
 :::warning
-**Delete** in der Standortliste entfernt einen Standort von der Karte. Der Standort wird danach nicht mehr auf der Website angezeigt.
+**Löschen** in der Standortliste entfernt einen Standort von der Karte. Der Standort wird danach nicht mehr auf der Website angezeigt.
 :::
 
 ## Siehe auch {/* #see-also */}

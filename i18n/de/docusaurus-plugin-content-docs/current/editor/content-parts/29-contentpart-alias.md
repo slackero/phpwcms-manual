@@ -6,15 +6,15 @@ sidebar_position: 29
 
 # Content-Part-Alias
 
-Verwenden Sie den Content Part **Contentpart alias**, um einen vorhandenen Content Part in einem anderen Artikel anzuzeigen. Er verwendet denselben Inhalt, sodass Änderungen am ursprünglichen Content Part überall erscheinen, wo der Alias verwendet wird.
+Verwenden Sie den Content Part **Contentpart-Alias**, um einen vorhandenen Content Part in einem anderen Artikel anzuzeigen. Er verwendet denselben Inhalt, sodass Änderungen am ursprünglichen Content Part überall erscheinen, wo der Alias verwendet wird.
 
 ![Content-Part-Alias-Einstellungen im Artikelersteller](/img/manual/de/contentpart-alias/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
-1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.
+1. Öffnen Sie **Artikelverwaltung** im Hauptmenü und wählen Sie **Artikelübersicht**.
 2. Klappen Sie die Ebene auf und klicken Sie auf die Stift-Schaltfläche in der Artikelzeile.
-3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
-4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
+3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Neuen Inhaltsabschnitt hinzufügen**.
+4. Füllen Sie das Formular aus und klicken Sie auf **Sichern**.
 
 ## Felder {/* #fields */}
 | Feld | Zweck |
@@ -32,7 +32,7 @@ Jedes Übernahme-Kontrollkästchen folgt derselben Regel:
 - Aktiviert: Der ursprüngliche Content Part behält seinen eigenen Wert.
 - Deaktiviert: Der Wert dieses Alias-Content-Parts gilt.
 
-Für **Visibility of contentpart alias** fügt die Aktivierung eine Prüfung hinzu: Der ursprüngliche Content Part muss sichtbar sein, sonst zeigt der Alias nichts an.
+Für **Sichtbarkeit des Contentpart-Alias** fügt die Aktivierung eine Prüfung hinzu: Der ursprüngliche Content Part muss sichtbar sein, sonst zeigt der Alias nichts an.
 
 ## Hinweise {/* #notes */}
 :::note

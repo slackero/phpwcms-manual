@@ -197,9 +197,11 @@ a first batch covering Getting started and Editor.
 
    - code blocks, commands, paths and file names
    - inline code such as configuration keys or template tags
-   - backend UI labels written in bold that name a real button or field
-     (keep the English label, optionally add the translated label in
-     parentheses if the German backend uses a different term)
+   - backend UI labels written in bold that name a real button or field:
+     use the localized backend label shown in the localized screenshot
+     whenever the phpwcms backend language file provides one; keep product
+     names, brands, code and setup-wizard labels (the setup wizard is
+     English-only) unchanged
    - link targets and image paths (except the `/<locale>/` prefix described
      under Screenshots and languages)
 
@@ -235,8 +237,7 @@ a first batch covering Getting started and Editor.
 - Translated pages reference localized screenshots under
   `static/img/manual/<locale>/<page-slug>/`. Recapture them with the backend
   set to the same language as the page, so that UI labels in the screenshot
-  match the translated interface. Bold UI labels in the Markdown text keep the
-  English source term as described in the translation rules above.
+  match the translated interface and the localized bold UI labels in the text.
 - Shared `static/img/manual/install/` screenshots stay in English. The setup
   wizard is not localized, so translated pages reference the shared install
   images directly.
@@ -252,7 +253,7 @@ a first batch covering Getting started and Editor.
 - Interface JSON files are translated (no empty values left for visible
   strings).
 - Markdown copies live under the matching `i18n/<locale>/docusaurus-plugin-content-docs/current/` path.
-- Code, paths, links, image references and UI labels follow the rules above.
+- Code, paths, links and image references follow the rules above; bold UI labels use the localized backend labels shown in the screenshots.
 - `npm run build` passes and the `/de/` pages were checked in the browser.
 
 ## Fresh phpwcms install for screenshots

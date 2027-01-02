@@ -11,14 +11,14 @@ Melden Sie sich über die Anmeldeseite am phpwcms-Backend an. Nach der Anmeldung
 ![phpwcms-Backend-Anmeldeseite](/img/manual/de/login/01-login.webp)
 
 1. Öffnen Sie `http://<your-site>/login.php` in einem Browser.
-2. Geben Sie Ihren **Username** und Ihr **Password** ein.
-3. Wählen Sie Ihre **Backend language** in der Drop-down-Liste. Sie können sie später in Ihrem Profil ändern. Die Liste **Theme** daneben schaltet das Backend zwischen Automatic, Bright und Dark um.
-4. Klicken Sie auf **Login**.
+2. Geben Sie Ihren **Benutzer** und Ihr **Passwort** ein.
+3. Wählen Sie Ihre **Backend-Sprache** in der Drop-down-Liste. Sie können sie später in Ihrem Profil ändern. Die Liste **Farbschema** daneben schaltet das Backend zwischen Automatic, Bright und Dark um.
+4. Klicken Sie auf **Anmelden**.
 
-Wenn Sie Ihr Passwort vergessen haben, verwenden Sie **Forgot password?** auf der Anmeldeseite und folgen Sie den Anweisungen in der E-Mail.
+Wenn Sie Ihr Passwort vergessen haben, verwenden Sie **Passwort vergessen?** auf der Anmeldeseite und folgen Sie den Anweisungen in der E-Mail.
 
 ## Backend-Sprachen {/* #backend-languages */}
-phpwcms liefert 47 Backend-Sprachen mit. Die Liste im Drop-down **Backend language** stammt aus den Ordnern unter `include/inc_lang/backend/`; jede Sprachdatei enthält ihren eigenen einheimischen Namen, daher zeigt das Drop-down den Namen in dieser Sprache.
+phpwcms liefert 47 Backend-Sprachen mit. Die Liste im Drop-down **Backend-Sprache** stammt aus den Ordnern unter `include/inc_lang/backend/`; jede Sprachdatei enthält ihren eigenen einheimischen Namen, daher zeigt das Drop-down den Namen in dieser Sprache.
 
 | Code | Bezeichnung im Drop-down | Deutscher Name | Code | Bezeichnung im Drop-down | Deutscher Name | Code | Bezeichnung im Drop-down | Deutscher Name |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -44,4 +44,4 @@ Die Anmeldeseite listet nur Backend-Sprachen auf, die eine Datei `lang.inc.php` 
 :::
 
 ## Was Sie nach der Anmeldung sehen {/* #what-you-see-after-login */}
-Das Backend öffnet sich auf Ihrem Dashboard. Das Hauptmenü ist links, die obere Leiste enthält **Preview**, **Start search**, **Profile** und **Logout**. Fahren Sie mit der [Backend-Tour](03-backend-tour.md) fort.
+Das Backend öffnet sich auf Ihrem Dashboard. Das Hauptmenü ist links, die obere Leiste enthält **Voransicht**, **Suchen**, **Mein Profil** und **Abmelden**. Fahren Sie mit der [Backend-Tour](03-backend-tour.md) fort.

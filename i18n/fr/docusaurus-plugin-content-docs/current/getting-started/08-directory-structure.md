@@ -214,7 +214,7 @@ Créé par l'assistant d'installation à côté de la racine du site. Non access
 | `upload/` | Fichiers déposés par FTP | Ne correspond pas au stockage du centre de fichiers |
 
 :::tip
-Lorsque vous videz les images générées, videz `content/images/` mais laissez `index.html` en place. Ne supprimez jamais `filearchive/` ; il contient les fichiers d'origine. L'action du backend **System → Flush image cache** fait la même chose proprement.
+Lorsque vous videz les images générées, videz `content/images/` mais laissez `index.html` en place. Ne supprimez jamais `filearchive/` ; il contient les fichiers d'origine. L'action du backend **Système → Vider le cache des images** fait la même chose proprement.
 :::
 
 ## Ce que vous avez appris {/* #what-you-learned */}

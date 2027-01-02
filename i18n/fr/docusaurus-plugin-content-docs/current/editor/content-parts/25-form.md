@@ -6,15 +6,15 @@ sidebar_position: 25
 
 # Formulaire
 
-Utilisez la partie de contenu **Form** pour construire un formulaire à partir de champs configurables. phpwcms vérifie la saisie, envoie les valeurs par e-mail à un ou plusieurs destinataires et peut stocker chaque soumission pour téléchargement.
+Utilisez la partie de contenu **Formulaire de contact** pour construire un formulaire à partir de champs configurables. phpwcms vérifie la saisie, envoie les valeurs par e-mail à un ou plusieurs destinataires et peut stocker chaque soumission pour téléchargement.
 
 ![Formulaire de la partie de contenu Form](/img/manual/fr/form/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
-1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.
+1. Ouvrez **Articles** dans le menu principal et choisissez **Centre d’articles**.
 2. Développez le niveau et cliquez sur le bouton crayon de la ligne de l'article.
-3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
-4. Remplissez le formulaire et cliquez sur **Save & close**.
+3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Ajouter un nouvel élément de contenu**.
+4. Remplissez le formulaire et cliquez sur **Enregistrer & fermer**.
 
 ## Champs {/* #fields */}
 Le formulaire comporte cinq onglets.
@@ -46,18 +46,18 @@ Le formulaire comporte cinq onglets.
 | Error class | Classe CSS pour les messages d'erreur des champs. |
 | Novalidate | Désactive les vérifications intégrées du navigateur pour le formulaire. |
 | PHP validation | Nom d'une fonction de validation personnalisée. |
-| Form fields | Vos champs. Utilisez **Add Field** pour ajouter une carte de champ et **Expand all** ou **Collapse all** pour ouvrir ou fermer toutes les cartes. |
+| Form fields | Vos champs. Utilisez **Ajouter un champ** pour ajouter une carte de champ et **Tout déplier** ou **Tout replier** pour ouvrir ou fermer toutes les cartes. |
 
-Chaque carte de champ comporte **Type**, **Name**, **Label**, des paramètres de taille et de maximum, **Required**, **Delete**, **Value**, **Placeholder**, **Error text**, **CSS class**, **CSS style** et une poignée de tri.
+Chaque carte de champ comporte **Type**, **Nom**, **Étiquette**, des paramètres de taille et de maximum, **Requis**, **Effacer**, **Valeur**, **Propirétaire de la lettre d’infos**, **Texte d’erreur**, **Classe CSS**, **Style CSS** et une poignée de tri.
 
-Les types de champ disponibles sont **Text (single-line)**, **Email**, **Telephone**, **URL (web address)**, **Number**, **Date**, **Time**, **Color picker**, **Range slider**, **Text (multi-line)**, **Text (spezial)**, **Hidden**, **Password**, **Select email menu**, **Select menu**, **Select country menu**, **List menu**, **Newsletter**, **Checkbox**, **Checkbox (email copy on/off)**, **Radio button**, **File**, **ReCAPTCHA**, **Invisible reCAPTCHA**, **Captcha code**, **Captcha image**, **Math spam protect**, **Send button**, **Reset button**, **Break** et **Break text**.
+Les types de champ disponibles sont **Texte**, **Email**, **Téléphone**, **URL (adresse web)**, **Numéro**, **Date**, **Heure**, **Sélecteur de couleur**, **Curseur**, **Texte (multi-lignes)**, **Texte (spécial)**, **Caché**, **Mot de passe**, **Select email menu**, **SéŽlectionner le menu**, **Select country menu**, **Menu de la liste**, **Lettres d’infos > expédiées**, **Checkbox**, **Checkbox (email copy on/off)**, **Bouton radio**, **Upload fichier**, **ReCAPTCHA**, **Invisible reCAPTCHA**, **Captcha code**, **Captcha image**, **Math spam protect**, **Bouton d’envoi**, **Bouton reset**, **Séparateur** et **Séparateur (texte)**.
 
 Pour les champs de menu, de case à cocher, de bouton radio et de liste, saisissez une option par ligne sous la forme `label-|-value`. La valeur est facultative et vaut par défaut le libellé.
 
 ### Modèle {/* #template */}
 | Champ | Rôle |
 | --- | --- |
-| Custom HTML | Mise en page complète pour le mode d'alignement **Custom**. Le menu des espaces réservés insère les balises `{Field}`, `{ERROR:Field}` et `{LABEL:Field}`. |
+| Custom HTML | Mise en page complète pour le mode d'alignement **Personnalisé**. Le menu des espaces réservés insère les balises `{Field}`, `{ERROR:Field}` et `{LABEL:Field}`. |
 | Recipient template | Corps de l'e-mail envoyé au destinataire. Choisissez Text ou HTML. |
 | Copy template | Corps de l'e-mail de copie. Cochez la case pour réutiliser l'e-mail du destinataire. |
 
@@ -65,7 +65,7 @@ Pour les champs de menu, de case à cocher, de bouton radio et de liste, saisiss
 | Champ | Rôle |
 | --- | --- |
 | Save form results | Stocke chaque soumission réussie pour que vous puissiez la télécharger. |
-| Save user profile data | Affiche le sélecteur **Save to field** sur les champs et enregistre les valeurs dans les profils utilisateur du frontend. |
+| Save user profile data | Affiche le sélecteur **Sauvegarder dans le champs** sur les champs et enregistre les valeurs dans les profils utilisateur du frontend. |
 | Disable form tracking | Omet le jeton de suivi du formulaire. Recommandé pour les formulaires d'envoi à un ami. |
 | Download | Télécharge toutes les soumissions stockées de ce formulaire. Le bouton indique le nombre de lignes stockées. |
 | Delete all results of this form | Supprime toutes les soumissions stockées. Administrateurs uniquement. |
@@ -85,11 +85,11 @@ Les champs captcha, **Math spam protect** et les champs reCAPTCHA ne sont autori
 :::
 
 :::note
-Dans le texte **On success**, vous pouvez insérer la valeur de n'importe quel champ du formulaire avec `{Field}`, l'adresse anonymisée du visiteur avec `{REMOTE_IP}` et un bloc d'adresses de copie avec `[EMAIL_COPY]…[/EMAIL_COPY]`. Les espaces réservés inconnus sont supprimés. Le texte **On error** ne remplace pas les valeurs des champs du formulaire.
+Dans le texte **En cas de réussite**, vous pouvez insérer la valeur de n'importe quel champ du formulaire avec `{Field}`, l'adresse anonymisée du visiteur avec `{REMOTE_IP}` et un bloc d'adresses de copie avec `[EMAIL_COPY]…[/EMAIL_COPY]`. Les espaces réservés inconnus sont supprimés. Le texte **En cas d’erreur** ne remplace pas les valeurs des champs du formulaire.
 :::
 
 :::note
-Dans les corps d'e-mail **Recipient template** et **Copy template**, vous pouvez insérer la valeur de n'importe quel champ du formulaire avec `{Field}`, l'adresse anonymisée du visiteur avec `{REMOTE_IP}`, l'adresse de la page avec `{FORM_URL}` et la date avec `{DATE:format}`. Les espaces réservés inconnus sont supprimés.
+Dans les corps d'e-mail **Recipient template** et **Copier le gabarit**, vous pouvez insérer la valeur de n'importe quel champ du formulaire avec `{Field}`, l'adresse anonymisée du visiteur avec `{REMOTE_IP}`, l'adresse de la page avec `{FORM_URL}` et la date avec `{DATE:format}`. Les espaces réservés inconnus sont supprimés.
 :::
 
 :::note
@@ -97,15 +97,15 @@ Dans la mise en page HTML personnalisée, les balises `{Field}`, `{LABEL:Field}`
 :::
 
 :::tip
-Ajoutez un champ **Send button** à la fin du formulaire pour que les visiteurs puissent le soumettre.
+Ajoutez un champ **Bouton d’envoi** à la fin du formulaire pour que les visiteurs puissent le soumettre.
 :::
 
 :::tip
-Avec **Save form results** activé, utilisez **Download** dans l'onglet **Result** pour exporter les soumissions stockées.
+Avec **Sauvegarder à partir des résultats** activé, utilisez **Téléchargez** dans l'onglet **Résultat** pour exporter les soumissions stockées.
 :::
 
 :::tip
-**Allow download** crée un lien public avec la clé API. Utilisez **Reset** pour créer une nouvelle clé, puis copiez le lien.
+**Autoriser le téléchargement** crée un lien public avec la clé API. Utilisez **Réinitialiser** pour créer une nouvelle clé, puis copiez le lien.
 :::
 
 ## Voir aussi {/* #see-also */}

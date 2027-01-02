@@ -14,21 +14,21 @@ Das Backend ist der Ort, an dem Sie Inhalte erstellen, Dateien hochladen und Ihr
 | Menü | Verwendung |
 | ---- | --- |
 | **Dashboard** | Ihre Startseite mit zuletzt bearbeiteten Artikeln und Content Parts. |
-| **Articles** | Der Strukturbaum, das Artikel-Zentrum, der Artikel-Editor und Content Parts. |
-| **Files** | Dateizentrum, Dateiaktionen und Mehrfach-Upload von Dateien. |
-| **Modules** | Installierte Module wie Banner-Werbung, Feed-Import, Glossar, Shop, SEO-Log, Statistiken und Kalender. |
-| **Communication** | Newsletter, Newsletter-Abonnenten und Newsletter-Abonnements. |
+| **Artikelverwaltung** | Der Strukturbaum, das Artikel-Zentrum, der Artikel-Editor und Content Parts. |
+| **Dateiverwaltung** | Dateizentrum, Dateiaktionen und Mehrfach-Upload von Dateien. |
+| **Module** | Installierte Module wie Banner-Werbung, Feed-Import, Glossar, Shop, SEO-Log, Statistiken und Kalender. |
+| **Newsletter** | Newsletter, Newsletter-Abonnenten und Newsletter-Abonnements. |
 | **Design** | Seiten-Layouts, Templates, Template-Übersetzungen und benutzerdefinierte Content Parts. |
-| **Admin** | Benutzerverwaltung, Benutzergruppen, E-Mail-Templates und Alias-Einstellungen. |
+| **Einstellungen** | Benutzerverwaltung, Benutzergruppen, E-Mail-Templates und Alias-Einstellungen. |
 | **System** | Bild-Cache leeren, gelöschte Dateien entfernen, System-Update, Sicherheitsprüfung, Konfiguration und phpinfo. |
 
 Das Menü, das Sie sehen, hängt von den Berechtigungen Ihrer Benutzergruppe ab.
 
 ## Kopfzeilen-Steuerelemente {/* #header-controls */}
-- **Preview** öffnet Ihre Website im Frontend.
-- **Start search** öffnet ein Suchfeld und filtert die beiden Dashboard-Listen. Es gleicht den Suchbegriff mit Artikel-Titeln, -Untertiteln und -Zusammenfassungen sowie mit Content-Part-Titeln, -Untertiteln, -Texten und HTML ab. Es durchsucht keine Dateien, Benutzer oder Konfiguration.
-- **Profile** öffnet Ihre eigenen Kontoeinstellungen.
-- **Logout** beendet die Sitzung.
+- **Voransicht** öffnet Ihre Website im Frontend.
+- **Suchen** öffnet ein Suchfeld und filtert die beiden Dashboard-Listen. Es gleicht den Suchbegriff mit Artikel-Titeln, -Untertiteln und -Zusammenfassungen sowie mit Content-Part-Titeln, -Untertiteln, -Texten und HTML ab. Es durchsucht keine Dateien, Benutzer oder Konfiguration.
+- **Mein Profil** öffnet Ihre eigenen Kontoeinstellungen.
+- **Abmelden** beendet die Sitzung.
 
 ## Wohin als Nächstes {/* #where-to-go-next */}
 - Redakteure: Beginnen Sie mit [Strukturbaum](../editor/structure/01-structure-tree.md) und [Einen Artikel erstellen](../editor/articles/01-create-article.md).

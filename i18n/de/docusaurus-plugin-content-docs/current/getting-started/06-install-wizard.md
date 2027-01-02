@@ -113,7 +113,7 @@ Klicken Sie auf **Save & Continue**.
 ![Die Einstellungen für Site-URL, Zeitzone und Mail-Transport](/img/manual/install/07-site-email.webp)
 
 :::note
-Die meisten Mailprobleme kommen vom Mail-Transport. Lassen Sie im Zweifel `PHP mail()` ausgewählt und wechseln Sie später unter **System → Configuration** im Abschnitt **Email** zu SMTP. Die Konfigurationsseite hat eine Aktion **Send Test Email**.
+Die meisten Mailprobleme kommen vom Mail-Transport. Lassen Sie im Zweifel `PHP mail()` ausgewählt und wechseln Sie später unter **System → Konfiguration** im Abschnitt **E-Mail** zu SMTP. Die Konfigurationsseite hat eine Aktion **Test-E-Mail senden**.
 :::
 
 ## 6. Interne Pfade und Speicher {/* #6-internal-paths-and-storage */}

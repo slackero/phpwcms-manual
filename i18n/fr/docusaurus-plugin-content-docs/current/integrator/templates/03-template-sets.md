@@ -29,7 +29,7 @@ Le jeu par défaut est Bootstrap 5. Le jeu legacy n'a aucune ressource de framew
 
 ## Modèles de mise en page fournis {/* #shipped-layout-templates */}
 
-Sur une installation neuve, l'assistant d'installation crée des modèles de mise en page à partir des préréglages de mise en page de chaque jeu moderne. Avec le jeu par défaut, vous obtenez ces entrées dans **Design** → **Templates** :
+Sur une installation neuve, l'assistant d'installation crée des modèles de mise en page à partir des préréglages de mise en page de chaque jeu moderne. Avec le jeu par défaut, vous obtenez ces entrées dans **Design** → **Gabarits** :
 
 - **Bootstrap 5 – Full width (Default)**
 - **Bootstrap 5 – Left sidebar**
@@ -39,9 +39,9 @@ Le modèle **Full width** rend uniquement le contenu. **Left sidebar** ajoute un
 
 ## Affecter un jeu de modèles {/* #assign-a-template-set */}
 
-1. Ouvrez **Design** → **Templates**.
+1. Ouvrez **Design** → **Gabarits**.
 2. Cliquez sur un modèle de mise en page pour le modifier.
-3. Sélectionnez le jeu dans le champ **Template set**.
+3. Sélectionnez le jeu dans le champ **Ensemble de gabarits**.
 4. Enregistrez le modèle.
 
 Le jeu sélectionné s'applique à tout le modèle de mise en page, y compris les modèles de parties de contenu explicites et la sortie d'impression ou PDF. Le jeu contrôle aussi les valeurs par défaut des modèles et les modèles de repli utilisés par toutes les pages du modèle.
@@ -62,7 +62,7 @@ Chaque jeu se trouve dans son propre répertoire sous `template/sets/<slug>/` :
 | `vendor/` | Fichiers de framework regroupés et licences |
 | `module/` | Surcharges de modèles de modules |
 
-Le manifeste du jeu liste les ressources CSS et JS que phpwcms émet dans l'en-tête de la page. Les ressources du jeu se chargent avant le CSS du modèle issu du champ **CSS file** du modèle de mise en page. Les répertoires `css/`, `js/`, `img/` et `vendor/` sont publics. Les répertoires `tmpl/`, `custom/`, `module/` et les fichiers manifeste PHP sont bloqués à l'accès web direct.
+Le manifeste du jeu liste les ressources CSS et JS que phpwcms émet dans l'en-tête de la page. Les ressources du jeu se chargent avant le CSS du modèle issu du champ **Fichier css** du modèle de mise en page. Les répertoires `css/`, `js/`, `img/` et `vendor/` sont publics. Les répertoires `tmpl/`, `custom/`, `module/` et les fichiers manifeste PHP sont bloqués à l'accès web direct.
 
 Les modèles référencent les fichiers locaux au jeu avec `{SET}`. Il se résout en chemin du jeu actif sous `template/sets/<slug>/`. L'espace réservé est vide pour le jeu `legacy`.
 
@@ -102,13 +102,13 @@ Ne référencez pas `template/lib/` depuis un jeu. Pour une mise en page moderne
 
 ## Changer de jeu de modèles {/* #switch-the-template-set */}
 
-1. Ouvrez **Design** → **Templates**.
+1. Ouvrez **Design** → **Gabarits**.
 2. Ouvrez le modèle de mise en page.
-3. Sélectionnez le nouveau jeu dans **Template set**.
+3. Sélectionnez le nouveau jeu dans **Ensemble de gabarits**.
 4. Enregistrez le modèle.
-5. Vérifiez la sortie du frontend pour repérer les liens de framework en double dans le champ **HTML head**.
+5. Vérifiez la sortie du frontend pour repérer les liens de framework en double dans le champ **Entête html**.
 
-Lorsque votre modèle de mise en page inclut encore manuellement Bootstrap ou Bootstrap Icons dans le champ **HTML head**, retirez ces liens après avoir sélectionné le jeu Bootstrap 5. Sinon, la page inclut les ressources deux fois.
+Lorsque votre modèle de mise en page inclut encore manuellement Bootstrap ou Bootstrap Icons dans le champ **Entête html**, retirez ces liens après avoir sélectionné le jeu Bootstrap 5. Sinon, la page inclut les ressources deux fois.
 
 ## Projets associés {/* #related-projects */}
 

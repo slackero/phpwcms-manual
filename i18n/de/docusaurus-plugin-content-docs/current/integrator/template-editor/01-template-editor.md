@@ -11,22 +11,22 @@ Der Template-Editor bearbeitet ein Layout-Template. Ein Layout-Template enthält
 ![Template-Editor im phpwcms-Backend](/img/manual/de/template-editor/01-editor.webp)
 
 ## Template-Editor öffnen {/* #open-the-template-editor */}
-1. Öffnen Sie im Backend **Design** → **Templates**.
+1. Öffnen Sie im Backend **Design** → **Vorlagen**.
 2. Die Liste zeigt alle Layout-Templates.
-3. Klicken Sie auf einen Templatenamen, um ihn zu bearbeiten, oder klicken Sie auf **Create new**, um ein Template hinzuzufügen.
-4. Der Editor zeigt die Felder für das ausgewählte Layout-Template in vier Tabs: **Layout** (Grundeinstellungen), **Blocks** (Blocktexte), **HTML head** (Head-Markup und JavaScript-Bibliothek) und **Tracking & Cookie Consent** (Cookie-Einwilligungs-Templates und die Einwilligungssperre für Tracking-Codes). Die passenden Abschnitte unten folgen dieser Reihenfolge; die **Tracking**-Felder gehören zum Tab **Tracking & Cookie Consent** und sind neben den Einstellungen zur Cookie-Einwilligung dokumentiert.
+3. Klicken Sie auf einen Templatenamen, um ihn zu bearbeiten, oder klicken Sie auf **Neu erstellen**, um ein Template hinzuzufügen.
+4. Der Editor zeigt die Felder für das ausgewählte Layout-Template in vier Tabs: **Layout** (Grundeinstellungen), **Blöcke** (Blocktexte), **HTML Kopf** (Head-Markup und JavaScript-Bibliothek) und **Tracking & Cookie Consent** (Cookie-Einwilligungs-Templates und die Einwilligungssperre für Tracking-Codes). Die passenden Abschnitte unten folgen dieser Reihenfolge; die **Tracking**-Felder gehören zum Tab **Tracking & Cookie Consent** und sind neben den Einstellungen zur Cookie-Einwilligung dokumentiert.
 
 ## Grundeinstellungen {/* #base-settings */}
 | Feld | Zweck |
 | --- | --- |
 | **Name** | Bezeichnung, die in der Template-Liste angezeigt wird |
-| **Default** | Wird für Strukturebenen ohne ausgewähltes Template verwendet |
+| **Standard** | Wird für Strukturebenen ohne ausgewähltes Template verwendet |
 | **Layout** | Seitenlayout, mit dem die Blöcke zusammengesetzt werden |
-| **Template set** | Fallback-Templates und Framework-Assets aus `template/sets/<slug>/` |
-| **Treat as OnePage template** | Verlinkt alle Strukturebenen als `#<alias>`-Anker auf einer Seite |
-| **Settings** | Datei aus `template/inc_settings/template_default/`, die Template-Standardwerte überschreibt |
-| **CSS file** | Mehrfachauswahl von Dateien aus `template/inc_css/`; jede Datei wird als Stylesheet-Link gerendert |
-| **FE login url** | Weiterleitungsziel für Ebenen nur für angemeldete Benutzer; `{SITE}` wird durch die Website-URL ersetzt |
+| **Vorlagensatz** | Fallback-Templates und Framework-Assets aus `template/sets/<slug>/` |
+| **Als OnePage Vorlage behandeln** | Verlinkt alle Strukturebenen als `#<alias>`-Anker auf einer Seite |
+| **Einstellungen** | Datei aus `template/inc_settings/template_default/`, die Template-Standardwerte überschreibt |
+| **CSS Datei** | Mehrfachauswahl von Dateien aus `template/inc_css/`; jede Datei wird als Stylesheet-Link gerendert |
+| **FE LoginURL** | Weiterleitungsziel für Ebenen nur für angemeldete Benutzer; `{SITE}` wird durch die Website-URL ersetzt |
 
 Das Ändern des Seitenlayouts kann die verfügbaren Blöcke ändern. Der Editor zeigt eine Warnung und fragt nach Bestätigung, wenn Unterschiede bestehen, die Blöcke betreffen.
 
@@ -59,12 +59,12 @@ Die Blocktexte akzeptieren außerdem Navigations-Tags wie `{NAV_LIST_UL:…}`, W
 ## HTML-Head und JavaScript {/* #html-head-and-javascript */}
 | Feld | Zweck |
 | --- | --- |
-| **HTML head** | Markup, das unverändert in den Seiten-Head ausgegeben wird, etwa Meta-Tags, Links und Skripte |
-| **JS Library** | Basis-JavaScript-Bibliothek für das Template |
-| **Always load** | Lädt die Basis-Bibliothek auf jeder Seite |
-| **Use CDN** | Lädt die JavaScript-Bibliothek aus einem CDN, wenn verfügbar |
-| **Js onload** | JavaScript-Aufrufe, die in den DOM-Ready-Block eingefügt werden |
-| **Load frontend.js (more for historical reasons)** | Lädt immer `template/inc_js/frontend.js` |
+| **HTML Kopf** | Markup, das unverändert in den Seiten-Head ausgegeben wird, etwa Meta-Tags, Links und Skripte |
+| **JS Bibliothek** | Basis-JavaScript-Bibliothek für das Template |
+| **Immer laden** | Lädt die Basis-Bibliothek auf jeder Seite |
+| **CDN benutzen** | Lädt die JavaScript-Bibliothek aus einem CDN, wenn verfügbar |
+| **JS onload** | JavaScript-Aufrufe, die in den DOM-Ready-Block eingefügt werden |
+| **Frontend.js laden (mehr aus historischen Gründen)** | Lädt immer `template/inc_js/frontend.js` |
 
 Ein ungültiger Bibliothekswert fällt auf `jquery-3.8-migrate` zurück.
 
@@ -73,7 +73,7 @@ Der Editor bietet Aktivierungsschalter und ID-Felder für Google Analytics mit g
 
 | Dienst | Erforderliche Werte |
 | --- | --- |
-| Google Analytics | Aktivierungsschalter, **Tracking ID** (alter Platzhalter `UA-XXXXX-Y`), optionale Optionen für IP-Anonymisierung und Cookies |
+| Google Analytics | Aktivierungsschalter, **Tracking-ID** (alter Platzhalter `UA-XXXXX-Y`), optionale Optionen für IP-Anonymisierung und Cookies |
 | Google Tag Manager | Aktivierungsschalter und Container-ID |
 | Matomo / Piwik | Aktivierungsschalter, Host-URL ohne Schema und Website-ID |
 
@@ -91,12 +91,12 @@ Die Kategorien von Version 3 sind General, Necessary, Functional, Analytics, Mar
 
 | Option | Zweck |
 | --- | --- |
-| **Deactivate tracking code without consent** | Unterdrückt Tracking-Skripte, bis das Einwilligungs-Cookie mit dem konfigurierten Namen und Wert existiert. Das Rendern anderer Skripte bleibt unberührt. |
+| **Tracking-Code ohne Consent nicht aktivieren** | Unterdrückt Tracking-Skripte, bis das Einwilligungs-Cookie mit dem konfigurierten Namen und Wert existiert. Das Rendern anderer Skripte bleibt unberührt. |
 
 ## Speichern, Kopieren und Löschen {/* #save-copy-and-delete */}
-1. Klicken Sie auf **Save template**, um das Layout-Template zu speichern.
+1. Klicken Sie auf **Vorlage speichern**, um das Layout-Template zu speichern.
 2. Der Editor aktualisiert den Backend-Cache, sodass Listenansichten und Strukturformulare die Änderung sofort sehen.
-3. Verwenden Sie **Copy template**, um ein neues Template mit denselben Einstellungen anzulegen.
+3. Verwenden Sie **Vorlage kopieren**, um ein neues Template mit denselben Einstellungen anzulegen.
 4. Löschen Sie ein Layout-Template in der Template-Liste.
 
 Der Template-Editor führt beim Laden gespeicherte Werte mit aktuellen Standardwerten zusammen. Neue Optionen aus einem phpwcms-Update bleiben für alte Templates verfügbar.

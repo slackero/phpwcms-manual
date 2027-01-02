@@ -12,10 +12,10 @@ Usa il content part **HTML** per inserire il tuo markup HTML in una pagina. Modi
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 
-1. Apri **Articles** nel menu principale e scegli **Article center**.
+1. Apri **Articoli** nel menu principale e scegli **Amministrazione articoli**.
 2. Espandi il livello e fai clic sul pulsante matita nella riga dell'articolo.
-3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
-4. Compila il modulo e fai clic su **Save & close**.
+3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Aggiungi nuova parte di contenuto**.
+4. Compila il modulo e fai clic su **Salva & chiudi**.
 
 ## Campi {/* #fields */}
 
@@ -26,7 +26,7 @@ Usa il content part **HTML** per inserire il tuo markup HTML in una pagina. Modi
 
 ## Esempio {/* #example */}
 
-Inserisci il markup direttamente nel campo **Plain html**:
+Inserisci il markup direttamente nel campo **HTML semplice**:
 
 ```html
 <div class="notice">

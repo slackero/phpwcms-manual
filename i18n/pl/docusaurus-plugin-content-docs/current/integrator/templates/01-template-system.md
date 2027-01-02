@@ -13,9 +13,9 @@ phpwcms rozdziela layout strony od treści. Każda strona frontendu jest składa
 ## Elementy składowe {/* #building-blocks */}
 | Element | Przeznaczenie | Zarządzany w |
 | --- | --- | --- |
-| Szablon layoutu | Zawiera szkielet HTML, teksty bloków, CSS, JavaScript i ustawienia śledzenia | **Design** → **Templates** |
-| Layout strony | Definiuje sposób składania bloków oraz szerokość i styl każdego bloku | **Design** → **Page layout** |
-| Zestaw szablonów | Zapewnia szablony zapasowe i CSS/JS frameworka dla całego szablonu layoutu | Selektor **Template set** w szablonie layoutu |
+| Szablon layoutu | Zawiera szkielet HTML, teksty bloków, CSS, JavaScript i ustawienia śledzenia | **Wygląd** → **Szablony** |
+| Layout strony | Definiuje sposób składania bloków oraz szerokość i styl każdego bloku | **Wygląd** → **Układ strony** |
+| Zestaw szablonów | Zapewnia szablony zapasowe i CSS/JS frameworka dla całego szablonu layoutu | Selektor **Zestaw szablonów** w szablonie layoutu |
 | Szablon części treści | Kontroluje znaczniki jednej części treści | Selektor szablonu w oknie dialogowym części treści |
 
 Wymagany jest zarówno szablon layoutu, jak i layout strony. Bez layoutu strony frontend nie może złożyć strony.
@@ -71,9 +71,9 @@ Zestaw `legacy` zawiera oryginalne szablony zapasowe bez zasobów frameworka. Is
 Świeże instalacje tworzą szablony layoutu z ustawień wstępnych layoutu strony wybranych zestawów podczas instalacji. Ustawienia wstępne `Full width`, `Left sidebar` i `Right sidebar` obejmują typowe układy.
 
 ## Sprawdzenie przypisania strony {/* #check-the-assignment-of-a-page */}
-1. Otwórz **Design** → **Page layout** i sprawdź, czy istnieje domyślny layout strony.
-2. Otwórz **Design** → **Templates** i wybierz szablon layoutu.
-3. Sprawdź pola **Layout** i **Template set**.
+1. Otwórz **Wygląd** → **Układ strony** i sprawdź, czy istnieje domyślny layout strony.
+2. Otwórz **Wygląd** → **Szablony** i wybierz szablon layoutu.
+3. Sprawdź pola **Układ strony** i **Zestaw szablonów**.
 4. Otwórz poziom struktury i sprawdź wybrany szablon.
 5. Otwórz artykuł i sprawdź blok oraz szablon każdej części treści.
 

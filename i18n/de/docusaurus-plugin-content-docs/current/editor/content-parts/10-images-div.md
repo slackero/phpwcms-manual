@@ -9,18 +9,18 @@ sidebar_position: 10
 Verwenden Sie den Content Part **Images `<div>`**, um eine Bildergalerie anzuzeigen, die aus strukturierten Template-Abschnitten aufgebaut ist. Sie können ein Raster- oder Slider-Template wählen, einen Einleitungstext über der Galerie hinzufügen und benutzerdefinierte Felder ausfüllen, die das Template definiert; der Content Part hat keine Positionsauswahl, daher steuert das Template die Platzierung.
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
-1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.
+1. Öffnen Sie **Artikelverwaltung** im Hauptmenü und wählen Sie **Artikelübersicht**.
 2. Klappen Sie die Ebene auf und klicken Sie auf die Stift-Schaltfläche in der Artikelzeile.
-3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
-4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
+3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Neuen Inhaltsabschnitt hinzufügen**.
+4. Füllen Sie das Formular aus und klicken Sie auf **Sichern**.
 
 ![Das Formular des Content Parts Images div mit Galerieoptionen und Bildliste](/img/manual/de/images-div/01-editor.webp)
 
 ## Felder {/* #fields */}
 | Feld | Zweck |
 | --- | --- |
-| Template | Wählen Sie das Galerie-Template, zum Beispiel ein Raster-, Kartenraster- oder Slider-Template. Die Option **default** verwendet das Template des aktiven Template-Sets. |
-| Image alignment | Zentrieren Sie die Bilder horizontal, vertikal oder beides. Die Option ist nur verfügbar, wenn **Max width** und **Max height** beide gesetzt sind. |
+| Template | Wählen Sie das Galerie-Template, zum Beispiel ein Raster-, Kartenraster- oder Slider-Template. Die Option **Standard** verwendet das Template des aktiven Template-Sets. |
+| Image alignment | Zentrieren Sie die Bilder horizontal, vertikal oder beides. Die Option ist nur verfügbar, wenn **Max. Breite** und **Max. Höhe** beide gesetzt sind. |
 | Max width | Legen Sie die maximale Breite des Vorschaubilds in Pixeln fest. |
 | Max height | Legen Sie die maximale Höhe des Vorschaubilds in Pixeln fest. |
 | Crop thumbnail | Schneiden Sie Vorschaubilder auf die angegebene Größe zu, statt sie proportional zu skalieren. Die Option ist nur verfügbar, wenn beide Größen gesetzt sind. |
@@ -29,7 +29,7 @@ Verwenden Sie den Content Part **Images `<div>`**, um eine Bildergalerie anzuzei
 | Column | Legen Sie fest, wie viele Bilder pro Zeile erscheinen. |
 | Image space | Legen Sie den Abstandswert fest, den das Template zwischen Bildern verwendet. |
 | Click enlarge | Verlinken Sie jedes Bild mit einer größeren Version. |
-| Gallery image | Gruppieren Sie die Bilder für die Lightbox. Diese Option aktiviert auch **Click enlarge**. |
+| Gallery image | Gruppieren Sie die Bilder für die Lightbox. Diese Option aktiviert auch **Klick vergrößern**. |
 | Hide caption for thumbnails | Zeigen Sie keine Bildunterschriften für die Bilder an. |
 | Images | Wählen Sie die Bilder aus dem Dateizentrum. Verwenden Sie die Pfeilschaltflächen, um die Reihenfolge zu ändern, und die Entfernen-Schaltfläche, um ein Bild zu entfernen. |
 | Caption | Geben Sie eine Zeile pro Bild ein. Die Zeilennummer entspricht der Bildnummer. Trennen Sie die Teile mit einem senkrechten Strich: `caption \| alt \| link target \| title \| copyright`. |
@@ -46,7 +46,7 @@ Wenn ein Bild keinen Bildunterschriftentext hat, kann das Template stattdessen e
 :::
 
 :::note
-Slider-Templates verwenden die Werte **Column** und **Image space**, um ihre Folien und Indikatoren aufzubauen.
+Slider-Templates verwenden die Werte **Spalten** und **Bildabstand**, um ihre Folien und Indikatoren aufzubauen.
 :::
 
 :::note
@@ -62,7 +62,7 @@ Die Galerie wird nicht gerendert, wenn kein Template gefunden wird. Stellen Sie 
 :::
 
 :::tip
-**Image alignment** und **Crop thumbnail** benötigen beide Größenfelder. Füllen Sie zuerst **Max width** und **Max height** aus.
+**Bildausrichtung** und **Vorschau auf Grösse schneiden** benötigen beide Größenfelder. Füllen Sie zuerst **Max. Breite** und **Max. Höhe** aus.
 :::
 
 ## Siehe auch {/* #see-also */}

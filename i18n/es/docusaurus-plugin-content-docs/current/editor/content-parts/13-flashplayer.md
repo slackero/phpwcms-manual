@@ -6,14 +6,14 @@ sidebar_position: 13
 
 # Reproductor multimedia HTML5/Flash
 
-Usa la parte de contenido **HTML5/Flash media player** para añadir un reproductor multimedia de vídeo o audio. Puedes añadir un archivo de origen por cada formato para que el reproductor funcione en más navegadores, y definir una imagen de portada, subtítulos, marcadores y el comportamiento del reproductor.
+Usa la parte de contenido **Reproductor multimedia HTML5/Flash** para añadir un reproductor multimedia de vídeo o audio. Puedes añadir un archivo de origen por cada formato para que el reproductor funcione en más navegadores, y definir una imagen de portada, subtítulos, marcadores y el comportamiento del reproductor.
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 
-1. Abre **Articles** en el menú principal y elige **Article center**.
+1. Abre **Artículos** en el menú principal y elige **Centro de artículos**.
 2. Despliega el nivel y haz clic en el botón de lápiz de la fila del artículo.
-3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
-4. Rellena el formulario y haz clic en **Save & close**.
+3. Elige el tipo de contenido en la lista desplegable y haz clic en **Añadir nueva parte de contenido**.
+4. Rellena el formulario y haz clic en **Guardar & cerrar**.
 
 ![Formulario de la parte de contenido HTML5/Flash media player con fuentes de formato y ajustes del reproductor](/img/manual/es/flashplayer/01-editor.webp)
 
@@ -21,8 +21,8 @@ Usa la parte de contenido **HTML5/Flash media player** para añadir un reproduct
 
 | Campo | Finalidad |
 | --- | --- |
-| Template | Selecciona la plantilla de la salida del reproductor. La opción **default** usa la plantilla del conjunto de plantillas activo. |
-| Player size | Elige un tamaño predefinido o introduce **Width** y **Height** en píxeles. Los preajustes cubren desde 240p hasta 4k y formatos 21:9. |
+| Template | Selecciona la plantilla de la salida del reproductor. La opción **Estándar** usa la plantilla del conjunto de plantillas activo. |
+| Player size | Elige un tamaño predefinido o introduce **Ancho** y **Altura** en píxeles. Los preajustes cubren desde 240p hasta 4k y formatos 21:9. |
 | HTML5 H.264 | Añade un archivo o URL de origen para formatos de vídeo y audio H.264, como MP4, MOV, M4A o MP3. |
 | HTML5 WebM | Añade un archivo o URL de origen en formato WebM. |
 | HTML5 Ogg | Añade un archivo o URL de origen en formato Ogg, como OGV u OGA. |
@@ -36,9 +36,9 @@ Usa la parte de contenido **HTML5/Flash media player** para añadir un reproduct
 | Autostart | Inicia la reproducción en cuanto se carga la página. |
 | Loop | Repite el medio cuando termina. |
 | Hide HTML5 download button | Oculta el botón de descarga en los controles del reproductor. |
-| Preload | Define cómo carga el navegador el medio: **Automatic**, **Metadata** u **Off**. |
+| Preload | Define cómo carga el navegador el medio: **Automático (Sistema)**, **Metadata** u **Desactivado**. |
 | Skin HTML5 | Elige el estilo de los controles del reproductor HTML5. |
-| Controlbar | Elige **Default**, **Hide** o **Over** para la barra de controles. **Hide** oculta la barra. |
+| Controlbar | Elige **Estándar**, **Ocultar** o **Sobre** para la barra de controles. **Ocultar** oculta la barra. |
 | Volume | Define el volumen inicial de 0 a 100. El valor 0 inicia el reproductor silenciado. |
 | Background color (HEX) | Define el color de fondo de la barra de controles de Flash. |
 | Foreground color (HEX) | Define el color del texto y los iconos de la barra de controles de Flash. |
@@ -51,11 +51,11 @@ Añade tantas fuentes de formato como necesiten tus navegadores. El reproductor 
 :::
 
 :::note
-Usa **Thumbnail** para mostrar una imagen de vista previa antes de la reproducción. Un origen con extensión de imagen cancela la imagen de portada.
+Usa **Miniatura** para mostrar una imagen de vista previa antes de la reproducción. Un origen con extensión de imagen cancela la imagen de portada.
 :::
 
 :::note
-Las opciones **Flash**, **Background color**, **Foreground color** y **Watermark** solo afectan a la alternativa Flash. Con **HTML5 only** activado, se ignoran.
+Las opciones **Flash**, **Color de fondo**, **Color de primer plano** y **Marca de agua** solo afectan a la alternativa Flash. Con **Solo HTML5** activado, se ignoran.
 :::
 
 :::note
@@ -63,7 +63,7 @@ Los marcadores saltan a un tiempo en segundos. Un enlace puede saltar a una posi
 :::
 
 :::note
-Define **Audio only** para MP3 y otros archivos de audio para que el navegador trate la fuente como audio.
+Define **Solo audio** para MP3 y otros archivos de audio para que el navegador trate la fuente como audio.
 :::
 
 :::tip

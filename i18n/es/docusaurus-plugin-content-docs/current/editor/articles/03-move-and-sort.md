@@ -10,23 +10,23 @@ Puedes mover artículos y niveles sin editar su contenido. La ordenación cambia
 
 ## Mover un artículo {/* #move-an-article */}
 
-1. Abre **Articles** en el menú principal y elige **Article center**.
-2. Haz clic en **Actions** en la fila del artículo.
+1. Abre **Artículos** en el menú principal y elige **Centro de artículos**.
+2. Haz clic en **Acciones** en la fila del artículo.
 
 ![Menú Actions de un artículo](/img/manual/es/move-and-sort/01-article-actions.webp)
 
-3. Elige **Cut article** para mover el artículo, o **Copy article** para conservarlo en su nivel actual y añadir una copia al nivel de destino.
-4. Después de **Cut article** o **Copy article**, aparece un botón de pegar en cada fila de nivel. Haz clic en el botón de pegar de la fila del nivel de destino. Su información sobre herramientas dice **Paste article in structure level**.
+3. Elige **Eliminar artículo** para mover el artículo, o **Copiar artículo** para conservarlo en su nivel actual y añadir una copia al nivel de destino.
+4. Después de **Eliminar artículo** o **Copiar artículo**, aparece un botón de pegar en cada fila de nivel. Haz clic en el botón de pegar de la fila del nivel de destino. Su información sobre herramientas dice **Pegar artículo en nivel de estructura**.
 
-Para mover un artículo desde el formulario del artículo, abre el artículo, haz clic en el botón de lápiz y elige el nuevo destino en el campo **Category** de la pestaña **Content**.
+Para mover un artículo desde el formulario del artículo, abre el artículo, haz clic en el botón de lápiz y elige el nuevo destino en el campo **Categoría** de la pestaña **Contenido**.
 
 ## Ordenar artículos y niveles {/* #sort-articles-and-levels */}
 
-- Dentro de un nivel: abre el artículo y define **Sort value** en la pestaña **Settings**, o arrastra las partes de contenido por su asa dentro de un artículo.
-- Dentro del árbol de estructura: abre el menú **Actions** de un nivel y elige **Sort up** o **Sort down**.
-- Orden automático: en el formulario del nivel, usa **Ordering of assigned articles** para ordenar por fecha de creación, fecha de cambio, fecha de inicio, fecha de fin o título, de forma ascendente o descendente.
+- Dentro de un nivel: abre el artículo y define **Valor de ordenamiento** en la pestaña **Configuración**, o arrastra las partes de contenido por su asa dentro de un artículo.
+- Dentro del árbol de estructura: abre el menú **Acciones** de un nivel y elige **Orden ascendente** o **Orden descendente**.
+- Orden automático: en el formulario del nivel, usa **Orden de los artículos asignados** para ordenar por fecha de creación, fecha de cambio, fecha de inicio, fecha de fin o título, de forma ascendente o descendente.
 
-El formulario del artículo muestra el **Sort value** y la **Prioritization** actuales en la información del artículo, así que puedes comprobar el orden después de cambiarlo.
+El formulario del artículo muestra el **Valor de ordenamiento** y la **Priorización** actuales en la información del artículo, así que puedes comprobar el orden después de cambiarlo.
 
 ## Pasos siguientes {/* #next-steps */}
 

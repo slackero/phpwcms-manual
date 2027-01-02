@@ -6,15 +6,15 @@ sidebar_position: 6
 
 # Lista (lista HTML)
 
-Użyj części treści **List (HTML list)**, aby zbudować zagnieżdżoną listę ze zwykłego tekstu. Wpisujesz jeden wpis na linię, a początkowe tyldy oznaczają głębokość zagnieżdżenia; wybierasz też, czy lista jest nieuporządkowana, numerowana, czy to lista definicji.
+Użyj części treści **Lista**, aby zbudować zagnieżdżoną listę ze zwykłego tekstu. Wpisujesz jeden wpis na linię, a początkowe tyldy oznaczają głębokość zagnieżdżenia; wybierasz też, czy lista jest nieuporządkowana, numerowana, czy to lista definicji.
 
 ![Formularz części treści List (HTML list) z opcjami typu listy i polem tekstowym](/img/manual/pl/list-ul/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
-1. Otwórz **Articles** w menu głównym i wybierz **Article center**.
+1. Otwórz **Artykuły** w menu głównym i wybierz **Centrum artykułów**.
 2. Rozwiń poziom i kliknij przycisk ołówka w wierszu artykułu.
-3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
-4. Wypełnij formularz i kliknij **Save & close**.
+3. Wybierz typ treści z listy rozwijanej i kliknij **Dodaj nową treść**.
+4. Wypełnij formularz i kliknij **Zapisz i zamknij**.
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |
@@ -23,7 +23,7 @@ Użyj części treści **List (HTML list)**, aby zbudować zagnieżdżoną list�
 | List | Wpisz jeden wpis na linię. Użyj jednej tyldy dla pierwszego poziomu, dwóch tyld dla drugiego poziomu i tak dalej. Dla listy definicji oddziel termin i opis pionowym kreskowaniem. |
 
 ## Przykład {/* #example */}
-Wpisz listę w polu **List**:
+Wpisz listę w polu **Lista (jako tabela)**:
 
 ```text
 ~ First level entry
@@ -55,7 +55,7 @@ Jeśli linia nie ma początkowej tyldy, phpwcms dodaje jedną automatycznie.
 :::
 
 :::note
-Pole **List** akceptuje podstawowy BBCode, taki jak `[b]`, `[i]`, `[u]`, `[s]`, `[strong]`, `[em]` i `[nowrap]`, i zachowuje pojedyncze znaki nowej linii.
+Pole **Lista (jako tabela)** akceptuje podstawowy BBCode, taki jak `[b]`, `[i]`, `[u]`, `[s]`, `[strong]`, `[em]` i `[nowrap]`, i zachowuje pojedyncze znaki nowej linii.
 :::
 
 :::note

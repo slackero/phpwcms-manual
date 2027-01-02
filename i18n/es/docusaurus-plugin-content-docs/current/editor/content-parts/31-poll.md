@@ -6,16 +6,16 @@ sidebar_position: 31
 
 # Encuesta
 
-Usa la parte de contenido **Poll** para añadir un voto de opción única. Los visitantes seleccionan una opción y la envían, después ven los resultados como barras de porcentaje; cada visitante puede votar una vez por dirección IP.
+Usa la parte de contenido **Encuesta** para añadir un voto de opción única. Los visitantes seleccionan una opción y la envían, después ven los resultados como barras de porcentaje; cada visitante puede votar una vez por dirección IP.
 
 ![Ajustes de encuesta en el editor de artículos](/img/manual/es/poll/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 
-1. Abre **Articles** en el menú principal y elige **Article center**.
+1. Abre **Artículos** en el menú principal y elige **Centro de artículos**.
 2. Despliega el nivel y haz clic en el botón de lápiz de la fila del artículo.
-3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
-4. Rellena el formulario y haz clic en **Save & close**.
+3. Elige el tipo de contenido en la lista desplegable y haz clic en **Añadir nueva parte de contenido**.
+4. Rellena el formulario y haz clic en **Guardar & cerrar**.
 
 ## Campos {/* #fields */}
 
@@ -25,7 +25,7 @@ Usa la parte de contenido **Poll** para añadir un voto de opción única. Los v
 | Button text | Texto del botón de voto. |
 | Choices | Opciones de respuesta, una por línea. Cada línea se empareja con la imagen en la misma posición. |
 | Image | Imagen opcional para cada opción. Selecciona imágenes del centro de archivos y usa los botones de flecha para definir el orden. |
-| Size | **Max. width** y **Max. height** limitan las imágenes de opción en píxeles. **Click enlarge** define la opción de ampliación para las imágenes seleccionadas. |
+| Size | **Ancho máx.** y **Altura máx.** limitan las imágenes de opción en píxeles. **Clic para ampliar** define la opción de ampliación para las imágenes seleccionadas. |
 
 ### Opciones de ejemplo {/* #example-choices */}
 
@@ -54,7 +54,7 @@ El resultado muestra cada opción, su imagen, un porcentaje y una barra.
 :::
 
 :::note
-**Max. width** limita las imágenes de opción. Deja **Max. height** en 0 para mantener las proporciones de la imagen.
+**Ancho máx.** limita las imágenes de opción. Deja **Altura máx.** en 0 para mantener las proporciones de la imagen.
 :::
 
 :::note
@@ -62,7 +62,7 @@ El formulario de voto y el resultado usan los mismos límites de tamaño de imag
 :::
 
 :::note
-**Click enlarge** se almacena con las imágenes pero no cambia las imágenes de la encuesta en esta versión.
+**Clic para ampliar** se almacena con las imágenes pero no cambia las imágenes de la encuesta en esta versión.
 :::
 
 :::note

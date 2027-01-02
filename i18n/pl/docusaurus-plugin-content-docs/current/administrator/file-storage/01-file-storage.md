@@ -6,12 +6,12 @@ sidebar_position: 1
 
 # Przechowywanie plików
 
-Wszystkie przesłane pliki są przechowywane w jednym katalogu przechowywania plików na serwerze. Baza danych mapuje każdy plik na jego zapisaną nazwę. Wartości przechowywania plików są ustawieniami konfiguracji. Edytuj je w **System → Configuration** w grupach **Paths**, **Content**, **Content defaults** i **Images & media**.
+Wszystkie przesłane pliki są przechowywane w jednym katalogu przechowywania plików na serwerze. Baza danych mapuje każdy plik na jego zapisaną nazwę. Wartości przechowywania plików są ustawieniami konfiguracji. Edytuj je w **System → Konfiguracja** w grupach **Ścieżki**, **Treść**, **Domyślne wartości treści** i **Obrazy i multimedia**.
 
 ![Grupa ustawień Paths na stronie Configuration](/img/manual/pl/file-storage/01-paths.webp)
 
 ## Ustawienia przechowywania {/* #storage-settings */}
-Otwórz **System → Configuration** i rozwiń **Paths**, aby wyświetlić te ustawienia:
+Otwórz **System → Konfiguracja** i rozwiń **Ścieżki**, aby wyświetlić te ustawienia:
 
 | Ustawienie | Domyślne | Działanie |
 | --- | --- | --- |
@@ -19,9 +19,9 @@ Otwórz **System → Configuration** i rozwiń **Paths**, aby wyświetlić te us
 | `file_path` | `filearchive` | Nazwa katalogu przechowywania plików poniżej głównego katalogu dokumentów. |
 | `templates` | `template` | Nazwa katalogu szablonów poniżej głównego katalogu dokumentów. |
 | `storage_path` | `../phpwcms-storage` | Prywatny katalog przechowywania poza głównym katalogiem dokumentów. Zawiera kopie zapasowe, pliki tymczasowe, pliki pamięci podręcznej i logi. |
-| `ftp_path` | `upload` | Katalog czytany przez sekcję **Select previously uploaded files** w **Files → Multiple file upload**. Nie zaczynaj ani nie kończ wartości ukośnikiem. |
+| `ftp_path` | `upload` | Katalog czytany przez sekcję **Wybierz już przesłane pliki** w **Pliki → Przesyłanie wielu plików**. Nie zaczynaj ani nie kończ wartości ukośnikiem. |
 
-Otwórz grupy **Content**, **Content defaults** i **Images & media**, aby zobaczyć ustawienia przesyłania i pobierania:
+Otwórz grupy **Treść**, **Domyślne wartości treści** i **Obrazy i multimedia**, aby zobaczyć ustawienia przesyłania i pobierania:
 
 | Ustawienie | Domyślne | Grupa | Działanie |
 | --- | --- | --- | --- |
@@ -32,7 +32,7 @@ Otwórz grupy **Content**, **Content defaults** i **Images & media**, aby zobacz
 | `sanitize_dlname` | `0` | Content defaults | Przepisuje znaki specjalne w nazwach pobieranych plików, gdy przeglądarka ma z nimi problem. |
 | `inline_download` | `1` | Content defaults | Otwiera obsługiwane pliki w przeglądarce zamiast wymuszać pobieranie. Kwalifikują się obrazy, PDF, zwykły tekst, CSV, audio i wideo. Inne typy zawsze są pobierane. |
 
-Zmień wartość i kliknij **Save values**. Niektóre wartości znajdują się w `conf.inc.php` na serwerze. Edytuj je tam, gdy ustawienie nie jest pokazane na stronie Configuration.
+Zmień wartość i kliknij **Zapisz wartości**. Niektóre wartości znajdują się w `conf.inc.php` na serwerze. Edytuj je tam, gdy ustawienie nie jest pokazane na stronie Configuration.
 
 ## Wartości na poziomie serwera {/* #server-level-values */}
 Administrator serwera ustawia te wartości bezpośrednio w `conf.inc.php`:
@@ -58,7 +58,7 @@ Limity PHP `upload_max_filesize` i `post_max_size` również ograniczają każde
 
 ## Wybór wcześniej przesłanych plików {/* #select-previously-uploaded-files */}
 1. Przesyłaj pliki przez FTP do katalogu `ftp_path`.
-2. Otwórz **Files → Multiple file upload** w backendzie i użyj sekcji **Select previously uploaded files**.
+2. Otwórz **Pliki → Przesyłanie wielu plików** w backendzie i użyj sekcji **Wybierz już przesłane pliki**.
 3. Wybierz pliki do zaimportowania.
 4. Wybierz docelowy folder plików.
 5. Wyślij formularz.
@@ -69,7 +69,7 @@ Każdy zaimportowany plik otrzymuje zapisaną nazwę i wpis w bazie danych. Każ
 | Wpis | Znaczenie |
 | --- | --- |
 | Zapisane pliki | Przesłane oryginały pod zapisanymi nazwami. |
-| `can_be_deleted/` | Folder usuwania dla plików przeniesionych przez **Remove delete files**. Nigdy nie jest opróżniany automatycznie. Usuwaj jego zawartość ręcznie. |
+| `can_be_deleted/` | Folder usuwania dla plików przeniesionych przez **Skasuj usunięte pliki**. Nigdy nie jest opróżniany automatycznie. Usuwaj jego zawartość ręcznie. |
 | Obraz zastępczy | Pokazywany, gdy brakuje przywoływanego obrazu. |
 | Obraz pamięci | Pokazywany, gdy pamięć PHP jest zbyt niska, aby zmienić rozmiar obrazu. |
 
@@ -81,7 +81,7 @@ Pobieranie odbywa się przez skrypt pobierania phpwcms z obsługą zakresów i n
 :::
 
 :::tip
-- Po zmianie `trash_delete_files` uruchom **System → Remove delete files**, aby przetworzyć pliki już oznaczone jako usunięte.
+- Po zmianie `trash_delete_files` uruchom **System → Skasuj usunięte pliki**, aby przetworzyć pliki już oznaczone jako usunięte.
 - Opróżnij pamięć podręczną obrazów po zmianie ustawień obrazów. Zobacz [Przetwarzanie obrazów](../image-processing/01-image-processing.md).
 :::
 

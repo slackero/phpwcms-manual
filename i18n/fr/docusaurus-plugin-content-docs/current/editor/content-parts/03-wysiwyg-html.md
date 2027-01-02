@@ -6,15 +6,15 @@ sidebar_position: 3
 
 # HTML WYSIWYG
 
-Utilisez la partie de contenu **WYSIWYG HTML** pour ajouter du texte formaté avec l'éditeur de texte enrichi configuré pour votre compte. L'éditeur produit du HTML, que phpwcms stocke et affiche tel que saisi ; selon le modèle choisi, le formulaire peut afficher des champs personnalisés supplémentaires pour du contenu structuré.
+Utilisez la partie de contenu **WYSIWYG html** pour ajouter du texte formaté avec l'éditeur de texte enrichi configuré pour votre compte. L'éditeur produit du HTML, que phpwcms stocke et affiche tel que saisi ; selon le modèle choisi, le formulaire peut afficher des champs personnalisés supplémentaires pour du contenu structuré.
 
 ![Le formulaire de la partie de contenu WYSIWYG HTML avec l'éditeur de texte enrichi et des champs personnalisés facultatifs](/img/manual/fr/wysiwyg-html/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
-1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.
+1. Ouvrez **Articles** dans le menu principal et choisissez **Centre d’articles**.
 2. Développez le niveau et cliquez sur le bouton crayon de la ligne de l'article.
-3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
-4. Remplissez le formulaire et cliquez sur **Save & close**.
+3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Ajouter un nouvel élément de contenu**.
+4. Remplissez le formulaire et cliquez sur **Enregistrer & fermer**.
 
 ## Champs {/* #fields */}
 | Champ | Rôle |

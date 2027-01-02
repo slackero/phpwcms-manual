@@ -6,15 +6,15 @@ sidebar_position: 4
 
 # Ustawienia sklepu
 
-Karta **Preferences** zawiera wszystkie wspólne ustawienia modułu Shop/Products: walutę, stawki VAT, adresy e-mail, progi wysyłki, dopłaty, rabaty, metody płatności, warunki i dostęp do API. Otwórz **Modules** > **Shop/Products** i wybierz kartę **Preferences**.
+Karta **Preferencje** zawiera wszystkie wspólne ustawienia modułu Shop/Products: walutę, stawki VAT, adresy e-mail, progi wysyłki, dopłaty, rabaty, metody płatności, warunki i dostęp do API. Otwórz **Moduły** > **Sklep/Produkty** i wybierz kartę **Preferencje**.
 
 ![Karta Preferences z ustawieniami waluty, VAT, wysyłki, rabatów, metod płatności i warunków](/img/manual/pl/shop-options/01-preferences.webp)
 
 ## Edytowanie preferencji {/* #edit-preferences */}
-1. Otwórz **Modules** > **Shop/Products** i wybierz **Preferences**.
+1. Otwórz **Moduły** > **Sklep/Produkty** i wybierz **Preferencje**.
 2. Zmień potrzebne ustawienia.
-3. Kliknij **Save & close**. Przycisk staje się aktywny po pierwszej zmianie.
-4. Kliknij **Reset button**, aby odrzucić niezapisane zmiany.
+3. Kliknij **Zapisz i zamknij**. Przycisk staje się aktywny po pierwszej zmianie.
+4. Kliknij **Przycisk resetujący**, aby odrzucić niezapisane zmiany.
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |
@@ -28,31 +28,31 @@ Karta **Preferences** zawiera wszystkie wspólne ustawienia modułu Shop/Product
 | Cel sklepu | ID strony lub URL strony startowej sklepu dla linków kategorii i produktów. |
 | Cel koszyka | ID strony lub URL strony koszyka. |
 | Wysyłka | Tryb wysyłki i progi opłat. Zobacz **Shipping modes** poniżej. |
-| Odbiór osobisty | Zezwala na odbiór osobisty przy realizacji zamówienia. Włącz **free shipping**, aby usunąć koszty wysyłki dla zamówień z odbiorem osobistym. |
+| Odbiór osobisty | Zezwala na odbiór osobisty przy realizacji zamówienia. Włącz **Darmowa wysyłka**, aby usunąć koszty wysyłki dla zamówień z odbiorem osobistym. |
 | Adres początkowy | Adres bazowy dla wysyłki według odległości. |
 | Niskie zamówienie | Dodaje dopłatę do zamówień poniżej podanej kwoty netto. Ustaw próg, dopłatę i VAT. |
-| Stan magazynowy | **do NOT reduce inventory on order** zatrzymuje odejmowanie stanu po zamówieniu. |
-| Rabat | Do trzech progów, każdy z procentem, minimalną kwotą netto i **free shipping**. Stosowany jest najwyższy pasujący próg. |
+| Stan magazynowy | **NIE zmniejszaj stanu po zamówieniu** zatrzymuje odejmowanie stanu po zamówieniu. |
+| Rabat | Do trzech progów, każdy z procentem, minimalną kwotą netto i **Darmowa wysyłka**. Stosowany jest najwyższy pasujący próg. |
 | Metoda płatności | Włącza metody płatności przy realizacji zamówienia. Zobacz **Payment methods** poniżej. |
-| Warunki | Tekst warunków dla realizacji zamówienia. Wybierz format **TEXT** lub **HTML**. |
-| API | **enable access** włącza API zamówień JSON. **API key** chroni żądania. |
+| Warunki | Tekst warunków dla realizacji zamówienia. Wybierz format **Tekst** lub **HTML**. |
+| API | **Zezwól na dostġp** włącza API zamówień JSON. **Klucz API** chroni żądania. |
 
 ## Tryby wysyłki {/* #shipping-modes */}
 Wybierz jeden przycisk opcji. Każdy tryb ma pięć wierszy progów:
 
 - **Weight, max.** ustala opłaty według wagi koszyka w kilogramach.
 - **Price, Net** ustala opłaty według sumy zamówienia.
-- **Distance (km)** ustala opłaty według odległości od **Starting address** do adresu dostawy. Wpisz tytuł dla każdego progu. Ten tryb wymaga połączenia z internetem do wyszukiwania adresów.
+- **Odległořć (km)** ustala opłaty według odległości od **Adres początkowy** do adresu dostawy. Wpisz tytuł dla każdego progu. Ten tryb wymaga połączenia z internetem do wyszukiwania adresów.
 
 ## Metody płatności {/* #payment-methods */}
 Włącz metody oferowane przy realizacji zamówienia:
 
-- **Advance payment**
-- **Cash on delivery**
-- **On account**
-- **Cash**
+- **Płatnořć z góry**
+- **Płatnořć przy odbiorze**
+- **Faktura**
+- **Gotówka**
 
-Formularz wyświetla też **PayPal** i **Credit card** z **PayPal email** oraz obsługiwanymi markami kart. Moduł zapisuje te wybory i rejestruje wybór w zamówieniu, ale nie ma bramki płatności. Żadna płatność kartą ani przez PayPal nie jest pobierana.
+Formularz wyświetla też **PayPal** i **Karta kredytowa** z **E-mail PayPal** oraz obsługiwanymi markami kart. Moduł zapisuje te wybory i rejestruje wybór w zamówieniu, ale nie ma bramki płatności. Żadna płatność kartą ani przez PayPal nie jest pobierana.
 
 ## Opcje produktów {/* #product-options */}
 Wpisz opcje w polu tekstowym opcji 1 lub opcji 2 w formularzu produktu. Każde pole tekstowe zawiera jedną opcję na linię:
@@ -76,22 +76,22 @@ Gift wrap|=2.50|GIFT
 - Gdy produkt ma opcje, odwiedzający musi wybrać wartość przed dodaniem go do koszyka.
 
 ## Ustawienia części treści sklepu {/* #shop-content-part-settings */}
-W części treści **Plug-in** wybierz moduł sklepu i wypełnij:
+W części treści **Wtyczki** wybierz moduł sklepu i wypełnij:
 
 | Ustawienie | Przeznaczenie |
 | --- | --- |
 | Szablon sklepu | Plik szablonu dla danych wyjściowych sklepu. Pozostaw puste dla szablonu domyślnego. |
-| Akcja sklepu | **Category list**, **Single category**, **Product list**, **Cart / order** lub **Small cart**. |
+| Akcja sklepu | **Lista kategorii**, **Pojedyncza kategoria**, **Lista produktów**, **Koszyk / zamówienie** lub **Mały koszyk**. |
 | Ustawienia akcji | Opcje dla wybranej akcji. |
-| Konfiguracja | **Custom INI overrides** dla wybranego szablonu. |
+| Konfiguracja | **Własne nadpisania INI** dla wybranego szablonu. |
 
-Panel **Action settings** zmienia się w zależności od wybranej akcji:
+Panel **Ustawienia akcji** zmienia się w zależności od wybranej akcji:
 
-- Akcje kategorii: **All products label**, pozycja, **Show product count**, **List products under category** i **Sort products by**.
-- **Single category** dodaje **Category ID** dla katalogu głównego menu.
-- **Product list** dodaje **Thumbnail size**, **Crop thumbnail** i **Thumbnail lightbox**.
-- **Cart / order** dodaje **Order number format**, na przykład `EN%05s` lub `RANDOM`.
-- **Small cart** dodaje **Custom Cart URL**.
+- Akcje kategorii: **Etykieta „Wszystkie produkty”**, pozycja, **Pokaż liczbę produktów**, **Lista produktów w kategorii** i **Sortuj produkty według**.
+- **Pojedyncza kategoria** dodaje **ID kategorii** dla katalogu głównego menu.
+- **Lista produktów** dodaje **Rozmiar miniaturki**, **Kadruj miniaturę** i **Lightbox miniaturki**.
+- **Koszyk / zamówienie** dodaje **Format numeru zamówienia**, na przykład `EN%05s` lub `RANDOM`.
+- **Mały koszyk** dodaje **Własny URL koszyka**.
 
 ## Następne kroki {/* #next-steps */}
 - Przeczytaj przegląd modułu: [Sklep/Produkty](01-shop.md).

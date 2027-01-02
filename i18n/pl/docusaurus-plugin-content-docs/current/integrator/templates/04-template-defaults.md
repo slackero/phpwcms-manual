@@ -26,12 +26,12 @@ phpwcms buduje `$template_default` w tej kolejności; późniejsze pliki nadpisu
 1. Twój `conf.template_default.inc.php` (wypełniany z `dist.conf.template_default.inc.php`). Gdy brakuje tego pliku, phpwcms używa dostarczonego `dist.conf.template_default.inc.php`.
 2. Klasy i atrybuty rdzenia z `$phpwcms['default_template_classes']` i `$phpwcms['default_template_attributes']`, scalone z dowolnymi `$template_default['classes']` i `$template_default['attributes']`, które zdefiniujesz. `data-gallery` domyślnie ma wartość `gallery`.
 3. Aktywny zestaw szablonów: `template/sets/<slug>/template_default.php`, a następnie `template/sets/<slug>/custom/template_default.php`, gdy istnieje.
-4. Plik **Settings** wybrany w szablonie layoutu: `template/inc_settings/template_default/<file>`, z powrotem do pliku ustawień zestawu.
-5. Plik **Settings** wybrany na poziomie struktury, rozwiązywany w ten sam sposób.
+4. Plik **Ustawienia** wybrany w szablonie layoutu: `template/inc_settings/template_default/<file>`, z powrotem do pliku ustawień zestawu.
+5. Plik **Ustawienia** wybrany na poziomie struktury, rozwiązywany w ten sam sposób.
 
 Źródła: `include/inc_front/content.func.inc.php:498-530`, `include/inc_lib/template_sets.inc.php:532-550`.
 
-Listy rozwijane **Settings** szablonu layoutu i poziomu struktury listują tylko pliki `.php` z `template/inc_settings/template_default/`; plik nadpisujący musi mieć rozszerzenie `.php`, aby pojawić się na liście. Zapisana wartość to sama nazwa pliku; phpwcms usuwa ukośniki z wartości przed jej rozwiązaniem. Plik, którego nie znaleziono, jest po cichu pomijany.
+Listy rozwijane **Ustawienia** szablonu layoutu i poziomu struktury listują tylko pliki `.php` z `template/inc_settings/template_default/`; plik nadpisujący musi mieć rozszerzenie `.php`, aby pojawić się na liście. Zapisana wartość to sama nazwa pliku; phpwcms usuwa ukośniki z wartości przed jej rozwiązaniem. Plik, którego nie znaleziono, jest po cichu pomijany.
 
 :::warning
 Plik nadpisujący to zwykły PHP dołączany w czasie renderowania. Może zmienić dowolny klucz `$template_default`, w tym klucze, na których opiera się inny szablon. Skupiaj pliki nadpisujące na kluczach potrzebnych przez layout lub poziom.
@@ -132,7 +132,7 @@ Zasady grup i pól:
 - Tagi pól używają prefiksu części treści, na przykład `[TAB_STRING1]{TAB_STRING1}[/TAB_STRING1]` dla pola o nazwie `string1` w grupie zakładek. Skomentowane przykłady w `dist.conf.template_default.inc.php` pokazują tagi dla każdej części treści.
 
 :::note
-Własne części treści utworzone w **Design → Custom Content Parts** nie potrzebują już `customctp_custom_fields`. Klucz pozostaje dla instalacji, które nadal używają grup pól opartych na plikach; `customctp_custom_fields` jest wartością zapasową, gdy własny CP nie ma pasującego wiersza definicji.
+Własne części treści utworzone w **Wygląd → Custom Content Parts** nie potrzebują już `customctp_custom_fields`. Klucz pozostaje dla instalacji, które nadal używają grup pól opartych na plikach; `customctp_custom_fields` jest wartością zapasową, gdy własny CP nie ma pasującego wiersza definicji.
 :::
 
 ### `tracking` {/* #tracking */}
@@ -150,7 +150,7 @@ if (!defined('PHPWCMS_ROOT')) {
 $template_default['body']['class'] = 'theme-dark';
 ```
 
-Następnie wpisz `theme-dark.php` w polu **Settings** szablonu layoutu. Tylko strony używające tego szablonu otrzymają klasę.
+Następnie wpisz `theme-dark.php` w polu **Ustawienia** szablonu layoutu. Tylko strony używające tego szablonu otrzymają klasę.
 
 Zmień domyślny rozmiar obrazu dla każdej strony w `include/config/conf.template_default.inc.php` (zestawy szablonów nie nadpisują domyślnych ustawień obrazu `article`):
 

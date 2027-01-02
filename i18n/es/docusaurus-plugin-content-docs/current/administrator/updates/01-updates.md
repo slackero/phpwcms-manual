@@ -6,7 +6,7 @@ sidebar_position: 1
 
 # Actualizaciones
 
-Usa **System → System Update** para buscar una nueva versión de phpwcms y aplicarla. La página muestra la versión instalada, la última versión disponible, las notas de versión, el historial de actualizaciones y las acciones de restauración.
+Usa **Sistema → Actualización del sistema** para buscar una nueva versión de phpwcms y aplicarla. La página muestra la versión instalada, la última versión disponible, las notas de versión, el historial de actualizaciones y las acciones de restauración.
 
 ![La página System Update con las versiones instalada y disponible](/img/manual/es/updates/01-system-update.webp)
 
@@ -27,17 +27,17 @@ El actualizador integrado crea su propia copia de seguridad en la carpeta de cop
 
 ## Buscar una actualización {/* #check-for-an-update */}
 
-1. Abre **System → System Update**.
-2. Lee **Installed version** y **Available version**.
-3. Haz clic en **Check for update** para obtener de nuevo los datos de la última versión.
+1. Abre **Sistema → Actualización del sistema**.
+2. Lee **Versión instalada** y **Versión disponible**.
+3. Haz clic en **Buscar actualizaciones** para obtener de nuevo los datos de la última versión.
 
 La página obtiene la información de la versión de GitHub en la primera visita y conserva el resultado durante la sesión. Si la obtención falla, comprueba la conexión a internet y la disponibilidad de la API de GitHub, o inténtalo de nuevo más tarde.
 
 ## Aplicar una actualización {/* #apply-an-update */}
 
-1. Abre **System → System Update** y confirma que hay una actualización disponible.
+1. Abre **Sistema → Actualización del sistema** y confirma que hay una actualización disponible.
 2. Lee las notas de versión.
-3. Haz clic en **Backup & update now**.
+3. Haz clic en **Hacer copia de seguridad & actualizar ahora**.
 4. Confirma el diálogo.
 
 El actualizador realiza estos pasos:
@@ -47,7 +47,7 @@ El actualizador realiza estos pasos:
 3. Planifica los archivos añadidos, modificados y eliminados. Omite `include/config/`, `include/vendor-mpdf/`, `filearchive/`, `content/`, `upload/`, `setup/` y archivos raíz seleccionados (`.htaccess`, `robots.txt`). Los archivos de plantilla forman parte de la versión y se actualizan.
 4. Aplica los cambios de archivos en modo de mantenimiento.
 5. Actualiza el esquema de la base de datos.
-6. Registra la ejecución en **Update history**.
+6. Registra la ejecución en **Historial de actualizaciones**.
 
 El actualizador requiere:
 - una versión de phpwcms superior a 2.0.0
@@ -57,7 +57,7 @@ El actualizador requiere:
 
 Cuando hay migraciones pendientes, inicia sesión una vez en el backend para ejecutarlas antes de actualizar. Las instalaciones en la versión 2.0.0 o anterior usan el script de actualización independiente o una actualización manual con archivos en su lugar.
 
-El panel System Update no tiene un campo de ruta del almacenamiento privado. Cambia `storage_path` en el grupo de configuración **Paths** cuando la raíz de almacenamiento configurada no sea escribible.
+El panel System Update no tiene un campo de ruta del almacenamiento privado. Cambia `storage_path` en el grupo de configuración **Rutas** cuando la raíz de almacenamiento configurada no sea escribible.
 
 ## Cómo funciona el sistema de actualizaciones {/* #how-the-update-system-works */}
 
@@ -94,7 +94,7 @@ Conserva tus propias plantillas en `template/inc_cntpart/`, `template/inc_css/` 
 ## Después de una actualización {/* #after-an-update */}
 
 1. Inicia sesión de nuevo si la actualización cambió la cookie de sesión.
-2. Abre **System → Security Check** y ejecuta **Repair safe findings**. Las actualizaciones omiten `content/`, `upload/`, `filearchive/` e `include/config/`, así que los archivos de protección de esos directorios no se actualizan automáticamente.
+2. Abre **Sistema → Comprobación de seguridad** y ejecuta **Reparar los hallazgos seguros**. Las actualizaciones omiten `content/`, `upload/`, `filearchive/` e `include/config/`, así que los archivos de protección de esos directorios no se actualizan automáticamente.
 3. Comprueba la página de inicio del frontend, un inicio de sesión en el backend, el centro de archivos y una subida de imagen.
 4. Vacía la caché de imágenes si la actualización cambió el manejo de imágenes.
 5. Lee las notas de versión para conocer los pasos manuales de seguimiento.
@@ -117,16 +117,16 @@ En hosts con PHP más antiguo, pasa a una línea de versión que coincida con la
 
 ## Restaurar una versión anterior {/* #restore-a-previous-version */}
 
-1. Abre **System → System Update**.
-2. Localiza la ejecución de actualización en **Update history**.
-3. Haz clic en **Restore previous version**.
+1. Abre **Sistema → Actualización del sistema**.
+2. Localiza la ejecución de actualización en **Historial de actualizaciones**.
+3. Haz clic en **Restaurar versión anterior**.
 4. Confirma el diálogo.
 
 La restauración se ofrece para filas con una copia de seguridad de archivos almacenada. Restaurar copia los archivos de la copia de seguridad y marca la ejecución como revertida. Restaura la base de datos desde tu propia copia de seguridad cuando el esquema también deba volver atrás.
 
 ## Modo de mantenimiento {/* #maintenance-mode */}
 
-Durante los cambios de archivos, el sitio se ejecuta en modo de mantenimiento. El indicador caduca automáticamente a los 15 minutos. Tras una actualización fallida, el indicador permanece activo para que no se exponga un estado dañado. Haz clic en **Clear maintenance mode** después de reparar la causa.
+Durante los cambios de archivos, el sitio se ejecuta en modo de mantenimiento. El indicador caduca automáticamente a los 15 minutos. Tras una actualización fallida, el indicador permanece activo para que no se exponga un estado dañado. Haz clic en **Desactivar modo de mantenimiento** después de reparar la causa.
 
 :::note
 - Las actualizaciones conservan tu configuración y los archivos propios de la instalación.

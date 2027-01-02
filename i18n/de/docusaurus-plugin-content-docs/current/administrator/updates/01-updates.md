@@ -6,7 +6,7 @@ sidebar_position: 1
 
 # Updates
 
-Verwenden Sie **System → System Update**, um auf eine neue phpwcms-Version zu prüfen und sie zu installieren. Die Seite zeigt die installierte Version, die neueste verfügbare Version, Versionshinweise, den Update-Verlauf und Wiederherstellungsaktionen.
+Verwenden Sie **System → System-Update**, um auf eine neue phpwcms-Version zu prüfen und sie zu installieren. Die Seite zeigt die installierte Version, die neueste verfügbare Version, Versionshinweise, den Update-Verlauf und Wiederherstellungsaktionen.
 
 ![Die Seite System Update mit installierter und verfügbarer Version](/img/manual/de/updates/01-system-update.webp)
 
@@ -25,16 +25,16 @@ Sichern Sie vor jedem Update Ihre Datenbank und Dateien. Bewahren Sie beide Sich
 Der integrierte Updater erstellt seine eigene Sicherung im Sicherungsordner des privaten Speichers auf demselben Server. Diese Sicherung hilft beim Zurückrollen, schützt aber nicht vor einem Serverausfall. Kopieren Sie zusätzlich eine Kopie vom Host herunter.
 
 ## Auf ein Update prüfen {/* #check-for-an-update */}
-1. Öffnen Sie **System → System Update**.
-2. Lesen Sie **Installed version** und **Available version**.
-3. Klicken Sie auf **Check for update**, um die neuesten Versionsdaten erneut abzurufen.
+1. Öffnen Sie **System → System-Update**.
+2. Lesen Sie **Installierte Version** und **Verfügbare Version**.
+3. Klicken Sie auf **Auf Update prüfen**, um die neuesten Versionsdaten erneut abzurufen.
 
 Die Seite ruft beim ersten Besuch Versionsinformationen von GitHub ab und behält das Ergebnis für die Sitzung. Wenn der Abruf fehlschlägt, prüfen Sie die Internetverbindung und die Verfügbarkeit der GitHub-API oder versuchen Sie es später erneut.
 
 ## Update ausführen {/* #apply-an-update */}
-1. Öffnen Sie **System → System Update** und bestätigen Sie, dass ein Update verfügbar ist.
+1. Öffnen Sie **System → System-Update** und bestätigen Sie, dass ein Update verfügbar ist.
 2. Lesen Sie die Versionshinweise.
-3. Klicken Sie auf **Backup & update now**.
+3. Klicken Sie auf **Backup & jetzt aktualisieren**.
 4. Bestätigen Sie den Dialog.
 
 Der Updater führt diese Schritte aus:
@@ -44,7 +44,7 @@ Der Updater führt diese Schritte aus:
 3. Plant hinzugefügte, geänderte und gelöschte Dateien. Ausgelassen werden `include/config/`, `include/vendor-mpdf/`, `filearchive/`, `content/`, `upload/`, `setup/` und ausgewählte Dateien im Wurzelverzeichnis (`.htaccess`, `robots.txt`). Template-Dateien sind Teil der Version und werden aktualisiert.
 4. Wendet die Dateiänderungen im Wartungsmodus an.
 5. Aktualisiert das Datenbankschema.
-6. Trägt den Lauf in **Update history** ein.
+6. Trägt den Lauf in **Update-Verlauf** ein.
 
 Der Updater erfordert:
 - eine phpwcms-Version über 2.0.0
@@ -54,7 +54,7 @@ Der Updater erfordert:
 
 Wenn Migrationen ausstehen, melden Sie sich einmal im Backend an, um sie vor dem Update auszuführen. Installationen der Version 2.0.0 oder älter verwenden stattdessen das eigenständige Upgrade-Skript oder ein manuelles Archiv-Upgrade.
 
-Das Panel System Update hat kein Feld für den Pfad des privaten Speichers. Ändern Sie `storage_path` in der Konfigurationsgruppe **Paths**, wenn das konfigurierte Speicher-Wurzelverzeichnis nicht beschreibbar ist.
+Das Panel System Update hat kein Feld für den Pfad des privaten Speichers. Ändern Sie `storage_path` in der Konfigurationsgruppe **Pfade**, wenn das konfigurierte Speicher-Wurzelverzeichnis nicht beschreibbar ist.
 
 ## So funktioniert das Update-System {/* #how-the-update-system-works */}
 Jede phpwcms-Version hängt zwei Archive an ihr GitHub-Release an:
@@ -87,7 +87,7 @@ Behalten Sie Ihre eigenen Templates in `template/inc_cntpart/`, `template/inc_cs
 
 ## Nach einem Update {/* #after-an-update */}
 1. Melden Sie sich erneut an, wenn das Update das Sitzungs-Cookie geändert hat.
-2. Öffnen Sie **System → Security Check** und führen Sie **Repair safe findings** aus. Updates überspringen `content/`, `upload/`, `filearchive/` und `include/config/`, sodass Schutzdateien in diesen Verzeichnissen nicht automatisch aktualisiert werden.
+2. Öffnen Sie **System → Sicherheitsprüfung** und führen Sie **Sichere Befunde beheben** aus. Updates überspringen `content/`, `upload/`, `filearchive/` und `include/config/`, sodass Schutzdateien in diesen Verzeichnissen nicht automatisch aktualisiert werden.
 3. Prüfen Sie die Startseite im Frontend, eine Backend-Anmeldung, das Dateizentrum und einen Bild-Upload.
 4. Leeren Sie den Bild-Cache, wenn das Update die Bildverarbeitung geändert hat.
 5. Lesen Sie die Versionshinweise auf manuelle Folgeschritte.
@@ -107,15 +107,15 @@ Behalten Sie Ihre eigenen Templates in `template/inc_cntpart/`, `template/inc_cs
 Auf Hosts mit älterem PHP wechseln Sie zu einer Versionsreihe, die zur verfügbaren PHP-Version passt. Ein PHP-Upgrade braucht eine phpwcms-Version, die es unterstützt; patchen Sie keine mitgelieferten Kerndateien.
 
 ## Frühere Version wiederherstellen {/* #restore-a-previous-version */}
-1. Öffnen Sie **System → System Update**.
-2. Suchen Sie den Update-Lauf in **Update history**.
-3. Klicken Sie auf **Restore previous version**.
+1. Öffnen Sie **System → System-Update**.
+2. Suchen Sie den Update-Lauf in **Update-Verlauf**.
+3. Klicken Sie auf **Vorherige Version wiederherstellen**.
 4. Bestätigen Sie den Dialog.
 
 Die Wiederherstellung wird für Zeilen mit gespeicherter Dateisicherung angeboten. Die Wiederherstellung kopiert die gesicherten Dateien zurück und markiert den Lauf als zurückgerollt. Stellen Sie die Datenbank aus Ihrer eigenen Sicherung wieder her, wenn auch das Schema zurückgehen muss.
 
 ## Wartungsmodus {/* #maintenance-mode */}
-Während der Dateiänderungen läuft die Website im Wartungsmodus. Die Markierung läuft nach 15 Minuten automatisch ab. Nach einem fehlgeschlagenen Update bleibt die Markierung aktiv, damit kein fehlerhafter Zustand offengelegt wird. Klicken Sie auf **Clear maintenance mode**, nachdem Sie die Ursache behoben haben.
+Während der Dateiänderungen läuft die Website im Wartungsmodus. Die Markierung läuft nach 15 Minuten automatisch ab. Nach einem fehlgeschlagenen Update bleibt die Markierung aktiv, damit kein fehlerhafter Zustand offengelegt wird. Klicken Sie auf **Wartungsmodus beenden**, nachdem Sie die Ursache behoben haben.
 
 :::note
 - Updates erhalten Ihre Konfiguration und installationseigene Dateien.

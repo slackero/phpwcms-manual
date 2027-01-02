@@ -37,7 +37,7 @@ Laden Sie die Seite neu, notieren Sie den Fehler und entfernen Sie die Zeilen da
 Die Meldung erscheint meist, wenn GD2 ein großes Quellbild skaliert.
 
 1. Erhöhen Sie das `memory_limit` von PHP auf dem Server oder in Ihrem Hosting-Panel.
-2. Bevorzugen Sie die Imagick-Engine in **System → Configuration** unter **Images & media**.
+2. Bevorzugen Sie die Imagick-Engine in **System → Konfiguration** unter **Bilder & Medien**.
 3. Leeren Sie den Bild-Cache nach dem Wechsel der Engine.
 4. Setzen Sie `gd_memcheck_off` nur, wenn Sie wissen, dass der Server genug Speicher hat; es überspringt die Speichervorprüfung von phpwcms vor dem Skalieren.
 
@@ -56,7 +56,7 @@ Prüfen Sie außerdem, ob das private Speicherverzeichnis beschreibbar ist und d
 2. Wenn die Anmeldung weiterhin fehlschlägt, löschen Sie die veralteten Revisions-Markerdateien `r*.checked.tmp` im Ordner `tmp/` des privaten Speicherverzeichnisses und melden Sie sich dann erneut an. Sie liegen unter `storage_path`, nicht in `content/tmp`.
 3. Aktivieren Sie `$phpwcms['db_errorlog'] = true;` und lesen Sie das Protokoll im privaten Ordner `log/`.
 4. Importieren Sie keinen alten Datenbank-Dump in eine neuere Installation; das Schema passt nicht mehr.
-5. Bei größeren Problemen verwenden Sie die Wiederherstellung der vorherigen Version in **System → System Update** oder stellen Sie Ihre eigene Sicherung wieder her. Siehe [Updates](../administrator/updates/01-updates.md).
+5. Bei größeren Problemen verwenden Sie die Wiederherstellung der vorherigen Version in **System → System-Update** oder stellen Sie Ihre eigene Sicherung wieder her. Siehe [Updates](../administrator/updates/01-updates.md).
 
 ## Mit „CSRF check failed“ hinausgeworfen {/* #kicked-out-with-csrf-check-failed */}
 Das Sicherheitstoken stimmte nicht überein, meist wegen Unterschieden bei Schema oder Host.
@@ -70,7 +70,7 @@ Das Sicherheitstoken stimmte nicht überein, meist wegen Unterschieden bei Schem
 ## Ein Artikel oder eine Seite ist verschwunden oder liefert 404 {/* #an-article-or-page-disappeared-or-returns-404 */}
 1. **Artikeldaten:** Öffnen Sie den Artikel und prüfen Sie seine Felder für Start- und Enddatum. Ein Artikel außerhalb des Datumsfensters ist verborgen; ein vergangenes Enddatum lässt die Seite verschwinden. Ältere phpwcms-1.x-Versionen setzten ein Standard-Enddatum zehn Jahre nach der Erstellung, was genau dies verursachte. Neue 2.x-Artikel haben standardmäßig kein Enddatum.
 2. **Sichtbarkeit:** Prüfen Sie, ob Ebene und Artikel im Strukturbaum aktiv und öffentlich sind.
-3. **Weiterleitungseinträge:** Prüfen Sie **Admin → Link & Redirect** auf eine Weiterleitung, die zur URL passt.
+3. **Weiterleitungseinträge:** Prüfen Sie **Einstellungen → Verlinkung & Umleitung** auf eine Weiterleitung, die zur URL passt.
 4. **Browser-Cache:** Wenn Sie Weiterleitungen oder URLs geändert haben, testen Sie in einem anderen Browser oder leeren Sie den Cache; Browser merken sich 301-Weiterleitungen.
 5. **Regeln für sprechende URLs:** Prüfen Sie, ob Ihre `.htaccess`-Ausschlüsse für echte Verzeichnisse intakt sind.
 
@@ -97,11 +97,11 @@ Das Sicherheitstoken stimmte nicht überein, meist wegen Unterschieden bei Schem
 phpwcms rendert jede Seite frisch, sichtbare alte Inhalte stammen also meist aus Browser- oder Proxy-Caching.
 
 - Prüfen Sie die Antwortheader: `cache_timeout` sendet `Cache-Control: public, max-age=…`.
-- Setzen Sie `cache_timeout` in **System → Configuration** unter **Cache** auf `0`, sofern Sie keine gecachten Seiten wünschen.
-- Alte Bildgrößen bleiben bestehen, bis Sie **System → Flush image cache** ausführen.
+- Setzen Sie `cache_timeout` in **System → Konfiguration** unter **Cache** auf `0`, sofern Sie keine gecachten Seiten wünschen.
+- Alte Bildgrößen bleiben bestehen, bis Sie **System → Bildcache leeren** ausführen.
 
 ## E-Mail kommt nicht an {/* #mail-does-not-arrive */}
-Siehe den E-Mail-Abschnitt in den [Tipps für Administratoren](administrator-tips.md#mail-delivery-and-smtp): Prüfen Sie Absenderadresse und SPF/DKIM, testen Sie mit **Send Test Email**, probieren Sie zuerst Port 25 ohne Verschlüsselung, dann 587 mit STARTTLS oder 465 mit SSL, und aktivieren Sie `SMTP_DEBUG` für Protokollausgaben.
+Siehe den E-Mail-Abschnitt in den [Tipps für Administratoren](administrator-tips.md#mail-delivery-and-smtp): Prüfen Sie Absenderadresse und SPF/DKIM, testen Sie mit **Test-E-Mail senden**, probieren Sie zuerst Port 25 ohne Verschlüsselung, dann 587 mit STARTTLS oder 465 mit SSL, und aktivieren Sie `SMTP_DEBUG` für Protokollausgaben.
 
 ## Weiterhin festgefahren {/* #still-stuck */}
 - Aktivieren Sie Debug-Schalter vorübergehend: `db_errorlog`, `log_404error`, Fehleranzeige. Schalten Sie sie alle nach der Diagnose wieder aus.

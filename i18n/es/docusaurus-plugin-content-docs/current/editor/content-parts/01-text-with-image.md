@@ -6,16 +6,16 @@ sidebar_position: 1
 
 # Texto con imagen
 
-Usa la parte de contenido **Text w/image** para combinar un bloque de texto enriquecido con una imagen del centro de archivos. Eliges dónde se sitúa la imagen respecto al texto, su tamaño y cómo se comporta el pie de foto; sin imagen, la parte de contenido muestra solo el texto.
+Usa la parte de contenido **Text c/imagen** para combinar un bloque de texto enriquecido con una imagen del centro de archivos. Eliges dónde se sitúa la imagen respecto al texto, su tamaño y cómo se comporta el pie de foto; sin imagen, la parte de contenido muestra solo el texto.
 
 ![El formulario de la parte de contenido Text w/image con el editor de texto, el selector de imagen y las opciones de posición](/img/manual/es/text-with-image/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 
-1. Abre **Articles** en el menú principal y elige **Article center**.
+1. Abre **Artículos** en el menú principal y elige **Centro de artículos**.
 2. Despliega el nivel y haz clic en el botón de lápiz de la fila del artículo.
-3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
-4. Rellena el formulario y haz clic en **Save & close**.
+3. Elige el tipo de contenido en la lista desplegable y haz clic en **Añadir nueva parte de contenido**.
+4. Rellena el formulario y haz clic en **Guardar & cerrar**.
 
 ## Campos {/* #fields */}
 
@@ -29,19 +29,19 @@ Usa la parte de contenido **Text w/image** para combinar un bloque de texto enri
 | Max height | Introduce la altura máxima de la imagen en píxeles. Deja ambos campos de tamaño en 0 para escalar proporcionalmente. |
 | Crop thumbnail | Actívalo para recortar la imagen al tamaño dado en lugar de escalarla proporcionalmente. |
 | Click enlarge | Actívalo para enlazar la imagen al archivo original. Requiere una caja de luz en la página. |
-| Gallery image | Actívalo para forzar el script de caja de luz para esta imagen. Esta opción también activa **Click enlarge**. |
+| Gallery image | Actívalo para forzar el script de caja de luz para esta imagen. Esta opción también activa **Clic para ampliar**. |
 | Hide caption for thumbnails | Actívalo para ocultar el pie de foto de esta imagen. |
-| Title | Introduce la primera línea del pie de foto, en la sección **Caption**. |
+| Title | Introduce la primera línea del pie de foto, en la sección **Descripción**. |
 | Description | Introduce el texto alternativo de la imagen. También se muestra como segunda línea del pie de foto. |
 | Link | Introduce una URL para envolver el pie de foto. |
 | Target | Elige dónde se abre el enlace del pie de foto: en una ventana nueva, en el marco padre, en la misma ventana sin marcos o en el mismo marco o ventana. Déjalo vacío para el valor predeterminado. |
 
 ## Posiciones de imagen {/* #image-positions */}
 
-- Las ubicaciones **Top** colocan la imagen encima del texto.
-- Las ubicaciones **Bottom** colocan la imagen debajo del texto.
+- Las ubicaciones **Arriba** colocan la imagen encima del texto.
+- Las ubicaciones **Abajo** colocan la imagen debajo del texto.
 - Las ubicaciones **Float** hacen que el texto rodee la imagen a la izquierda o a la derecha.
-- Las ubicaciones **Column** colocan la imagen y el texto uno al lado del otro en dos columnas.
+- Las ubicaciones **Columna** colocan la imagen y el texto uno al lado del otro en dos columnas.
 
 ## Notas {/* #notes */}
 
@@ -58,15 +58,15 @@ Las ubicaciones Float usan un ancho máximo más estrecho para que el texto que 
 :::
 
 :::note
-El valor **Description** también sirve como texto alternativo de la imagen para la accesibilidad.
+El valor **Descripción** también sirve como texto alternativo de la imagen para la accesibilidad.
 :::
 
 :::note
-**Target** se aplica al valor **Link** que envuelve el pie de foto, no a la imagen en sí.
+**Objetivo** se aplica al valor **Link** que envuelve el pie de foto, no a la imagen en sí.
 :::
 
 :::tip
-**Gallery image** implica **Click enlarge**, así que no necesitas activar ambos.
+**Imagen de galería** implica **Clic para ampliar**, así que no necesitas activar ambos.
 :::
 
 :::tip
@@ -78,7 +78,7 @@ Una imagen ampliada se abre en una caja de luz solo cuando la página tiene un s
 :::
 
 :::warning
-**Hide caption for thumbnails** suprime toda la salida del pie de foto, incluido el texto **Description**.
+**Ocultar título para las miniaturas** suprime toda la salida del pie de foto, incluido el texto **Descripción**.
 :::
 
 ## Véase también {/* #see-also */}

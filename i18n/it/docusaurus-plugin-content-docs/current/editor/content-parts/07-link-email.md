@@ -12,10 +12,10 @@ Usa il content part **Link & email** per produrre un link nella pagina. Il link 
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 
-1. Apri **Articles** nel menu principale e scegli **Article center**.
+1. Apri **Articoli** nel menu principale e scegli **Amministrazione articoli**.
 2. Espandi il livello e fai clic sul pulsante matita nella riga dell'articolo.
-3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
-4. Compila il modulo e fai clic su **Save & close**.
+3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Aggiungi nuova parte di contenuto**.
+4. Compila il modulo e fai clic su **Salva & chiudi**.
 
 ## Campi {/* #fields */}
 
@@ -62,7 +62,7 @@ L'output è racchiuso dai valori predefiniti del layout del tuo template, quindi
 :::
 
 :::note
-La selezione **Template** non ha alcun effetto su questo content part perché il suo markup è fisso.
+La selezione **Modello** non ha alcun effetto su questo content part perché il suo markup è fisso.
 :::
 
 :::tip

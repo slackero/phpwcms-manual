@@ -6,15 +6,15 @@ sidebar_position: 32
 
 # Rezept
 
-Verwenden Sie den Content Part **Recipe**, um ein Rezept mit Zutaten, Zeiten, Nährwerten, Schwierigkeit und Zubereitungsschritten zu speichern. Verwenden Sie Schlüsselwörter und Felder, um Rezepte zu filtern oder aufzulisten.
+Verwenden Sie den Content Part **Kochrezept**, um ein Rezept mit Zutaten, Zeiten, Nährwerten, Schwierigkeit und Zubereitungsschritten zu speichern. Verwenden Sie Schlüsselwörter und Felder, um Rezepte zu filtern oder aufzulisten.
 
 ![Rezepteinstellungen im Artikelersteller](/img/manual/de/recipe/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
-1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.
+1. Öffnen Sie **Artikelverwaltung** im Hauptmenü und wählen Sie **Artikelübersicht**.
 2. Klappen Sie die Ebene auf und klicken Sie auf die Stift-Schaltfläche in der Artikelzeile.
-3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
-4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
+3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Neuen Inhaltsabschnitt hinzufügen**.
+4. Füllen Sie das Formular aus und klicken Sie auf **Sichern**.
 
 ## Felder {/* #fields */}
 | Feld | Zweck |
@@ -22,8 +22,8 @@ Verwenden Sie den Content Part **Recipe**, um ein Rezept mit Zutaten, Zeiten, N�
 | Keywords | Durch Kommas getrennte Schlüsselwörter für Kategorien und Filter. Verwenden Sie Schlüsselwörter aus früheren Rezepten mit dem Schlüsselwortwähler wieder. |
 | Template | Layout des Rezepts. |
 | Zutaten (Ingredients) | Zutatenzeilen. Eine Zeile, die mit `*` beginnt, startet eine Gruppenüberschrift. Ein `\|` trennt Menge und Zutat. |
-| Zuber.Zeit (Preparation time) | Zubereitungszeit in Minuten plus optionaler Text **Addition**. |
-| Nährwert (Nutritional value) | Energiewert in kJ plus optionaler Text **Addition**. |
+| Zuber.Zeit (Preparation time) | Zubereitungszeit in Minuten plus optionaler Text **Zusatz**. |
+| Nährwert (Nutritional value) | Energiewert in kJ plus optionaler Text **Zusatz**. |
 | Schwierigkeit (Difficulty) | Schwierigkeit von 1 bis 5. |
 | Zubereitung (Preparation) | Schritt-für-Schritt-Anweisungen im Rich-Text-Editor. |
 

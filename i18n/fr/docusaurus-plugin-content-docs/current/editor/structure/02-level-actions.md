@@ -10,19 +10,19 @@ Chaque ligne de niveau de l'arborescence de structure possède un menu **Actions
 
 ![Menu Actions d'un niveau de structure](/img/manual/fr/level-actions/01-actions-menu.webp)
 
-1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.
+1. Ouvrez **Articles** dans le menu principal et choisissez **Centre d’articles**.
 2. Cliquez sur **Actions** sur la ligne du niveau que vous souhaitez traiter.
 3. Choisissez une action :
 
    | Action | Effet |
    | ------ | ------------ |
-   | **Insert structure level** | Ouvre le formulaire de niveau. Le nouveau niveau est placé à l'intérieur du niveau actuel. |
-   | **Create new article** | Ouvre le formulaire d'article avec ce niveau déjà sélectionné. |
-   | **Copy structure level** | Marque le niveau pour la copie. Un bouton de collage apparaît ensuite sur les autres lignes de niveau. Cliquez sur le bouton de collage de la ligne du niveau cible. Son infobulle indique **Paste in structure level**. Le niveau y est copié avec ses articles et ses niveaux enfants. |
-   | **Cut structure level** | Marque le niveau pour le déplacement. Un bouton de collage apparaît ensuite sur les autres lignes de niveau. Cliquez sur le bouton de collage de la ligne du niveau cible. Son infobulle indique **Paste in structure level**. Le niveau y est déplacé. |
-   | **Sort up** | Déplace le niveau d'une position vers le haut parmi ses voisins. |
-   | **Sort down** | Déplace le niveau d'une position vers le bas parmi ses voisins. |
-   | **Delete structure level** | Marque le niveau et tout ce qu'il contient comme supprimés. |
+   | **Insérer la branche** | Ouvre le formulaire de niveau. Le nouveau niveau est placé à l'intérieur du niveau actuel. |
+   | **Créer un nouvel article** | Ouvre le formulaire d'article avec ce niveau déjà sélectionné. |
+   | **Copie le niveau de la structure** | Marque le niveau pour la copie. Un bouton de collage apparaît ensuite sur les autres lignes de niveau. Cliquez sur le bouton de collage de la ligne du niveau cible. Son infobulle indique **Coller la branche**. Le niveau y est copié avec ses articles et ses niveaux enfants. |
+   | **Couper la branche** | Marque le niveau pour le déplacement. Un bouton de collage apparaît ensuite sur les autres lignes de niveau. Cliquez sur le bouton de collage de la ligne du niveau cible. Son infobulle indique **Coller la branche**. Le niveau y est déplacé. |
+   | **Tri croissant** | Déplace le niveau d'une position vers le haut parmi ses voisins. |
+   | **Tri décroissant** | Déplace le niveau d'une position vers le bas parmi ses voisins. |
+   | **Effacer la branche** | Marque le niveau et tout ce qu'il contient comme supprimés. |
 
 :::note
 Les commandes de tri ne fonctionnent que lorsqu'un niveau possède un voisin dans la direction demandée. Un niveau ne peut pas être déplacé à l'intérieur de lui-même.
@@ -37,31 +37,31 @@ L'en-tête du formulaire indique le niveau parent, par exemple **Site structure 
 
 | Champ | Utilisation |
 | ----- | --- |
-| **Category title** | Le nom affiché dans les menus et l'arborescence de structure. Obligatoire. |
-| **Category alternative title** | Un second nom pour le niveau, si vous en avez besoin. |
-| **Alias this category** | La partie de l'adresse web correspondant à ce niveau. Les boutons voisins remplissent l'alias à partir du titre et du parent. |
-| **Page title** | Remplace le titre de la page dans l'onglet du navigateur. |
-| **Keywords** | Mots-clés pour les moteurs de recherche. |
-| **Category infotext** | Texte de description libre pour le niveau. |
-| **Template** | Le modèle de mise en page utilisé pour les pages de ce niveau. |
-| **Settings** | Fichier de paramètres facultatif qui remplace les paramètres par défaut de ce niveau. |
-| **Sort value** | Position manuelle parmi les niveaux frères. |
-| **Ordering of assigned articles** | Manière dont les articles de ce niveau sont listés : manuellement, par date ou par titre, par ordre croissant ou décroissant. |
+| **Titre de catégorie** | Le nom affiché dans les menus et l'arborescence de structure. Obligatoire. |
+| **Titre alternatif de catégorie** | Un second nom pour le niveau, si vous en avez besoin. |
+| **Alias de cette catégorie** | La partie de l'adresse web correspondant à ce niveau. Les boutons voisins remplissent l'alias à partir du titre et du parent. |
+| **Titre du site** | Remplace le titre de la page dans l'onglet du navigateur. |
+| **Mots clés** | Mots-clés pour les moteurs de recherche. |
+| **Texte d’information catégorie** | Texte de description libre pour le niveau. |
+| **Gabarit** | Le modèle de mise en page utilisé pour les pages de ce niveau. |
+| **Paramètres** | Fichier de paramètres facultatif qui remplace les paramètres par défaut de ce niveau. |
+| **Valeur de tri** | Position manuelle parmi les niveaux frères. |
+| **Mettre de l’ordre dans les articles assignés** | Manière dont les articles de ce niveau sont listés : manuellement, par date ou par titre, par ordre croissant ou décroissant. |
 
-D'autres interrupteurs pour la visibilité, le cache, la recherche et le partage social se trouvent plus bas dans le formulaire. Utilisez **Update** pour enregistrer et rester sur le formulaire, **Save & close** pour enregistrer et revenir à l'arborescence de structure, ou **Cancel** pour quitter sans enregistrer.
+D'autres interrupteurs pour la visibilité, le cache, la recherche et le partage social se trouvent plus bas dans le formulaire. Utilisez **Valider les modifications** pour enregistrer et rester sur le formulaire, **Enregistrer & fermer** pour enregistrer et revenir à l'arborescence de structure, ou **Annuler** pour quitter sans enregistrer.
 
-La section **Frontend menu status** contient les interrupteurs de visibilité :
+La section **État du menu 'frontend'** contient les interrupteurs de visibilité :
 
 | Interrupteur | Effet |
 | --- | --- |
-| **Hidden** | Le niveau reste accessible par URL mais est omis des menus |
-| **Visible when active** | N'affiche le niveau dans les menus que lorsqu'il est actif |
-| **Visible for users logged on only** | Verrouille le niveau et tous les niveaux situés en dessous pour les visiteurs anonymes ; ils sont envoyés vers le formulaire de connexion frontend |
+| **Caché** | Le niveau reste accessible par URL mais est omis des menus |
+| **Visible lorsqu’activé** | N'affiche le niveau dans les menus que lorsqu'il est actif |
+| **Visible uniquement pour les utilisateurs enregistrés** | Verrouille le niveau et tous les niveaux situés en dessous pour les visiteurs anonymes ; ils sont envoyés vers le formulaire de connexion frontend |
 
 Voir [Protéger du contenu par la connexion frontend](../protect-content/01-protect-content.md) pour la configuration du formulaire de connexion et les interrupteurs associés des parties de contenu et des fichiers.
 
 :::tip
-Lorsque `usergroup_support` est activé dans `include/config/conf.inc.php`, le formulaire affiche un sélecteur supplémentaire **Access (User groups)**. Ce paramètre est expérimental et le frontend n'évalue pas encore les groupes enregistrés.
+Lorsque `usergroup_support` est activé dans `include/config/conf.inc.php`, le formulaire affiche un sélecteur supplémentaire **Accès (Groupe & d’utlisateurs)**. Ce paramètre est expérimental et le frontend n'évalue pas encore les groupes enregistrés.
 :::
 
 ## Étapes suivantes {/* #next-steps */}

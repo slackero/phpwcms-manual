@@ -6,12 +6,12 @@ sidebar_position: 1
 
 # Stockage des fichiers
 
-Tous les fichiers téléversés sont stockés dans un répertoire de stockage de fichiers sur le serveur. La base de données associe chaque fichier à son nom de stockage. Les valeurs du stockage des fichiers sont des paramètres de configuration. Modifiez-les dans **System → Configuration**, dans les groupes **Paths**, **Content**, **Content defaults** et **Images & media**.
+Tous les fichiers téléversés sont stockés dans un répertoire de stockage de fichiers sur le serveur. La base de données associe chaque fichier à son nom de stockage. Les valeurs du stockage des fichiers sont des paramètres de configuration. Modifiez-les dans **Système → Configuration**, dans les groupes **Chemins**, **Contenu**, **Valeurs par défaut du contenu** et **Images et médias**.
 
 ![Le groupe de paramètres Paths sur la page Configuration](/img/manual/fr/file-storage/01-paths.webp)
 
 ## Paramètres de stockage {/* #storage-settings */}
-Ouvrez **System → Configuration** et développez **Paths** pour afficher ces paramètres :
+Ouvrez **Système → Configuration** et développez **Chemins** pour afficher ces paramètres :
 
 | Paramètre | Valeur par défaut | Effet |
 | --- | --- | --- |
@@ -19,9 +19,9 @@ Ouvrez **System → Configuration** et développez **Paths** pour afficher ces p
 | `file_path` | `filearchive` | Nom du répertoire de stockage des fichiers sous la racine des documents. |
 | `templates` | `template` | Nom du répertoire des modèles sous la racine des documents. |
 | `storage_path` | `../phpwcms-storage` | Répertoire de stockage privé en dehors de la racine des documents. Il contient les sauvegardes, les fichiers temporaires, les fichiers de cache et les journaux. |
-| `ftp_path` | `upload` | Répertoire que lit la section **Select previously uploaded files** de **Files → Multiple file upload**. N'insérez pas de barre oblique au début ni à la fin de la valeur. |
+| `ftp_path` | `upload` | Répertoire que lit la section **Fichiers disponibles** de **Fichiers → Téléversement multiple de fichiers**. N'insérez pas de barre oblique au début ni à la fin de la valeur. |
 
-Ouvrez les groupes **Content**, **Content defaults** et **Images & media** pour les paramètres de téléversement et de téléchargement :
+Ouvrez les groupes **Contenu**, **Valeurs par défaut du contenu** et **Images et médias** pour les paramètres de téléversement et de téléchargement :
 
 | Paramètre | Valeur par défaut | Groupe | Effet |
 | --- | --- | --- | --- |
@@ -32,7 +32,7 @@ Ouvrez les groupes **Content**, **Content defaults** et **Images & media** pour 
 | `sanitize_dlname` | `0` | Content defaults | Réécrit les caractères spéciaux des noms de fichier de téléchargement lorsque le navigateur a des problèmes avec eux. |
 | `inline_download` | `1` | Content defaults | Ouvre les fichiers pris en charge dans le navigateur au lieu de forcer le téléchargement. Les images, le PDF, le texte brut, le CSV, l'audio et la vidéo sont concernés. Les autres types sont toujours téléchargés. |
 
-Modifiez la valeur et cliquez sur **Save values**. Certaines valeurs se trouvent dans `conf.inc.php` sur le serveur. Modifiez-les à cet endroit lorsque le paramètre n'apparaît pas sur la page Configuration.
+Modifiez la valeur et cliquez sur **Enregistrer les valeurs**. Certaines valeurs se trouvent dans `conf.inc.php` sur le serveur. Modifiez-les à cet endroit lorsque le paramètre n'apparaît pas sur la page Configuration.
 
 ## Valeurs au niveau du serveur {/* #server-level-values */}
 L'administrateur du serveur définit ces valeurs directement dans `conf.inc.php` :
@@ -58,7 +58,7 @@ Les limites PHP `upload_max_filesize` et `post_max_size` plafonnent aussi chaque
 
 ## Sélectionner des fichiers déjà téléversés {/* #select-previously-uploaded-files */}
 1. Téléversez des fichiers par FTP dans le répertoire `ftp_path`.
-2. Ouvrez **Files → Multiple file upload** dans le backend et utilisez la section **Select previously uploaded files**.
+2. Ouvrez **Fichiers → Téléversement multiple de fichiers** dans le backend et utilisez la section **Fichiers disponibles**.
 3. Sélectionnez les fichiers à importer.
 4. Choisissez un dossier de fichiers cible.
 5. Soumettez le formulaire.
@@ -69,7 +69,7 @@ Chaque fichier importé reçoit un nom de stockage et une entrée dans la base d
 | Entrée | Signification |
 | --- | --- |
 | Stored files | Originaux téléversés sous leur nom de stockage. |
-| `can_be_deleted/` | Dossier de suppression des fichiers déplacés par **Remove delete files**. Il n'est jamais vidé automatiquement. Supprimez son contenu manuellement. |
+| `can_be_deleted/` | Dossier de suppression des fichiers déplacés par **Supprimer les fichiers effacés**. Il n'est jamais vidé automatiquement. Supprimez son contenu manuellement. |
 | Placeholder image | Affichée lorsqu'une image référencée est manquante. |
 | Memory image | Affichée lorsque la mémoire PHP est trop faible pour redimensionner une image. |
 
@@ -81,7 +81,7 @@ Les téléchargements passent par le script de téléchargement de phpwcms avec 
 :::
 
 :::tip
-- Après avoir modifié `trash_delete_files`, exécutez **System → Remove delete files** pour traiter les fichiers déjà marqués comme supprimés.
+- Après avoir modifié `trash_delete_files`, exécutez **Système → Supprimer les fichiers effacés** pour traiter les fichiers déjà marqués comme supprimés.
 - Videz le cache d'images après avoir modifié les paramètres d'image. Voir [Traitement des images](../image-processing/01-image-processing.md).
 :::
 

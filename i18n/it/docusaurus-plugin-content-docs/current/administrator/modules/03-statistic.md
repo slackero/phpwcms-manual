@@ -12,11 +12,11 @@ Il modulo Statistiche riporta dati già memorizzati da altre parti di phpwcms. U
 
 ## Aprire un report {/* #open-a-report */}
 
-1. Apri **Modules** nel menu principale e scegli **Statistics**.
-2. Si apre la scheda **Overview**.
+1. Apri **Moduli** nel menu principale e scegli **Statistiche**.
+2. Si apre la scheda **Panoramica**.
 3. Scegli una scheda nella parte superiore della pagina.
-4. Alcune schede compaiono solo quando esistono dati corrispondenti. La scheda **User** è visibile solo agli amministratori.
-5. Nelle schede **Downloads** e **SEO Log**, usa il campo **Search...** e il pulsante di filtro per cercare.
+4. Alcune schede compaiono solo quando esistono dati corrispondenti. La scheda **Utente** è visibile solo agli amministratori.
+5. Nelle schede **Download** e **Log SEO**, usa il campo **Ricerca** e il pulsante di filtro per cercare.
 6. Seleziona un valore nell'elenco delle righe per pagina oppure usa il campo pagina e le frecce per scorrere elenchi lunghi.
 
 ## Campi {/* #fields */}
@@ -33,29 +33,29 @@ Il modulo Statistiche riporta dati già memorizzati da altre parti di phpwcms. U
 
 ## Scheda Overview {/* #overview-tab */}
 
-- La scheda **Overview** mostra gli articoli attivi e i conteggi dello stato degli articoli: data di inizio non raggiunta, data di fine raggiunta, alias mancante e descrizione mancante.
-- Fai clic su **Add missing aliases or descriptions** per aprire la pagina di manutenzione per alias e descrizioni mancanti.
-- La scheda **Image aliases** mostra le immagini nel file center e le immagini senza alias.
-- La scheda **Content parts used** conta i content part attivi per tipo. Fai clic su un nome di content part per elencare gli articoli che lo usano.
-- La scheda **Expired articles** elenca gli articoli la cui data di fine è passata e gli articoli attivi senza data di fine. Fai clic su una riga o sul pulsante matita per aprire l'articolo.
+- La scheda **Panoramica** mostra gli articoli attivi e i conteggi dello stato degli articoli: data di inizio non raggiunta, data di fine raggiunta, alias mancante e descrizione mancante.
+- Fai clic su **Completa alias o descrizioni mancanti** per aprire la pagina di manutenzione per alias e descrizioni mancanti.
+- La scheda **Alias immagini** mostra le immagini nel file center e le immagini senza alias.
+- La scheda **Contenuti utilizzati** conta i content part attivi per tipo. Fai clic su un nome di content part per elencare gli articoli che lo usano.
+- La scheda **Articoli scaduti** elenca gli articoli la cui data di fine è passata e gli articoli attivi senza data di fine. Fai clic su una riga o sul pulsante matita per aprire l'articolo.
 
 ## Scheda Newsletter {/* #newsletter-tab */}
 
-- La scheda **Newsletter** elenca gli elenchi di iscrizione con i conteggi degli abbonati.
-- La scheda **Activations** mostra gli abbonati attivati e disattivati.
-- La scheda **Subscriber mutations** elenca le modifiche recenti degli abbonati. La legenda spiega i numeri delle azioni: 1 = Iscrizione ripetuta, 2 = Prima iscrizione, 3 = Iscrizione confermata, 4 = Disiscrizione.
+- La scheda **Invio newsletter** elenca gli elenchi di iscrizione con i conteggi degli abbonati.
+- La scheda **Attivazioni** mostra gli abbonati attivati e disattivati.
+- La scheda **Mutazioni iscritti** elenca le modifiche recenti degli abbonati. La legenda spiega i numeri delle azioni: 1 = Iscrizione ripetuta, 2 = Prima iscrizione, 3 = Iscrizione confermata, 4 = Disiscrizione.
 - Fai clic sul pulsante cestino per eliminare una voce del log.
 - Fai clic sul pulsante di blocco per aggiungere l'indirizzo dell'abbonato alla blacklist.
 - Fai clic sul pulsante di stato per passare un indirizzo tra verificato e non verificato.
 
 :::note
-- La scheda **Downloads** compare solo quando i file hanno traffico di download.
-- La scheda **Newsletter** compare solo quando esistono indirizzi della newsletter.
-- La scheda **Polls** compare solo quando esistono content part attivi dei sondaggi.
-- La scheda **Guestbook** compare solo quando esistono content part attivi dei guestbook.
-- La scheda **SEO Log** usa un proprio filtro, separato dal modulo SEO Log.
-- L'elenco **Downloads** può essere ordinato per nome file, inizio download, download completati o data di caricamento.
-- Le viste dei report non modificano i dati dei contenuti. Le azioni nella scheda **Newsletter** modificano i dati degli indirizzi della newsletter.
+- La scheda **Download** compare solo quando i file hanno traffico di download.
+- La scheda **Invio newsletter** compare solo quando esistono indirizzi della newsletter.
+- La scheda **Sondaggi** compare solo quando esistono content part attivi dei sondaggi.
+- La scheda **Libro ospiti** compare solo quando esistono content part attivi dei guestbook.
+- La scheda **Log SEO** usa un proprio filtro, separato dal modulo SEO Log.
+- L'elenco **Download** può essere ordinato per nome file, inizio download, download completati o data di caricamento.
+- Le viste dei report non modificano i dati dei contenuti. Le azioni nella scheda **Invio newsletter** modificano i dati degli indirizzi della newsletter.
 - L'accesso al modulo segue le impostazioni del gruppo di moduli nell'editor dei gruppi di utenti.
 :::
 

@@ -27,7 +27,7 @@ Zestawy szablonów to sposób, w jaki phpwcms 2.x dostarcza gotowe frontendy. Ze
 Domyślnym zestawem jest Bootstrap 5. Zestaw legacy nie ma zasobów frameworka i nie jest oferowany w kreatorze instalacji.
 
 ## Dostarczane szablony layoutu {/* #shipped-layout-templates */}
-W świeżej instalacji kreator instalacji tworzy szablony layoutu z ustawień wstępnych layoutu strony każdego nowoczesnego zestawu. Z domyślnym zestawem otrzymasz te wpisy w **Design** → **Templates**:
+W świeżej instalacji kreator instalacji tworzy szablony layoutu z ustawień wstępnych layoutu strony każdego nowoczesnego zestawu. Z domyślnym zestawem otrzymasz te wpisy w **Wygląd** → **Szablony**:
 
 - **Bootstrap 5 – Full width (Default)**
 - **Bootstrap 5 – Left sidebar**
@@ -36,9 +36,9 @@ W świeżej instalacji kreator instalacji tworzy szablony layoutu z ustawień ws
 Szablon **Full width** renderuje tylko treść. **Left sidebar** dodaje lewy pasek boczny z `{LEFT}`. **Right sidebar** dodaje prawy pasek boczny z `{RIGHT}`.
 
 ## Przypisanie zestawu szablonów {/* #assign-a-template-set */}
-1. Otwórz **Design** → **Templates**.
+1. Otwórz **Wygląd** → **Szablony**.
 2. Kliknij szablon layoutu, aby go edytować.
-3. Wybierz zestaw w polu **Template set**.
+3. Wybierz zestaw w polu **Zestaw szablonów**.
 4. Zapisz szablon.
 
 Wybrany zestaw dotyczy całego szablonu layoutu, w tym jawnych szablonów części treści oraz wyjścia do druku lub PDF. Zestaw kontroluje też wartości domyślne szablonów i szablony zapasowe używane przez wszystkie strony szablonu.
@@ -58,7 +58,7 @@ Każdy zestaw znajduje się w swoim katalogu pod `template/sets/<slug>/`:
 | `vendor/` | Dołączone pliki frameworka i licencje |
 | `module/` | Nadpisania szablonów modułów |
 
-Manifest zestawu listuje zasoby CSS i JS, które phpwcms emituje do nagłówka strony. Zasoby zestawu ładują się przed CSS szablonu z pola **CSS file** szablonu layoutu. Katalogi `css/`, `js/`, `img/` i `vendor/` są publiczne. Katalogi `tmpl/`, `custom/`, `module/` i pliki manifestu PHP są zablokowane przed bezpośrednim dostępem przez sieć.
+Manifest zestawu listuje zasoby CSS i JS, które phpwcms emituje do nagłówka strony. Zasoby zestawu ładują się przed CSS szablonu z pola **Plik css** szablonu layoutu. Katalogi `css/`, `js/`, `img/` i `vendor/` są publiczne. Katalogi `tmpl/`, `custom/`, `module/` i pliki manifestu PHP są zablokowane przed bezpośrednim dostępem przez sieć.
 
 Szablony odwołują się do plików lokalnych zestawu przez `{SET}`. Rozwiązuje się on do ścieżki aktywnego zestawu pod `template/sets/<slug>/`. Symbol zastępczy jest pusty dla zestawu `legacy`.
 
@@ -95,13 +95,13 @@ Katalog `template/lib/` zawiera biblioteki dla znaczników szablonu poza zestawa
 Nie odwołuj się do `template/lib/` z zestawu. W nowoczesnym layoucie używaj zasobów dostarczanych przez zestaw.
 
 ## Zmiana zestawu szablonów {/* #switch-the-template-set */}
-1. Otwórz **Design** → **Templates**.
+1. Otwórz **Wygląd** → **Szablony**.
 2. Otwórz szablon layoutu.
-3. Wybierz nowy zestaw w **Template set**.
+3. Wybierz nowy zestaw w **Zestaw szablonów**.
 4. Zapisz szablon.
-5. Sprawdź w wyjściu frontendu, czy nie ma zduplikowanych linków frameworka w polu **HTML head**.
+5. Sprawdź w wyjściu frontendu, czy nie ma zduplikowanych linków frameworka w polu **Nagłówek html**.
 
-Gdy szablon layoutu nadal zawiera ręcznie Bootstrap lub Bootstrap Icons w polu **HTML head**, usuń te linki po wybraniu zestawu Bootstrap 5. W przeciwnym razie strona zawiera zasoby dwukrotnie.
+Gdy szablon layoutu nadal zawiera ręcznie Bootstrap lub Bootstrap Icons w polu **Nagłówek html**, usuń te linki po wybraniu zestawu Bootstrap 5. W przeciwnym razie strona zawiera zasoby dwukrotnie.
 
 ## Powiązane projekty {/* #related-projects */}
 Dołączone frameworki i biblioteki to projekty open source. Ich pliki są dostarczane pod `template/sets/<slug>/vendor/` wraz z plikami licencji.

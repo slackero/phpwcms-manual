@@ -10,10 +10,10 @@ Usa la parte de contenido **Multimedia** para insertar un archivo de vídeo o au
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 
-1. Abre **Articles** en el menú principal y elige **Article center**.
+1. Abre **Artículos** en el menú principal y elige **Centro de artículos**.
 2. Despliega el nivel y haz clic en el botón de lápiz de la fila del artículo.
-3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
-4. Rellena el formulario y haz clic en **Save & close**.
+3. Elige el tipo de contenido en la lista desplegable y haz clic en **Añadir nueva parte de contenido**.
+4. Rellena el formulario y haz clic en **Guardar & cerrar**.
 
 ![Formulario de la parte de contenido Multimedia con opciones de tipo de medio, reproductor y origen](/img/manual/es/multimedia/01-editor.webp)
 
@@ -21,13 +21,13 @@ Usa la parte de contenido **Multimedia** para insertar un archivo de vídeo o au
 
 | Campo | Finalidad |
 | --- | --- |
-| Template | Selecciona la plantilla de la salida del reproductor. La opción **default** usa la plantilla del conjunto de plantillas activo. |
-| Media type | Elige **Video**, **Audio** o **Flash**. Elegir **Flash** cambia el reproductor a **Flash Plugin**. Elegir **Video** o **Audio** vuelve a poner el reproductor en un reproductor HTML5. |
+| Template | Selecciona la plantilla de la salida del reproductor. La opción **Estándar** usa la plantilla del conjunto de plantillas activo. |
+| Media type | Elige **Flash (obsoleto)**, **Audio** o **Flash**. Elegir **Flash** cambia el reproductor a **Flash Plugin**. Elegir **Flash (obsoleto)** o **Audio** vuelve a poner el reproductor en un reproductor HTML5. |
 | Player | Elige **Quicktime**, **RealPlayer**, **MediaPlayer** o **Flash Plugin**. Los tres primeros muestran el medio en un reproductor HTML5. **Flash Plugin** usa un objeto Flash. |
 | Show control bar | Muestra los controles del reproductor. |
 | Autoplay | Inicia la reproducción en cuanto se carga la página. |
 | Flash transparent | Muestra el fondo de Flash transparente en lugar de opaco. Esta opción solo se aplica a Flash. |
-| Source | Elige **Internal** y selecciona un archivo del centro de archivos, o elige **External** e introduce una URL completa. |
+| Source | Elige **Interno** y selecciona un archivo del centro de archivos, o elige **Externo** e introduce una URL completa. |
 | Position | Coloca el reproductor en la parte superior izquierda, superior centrada, superior derecha, flotando a la izquierda o flotando a la derecha del flujo del artículo. |
 | Width | Define el ancho del reproductor en píxeles. |
 | Height | Define la altura del reproductor en píxeles. |
@@ -41,27 +41,27 @@ Un archivo multimedia del centro de archivos se reproduce desde el archivo de ar
 :::
 
 :::note
-Elegir **Flash** cambia el reproductor a **Flash Plugin**. Para usar de nuevo un reproductor HTML5, elige **Video** o **Audio**.
+Elegir **Flash** cambia el reproductor a **Flash Plugin**. Para usar de nuevo un reproductor HTML5, elige **Flash (obsoleto)** o **Audio**.
 :::
 
 :::note
-**Show control bar** añade botones de reproducir y pausar al reproductor HTML5. Desactívalo para un reproductor sin controles.
+**Mostrar la barra de control** añade botones de reproducir y pausar al reproductor HTML5. Desactívalo para un reproductor sin controles.
 :::
 
 :::note
-Usa los botones de tamaño predefinido para rellenar tamaños comunes, o introduce **Width** y **Height** manualmente. El botón de borrar vacía ambos campos.
+Usa los botones de tamaño predefinido para rellenar tamaños comunes, o introduce **Ancho** y **Altura** manualmente. El botón de borrar vacía ambos campos.
 :::
 
 :::note
-**Alt. image** y **Alt. text** se muestran mientras se carga el medio y en navegadores que no pueden reproducir el archivo.
+**Imagen alt.** y **Texto alt.** se muestran mientras se carga el medio y en navegadores que no pueden reproducir el archivo.
 :::
 
 :::note
-**Flash transparent** deja que el fondo de la página se vea a través del reproductor Flash, por ejemplo detrás de vídeo transparente.
+**Flash transparente** deja que el fondo de la página se vea a través del reproductor Flash, por ejemplo detrás de vídeo transparente.
 :::
 
 :::note
-Solo cabe un archivo multimedia en esta parte de contenido. Para un reproductor con varias fuentes de formato, usa **HTML5/Flash media player**.
+Solo cabe un archivo multimedia en esta parte de contenido. Para un reproductor con varias fuentes de formato, usa **Reproductor multimedia HTML5/Flash**.
 :::
 
 :::tip

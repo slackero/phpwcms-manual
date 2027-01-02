@@ -12,17 +12,17 @@ Usa il content part **Custom CP** per mostrare record di dati basati su una defi
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 
-1. Apri **Articles** nel menu principale e scegli **Article center**.
+1. Apri **Articoli** nel menu principale e scegli **Amministrazione articoli**.
 2. Espandi il livello e fai clic sul pulsante matita nella riga dell'articolo.
-3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
-4. Compila il modulo e fai clic su **Save & close**.
+3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Aggiungi nuova parte di contenuto**.
+4. Compila il modulo e fai clic su **Salva & chiudi**.
 
 ## Campi {/* #fields */}
 
 | Campo | Scopo |
 | --- | --- |
 | Template | Layout per questo content part personalizzato. I template per la stessa definizione compaiono per primi. |
-| Item | Un record di dati. In modalità **Single Item**, il modulo mostra un record. In modalità **Repeater (List)**, fai clic su **Add** per creare altri record, trascina la maniglia per riordinarli e usa il pulsante cestino per eliminare un record. |
+| Item | Un record di dati. In modalità **Elemento singolo**, il modulo mostra un record. In modalità **Ripetitore (Elenco)**, fai clic su **Aggiungi nuova parte contenuto** per creare altri record, trascina la maniglia per riordinarli e usa il pulsante cestino per eliminare un record. |
 | Definition fields | I campi definiti dall'amministratore. Ogni etichetta, tipo di campo e istruzione proviene dalla definizione. |
 
 ### Tipi di campo {/* #field-types */}
@@ -50,7 +50,7 @@ Le definizioni vengono create e modificate in **Design → Custom Content Parts*
 :::
 
 :::note
-**Single Item** mostra un record con tutti i campi. **Repeater (List)** mostra uno o più record in un elenco ordinabile.
+**Elemento singolo** mostra un record con tutti i campi. **Ripetitore (Elenco)** mostra uno o più record in un elenco ordinabile.
 :::
 
 :::note
@@ -66,7 +66,7 @@ I valori possono usare i tag di lingua `@@...@@`. phpwcms sostituisce ogni tag c
 :::
 
 :::note
-Seleziona **Template** per usare un layout preparato per questa definizione. Il layout predefinito si applica quando non è selezionato alcun template.
+Seleziona **Modello** per usare un layout preparato per questa definizione. Il layout predefinito si applica quando non è selezionato alcun template.
 :::
 
 :::warning

@@ -6,15 +6,15 @@ sidebar_position: 3
 
 # Ordini
 
-La scheda **Orders** elenca tutti gli ordini aperti del modulo Shop/Prodotti. Apri un ordine per vedere l'indirizzo del cliente, i prodotti ordinati, i totali, il metodo di pagamento selezionato ed entrambe le email dell'ordine memorizzate. La scheda si apre per prima quando selezioni **Modules** > **Shop/Products**.
+La scheda **Ordini** elenca tutti gli ordini aperti del modulo Shop/Prodotti. Apri un ordine per vedere l'indirizzo del cliente, i prodotti ordinati, i totali, il metodo di pagamento selezionato ed entrambe le email dell'ordine memorizzate. La scheda si apre per prima quando selezioni **Moduli** > **Negozio/Prodotti**.
 
 ![Pagina Shop/Products con la scheda Orders aperta e l'elenco degli ordini vuoto](/img/manual/it/shop-ordering/01-orders.webp)
 
 ## Visualizzare e gestire gli ordini {/* #view-and-handle-orders */}
 
-1. Apri **Modules** > **Shop/Products**. La scheda **Orders** è attiva.
+1. Apri **Moduli** > **Negozio/Prodotti**. La scheda **Ordini** è attiva.
 2. Leggi l'elenco degli ordini. Gli ordini sono ordinati per data, dal più recente.
-3. Fai clic sul pulsante matita in una riga dell'ordine per aprire **Order details**.
+3. Fai clic sul pulsante matita in una riga dell'ordine per aprire **Dettagli ordine**.
 4. Controlla l'indirizzo, le posizioni dell'ordine, i totali e le email memorizzate.
 5. Usa i pulsanti di stato per aggiornare l'ordine.
 
@@ -50,15 +50,15 @@ Usa i pulsanti di stato per contrassegnare l'ordine:
 | Completed | L'ordine è completo. |
 | Return | La merce è tornata indietro. |
 
-Un nuovo ordine inizia con lo stato **NEW-ORDER**. I pulsanti di stato combinano i loro flag, quindi un ordine può essere pagato e spedito contemporaneamente. Il messaggio **Order status changed.** conferma l'aggiornamento.
+Un nuovo ordine inizia con lo stato **NEW-ORDER**. I pulsanti di stato combinano i loro flag, quindi un ordine può essere pagato e spedito contemporaneamente. Il messaggio **Lo stato dell'ordine è stato aggiornato.** conferma l'aggiornamento.
 
 ## Passaggi del checkout {/* #checkout-steps */}
 
-Il content part **Cart / order** esegue tre passaggi:
+Il content part **Carrello / ordine** esegue tre passaggi:
 
 1. Il visitatore controlla il carrello e apre il checkout.
 2. Il visitatore compila l'indirizzo di fatturazione, email, telefono e metodo di pagamento.
-3. Il visitatore accetta i **Terms & conditions** e invia l'ordine.
+3. Il visitatore accetta i **Termini e condizioni** e invia l'ordine.
 
 Dopo un invio riuscito, il cliente vede la conferma e vengono create entrambe le email dell'ordine. In caso di errore, il cliente vede una sezione di errore con un ripiego via email.
 
@@ -67,7 +67,7 @@ Il carrello vive nella sessione del visitatore. Non ha una vista nel backend.
 :::
 
 :::note
-Il numero d'ordine è casuale o segue il formato **Order number format** impostato nel content part del carrello, ad esempio `EN%05s`.
+Il numero d'ordine è casuale o segue il formato **Formato numero d’ordine** impostato nel content part del carrello, ad esempio `EN%05s`.
 :::
 
 :::note
@@ -75,19 +75,19 @@ Gli ordini chiusi e archiviati non compaiono nell'elenco.
 :::
 
 :::note
-Le giacenze diminuiscono in caso di ordine riuscito a meno che **do NOT reduce inventory on order** non sia attivo nelle preferenze.
+Le giacenze diminuiscono in caso di ordine riuscito a meno che **NON diminuire scorta all'ordine** non sia attivo nelle preferenze.
 :::
 
 :::note
-Spese di spedizione, sconti e supplemento per ordini di importo basso provengono dalla scheda **Preferences**.
+Spese di spedizione, sconti e supplemento per ordini di importo basso provengono dalla scheda **Preferenze**.
 :::
 
 :::note
-Il checkout offre tutti i metodi di pagamento abilitati nella scheda **Preferences**. Per impostazione predefinita sono abilitati tutti e sei: **PayPal**, **Credit card**, **Advance payment**, **Cash on delivery**, **On account** e **Cash**. Il modulo non dispone di un gateway di pagamento.
+Il checkout offre tutti i metodi di pagamento abilitati nella scheda **Preferenze**. Per impostazione predefinita sono abilitati tutti e sei: **PayPal**, **Carta di credito**, **Pagamento anticipato**, **Contrassegno**, **Fattura** e **Contanti**. Il modulo non dispone di un gateway di pagamento.
 :::
 
 :::note
-Le email dell'ordine usano gli oggetti impostati nel template dello shop e vengono inviate dall'indirizzo **Email sender (From)** nelle preferenze.
+Le email dell'ordine usano gli oggetti impostati nel template dello shop e vengono inviate dall'indirizzo **E-mail mittente (Da)** nelle preferenze.
 :::
 
 ## Passi successivi {/* #next-steps */}

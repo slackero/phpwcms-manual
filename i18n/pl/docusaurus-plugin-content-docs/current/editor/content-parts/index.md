@@ -9,7 +9,7 @@ sidebar_position: 0
 Części treści to elementy składowe artykułu: każda pozycja na stosie artykułu zawiera jeden fragment tego, co odwiedzający widzą na stronie, na przykład tekst, obraz, formularz albo listę artykułów. Poniższe strony zachowują kolejność listy typów treści w edytorze artykułu.
 
 :::tip
-Aby dodać część treści, otwórz artykuł w **Article center**, wybierz typ treści na liście rozwijanej i kliknij **Add new content part**. Zobacz [Edycja i publikacja artykułu](../articles/02-edit-and-publish.md).
+Aby dodać część treści, otwórz artykuł w **Centrum artykułów**, wybierz typ treści na liście rozwijanej i kliknij **Dodaj nową treść**. Zobacz [Edycja i publikacja artykułu](../articles/02-edit-and-publish.md).
 :::
 
 - [Zwykły tekst](00-plaintext.md)

@@ -6,14 +6,14 @@ sidebar_position: 15
 
 # Mapa
 
-Usa la parte de contenido **Map** para mostrar un mapa de ubicaciones sobre una imagen de mapa estática proporcionada por la plantilla, con cada ubicación colocada como un punto sobre esa imagen. Los visitantes ven marcadores y pueden hacer clic en uno para leer el título, el código postal, la ciudad y el texto de información de la ubicación; la parte de contenido está basada en archivos y no se conecta a Google Maps ni a OpenStreetMap.
+Usa la parte de contenido **Mapa** para mostrar un mapa de ubicaciones sobre una imagen de mapa estática proporcionada por la plantilla, con cada ubicación colocada como un punto sobre esa imagen. Los visitantes ven marcadores y pueden hacer clic en uno para leer el título, el código postal, la ciudad y el texto de información de la ubicación; la parte de contenido está basada en archivos y no se conecta a Google Maps ni a OpenStreetMap.
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 
-1. Abre **Articles** en el menú principal y elige **Article center**.
+1. Abre **Artículos** en el menú principal y elige **Centro de artículos**.
 2. Despliega el nivel y haz clic en el botón de lápiz de la fila del artículo.
-3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
-4. Rellena el formulario y haz clic en **Save & close**.
+3. Elige el tipo de contenido en la lista desplegable y haz clic en **Añadir nueva parte de contenido**.
+4. Rellena el formulario y haz clic en **Guardar & cerrar**.
 
 ![Formulario de la parte de contenido Map con el selector de imagen de mapa y la lista de ubicaciones](/img/manual/es/map/01-editor.webp)
 
@@ -39,7 +39,7 @@ Haz clic en **open map** junto a los campos **X** e **Y** para elegir la posici�
 :::
 
 :::note
-La **Location list** se guarda con el botón **Save** de la parte de contenido. Haz clic en **Save & close** después de añadir o editar ubicaciones.
+La **Lista de ubicaciones** se guarda con el botón **Guardar** de la parte de contenido. Haz clic en **Guardar & cerrar** después de añadir o editar ubicaciones.
 :::
 
 :::note
@@ -51,7 +51,7 @@ La lista de ubicaciones se ordena por código postal y ciudad.
 :::
 
 :::note
-Usa el campo **Text** para una introducción encima o junto al mapa, según la plantilla.
+Usa el campo **Texto** para una introducción encima o junto al mapa, según la plantilla.
 :::
 
 :::note
@@ -63,7 +63,7 @@ El mapa y sus marcadores se dibujan a partir de la imagen seleccionada y las coo
 :::
 
 :::note
-Un marcador abre la entrada de información de su ubicación en la misma página. La página muestra el título, el código postal, la ciudad y el texto **Entry/info** de esa ubicación.
+Un marcador abre la entrada de información de su ubicación en la misma página. La página muestra el título, el código postal, la ciudad y el texto **Entrada/información** de esa ubicación.
 :::
 
 :::note
@@ -71,7 +71,7 @@ Haz clic de nuevo en un marcador para mostrar otra ubicación. El mapa conserva 
 :::
 
 :::note
-El ajuste **Template** controla el marco y el cuadro de información alrededor del mapa. La lista muestra los archivos de plantilla de mapa disponibles en el conjunto de plantillas.
+El ajuste **Plantilla** controla el marco y el cuadro de información alrededor del mapa. La lista muestra los archivos de plantilla de mapa disponibles en el conjunto de plantillas.
 :::
 
 :::note
@@ -83,15 +83,15 @@ Las imágenes de mapa residen en la carpeta de mapas de la plantilla. Pide al ad
 :::
 
 :::warning
-Debes seleccionar una imagen **Map** antes de poder añadir ubicaciones.
+Debes seleccionar una imagen **Mapa** antes de poder añadir ubicaciones.
 :::
 
 :::warning
-Introduce un **Location title**. Guardar una ubicación sin título falla con un error.
+Introduce un **Título de la ubicación**. Guardar una ubicación sin título falla con un error.
 :::
 
 :::warning
-**Delete** en la lista de ubicaciones elimina una ubicación del mapa. La ubicación ya no se muestra en el sitio web.
+**Eliminar** en la lista de ubicaciones elimina una ubicación del mapa. La ubicación ya no se muestra en el sitio web.
 :::
 
 ## Véase también {/* #see-also */}

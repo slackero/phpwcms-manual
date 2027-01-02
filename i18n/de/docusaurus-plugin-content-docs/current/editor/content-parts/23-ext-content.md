@@ -6,15 +6,15 @@ sidebar_position: 23
 
 # Externe Inhalte
 
-Verwenden Sie den Content Part **Ext. content**, um den Inhalt einer Datei oder einer Webadresse in den Artikel zu holen. Sie können eine Datei aus den Seitendateien auswählen oder einen eigenen Pfad oder eine URL eingeben.
+Verwenden Sie den Content Part **Ext. Content**, um den Inhalt einer Datei oder einer Webadresse in den Artikel zu holen. Sie können eine Datei aus den Seitendateien auswählen oder einen eigenen Pfad oder eine URL eingeben.
 
 ![Das Formular des Content Parts Ext. content](/img/manual/de/ext-content/01-editor.webp)
 
 ## Diesen Content Part hinzufügen {/* #add-this-content-part */}
-1. Öffnen Sie **Articles** im Hauptmenü und wählen Sie **Article center**.
+1. Öffnen Sie **Artikelverwaltung** im Hauptmenü und wählen Sie **Artikelübersicht**.
 2. Klappen Sie die Ebene auf und klicken Sie auf die Stift-Schaltfläche in der Artikelzeile.
-3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Add new content part**.
-4. Füllen Sie das Formular aus und klicken Sie auf **Save & close**.
+3. Wählen Sie den Inhaltstyp in der Drop-down-Liste und klicken Sie auf **Neuen Inhaltsabschnitt hinzufügen**.
+4. Füllen Sie das Formular aus und klicken Sie auf **Sichern**.
 
 ## Felder {/* #fields */}
 | Feld | Zweck |
@@ -25,10 +25,10 @@ Verwenden Sie den Content Part **Ext. content**, um den Inhalt einer Datei oder 
 | Select file | Dateiliste der verfügbaren Seitendateien. Klicken Sie auf ein Optionsfeld, um eine Datei auszuwählen. Akzeptiert werden HTML-, Text-, Template- und PHP-Dateien. |
 
 ## Quelle konfigurieren {/* #configure-the-source */}
-1. Wählen Sie **File from structure**, um eine Datei aus der Seitendateiliste zu verwenden.
-2. Klicken Sie unter **Select file** auf das Optionsfeld neben einer Datei. Die ausgewählte Datei wird direkt gespeichert; das Feld **File/URL** wird in diesem Modus nicht verwendet.
-3. Oder wählen Sie **Custom path/file or URL** und geben Sie einen Pfad oder eine Webadresse in das Feld **File/URL** ein.
-4. Klicken Sie auf **Save & close**.
+1. Wählen Sie **Datei aus der Struktur**, um eine Datei aus der Seitendateiliste zu verwenden.
+2. Klicken Sie unter **Datei wählen** auf das Optionsfeld neben einer Datei. Die ausgewählte Datei wird direkt gespeichert; das Feld **Datei/URL** wird in diesem Modus nicht verwendet.
+3. Oder wählen Sie **Eigene Pfad/Datei oder URL** und geben Sie einen Pfad oder eine Webadresse in das Feld **Datei/URL** ein.
+4. Klicken Sie auf **Sichern**.
 
 ## Hinweise {/* #notes */}
 :::note
@@ -68,7 +68,7 @@ Der Content Part zeigt dieselbe Datei bei jeder Seitenanfrage. Verwenden Sie die
 :::
 
 :::warning
-Im Modus **Custom path/file or URL** wird die Adresse beim Speichern geprüft. Eine fehlerhafte Adresse oder eine Adresse, die nicht HTTP oder HTTPS verwendet, wird abgelehnt und das Feld geleert. Eine gültige Adresse, die nicht erreichbar ist, bleibt erhalten.
+Im Modus **Eigene Pfad/Datei oder URL** wird die Adresse beim Speichern geprüft. Eine fehlerhafte Adresse oder eine Adresse, die nicht HTTP oder HTTPS verwendet, wird abgelehnt und das Feld geleert. Eine gültige Adresse, die nicht erreichbar ist, bleibt erhalten.
 :::
 
 :::warning

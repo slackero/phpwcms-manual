@@ -11,14 +11,14 @@ Usa la pagina di accesso per entrare nel backend di phpwcms. Dopo il login visua
 ![Pagina di accesso al backend di phpwcms](/img/manual/it/login/01-login.webp)
 
 1. Apri `http://<your-site>/login.php` in un browser.
-2. Inserisci **Username** e **Password**.
-3. Scegli la **Backend language** nell'elenco a discesa. Puoi cambiarla in seguito nel tuo profilo. L'elenco **Theme** accanto alterna il backend tra Automatic, Bright e Dark.
-4. Fai clic su **Login**.
+2. Inserisci **Nome utente** e **Password**.
+3. Scegli la **Lingua del back office** nell'elenco a discesa. Puoi cambiarla in seguito nel tuo profilo. L'elenco **Tema** accanto alterna il backend tra Automatic, Bright e Dark.
+4. Fai clic su **Accedi**.
 
-Se dimentichi la password, usa **Forgot password?** nella pagina di accesso e segui le istruzioni inviate via email.
+Se dimentichi la password, usa **Password dimenticata?** nella pagina di accesso e segui le istruzioni inviate via email.
 
 ## Lingue del backend {/* #backend-languages */}
-phpwcms include 47 lingue del backend. L'elenco a discesa **Backend language** proviene dalle cartelle in `include/inc_lang/backend/`; ogni file di lingua riporta il proprio nome nativo, quindi l'elenco mostra il nome in quella lingua.
+phpwcms include 47 lingue del backend. L'elenco a discesa **Lingua del back office** proviene dalle cartelle in `include/inc_lang/backend/`; ogni file di lingua riporta il proprio nome nativo, quindi l'elenco mostra il nome in quella lingua.
 
 | Codice | Etichetta menu | Nome italiano | Codice | Etichetta menu | Nome italiano | Codice | Etichetta menu | Nome italiano |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -44,4 +44,4 @@ La pagina di accesso elenca solo le lingue del backend che dispongono di un file
 :::
 
 ## Cosa vedi dopo l'accesso {/* #what-you-see-after-login */}
-Il backend si apre sulla tua dashboard. Il menu principale è a sinistra, la barra superiore contiene **Preview**, **Start search**, **Profile** e **Logout**. Prosegui con il [Tour del backend](03-backend-tour.md).
+Il backend si apre sulla tua dashboard. Il menu principale è a sinistra, la barra superiore contiene **Anteprima**, **Inizia la ricerca**, **Profilo** e **Disconnetti**. Prosegui con il [Tour del backend](03-backend-tour.md).

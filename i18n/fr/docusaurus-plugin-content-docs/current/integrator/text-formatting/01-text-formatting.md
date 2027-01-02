@@ -12,9 +12,9 @@ phpwcms formate le texte avec les règles de texte brut, MarkDown ou Textile. Le
 
 ## Partie de contenu Texte brut {/* #plain-text-content-part */}
 
-1. Ajoutez une partie de contenu **Plain text** à un article.
+1. Ajoutez une partie de contenu **Texte brut** à un article.
 2. Sélectionnez un modèle de partie de contenu, ou laissez-le vide pour utiliser la valeur par défaut du jeu.
-3. Sélectionnez l'une des options de format : **Plain text**, **MarkDown** ou **Textile**.
+3. Sélectionnez l'une des options de format : **Texte brut**, **MarkDown** ou **Textile**.
 4. Saisissez le texte dans l'éditeur.
 5. Enregistrez la partie de contenu.
 
@@ -22,15 +22,15 @@ Le mode de syntaxe de l'éditeur suit le format sélectionné : texte brut, Mark
 
 | Format | Résultat |
 | --- | --- |
-| **Plain text** | Échappe le HTML, convertit les sauts de ligne simples en `<br />`, forme des paragraphes à partir des lignes vides et rend le BBCode de base |
+| **Texte brut** | Échappe le HTML, convertit les sauts de ligne simples en `<br />`, forme des paragraphes à partir des lignes vides et rend le BBCode de base |
 | **MarkDown** | Convertit le balisage Markdown en HTML |
 | **Textile** | Convertit le balisage Textile en HTML |
 
-La partie de contenu **List** imbriquée (CP 100) formate aussi ses entrées comme du texte brut. La partie de contenu **List** plane pilotée par modèle (CP 4, aussi libellée List) applique son modèle sélectionné et n'échappe ses entrées que pour HTML ; elle ne rend pas le BBCode.
+La partie de contenu **Liste à bulles** imbriquée (CP 100) formate aussi ses entrées comme du texte brut. La partie de contenu **Liste à bulles** plane pilotée par modèle (CP 4, aussi libellée List) applique son modèle sélectionné et n'échappe ses entrées que pour HTML ; elle ne rend pas le BBCode.
 
 ## BBCode de base en texte brut {/* #basic-bbcode-in-plain-text */}
 
-Le texte brut et les entrées de la **List** imbriquée (CP 100) rendent ces balises BBCode :
+Le texte brut et les entrées de la **Liste à bulles** imbriquée (CP 100) rendent ces balises BBCode :
 
 | Balise | Résultat |
 | --- | --- |
@@ -56,7 +56,7 @@ Les balises BBCode fonctionnent sans MarkDown ni Textile. En mode MarkDown ou Te
 
 ## Listes imbriquées {/* #nested-lists */}
 
-La partie de contenu **List** construit une liste imbriquée à partir de texte brut. Sélectionnez le type de liste `<ul>`, `<ol>` ou `<dl>`, puis saisissez une entrée par ligne. Les tildes initiaux définissent la profondeur d'imbrication.
+La partie de contenu **Liste à bulles** construit une liste imbriquée à partir de texte brut. Sélectionnez le type de liste `<ul>`, `<ol>` ou `<dl>`, puis saisissez une entrée par ligne. Les tildes initiaux définissent la profondeur d'imbrication.
 
 ```text
 ~ First level entry
@@ -75,7 +75,7 @@ Les entrées acceptent les balises BBCode de base. Dans une liste de définition
 
 ## Partie de contenu HTML WYSIWYG {/* #wysiwyg-html-content-part */}
 
-La partie de contenu **WYSIWYG HTML** modifie du texte enrichi dans l'éditeur configuré et stocke le HTML résultant tel que saisi. Le modèle sélectionné contrôle le balisage autour du texte et peut ajouter des champs personnalisés. Les champs personnalisés sont définis dans la configuration du modèle et liés à un modèle de partie de contenu.
+La partie de contenu **WYSIWYG html** modifie du texte enrichi dans l'éditeur configuré et stocke le HTML résultant tel que saisi. Le modèle sélectionné contrôle le balisage autour du texte et peut ajouter des champs personnalisés. Les champs personnalisés sont définis dans la configuration du modèle et liés à un modèle de partie de contenu.
 
 ## Modes de rendu des champs personnalisés {/* #custom-field-render-modes */}
 
@@ -114,7 +114,7 @@ Utilisez un champ textarea avec un mode de rendu lorsque les éditeurs doivent r
 
 ## Analyse de langue du backend {/* #backend-language-parsing */}
 
-Le paramètre `be_lang_parse` de **System** → **Configuration**, groupe **Language & charset**, sélectionne la façon dont les blocs de langue du backend sont analysés :
+Le paramètre `be_lang_parse` de **Système** → **Configuration**, groupe **Langue et jeu de caractères**, sélectionne la façon dont les blocs de langue du backend sont analysés :
 
 | Valeur | Signification |
 | --- | --- |

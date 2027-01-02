@@ -11,14 +11,14 @@ Usa la página de inicio de sesión para entrar en el backend de phpwcms. Despu�
 ![Página de inicio de sesión del backend de phpwcms](/img/manual/es/login/01-login.webp)
 
 1. Abre `http://<your-site>/login.php` en un navegador.
-2. Introduce tu **Username** y tu **Password**.
-3. Elige tu **Backend language** en la lista desplegable. Puedes cambiarlo más tarde en tu perfil. La lista **Theme** que hay al lado cambia el backend entre Automatic, Bright y Dark.
-4. Haz clic en **Login**.
+2. Introduce tu **Nombre de usuario** y tu **Contraseña**.
+3. Elige tu **Idioma** en la lista desplegable. Puedes cambiarlo más tarde en tu perfil. La lista **Tema** que hay al lado cambia el backend entre Automatic, Bright y Dark.
+4. Haz clic en **Ingresar**.
 
-Si olvidas tu contraseña, usa **Forgot password?** en la página de inicio de sesión y sigue las instrucciones del correo electrónico.
+Si olvidas tu contraseña, usa **&Iquest;Olvidó su contraseña?** en la página de inicio de sesión y sigue las instrucciones del correo electrónico.
 
 ## Idiomas del backend {/* #backend-languages */}
-phpwcms incluye 47 idiomas de backend. La lista del desplegable **Backend language** procede de las carpetas dentro de `include/inc_lang/backend/`; cada archivo de idioma incluye su propio nombre nativo, por lo que el desplegable muestra el nombre en ese idioma.
+phpwcms incluye 47 idiomas de backend. La lista del desplegable **Idioma** procede de las carpetas dentro de `include/inc_lang/backend/`; cada archivo de idioma incluye su propio nombre nativo, por lo que el desplegable muestra el nombre en ese idioma.
 
 | Código | Etiqueta del desplegable | Nombre en inglés | Código | Etiqueta del desplegable | Nombre en inglés | Código | Etiqueta del desplegable | Nombre en inglés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -44,4 +44,4 @@ La página de inicio de sesión solo muestra los idiomas de backend que tienen u
 :::
 
 ## Qué ves después de iniciar sesión {/* #what-you-see-after-login */}
-El backend se abre en tu panel. El menú principal está a la izquierda y la barra superior tiene **Preview**, **Start search**, **Profile** y **Logout**. Continúa con el [Recorrido por el backend](03-backend-tour.md).
+El backend se abre en tu panel. El menú principal está a la izquierda y la barra superior tiene **Vista previa**, **Comenzar la búsqueda**, **Perfil** y **Cerrar sesión**. Continúa con el [Recorrido por el backend](03-backend-tour.md).

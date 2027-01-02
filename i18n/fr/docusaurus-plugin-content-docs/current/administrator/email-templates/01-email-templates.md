@@ -6,22 +6,22 @@ sidebar_position: 1
 
 # Modèles d'e-mail
 
-phpwcms envoie des e-mails transactionnels tels que les réinitialisations de mot de passe, les notifications de compte et les alertes de sécurité. **Admin → Email Templates** liste chaque e-mail système par langue et permet de remplacer le sujet, le contenu HTML et la version texte brut de secours.
+phpwcms envoie des e-mails transactionnels tels que les réinitialisations de mot de passe, les notifications de compte et les alertes de sécurité. **Administration → Modèles d’e-mails** liste chaque e-mail système par langue et permet de remplacer le sujet, le contenu HTML et la version texte brut de secours.
 
 ![La liste Email Templates avec les lignes de modèle, le sujet et le statut](/img/manual/fr/email-templates/01-list.webp)
 
 ## Avant de commencer {/* #before-you-start */}
-- Vous êtes connecté avec un compte disposant de l'autorisation **Email Templates**. Voir [Utilisateurs et groupes d'utilisateurs](../users-usergroups/01-users-and-usergroups.md).
-- Le transport des e-mails fonctionne. La carte **Send Test Email** envoie avec les paramètres d'e-mail enregistrés dans **System → Configuration**, groupe **Email**.
+- Vous êtes connecté avec un compte disposant de l'autorisation **Modèles d’e-mails**. Voir [Utilisateurs et groupes d'utilisateurs](../users-usergroups/01-users-and-usergroups.md).
+- Le transport des e-mails fonctionne. La carte **Envoyer un e-mail de test** envoie avec les paramètres d'e-mail enregistrés dans **Système → Configuration**, groupe **Email**.
 
 ## Page de la liste {/* #list-page */}
-Utilisez la liste déroulante **Backend language** au-dessus de la liste pour choisir la langue dont vous modifiez les modèles. Chaque modèle apparaît avec son nom, sa clé, son sujet et un badge de statut :
+Utilisez la liste déroulante **Langue de l’interface d’administration** au-dessus de la liste pour choisir la langue dont vous modifiez les modèles. Chaque modèle apparaît avec son nom, sa clé, son sujet et un badge de statut :
 
 | Statut | Signification |
 | --- | --- |
-| **Default** | Aucune version personnalisée n'est enregistrée. Le contenu fourni est utilisé |
-| **Customized** | Une version personnalisée est enregistrée et activée |
-| **Inactive** | Une version personnalisée est enregistrée mais désactivée. Le contenu fourni est utilisé |
+| **Par défaut** | Aucune version personnalisée n'est enregistrée. Le contenu fourni est utilisé |
+| **Personnalisé** | Une version personnalisée est enregistrée et activée |
+| **Inactif** | Une version personnalisée est enregistrée mais désactivée. Le contenu fourni est utilisé |
 
 ## Modèles {/* #templates */}
 | Modèle | Envoyé lorsque |
@@ -41,13 +41,13 @@ Utilisez la liste déroulante **Backend language** au-dessus de la liste pour ch
 ![Modification du modèle Password Reset Request avec les espaces réservés et l'onglet HTML](/img/manual/fr/email-templates/02-edit.webp)
 
 1. Cliquez sur le bouton crayon d'une ligne de modèle.
-2. Modifiez le champ **Subject**.
+2. Modifiez le champ **Sujet**.
 3. Modifiez l'onglet **HTML Content**. Le balisage HTML est automatiquement enveloppé dans le modèle maître, le modèle ne contient donc que le corps du message.
 4. Facultatif : modifiez l'onglet **Plain Text Content**. Il contient la version texte brut de secours pour les clients qui n'affichent pas le HTML.
-5. Laissez **Active** activé (libellé : **Use this customized version when sending emails**) pour utiliser la version personnalisée. Désactivez-le pour conserver la personnalisation stockée mais envoyer la version fournie.
-6. Cliquez sur **Save** pour rester sur le formulaire, ou sur **Save & close** pour revenir à la liste. **Back to Overview** revient à la liste sans enregistrer.
+5. Laissez **Actif** activé (libellé : **Utiliser cette version personnalisée lors de l’envoi d’e-mails**) pour utiliser la version personnalisée. Désactivez-le pour conserver la personnalisation stockée mais envoyer la version fournie.
+6. Cliquez sur **Sauvegarder** pour rester sur le formulaire, ou sur **Enregistrer & fermer** pour revenir à la liste. **Retour à la vue d’ensemble** revient à la liste sans enregistrer.
 
-Pour repartir de la version fournie, cliquez sur **Reset to Default** dans le formulaire de modification pour supprimer la copie personnalisée de cette langue et de ce modèle. La liste affiche alors ce modèle à nouveau comme **Default**.
+Pour repartir de la version fournie, cliquez sur **Rétablir les valeurs par défaut** dans le formulaire de modification pour supprimer la copie personnalisée de cette langue et de ce modèle. La liste affiche alors ce modèle à nouveau comme **Par défaut**.
 
 :::note
 Le modèle **Master Email Layout** contient tout le document HTML. Conservez `{CONTENT}` pour le message interne, `{HEADER}` et `{FOOTER}` pour les blocs d'image de marque et `{TITLE}` pour le titre. Les modèles d'en-tête et de pied de page sont rendus dans ces deux blocs.
@@ -58,7 +58,7 @@ Un modèle personnalisé est stocké par modèle et par langue. Changer la langu
 :::
 
 ## Espaces réservés {/* #placeholders */}
-La carte **Available Placeholders** liste les variables prises en charge par ce modèle. Cliquez sur un badge pour l'insérer à la position du curseur dans l'éditeur actif. phpwcms remplace les espaces réservés lors du rendu de l'e-mail.
+La carte **Balises disponibles** liste les variables prises en charge par ce modèle. Cliquez sur un badge pour l'insérer à la position du curseur dans l'éditeur actif. phpwcms remplace les espaces réservés lors du rendu de l'e-mail.
 
 | Espace réservé | Valeur |
 | --- | --- |
@@ -93,8 +93,8 @@ Conservez un lien `{RESET_LINK}` ou `{LOGIN_PAGE}` dans les e-mails de compte qu
 
 ## Envoyer un e-mail de test {/* #send-a-test-email */}
 1. Ouvrez le formulaire de modification du modèle.
-2. Dans la carte **Send Test Email**, saisissez une **Recipient Email**. Le champ est prérempli avec l'adresse du compte connecté.
-3. Cliquez sur **Send Test Email**.
+2. Dans la carte **Envoyer un e-mail de test**, saisissez une **Recipient Email**. Le champ est prérempli avec l'adresse du compte connecté.
+3. Cliquez sur **Envoyer un e-mail de test**.
 
 phpwcms rend le modèle avec des valeurs d'exemple et l'envoie sous la forme `[TEST] <subject>` via le transport d'e-mail configuré. Pour le modèle maître et les composants d'en-tête et de pied de page, le test utilise un contenu d'exemple. Vérifiez dans Mailpit ou votre boîte de réception le design et la mise en forme avant que les éditeurs reçoivent le message réel.
 

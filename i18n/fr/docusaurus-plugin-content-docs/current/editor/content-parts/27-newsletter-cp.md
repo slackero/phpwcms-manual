@@ -6,22 +6,22 @@ sidebar_position: 27
 
 # Newsletter
 
-Utilisez la partie de contenu **Newsletter** pour ajouter un formulaire d'abonnement. Les visiteurs saisissent leur adresse e-mail et un nom facultatif, choisissent une ou plusieurs listes et confirment l'abonnement par un e-mail de vérification ; le module newsletter utilise les adresses confirmées pour l'envoi.
+Utilisez la partie de contenu **Lettres d’infos > expédiées** pour ajouter un formulaire d'abonnement. Les visiteurs saisissent leur adresse e-mail et un nom facultatif, choisissent une ou plusieurs listes et confirment l'abonnement par un e-mail de vérification ; le module newsletter utilise les adresses confirmées pour l'envoi.
 
 ![Paramètres du formulaire d'abonnement à la newsletter dans l'éditeur d'article](/img/manual/fr/newsletter-cp/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
-1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.
+1. Ouvrez **Articles** dans le menu principal et choisissez **Centre d’articles**.
 2. Développez le niveau et cliquez sur le bouton crayon de la ligne de l'article.
-3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
-4. Remplissez le formulaire et cliquez sur **Save & close**.
+3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Ajouter un nouvel élément de contenu**.
+4. Remplissez le formulaire et cliquez sur **Enregistrer & fermer**.
 
 ## Champs {/* #fields */}
 | Champ | Rôle |
 | --- | --- |
-| Subscription | Listes proposées dans le formulaire. Déplacez les listes de la colonne de droite vers la colonne de gauche. Sélectionnez **All subscriptions** pour proposer toutes les listes. |
+| Subscription | Listes proposées dans le formulaire. Déplacez les listes de la colonne de droite vers la colonne de gauche. Sélectionnez **Tous les abonnements** pour proposer toutes les listes. |
 | Label email | Libellé de la saisie d'e-mail. |
-| Table align | Alignement du formulaire : **Default**, **Left**, **Center** ou **Right**. |
+| Table align | Alignement du formulaire : **Par défaut**, **À gauche**, **Au centre** ou **À droite**. |
 | Label name | Libellé de la saisie de nom facultative. |
 | Button text | Texte du bouton de soumission. |
 | Label subscr. | Légende au-dessus des cases à cocher des listes. |
@@ -30,7 +30,7 @@ Utilisez la partie de contenu **Newsletter** pour ajouter un formulaire d'abonne
 | Success text | Message affiché après une soumission valide. `{NEWSLETTER_EMAIL}` est remplacé par l'adresse de l'abonné. |
 | URL 1 | Page à ouvrir après que l'abonné a confirmé l'adresse. |
 | URL 2 | Page à ouvrir après que l'abonné a supprimé l'adresse. |
-| ReCAPTCHA | Protection contre les robots : **Off**, **Invisible reCAPTCHA** ou **ReCAPTCHA v2**. |
+| ReCAPTCHA | Protection contre les robots : **Eteint**, **Invisible reCAPTCHA** ou **ReCAPTCHA v2**. |
 | Settings | Clé du site, clé secrète et options d'affichage pour le type de reCAPTCHA sélectionné. |
 | Regist.email | E-mail de vérification pour les nouveaux abonnés. |
 | Logoff.email | E-mail pour les abonnés existants qui mettent à jour leur adresse. |

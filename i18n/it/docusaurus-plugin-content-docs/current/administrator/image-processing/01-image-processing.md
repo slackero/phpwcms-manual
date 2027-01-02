@@ -6,13 +6,13 @@ sidebar_position: 1
 
 # Elaborazione immagini
 
-phpwcms genera immagini ridimensionate e ritagliate su richiesta dagli originali caricati. Il motore grafico e la qualità di output sono impostazioni di configurazione. Modificali in **System → Configuration** nel gruppo **Images & media**.
+phpwcms genera immagini ridimensionate e ritagliate su richiesta dagli originali caricati. Il motore grafico e la qualità di output sono impostazioni di configurazione. Modificali in **Sistema → Configurazione** nel gruppo **Immagini e media**.
 
 ![Il gruppo di impostazioni Images & media nella pagina Configuration](/img/manual/it/image-processing/01-images-media.webp)
 
 ## Impostazioni principali {/* #core-settings */}
 
-Apri **System → Configuration** ed espandi **Images & media**:
+Apri **Sistema → Configurazione** ed espandi **Immagini e media**:
 
 | Impostazione | Predefinito | Effetto |
 | --- | --- | --- |
@@ -26,7 +26,7 @@ Apri **System → Configuration** ed espandi **Images & media**:
 | `imgext_disabled` | vuoto | Tipi di immagine esclusi dalla gestione, separati da virgole, ad esempio `pdf,ps`. |
 | `multimedia_ext` | elenco | Estensioni di file separate da virgole che il file browser tratta come voci multimediali. |
 
-Modifica i valori e fai clic su **Save values**.
+Modifica i valori e fai clic su **Salva valori**.
 
 ## Motori grafici {/* #graphics-engines */}
 
@@ -52,16 +52,16 @@ Aggiungi un'estensione a `imgext_disabled` quando quei tipi di origine non devon
 
 ## Applicare nuove impostazioni delle immagini {/* #apply-new-image-settings */}
 
-1. Apri **System → Configuration** e modifica i valori in **Images & media**.
-2. Fai clic su **Save values**.
-3. Apri **System → Flush image cache**.
+1. Apri **Sistema → Configurazione** e modifica i valori in **Immagini e media**.
+2. Fai clic su **Salva valori**.
+3. Apri **Sistema → Svuota cache immagini**.
 4. Conferma la finestra di dialogo.
 
 Lo svuotamento elimina solo i file ridimensionati e ritagliati generati. Gli originali caricati restano nell'archivio file. Le nuove dimensioni vengono generate alla richiesta successiva.
 
 ## Alias di immagini {/* #image-aliases */}
 
-**Admin → Pictures Alias** elenca i file immagine senza alias. Usalo per generare alias in batch dai nomi dei file, facoltativamente con un prefisso. Gli alias restano modificabili per file nel file center.
+**Amministrazione → Alias immagini** elenca i file immagine senza alias. Usalo per generare alias in batch dai nomi dei file, facoltativamente con un prefisso. Gli alias restano modificabili per file nel file center.
 
 :::note
 - Il limite di memoria PHP influisce sul ridimensionamento con GD2. Aumentalo quando le immagini di grandi dimensioni non riescono a essere elaborate.

@@ -12,9 +12,9 @@ phpwcms formatta il testo con regole di testo semplice, MarkDown o Textile. Il t
 
 ## Content part Plain text {/* #plain-text-content-part */}
 
-1. Aggiungi un content part **Plain text** a un articolo.
+1. Aggiungi un content part **Testo semplice** a un articolo.
 2. Seleziona un template di content part oppure lascialo vuoto per usare il valore predefinito del set.
-3. Seleziona una delle opzioni di formato: **Plain text**, **MarkDown** o **Textile**.
+3. Seleziona una delle opzioni di formato: **Testo semplice**, **MarkDown** o **Textile**.
 4. Inserisci il testo nell'editor.
 5. Salva il content part.
 
@@ -22,15 +22,15 @@ La modalità di sintassi dell'editor segue il formato selezionato: testo semplic
 
 | Formato | Risultato |
 | --- | --- |
-| **Plain text** | Applica l'escaping HTML, converte le interruzioni di riga singole in `<br />`, crea paragrafi dalle righe vuote e renderizza il BBCode di base |
+| **Testo semplice** | Applica l'escaping HTML, converte le interruzioni di riga singole in `<br />`, crea paragrafi dalle righe vuote e renderizza il BBCode di base |
 | **MarkDown** | Converte il markup Markdown in HTML |
 | **Textile** | Converte il markup Textile in HTML |
 
-Anche il content part **List** annidato (CP 100) formatta le proprie voci come testo semplice. Il content part **List** piatto gestito da template (CP 4, anch'esso etichettato List) applica il template selezionato e applica l'escaping HTML solo alle voci; non renderizza il BBCode.
+Anche il content part **Elenco puntato** annidato (CP 100) formatta le proprie voci come testo semplice. Il content part **Elenco puntato** piatto gestito da template (CP 4, anch'esso etichettato List) applica il template selezionato e applica l'escaping HTML solo alle voci; non renderizza il BBCode.
 
 ## BBCode di base nel testo semplice {/* #basic-bbcode-in-plain-text */}
 
-Il testo semplice e le voci annidate di **List** (CP 100) renderizzano questi tag BBCode:
+Il testo semplice e le voci annidate di **Elenco puntato** (CP 100) renderizzano questi tag BBCode:
 
 | Tag | Risultato |
 | --- | --- |
@@ -56,7 +56,7 @@ I tag BBCode funzionano senza MarkDown o Textile. In modalità MarkDown o Textil
 
 ## Elenchi annidati {/* #nested-lists */}
 
-Il content part **List** costruisce un elenco annidato da testo semplice. Seleziona il tipo di elenco `<ul>`, `<ol>` o `<dl>`, poi inserisci una voce per riga. Le tilde iniziali impostano la profondità di annidamento.
+Il content part **Elenco puntato** costruisce un elenco annidato da testo semplice. Seleziona il tipo di elenco `<ul>`, `<ol>` o `<dl>`, poi inserisci una voce per riga. Le tilde iniziali impostano la profondità di annidamento.
 
 ```text
 ~ First level entry
@@ -114,7 +114,7 @@ Usa un campo textarea con una modalità di rendering quando gli editori devono s
 
 ## Analisi della lingua del backend {/* #backend-language-parsing */}
 
-L'impostazione `be_lang_parse` in **System** → **Configuration**, gruppo **Language & charset**, seleziona come vengono analizzati i blocchi di lingua del backend:
+L'impostazione `be_lang_parse` in **Sistema** → **Configurazione**, gruppo **Lingua e codifica**, seleziona come vengono analizzati i blocchi di lingua del backend:
 
 | Valore | Significato |
 | --- | --- |
@@ -122,7 +122,7 @@ L'impostazione `be_lang_parse` in **System** → **Configuration**, gruppo **Lan
 | `BBCode` | Analisi dei blocchi di lingua del backend con markup di lingua in stile BBCode |
 | `BraceCode` | Analisi dei blocchi di lingua del backend con markup di lingua in stile graffe |
 
-Nel codice attuale di phpwcms 2.x l'impostazione viene memorizzata e mostrata in **Configuration**, ma nessun renderer di testo del backend la legge; il valore predefinito `false` mantiene disattivata l'analisi dei blocchi di lingua del backend. Lasciala a `false` a meno che tu non esegua codice che legge l'impostazione.
+Nel codice attuale di phpwcms 2.x l'impostazione viene memorizzata e mostrata in **Configurazione**, ma nessun renderer di testo del backend la legge; il valore predefinito `false` mantiene disattivata l'analisi dei blocchi di lingua del backend. Lasciala a `false` a meno che tu non esegua codice che legge l'impostazione.
 
 ## Vedi anche {/* #see-also */}
 

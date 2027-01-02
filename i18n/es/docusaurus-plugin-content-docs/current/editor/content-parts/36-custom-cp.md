@@ -12,17 +12,17 @@ Usa la parte de contenido **Custom CP** para mostrar registros de datos basados 
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 
-1. Abre **Articles** en el menú principal y elige **Article center**.
+1. Abre **Artículos** en el menú principal y elige **Centro de artículos**.
 2. Despliega el nivel y haz clic en el botón de lápiz de la fila del artículo.
-3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
-4. Rellena el formulario y haz clic en **Save & close**.
+3. Elige el tipo de contenido en la lista desplegable y haz clic en **Añadir nueva parte de contenido**.
+4. Rellena el formulario y haz clic en **Guardar & cerrar**.
 
 ## Campos {/* #fields */}
 
 | Campo | Finalidad |
 | --- | --- |
 | Template | Layout para esta parte de contenido personalizada. Las plantillas de la misma definición aparecen primero. |
-| Item | Un registro de datos. En modo **Single Item**, el formulario muestra un registro. En modo **Repeater (List)**, haz clic en **Add** para crear más registros, arrastra el asa para reordenarlos y usa el botón de papelera para eliminar un registro. |
+| Item | Un registro de datos. En modo **Elemento único**, el formulario muestra un registro. En modo **Repetidor (Lista)**, haz clic en **Agregar nuevo contenido** para crear más registros, arrastra el asa para reordenarlos y usa el botón de papelera para eliminar un registro. |
 | Definition fields | Los campos definidos por el administrador. Cada etiqueta, tipo de campo e instrucción procede de la definición. |
 
 ### Tipos de campo {/* #field-types */}
@@ -46,11 +46,11 @@ Usa la parte de contenido **Custom CP** para mostrar registros de datos basados 
 ## Notas {/* #notes */}
 
 :::note
-Las definiciones se crean y editan en **Design → Custom Content Parts**. Los administradores construyen allí los campos y modos y diseñan la plantilla de salida. Consulta [Crea y diseña partes de contenido personalizadas](../../administrator/custom-content-parts/01-build-and-design.md).
+Las definiciones se crean y editan en **Diseño → Custom Content Parts**. Los administradores construyen allí los campos y modos y diseñan la plantilla de salida. Consulta [Crea y diseña partes de contenido personalizadas](../../administrator/custom-content-parts/01-build-and-design.md).
 :::
 
 :::note
-**Single Item** muestra un registro con todos los campos. **Repeater (List)** muestra uno o más registros en una lista ordenable.
+**Elemento único** muestra un registro con todos los campos. **Repetidor (Lista)** muestra uno o más registros en una lista ordenable.
 :::
 
 :::note
@@ -66,7 +66,7 @@ Los valores pueden usar etiquetas de idioma `@@...@@`. phpwcms sustituye cada et
 :::
 
 :::note
-Selecciona **Template** para usar un layout preparado para esta definición. El layout predeterminado se aplica cuando no se selecciona ninguna plantilla.
+Selecciona **Plantilla** para usar un layout preparado para esta definición. El layout predeterminado se aplica cuando no se selecciona ninguna plantilla.
 :::
 
 :::warning

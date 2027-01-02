@@ -214,7 +214,7 @@ Creado por el asistente de configuración junto a la raíz del documento. No es 
 | `upload/` | Archivos colocados por FTP | No es el almacenamiento del centro de archivos |
 
 :::tip
-Al borrar imágenes generadas, vacía `content/images/` pero deja `index.html` en su sitio. Nunca elimines `filearchive/`; contiene los archivos originales. La acción del backend **System → Flush image cache** hace lo mismo de forma limpia.
+Al borrar imágenes generadas, vacía `content/images/` pero deja `index.html` en su sitio. Nunca elimines `filearchive/`; contiene los archivos originales. La acción del backend **Sistema → Vaciar caché de imágenes** hace lo mismo de forma limpia.
 :::
 
 ## Lo que has aprendido {/* #what-you-learned */}

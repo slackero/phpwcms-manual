@@ -12,20 +12,20 @@ El módulo Registro SEO enumera los visitantes que llegaron desde resultados de 
 
 ## Ver el registro {/* #view-the-log */}
 
-1. Abre **Modules** en el menú principal y elige **SEO Log**.
+1. Abre **Módulos** en el menú principal y elige **Registro SEO**.
 2. Lee la tabla. Las filas se ordenan por número de visitas, de mayor a menor.
 3. Haz clic en un dominio para abrir la URL completa del referente en una ventana nueva.
-4. Introduce uno o más términos de búsqueda en el campo **Search...** para filtrar la lista.
+4. Introduce uno o más términos de búsqueda en el campo **Buscar** para filtrar la lista.
 5. Haz clic en el botón de filtro para aplicar el filtro.
 6. Usa el campo de página y los botones de flecha para moverte entre páginas.
 7. Selecciona un valor en la lista de filas por página para cambiar el número de entradas por página.
 
 ## Filtrar y paginar {/* #filter-and-paginate */}
 
-1. Introduce una palabra o frase, por ejemplo un término de búsqueda o un nombre de dominio, en el campo **Search...**.
-2. Haz clic en el botón **Filter**. La lista muestra las filas en las que el dominio o la consulta contiene cualquiera de los términos introducidos.
+1. Introduce una palabra o frase, por ejemplo un término de búsqueda o un nombre de dominio, en el campo **Buscar**.
+2. Haz clic en el botón **Filtro**. La lista muestra las filas en las que el dominio o la consulta contiene cualquiera de los términos introducidos.
 3. Introduce varios términos separados por espacios para buscar filas que coincidan con cualquiera de ellos.
-4. Vacía el campo y haz clic de nuevo en **Filter** para mostrar todas las filas.
+4. Vacía el campo y haz clic de nuevo en **Filtro** para mostrar todas las filas.
 5. Cambia el valor de la lista de filas por página para ajustar el tamaño de página.
 6. Introduce un número de página en el campo de página o haz clic en los botones de flecha para cambiar de página.
 
@@ -46,8 +46,8 @@ El módulo Registro SEO enumera los visitantes que llegaron desde resultados de 
 - El filtro permanece activo hasta que lo vacías o cierras la sesión.
 - El registro no tiene limpieza automática. Las entradas permanecen hasta que se eliminan de la base de datos.
 - El módulo no tiene botón de eliminación para las entradas del registro.
-- Las visitas repetidas del mismo dominio y consulta se agrupan en una fila. La columna **Count** muestra el número total de esas visitas.
-- La pestaña **SEO Log** del módulo Statistics muestra los mismos datos con fechas y posiciones.
+- Las visitas repetidas del mismo dominio y consulta se agrupan en una fila. La columna **Cantidad** muestra el número total de esas visitas.
+- La pestaña **Registro SEO** del módulo Statistics muestra los mismos datos con fechas y posiciones.
 - El acceso al módulo sigue los ajustes del grupo de módulos del editor de grupos de usuarios.
 :::
 

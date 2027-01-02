@@ -6,14 +6,14 @@ sidebar_position: 11
 
 # Immagini speciali
 
-Usa il content part **Images special** per mostrare una galleria in cui ogni immagine è una voce con impostazioni proprie. Ogni voce può avere un'anteprima separata e un'immagine zoom, una didascalia, un testo informativo, un URL e campi personalizzati, così puoi mostrare un file come piccola anteprima e un altro file come vista ingrandita.
+Usa il content part **Immagini speciali** per mostrare una galleria in cui ogni immagine è una voce con impostazioni proprie. Ogni voce può avere un'anteprima separata e un'immagine zoom, una didascalia, un testo informativo, un URL e campi personalizzati, così puoi mostrare un file come piccola anteprima e un altro file come vista ingrandita.
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 
-1. Apri **Articles** nel menu principale e scegli **Article center**.
+1. Apri **Articoli** nel menu principale e scegli **Amministrazione articoli**.
 2. Espandi il livello e fai clic sul pulsante matita nella riga dell'articolo.
-3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
-4. Compila il modulo e fai clic su **Save & close**.
+3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Aggiungi nuova parte di contenuto**.
+4. Compila il modulo e fai clic su **Salva & chiudi**.
 
 ![Modulo del content part Images special con opzioni globali e voci delle immagini](/img/manual/it/images-special/01-editor.webp)
 
@@ -21,7 +21,7 @@ Usa il content part **Images special** per mostrare una galleria in cui ogni imm
 
 | Campo | Scopo |
 | --- | --- |
-| Template | Seleziona il template della galleria. L'opzione **default** usa il template del set di template attivo. |
+| Template | Seleziona il template della galleria. L'opzione **Standard** usa il template del set di template attivo. |
 | Image alignment | Centra le immagini orizzontalmente, verticalmente o entrambi. L'opzione è disponibile solo quando la dimensione dell'anteprima è impostata. |
 | Column | Imposta quante immagini compaiono per riga. |
 | Image space | Imposta il valore di spaziatura che il template usa tra le immagini. |
@@ -32,7 +32,7 @@ Usa il content part **Images special** per mostrare una galleria in cui ogni imm
 | Zoom Height | Imposta l'altezza della vista ingrandita in pixel. |
 | Zoom Crop image | Ritaglia la vista ingrandita alla dimensione indicata invece di scalarla proporzionalmente. |
 | Click enlarge | Collega ogni anteprima alla sua vista ingrandita. |
-| Gallery image | Raggruppa le immagini per la lightbox. Questa opzione attiva anche **Click enlarge**. |
+| Gallery image | Raggruppa le immagini per la lightbox. Questa opzione attiva anche **Clicca per fare allargare**. |
 | Hide caption for thumbnails | Non mostra le didascalie per le anteprime. |
 | Effect 1 | Abilita il primo blocco di effetto facoltativo del template. |
 | Effect 2 | Abilita il secondo blocco di effetto facoltativo del template. |
@@ -57,11 +57,11 @@ I tre interruttori di effetto funzionano solo quando il template selezionato con
 :::
 
 :::tip
-Per rendere l'immagine cliccabile, imposta la destinazione del link nella riga **Caption**. Il campo **URL** è disponibile per il template come link e non racchiude l'immagine stessa.
+Per rendere l'immagine cliccabile, imposta la destinazione del link nella riga **Titolo**. Il campo **URL** è disponibile per il template come link e non racchiude l'immagine stessa.
 :::
 
 :::warning
-Una voce con **Active** disattivato resta nel backend ma non viene mostrata sul sito web.
+Una voce con **Attivo** disattivato resta nel backend ma non viene mostrata sul sito web.
 :::
 
 :::warning

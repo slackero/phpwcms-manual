@@ -6,16 +6,16 @@ sidebar_position: 4
 
 # Codice
 
-Usa il content part **Code** per mostrare codice sorgente come codice sorgente: phpwcms applica l'escaping al testo e lo mostra all'interno di un blocco di codice. Il frammento non viene mai eseguito e i marcatori come i tag di sostituzione vengono mostrati letteralmente.
+Usa il content part **Codice** per mostrare codice sorgente come codice sorgente: phpwcms applica l'escaping al testo e lo mostra all'interno di un blocco di codice. Il frammento non viene mai eseguito e i marcatori come i tag di sostituzione vengono mostrati letteralmente.
 
 ![Modulo del content part Code con l'editor sorgente del codice](/img/manual/it/code/01-editor.webp)
 
 ## Aggiungere questo content part {/* #add-this-content-part */}
 
-1. Apri **Articles** nel menu principale e scegli **Article center**.
+1. Apri **Articoli** nel menu principale e scegli **Amministrazione articoli**.
 2. Espandi il livello e fai clic sul pulsante matita nella riga dell'articolo.
-3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Add new content part**.
-4. Compila il modulo e fai clic su **Save & close**.
+3. Scegli il tipo di contenuto nell'elenco a discesa e fai clic su **Aggiungi nuova parte di contenuto**.
+4. Compila il modulo e fai clic su **Salva & chiudi**.
 
 ## Campi {/* #fields */}
 
@@ -26,7 +26,7 @@ Usa il content part **Code** per mostrare codice sorgente come codice sorgente: 
 
 ## Esempio {/* #example */}
 
-Inserisci il frammento direttamente nel campo **Code**:
+Inserisci il frammento direttamente nel campo **Codice**:
 
 ```php
 <?php

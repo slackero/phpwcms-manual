@@ -6,16 +6,16 @@ sidebar_position: 4
 
 # Preferencias de la tienda
 
-La pestaña **Preferences** contiene todos los ajustes compartidos del módulo Shop/Products: moneda, tipos de IVA, direcciones de correo, tramos de envío, recargos, descuentos, métodos de pago, condiciones y acceso API. Abre **Modules** > **Shop/Products** y elige la pestaña **Preferences**.
+La pestaña **Preferencias** contiene todos los ajustes compartidos del módulo Shop/Products: moneda, tipos de IVA, direcciones de correo, tramos de envío, recargos, descuentos, métodos de pago, condiciones y acceso API. Abre **Módulos** > **Tienda/Productos** y elige la pestaña **Preferencias**.
 
 ![Pestaña Preferences con ajustes de moneda, IVA, envío, descuentos, métodos de pago y condiciones](/img/manual/es/shop-options/01-preferences.webp)
 
 ## Editar preferencias {/* #edit-preferences */}
 
-1. Abre **Modules** > **Shop/Products** y elige **Preferences**.
+1. Abre **Módulos** > **Tienda/Productos** y elige **Preferencias**.
 2. Cambia los ajustes que necesites.
-3. Haz clic en **Save & close**. El botón se activa tras el primer cambio.
-4. Haz clic en **Reset button** para descartar los cambios no guardados.
+3. Haz clic en **Guardar & cerrar**. El botón se activa tras el primer cambio.
+4. Haz clic en **Botón de restablecer** para descartar los cambios no guardados.
 
 ## Campos {/* #fields */}
 
@@ -30,14 +30,14 @@ La pestaña **Preferences** contiene todos los ajustes compartidos del módulo S
 | Shop target | ID de página o URL de la página de inicio de la tienda para enlaces de categorías y productos. |
 | Cart target | ID de página o URL de la página del carrito. |
 | Shipping | Modo de envío y tramos de tarifa. Consulta **Shipping modes** abajo. |
-| Self pickup | Permite la recogida propia en la caja. Activa **free shipping** para quitar los costes de envío en pedidos de recogida. |
+| Self pickup | Permite la recogida propia en la caja. Activa **Envío gratuito** para quitar los costes de envío en pedidos de recogida. |
 | Starting address | Dirección base para el envío por distancia. |
 | Low order | Añade un recargo a los pedidos por debajo del importe neto dado. Define umbral, recargo e IVA. |
-| Inventory | **do NOT reduce inventory on order** detiene la resta de existencias tras un pedido. |
-| Discount | Hasta tres tramos, cada uno con porcentaje, importe neto mínimo y **free shipping**. Se aplica el tramo coincidente más alto. |
+| Inventory | **NO reducir inventario al pedir** detiene la resta de existencias tras un pedido. |
+| Discount | Hasta tres tramos, cada uno con porcentaje, importe neto mínimo y **Envío gratuito**. Se aplica el tramo coincidente más alto. |
 | Payment method | Habilita métodos de pago en la caja. Consulta **Payment methods** abajo. |
-| Terms & conditions | Texto de condiciones para la caja. Elige **TEXT** o **HTML** como formato. |
-| API | **enable access** activa la API JSON de pedidos. La **API key** protege las solicitudes. |
+| Terms & conditions | Texto de condiciones para la caja. Elige **Texto** o **HTML** como formato. |
+| API | **Permitir acceso** activa la API JSON de pedidos. La **Clave API (API key)** protege las solicitudes. |
 
 ## Modos de envío {/* #shipping-modes */}
 
@@ -45,18 +45,18 @@ Elige un botón de opción. Cada modo tiene cinco filas de tramo:
 
 - **Weight, max.** define tarifas por peso del carrito en kilogramos.
 - **Price, Net** define tarifas por subtotal del pedido.
-- **Distance (km)** define tarifas por distancia desde la **Starting address** hasta la dirección de entrega. Introduce un título por tramo. Este modo necesita conexión a internet para buscar direcciones.
+- **Distancia (km)** define tarifas por distancia desde la **Dirección de origen** hasta la dirección de entrega. Introduce un título por tramo. Este modo necesita conexión a internet para buscar direcciones.
 
 ## Métodos de pago {/* #payment-methods */}
 
 Habilita los métodos ofrecidos en la caja:
 
-- **Advance payment**
-- **Cash on delivery**
-- **On account**
-- **Cash**
+- **Pago por adelantado**
+- **Pago contra reembolso**
+- **Factura**
+- **Efectivo**
 
-El formulario también enumera **PayPal** y **Credit card** con **PayPal email** y las marcas de tarjeta compatibles. El módulo almacena estas elecciones y registra la selección en el pedido, pero no tiene pasarela de pago. No se cobra ningún pago con tarjeta ni PayPal.
+El formulario también enumera **PayPal** y **Tarjeta de crédito** con **Correo PayPal** y las marcas de tarjeta compatibles. El módulo almacena estas elecciones y registra la selección en el pedido, pero no tiene pasarela de pago. No se cobra ningún pago con tarjeta ni PayPal.
 
 ## Opciones de producto {/* #product-options */}
 
@@ -82,22 +82,22 @@ Gift wrap|=2.50|GIFT
 
 ## Ajustes de la parte de contenido de tienda {/* #shop-content-part-settings */}
 
-En la parte de contenido **Plug-in**, elige el módulo de tienda y rellena:
+En la parte de contenido **Complemento (plug-in)**, elige el módulo de tienda y rellena:
 
 | Ajuste | Finalidad |
 | --- | --- |
 | Shop template | Archivo de plantilla para la salida de la tienda. Déjalo vacío para la plantilla predeterminada. |
-| Shop action | **Category list**, **Single category**, **Product list**, **Cart / order** o **Small cart**. |
+| Shop action | **Lista de categorías**, **Categoría única**, **Lista de productos**, **Carrito / pedido** o **Carrito pequeño**. |
 | Action settings | Opciones para la acción seleccionada. |
-| Configuration | **Custom INI overrides** para la plantilla elegida. |
+| Configuration | **Anulaciones INI personalizadas** para la plantilla elegida. |
 
-El panel **Action settings** cambia según la acción seleccionada:
+El panel **Ajustes de acción** cambia según la acción seleccionada:
 
-- Acciones de categoría: **All products label**, posición, **Show product count**, **List products under category** y **Sort products by**.
-- **Single category** añade **Category ID** para la raíz del menú.
-- **Product list** añade **Thumbnail size**, **Crop thumbnail** y **Thumbnail lightbox**.
-- **Cart / order** añade **Order number format**, por ejemplo `EN%05s` o `RANDOM`.
-- **Small cart** añade **Custom Cart URL**.
+- Acciones de categoría: **Etiqueta «Todos los productos»**, posición, **Mostrar número de productos**, **Listar productos bajo la categoría** y **Ordenar productos por**.
+- **Categoría única** añade **ID de categoría** para la raíz del menú.
+- **Lista de productos** añade **Tamaño de miniatura**, **Recortar miniatura** y **Lightbox de miniatura**.
+- **Carrito / pedido** añade **Formato de número de pedido**, por ejemplo `EN%05s` o `RANDOM`.
+- **Carrito pequeño** añade **URL personalizada del carrito**.
 
 ## Pasos siguientes {/* #next-steps */}
 

@@ -6,15 +6,15 @@ sidebar_position: 31
 
 # Sondage
 
-Utilisez la partie de contenu **Poll** pour ajouter un vote à choix unique. Les visiteurs sélectionnent un choix et le soumettent, puis voient les résultats sous forme de barres de pourcentage ; chaque visiteur peut voter une fois par adresse IP.
+Utilisez la partie de contenu **Enquête** pour ajouter un vote à choix unique. Les visiteurs sélectionnent un choix et le soumettent, puis voient les résultats sous forme de barres de pourcentage ; chaque visiteur peut voter une fois par adresse IP.
 
 ![Paramètres du sondage dans l'éditeur d'article](/img/manual/fr/poll/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
-1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.
+1. Ouvrez **Articles** dans le menu principal et choisissez **Centre d’articles**.
 2. Développez le niveau et cliquez sur le bouton crayon de la ligne de l'article.
-3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
-4. Remplissez le formulaire et cliquez sur **Save & close**.
+3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Ajouter un nouvel élément de contenu**.
+4. Remplissez le formulaire et cliquez sur **Enregistrer & fermer**.
 
 ## Champs {/* #fields */}
 | Champ | Rôle |
@@ -23,7 +23,7 @@ Utilisez la partie de contenu **Poll** pour ajouter un vote à choix unique. Les
 | Button text | Texte du bouton de vote. |
 | Choices | Choix de réponse, un par ligne. Chaque ligne correspond à l'image située à la même position. |
 | Image | Image facultative pour chaque choix. Sélectionnez les images dans le centre de fichiers et utilisez les boutons fléchés pour définir l'ordre. |
-| Size | **Max. width** et **Max. height** limitent les images de choix en pixels. **Click enlarge** définit l'option d'agrandissement pour les images sélectionnées. |
+| Size | **Largeur max.** et **Hauteur max.** limitent les images de choix en pixels. **Clicker pour agrandir** définit l'option d'agrandissement pour les images sélectionnées. |
 
 ### Exemple de choix {/* #example-choices */}
 ```text
@@ -50,7 +50,7 @@ Le résultat affiche chaque choix, son image, un pourcentage et une barre.
 :::
 
 :::note
-**Max. width** limite les images de choix. Laissez **Max. height** à 0 pour conserver les proportions de l'image.
+**Largeur max.** limite les images de choix. Laissez **Hauteur max.** à 0 pour conserver les proportions de l'image.
 :::
 
 :::note
@@ -58,7 +58,7 @@ Le formulaire de vote et le résultat utilisent les mêmes limites de taille d'i
 :::
 
 :::note
-**Click enlarge** est stocké avec les images mais ne modifie pas les images du sondage dans cette version.
+**Clicker pour agrandir** est stocké avec les images mais ne modifie pas les images du sondage dans cette version.
 :::
 
 :::note

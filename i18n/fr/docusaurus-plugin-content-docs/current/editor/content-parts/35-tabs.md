@@ -6,15 +6,15 @@ sidebar_position: 35
 
 # Onglets
 
-Utilisez la partie de contenu **Tabs** pour afficher plusieurs sections titrées qui changent sans recharger la page, pour des détails de produit, des instructions ou des questions. Vous pouvez aussi regrouper des parties de contenu distinctes dans un bloc d'onglets ou d'accordéon.
+Utilisez la partie de contenu **Onglets** pour afficher plusieurs sections titrées qui changent sans recharger la page, pour des détails de produit, des instructions ou des questions. Vous pouvez aussi regrouper des parties de contenu distinctes dans un bloc d'onglets ou d'accordéon.
 
 ![Paramètres de la partie de contenu Tabs dans l'éditeur d'article](/img/manual/fr/tabs/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
-1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.
+1. Ouvrez **Articles** dans le menu principal et choisissez **Centre d’articles**.
 2. Développez le niveau et cliquez sur le bouton crayon de la ligne de l'article.
-3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
-4. Remplissez le formulaire et cliquez sur **Save & close**.
+3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Ajouter un nouvel élément de contenu**.
+4. Remplissez le formulaire et cliquez sur **Enregistrer & fermer**.
 
 ## Champs {/* #fields */}
 | Champ | Rôle |
@@ -25,7 +25,7 @@ Utilisez la partie de contenu **Tabs** pour afficher plusieurs sections titrées
 | Tab | Titre affiché sur l'onglet ou l'en-tête d'accordéon. |
 | Headline | Titre facultatif au-dessus du corps de l'onglet. |
 | Link | Lien read-more facultatif pour l'onglet. |
-| Text (multi-line) | Corps de l'onglet. Le libellé est **WYSIWYG HTML** lorsque **Disable WYSIWYG editor** est coché, et **Text (multi-line)** lorsque l'éditeur est activé. |
+| Text (multi-line) | Corps de l'onglet. Le libellé est **WYSIWYG html** lorsque **Désactiver l'éditeur WYSIWYG** est coché, et **Texte (multi-lignes)** lorsque l'éditeur est activé. |
 | Eye button | Affiche ou masque l'onglet dans le frontend. Un onglet masqué conserve son contenu. |
 | Custom fields | Des champs supplémentaires définis par le modèle sélectionné apparaissent pour chaque onglet. |
 
@@ -39,11 +39,11 @@ Le bouton œil actif affiche l'onglet. Un œil barré masque l'onglet sans suppr
 :::
 
 :::note
-Ajoutez un **Headline** lorsque le corps de l'onglet a besoin de son propre titre. Ce titre est distinct du titre de l'onglet.
+Ajoutez un **En-tête** lorsque le corps de l'onglet a besoin de son propre titre. Ce titre est distinct du titre de l'onglet.
 :::
 
 :::note
-Un **Link** ajoute un lien read-more à l'onglet. Il ne remplace pas le corps de l'onglet.
+Un **Liens** ajoute un lien read-more à l'onglet. Il ne remplace pas le corps de l'onglet.
 :::
 
 :::note
@@ -55,15 +55,15 @@ Les titres d'onglets et les textes personnalisés acceptent les balises de langu
 :::
 
 ## Regrouper des parties de contenu avec Subsection {/* #group-content-parts-with-subsection */}
-Utilisez le paramètre **Subsection** des paramètres communs de partie de contenu pour combiner plusieurs parties de contenu en un bloc d'onglets ou d'accordéon.
+Utilisez le paramètre **Sous-section** des paramètres communs de partie de contenu pour combiner plusieurs parties de contenu en un bloc d'onglets ou d'accordéon.
 
-1. Définissez **Display** de chaque partie de contenu sur la même zone, généralement **Main column**.
-2. Définissez **Subsection** sur **Tabs** ou **Group (accordion)**.
-3. Saisissez le même **Number** pour toutes les parties de contenu qui vont ensemble.
-4. Saisissez un **Subsection title** lorsque le bloc a besoin d'un titre.
+1. Définissez **Montrer** de chaque partie de contenu sur la même zone, généralement **Colonne principale**.
+2. Définissez **Sous-section** sur **Onglets** ou **Accordéon**.
+3. Saisissez le même **Numéro** pour toutes les parties de contenu qui vont ensemble.
+4. Saisissez un **Titre de la sous-section** lorsque le bloc a besoin d'un titre.
 5. Enregistrez les parties de contenu. Elles apparaissent ensemble dans un seul bloc dans l'ordre de l'article.
 
-Les parties de contenu avec des valeurs **Number** différentes forment des blocs d'onglets ou d'accordéon séparés.
+Les parties de contenu avec des valeurs **Numéro** différentes forment des blocs d'onglets ou d'accordéon séparés.
 
 ## Voir aussi {/* #see-also */}
 - [FAQ](33-faq.md)

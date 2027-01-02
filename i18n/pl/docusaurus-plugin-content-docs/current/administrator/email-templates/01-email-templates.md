@@ -6,22 +6,22 @@ sidebar_position: 1
 
 # Szablony e-mail
 
-phpwcms wysyła e-maile transakcyjne, takie jak reset hasła, powiadomienia o kontach i alerty bezpieczeństwa. **Admin → Email Templates** wyświetla każdy systemowy e-mail dla każdego języka i pozwala nadpisać temat, treść HTML oraz wersję tekstową zastępczą.
+phpwcms wysyła e-maile transakcyjne, takie jak reset hasła, powiadomienia o kontach i alerty bezpieczeństwa. **Administracja → Szablony e-mail** wyświetla każdy systemowy e-mail dla każdego języka i pozwala nadpisać temat, treść HTML oraz wersję tekstową zastępczą.
 
 ![Lista Email Templates z wierszami szablonów, tematem i statusem](/img/manual/pl/email-templates/01-list.webp)
 
 ## Zanim zaczniesz {/* #before-you-start */}
-- Jesteś zalogowany na konto z uprawnieniem **Email Templates**. Zobacz [Użytkownicy i grupy użytkowników](../users-usergroups/01-users-and-usergroups.md).
-- Transport poczty działa. Karta **Send Test Email** wysyła za pomocą zapisanych ustawień poczty z **System → Configuration**, grupa **Email**.
+- Jesteś zalogowany na konto z uprawnieniem **Szablony e-mail**. Zobacz [Użytkownicy i grupy użytkowników](../users-usergroups/01-users-and-usergroups.md).
+- Transport poczty działa. Karta **Wyślij testowy e-mail** wysyła za pomocą zapisanych ustawień poczty z **System → Konfiguracja**, grupa **E-mail**.
 
 ## Strona listy {/* #list-page */}
-Użyj listy rozwijanej **Backend language** nad listą, aby wybrać język, którego szablony edytujesz. Każdy szablon pojawia się z nazwą, kluczem, tematem i plakietką statusu:
+Użyj listy rozwijanej **Wybierz język** nad listą, aby wybrać język, którego szablony edytujesz. Każdy szablon pojawia się z nazwą, kluczem, tematem i plakietką statusu:
 
 | Status | Znaczenie |
 | --- | --- |
-| **Default** | Nie jest zapisana żadna dostosowana wersja. Używana jest dostarczona treść |
-| **Customized** | Zapisana jest dostosowana wersja i jest włączona |
-| **Inactive** | Zapisana jest dostosowana wersja, ale jest wyłączona. Używana jest dostarczona treść |
+| **Domyślny** | Nie jest zapisana żadna dostosowana wersja. Używana jest dostarczona treść |
+| **Dostosowany** | Zapisana jest dostosowana wersja i jest włączona |
+| **Nieaktywne** | Zapisana jest dostosowana wersja, ale jest wyłączona. Używana jest dostarczona treść |
 
 ## Szablony {/* #templates */}
 | Szablon | Wysyłany, gdy |
@@ -41,13 +41,13 @@ Użyj listy rozwijanej **Backend language** nad listą, aby wybrać język, któ
 ![Edycja szablonu Password Reset Request z symbolami zastępczymi i zakładką HTML](/img/manual/pl/email-templates/02-edit.webp)
 
 1. Kliknij przycisk ołówka w wierszu szablonu.
-2. Zmień **Subject**.
+2. Zmień **Temat**.
 3. Edytuj zakładkę **HTML Content**. Znaczniki HTML są automatycznie opakowywane w główny layout, więc szablon zawiera tylko treść wiadomości.
 4. Opcjonalnie: edytuj zakładkę **Plain Text Content**. Zawiera ona tekstową wersję zastępczą dla klientów poczty, którzy nie wyświetlają HTML.
-5. Pozostaw włączone **Active** (etykieta: **Use this customized version when sending emails**), aby używać dostosowanej wersji. Wyłącz je, aby zachować dostosowanie w zapisie, ale wysyłać dostarczoną wersję.
-6. Kliknij **Save**, aby zostać na formularzu, albo **Save & close**, aby wrócić do listy. **Back to Overview** wraca do listy bez zapisywania.
+5. Pozostaw włączone **Aktywny** (etykieta: **Użyj tej dostosowanej wersji podczas wysyłania wiadomości e-mail**), aby używać dostosowanej wersji. Wyłącz je, aby zachować dostosowanie w zapisie, ale wysyłać dostarczoną wersję.
+6. Kliknij **Zapisz**, aby zostać na formularzu, albo **Zapisz i zamknij**, aby wrócić do listy. **Powrót do przeglądu** wraca do listy bez zapisywania.
 
-Zacznij od dostarczonej wersji: kliknij **Reset to Default** na formularzu edycji, aby usunąć dostosowaną kopię dla tego języka i szablonu. Lista pokazuje wtedy ten szablon ponownie jako **Default**.
+Zacznij od dostarczonej wersji: kliknij **Przywróć domyślne** na formularzu edycji, aby usunąć dostosowaną kopię dla tego języka i szablonu. Lista pokazuje wtedy ten szablon ponownie jako **Domyślny**.
 
 :::note
 Szablon **Master Email Layout** zawiera cały dokument HTML. Zachowaj `{CONTENT}` dla wewnętrznej wiadomości, `{HEADER}` i `{FOOTER}` dla bloków brandingu oraz `{TITLE}` dla nagłówka. Szablony nagłówka i stopki są renderowane w te dwa bloki.
@@ -58,7 +58,7 @@ Dostosowany szablon jest przechowywany osobno dla każdego szablonu i języka. Z
 :::
 
 ## Symbole zastępcze {/* #placeholders */}
-Karta **Available Placeholders** wyświetla zmienne obsługiwane przez ten szablon. Kliknij plakietkę, aby wstawić ją w pozycji kursora aktywnego edytora. phpwcms zastępuje symbole zastępcze przy renderowaniu e-maila.
+Karta **Dostępne znaczniki** wyświetla zmienne obsługiwane przez ten szablon. Kliknij plakietkę, aby wstawić ją w pozycji kursora aktywnego edytora. phpwcms zastępuje symbole zastępcze przy renderowaniu e-maila.
 
 | Symbol zastępczy | Wartość |
 | --- | --- |
@@ -93,8 +93,8 @@ Zachowaj łącze `{RESET_LINK}` lub `{LOGIN_PAGE}` w e-mailach o kontach, które
 
 ## Wysyłanie e-maila testowego {/* #send-a-test-email */}
 1. Otwórz formularz edycji szablonu.
-2. W karcie **Send Test Email** wpisz **Recipient Email**. Pole jest wstępnie wypełnione adresem zalogowanego konta.
-3. Kliknij **Send Test Email**.
+2. W karcie **Wyślij testowy e-mail** wpisz **Recipient Email**. Pole jest wstępnie wypełnione adresem zalogowanego konta.
+3. Kliknij **Wyślij testowy e-mail**.
 
 phpwcms renderuje szablon z przykładowymi wartościami i wysyła go jako `[TEST] <subject>` przez skonfigurowany transport poczty. Dla głównego layoutu oraz komponentów nagłówka i stopki test używa przykładowej treści. Sprawdź Mailpit lub skrzynkę odbiorczą, aby zweryfikować wygląd i formatowanie, zanim redaktorzy otrzymają prawdziwą wiadomość.
 

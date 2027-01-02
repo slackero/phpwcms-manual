@@ -11,14 +11,14 @@ Utilisez la page de connexion pour vous connecter au backend de phpwcms. Après 
 ![Page de connexion au backend phpwcms](/img/manual/fr/login/01-login.webp)
 
 1. Ouvrez `http://<your-site>/login.php` dans un navigateur.
-2. Saisissez votre **Username** et votre **Password**.
-3. Choisissez votre **Backend language** dans la liste déroulante. Vous pouvez la modifier plus tard dans votre profil. La liste **Theme** voisine bascule le backend entre Automatic, Bright et Dark.
-4. Cliquez sur **Login**.
+2. Saisissez votre **Identifiant** et votre **Mot de passe**.
+3. Choisissez votre **Langue de l’interface d’administration** dans la liste déroulante. Vous pouvez la modifier plus tard dans votre profil. La liste **Thème** voisine bascule le backend entre Automatic, Bright et Dark.
+4. Cliquez sur **Connection**.
 
-Si vous avez oublié votre mot de passe, utilisez **Forgot password?** sur la page de connexion et suivez les instructions reçues par e-mail.
+Si vous avez oublié votre mot de passe, utilisez **Mot de passe oublié ?** sur la page de connexion et suivez les instructions reçues par e-mail.
 
 ## Langues du backend {/* #backend-languages */}
-phpwcms est livré avec 47 langues de backend. La liste de la liste déroulante **Backend language** provient des dossiers situés sous `include/inc_lang/backend/` ; chaque fichier de langue porte son propre nom natif, la liste déroulante affiche donc le nom dans cette langue.
+phpwcms est livré avec 47 langues de backend. La liste de la liste déroulante **Langue de l’interface d’administration** provient des dossiers situés sous `include/inc_lang/backend/` ; chaque fichier de langue porte son propre nom natif, la liste déroulante affiche donc le nom dans cette langue.
 
 | Code | Libellé de la liste | Nom anglais | Code | Libellé de la liste | Nom anglais | Code | Libellé de la liste | Nom anglais |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -44,4 +44,4 @@ La page de connexion ne liste que les langues de backend qui possèdent un fichi
 :::
 
 ## Ce que vous voyez après la connexion {/* #what-you-see-after-login */}
-Le backend s'ouvre sur votre tableau de bord. Le menu principal se trouve à gauche, la barre supérieure contient **Preview**, **Start search**, **Profile** et **Logout**. Poursuivez avec la [Visite du backend](03-backend-tour.md).
+Le backend s'ouvre sur votre tableau de bord. Le menu principal se trouve à gauche, la barre supérieure contient **Prévisualisation**, **Lancer la recherche**, **Profil** et **Déconnexion**. Poursuivez avec la [Visite du backend](03-backend-tour.md).

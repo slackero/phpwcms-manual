@@ -20,7 +20,7 @@ Witryna phpwcms składa się z kilku prostych części. Gdy je poznasz, każda s
 | **Moduł** | Opcjonalna funkcjonalność, taka jak sklep, kalendarz, newsletter, glosariusz, reklamy banerowe lub statystyki. | [Moduły](../editor/modules/01-shop.md) |
 
 ## Od poziomu do strony {/* #from-level-to-page */}
-1. Odwiedzający otwiera adres internetowy, na przykład adres poziomu **News**.
+1. Odwiedzający otwiera adres internetowy, na przykład adres poziomu **Aktualności**.
 2. phpwcms szuka poziomu struktury i pokazuje jego artykuły. Które artykuły się pojawiają i w jakiej kolejności, wynika z ustawień poziomu albo z [drzewa struktury](../editor/structure/01-structure-tree.md).
 3. Dla artykułu phpwcms zbiera szczegóły artykułu (tytuł, podtytuł, alias, daty, status) i jego [części treści](../editor/content-parts/index.md) po kolei.
 4. Układ strony i zestaw szablonów nadają stronie ramę: nagłówek, nawigację, kolumnę główną, kolumny boczne i stopkę. Kolumna główna zwykle pokazuje główne części treści artykułu.

@@ -10,10 +10,10 @@ Usa la parte de contenido **Images `<div>`** para mostrar una galería de imáge
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 
-1. Abre **Articles** en el menú principal y elige **Article center**.
+1. Abre **Artículos** en el menú principal y elige **Centro de artículos**.
 2. Despliega el nivel y haz clic en el botón de lápiz de la fila del artículo.
-3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
-4. Rellena el formulario y haz clic en **Save & close**.
+3. Elige el tipo de contenido en la lista desplegable y haz clic en **Añadir nueva parte de contenido**.
+4. Rellena el formulario y haz clic en **Guardar & cerrar**.
 
 ![Formulario de la parte de contenido Images div con las opciones de galería y la lista de imágenes](/img/manual/es/images-div/01-editor.webp)
 
@@ -21,8 +21,8 @@ Usa la parte de contenido **Images `<div>`** para mostrar una galería de imáge
 
 | Campo | Finalidad |
 | --- | --- |
-| Template | Selecciona la plantilla de la galería, por ejemplo una plantilla de cuadrícula, de cuadrícula de tarjetas o de deslizador. La opción **default** usa la plantilla del conjunto de plantillas activo. |
-| Image alignment | Centra las imágenes horizontalmente, verticalmente o en ambos sentidos. La opción solo está disponible cuando **Max width** y **Max height** están definidos. |
+| Template | Selecciona la plantilla de la galería, por ejemplo una plantilla de cuadrícula, de cuadrícula de tarjetas o de deslizador. La opción **Estándar** usa la plantilla del conjunto de plantillas activo. |
+| Image alignment | Centra las imágenes horizontalmente, verticalmente o en ambos sentidos. La opción solo está disponible cuando **Ancho máx.** y **Altura máx.** están definidos. |
 | Max width | Define el ancho máximo de la miniatura en píxeles. |
 | Max height | Define la altura máxima de la miniatura en píxeles. |
 | Crop thumbnail | Recorta las miniaturas al tamaño dado en lugar de escalarlas proporcionalmente. La opción solo está disponible cuando ambos tamaños están definidos. |
@@ -31,7 +31,7 @@ Usa la parte de contenido **Images `<div>`** para mostrar una galería de imáge
 | Column | Define cuántas imágenes aparecen por fila. |
 | Image space | Define el valor de espaciado que usa la plantilla entre imágenes. |
 | Click enlarge | Enlaza cada imagen a una versión más grande. |
-| Gallery image | Agrupa las imágenes para la caja de luz. Esta opción también activa **Click enlarge**. |
+| Gallery image | Agrupa las imágenes para la caja de luz. Esta opción también activa **Clic para ampliar**. |
 | Hide caption for thumbnails | No muestra los pies de foto de las imágenes. |
 | Images | Selecciona las imágenes del centro de archivos. Usa los botones de flecha para cambiar el orden y el botón de quitar para eliminar una imagen. |
 | Caption | Introduce una línea por imagen. El número de línea coincide con el número de imagen. Separa las partes con una barra: `caption \| alt \| link target \| title \| copyright`. |
@@ -49,7 +49,7 @@ Cuando una imagen no tiene texto de pie de foto, la plantilla puede mostrar en s
 :::
 
 :::note
-Las plantillas de deslizador usan los valores **Column** e **Image space** para crear sus diapositivas e indicadores.
+Las plantillas de deslizador usan los valores **Columna** e **Espacio de imagen** para crear sus diapositivas e indicadores.
 :::
 
 :::note
@@ -57,7 +57,7 @@ Los campos personalizados pertenecen a la plantilla seleccionada. Cambia la plan
 :::
 
 :::note
-El campo **Text** aparece donde lo coloca la plantilla seleccionada. Las plantillas de cuadrícula lo muestran encima de la galería.
+El campo **Texto** aparece donde lo coloca la plantilla seleccionada. Las plantillas de cuadrícula lo muestran encima de la galería.
 :::
 
 :::warning
@@ -65,7 +65,7 @@ La galería no se renderiza cuando no se encuentra ninguna plantilla. Asegúrate
 :::
 
 :::tip
-**Image alignment** y **Crop thumbnail** necesitan ambos campos de tamaño. Rellena primero **Max width** y **Max height**.
+**Alineación de imagen** y **Recortar miniatura** necesitan ambos campos de tamaño. Rellena primero **Ancho máx.** y **Altura máx.**.
 :::
 
 ## Véase también {/* #see-also */}

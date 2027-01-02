@@ -15,10 +15,10 @@ Ta część treści jest przestarzała. Użyj [Formularza](25-form.md) dla nowyc
 ![Formularz części treści Email form generator (old)](/img/manual/pl/email-form-old/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
-1. Otwórz **Articles** w menu głównym i wybierz **Article center**.
+1. Otwórz **Artykuły** w menu głównym i wybierz **Centrum artykułów**.
 2. Rozwiń poziom i kliknij przycisk ołówka w wierszu artykułu.
-3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
-4. Wypełnij formularz i kliknij **Save & close**.
+3. Wybierz typ treści z listy rozwijanej i kliknij **Dodaj nową treść**.
+4. Wypełnij formularz i kliknij **Zapisz i zamknij**.
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |
@@ -26,7 +26,7 @@ Ta część treści jest przestarzała. Użyj [Formularza](25-form.md) dla nowyc
 | Subject | Temat e-maila. |
 | Recipient | Zapisany adres odbiorcy. E-mail jest zawsze dostarczany do globalnego odbiorcy formularza ustawionego przez administratora. |
 | Button text | Tekst przycisku wysyłania. Domyślnie **Send**. |
-| Send as | Format e-maila: **Text** lub **HTML**. |
+| Send as | Format e-maila: **Tekst** lub **HTML**. |
 | Form fields | Definicje pól, jedno pole na wiersz, w formacie `TYPE\|name\|required\|label\|length,maxheight\|value or options\|width`. |
 
 ## Kody pól {/* #field-codes */}

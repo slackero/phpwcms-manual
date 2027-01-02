@@ -6,15 +6,15 @@ sidebar_position: 5
 
 # Liste
 
-Utilisez la partie de contenu **List** pour ajouter une liste à puces plane. Vous saisissez une entrée par ligne et phpwcms rend chaque ligne comme un élément de liste via le modèle choisi ; la liste n'a ni niveaux d'imbrication ni liens.
+Utilisez la partie de contenu **Liste à bulles** pour ajouter une liste à puces plane. Vous saisissez une entrée par ligne et phpwcms rend chaque ligne comme un élément de liste via le modèle choisi ; la liste n'a ni niveaux d'imbrication ni liens.
 
 ![Le formulaire de la partie de contenu List avec la zone de texte List](/img/manual/fr/list/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
-1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.
+1. Ouvrez **Articles** dans le menu principal et choisissez **Centre d’articles**.
 2. Développez le niveau et cliquez sur le bouton crayon de la ligne de l'article.
-3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
-4. Remplissez le formulaire et cliquez sur **Save & close**.
+3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Ajouter un nouvel élément de contenu**.
+4. Remplissez le formulaire et cliquez sur **Enregistrer & fermer**.
 
 ## Champs {/* #fields */}
 | Champ | Rôle |
@@ -23,7 +23,7 @@ Utilisez la partie de contenu **List** pour ajouter une liste à puces plane. Vo
 | List (table) | Saisissez une entrée de liste par ligne. |
 
 ## Exemple {/* #example */}
-Saisissez une entrée par ligne dans le champ **List (table)** :
+Saisissez une entrée par ligne dans le champ **Liste à bulles** :
 
 ```text
 First entry
@@ -47,7 +47,7 @@ Le modèle contrôle le conteneur de la liste et le balisage de chaque élément
 :::
 
 :::note
-Le backend libelle cette partie de contenu et **List (HTML list)** sous le nom **List**. Vérifiez les champs du formulaire pour les distinguer.
+Le backend libelle cette partie de contenu et **Liste** sous le nom **Liste à bulles**. Vérifiez les champs du formulaire pour les distinguer.
 :::
 
 :::note

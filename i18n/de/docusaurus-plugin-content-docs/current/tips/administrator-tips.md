@@ -33,7 +33,7 @@ Frontend-Benutzerpasswörter sind separat. Benutzer des [Content Parts Frontend 
 phpwcms 2.x hat einen Weiterleitungsmanager, alte PHP-Weiterleitungsskripte sind also nicht mehr nötig.
 
 1. Setzen Sie `$phpwcms['log_404error'] = true;` in `include/config/conf.inc.php`, um fehlende URLs aufzuzeichnen.
-2. Lassen Sie Besucher die alten Adressen aufrufen und öffnen Sie dann **Admin → Link & Redirect** im Backend.
+2. Lassen Sie Besucher die alten Adressen aufrufen und öffnen Sie dann **Einstellungen → Verlinkung & Umleitung** im Backend.
 3. Erstellen Sie Weiterleitungseinträge mit Status `301` für dauerhafte Umzüge, `302` oder `307` für temporäre. Ziele können eine Strukturebene, ein Artikel, ein Alias oder eine freie URL sein.
 4. Schalten Sie `log_404error` danach wieder aus.
 
@@ -50,7 +50,7 @@ Damit phpwcms doppelte URLs kanonisieren kann, verwenden Sie `force301_id2alias`
 ## Browser-Caching steuern {/* #control-browser-caching */}
 phpwcms 2.x rendert jede Seite bei jeder Anfrage. Es gibt keine Seiten-Cache-Tabelle. Die Cache-Einstellungen steuern nur HTTP-Cache-Header, und mit den Standardwerten wird nichts von Browsern zwischengespeichert.
 
-- **Websiteweit:** `cache_timeout` in **System → Configuration** unter **Cache**. `0` sendet keine Cache-Header; ein Wert in Sekunden sendet `Cache-Control: public, max-age=…`, `Expires`, `Last-Modified` und `Pragma`.
+- **Websiteweit:** `cache_timeout` in **System → Konfiguration** unter **Cache**. `0` sendet keine Cache-Header; ein Wert in Sekunden sendet `Cache-Control: public, max-age=…`, `Expires`, `Last-Modified` und `Pragma`.
 - **Pro Strukturebene:** Die Cache-Einstellung der Ebene überschreibt den globalen Standard oder schaltet das Caching für diese Ebene aus.
 - **Pro Artikel:** Die Cache-Einstellung des Artikels überschreibt erneut.
 
@@ -60,15 +60,15 @@ Seiten mit Frontend-Login, Formularen oder anderen Sitzungsdaten senden automati
 Wenn Besucher nach einer Änderung noch alte Inhalte sehen, halten Browser oder ein Proxy eine zwischengespeicherte Kopie. Prüfen Sie zuerst die Antwortheader; setzen Sie `cache_timeout` auf `0`, sofern Sie nicht bewusst cachebare Seiten veröffentlichen.
 :::
 
-Der Bild-Cache ist anders: Generierte Vorschaubilder sind Dateien in `content/images/`. **System → Flush image cache** entfernt sie; sie werden bei der nächsten Anfrage neu erzeugt. Siehe [Cache und Leistung](../administrator/cache-performance/01-cache-performance.md).
+Der Bild-Cache ist anders: Generierte Vorschaubilder sind Dateien in `content/images/`. **System → Bildcache leeren** entfernt sie; sie werden bei der nächsten Anfrage neu erzeugt. Siehe [Cache und Leistung](../administrator/cache-performance/01-cache-performance.md).
 
 ## E-Mail-Zustellung und SMTP {/* #mail-delivery-and-smtp */}
-Öffnen Sie **System → Configuration**, Gruppe **Email**, und verwenden Sie nach jeder Änderung **Send Test Email**.
+Öffnen Sie **System → Konfiguration**, Gruppe **E-Mail**, und verwenden Sie nach jeder Änderung **Test-E-Mail senden**.
 
 1. **From / Reply-To Email** muss zu Ihrer Domain gehören, sonst weisen Anbieter die E-Mail zurück oder schreiben sie um. Konfigurieren Sie SPF und DKIM für die Domain.
 2. **PHP mail()** funktioniert nur, wenn der Host es erlaubt. **SMTP Server** ist die zuverlässige Wahl.
 3. Fragen Sie für SMTP Ihren Anbieter nach dem genauen Host. Gängige Kombinationen:
-   - Port `25`, Verschlüsselung **None** — zuerst versuchen; funktioniert auf vielen Hosts.
+   - Port `25`, Verschlüsselung **Keines** — zuerst versuchen; funktioniert auf vielen Hosts.
    - Port `587`, Verschlüsselung **STARTTLS (TLS)**
    - Port `465`, Verschlüsselung **SMTPS (SSL)**
 4. Aktivieren Sie **Use SMTP Authentication**, wenn der Server eine Anmeldung verlangt, und geben Sie Benutzer und Passwort ein.
@@ -87,13 +87,13 @@ Der alte [E-Mail-Formulargenerator (alt)](../editor/content-parts/26-email-form-
 :::
 
 ## Spam-Schutz {/* #spam-protection */}
-- **Formulare:** Fügen Sie jedem Formular ein Schutzfeld hinzu. **Math spam protect** und die beiden Captcha-Feldtypen sind lokal und brauchen keinen Drittanbieterdienst; reCAPTCHA benötigt Schlüssel. Siehe [Formular](../editor/content-parts/25-form.md).
+- **Formulare:** Fügen Sie jedem Formular ein Schutzfeld hinzu. **Mathe Spam Schutz** und die beiden Captcha-Feldtypen sind lokal und brauchen keinen Drittanbieterdienst; reCAPTCHA benötigt Schlüssel. Siehe [Formular](../editor/content-parts/25-form.md).
 - **Formular-Tracking:** bewahrt Absender, Zeit und Dauer in einer separaten Tabelle auf und weist verdächtige Wiederholungen zurück. Es speichert personenbezogene Daten; deaktivieren Sie es pro Formular, wenn Sie es nicht brauchen. `enable_GDPR` ist standardmäßig aktiv und anonymisiert gespeicherte IP-Adressen.
 - **E-Mail-Adressen in Inhalten:** Aktivieren Sie das mitgelieferte Render-Skript `makeEmailSpamSave.php`. Es verschleiert `mailto:`-Links und geschriebene E-Mail-Adressen. Der alte Replacement Tag `{NOSPAM_EMAIL}` existiert in 2.x nicht.
 - **Gästebuch:** Flood- und Zeitprüfungen sind Teil der Content-Part-Einstellungen; siehe [Gästebuch](../editor/content-parts/28-guestbook.md).
 
 ## Bildwartung {/* #image-maintenance */}
-**System → Flush image cache** löscht jede generierte Bilddatei in `content/images/` und meldet die Anzahl. Originale in `filearchive/` bleiben unberührt; Bilder werden bei der nächsten Anfrage neu erzeugt.
+**System → Bildcache leeren** löscht jede generierte Bilddatei in `content/images/` und meldet die Anzahl. Originale in `filearchive/` bleiben unberührt; Bilder werden bei der nächsten Anfrage neu erzeugt.
 
 - Das Ändern von JPEG- oder WebP-Qualität, Vorschaubildgrößen oder der Grafik-Engine erfordert ein Leeren des Caches. Andernfalls werden weiterhin alte Dateien mit den vorherigen Einstellungen ausgeliefert.
 - Die Qualitätseinstellungen gelten sowohl für GD2 als auch für Imagick und die Kommandozeilenwerkzeuge.
@@ -119,7 +119,7 @@ $phpwcms['reserved_alias'] = ['myreserved-alias', 'blocked'];
 
 ## Sicherheitsroutine {/* #security-routine */}
 1. Halten Sie phpwcms und PHP aktuell. Siehe [Updates](../administrator/updates/01-updates.md).
-2. Öffnen Sie nach jedem Update **System → Security Check** und führen Sie *Repair safe findings* aus. Updates überspringen `content/`, `upload/`, `filearchive/` und `include/config/`, daher werden Schutzelemente in diesen Ordnern nicht automatisch aktualisiert.
+2. Öffnen Sie nach jedem Update **System → Sicherheitsprüfung** und führen Sie *Repair safe findings* aus. Updates überspringen `content/`, `upload/`, `filearchive/` und `include/config/`, daher werden Schutzelemente in diesen Ordnern nicht automatisch aktualisiert.
 3. Löschen Sie das Verzeichnis `setup/` nach der Installation; siehe [phpwcms installieren](../getting-started/01-install.md).
 4. Melden Sie Schwachstellen über die Sicherheitsrichtlinie des Projekts: [SECURITY.md](https://github.com/slackero/phpwcms/blob/v2-dev/SECURITY.md) und die veröffentlichten Advisories.
 

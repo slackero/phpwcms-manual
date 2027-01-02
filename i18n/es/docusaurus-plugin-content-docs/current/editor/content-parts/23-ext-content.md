@@ -6,16 +6,16 @@ sidebar_position: 23
 
 # Contenido externo
 
-Usa la parte de contenido **Ext. content** para incorporar al artículo el contenido de un archivo o de una dirección web. Puedes elegir un archivo de los archivos de página o introducir una ruta o URL personalizada.
+Usa la parte de contenido **Contenido ext.** para incorporar al artículo el contenido de un archivo o de una dirección web. Puedes elegir un archivo de los archivos de página o introducir una ruta o URL personalizada.
 
 ![Formulario de la parte de contenido Ext. content](/img/manual/es/ext-content/01-editor.webp)
 
 ## Añadir esta parte de contenido {/* #add-this-content-part */}
 
-1. Abre **Articles** en el menú principal y elige **Article center**.
+1. Abre **Artículos** en el menú principal y elige **Centro de artículos**.
 2. Despliega el nivel y haz clic en el botón de lápiz de la fila del artículo.
-3. Elige el tipo de contenido en la lista desplegable y haz clic en **Add new content part**.
-4. Rellena el formulario y haz clic en **Save & close**.
+3. Elige el tipo de contenido en la lista desplegable y haz clic en **Añadir nueva parte de contenido**.
+4. Rellena el formulario y haz clic en **Guardar & cerrar**.
 
 ## Campos {/* #fields */}
 
@@ -28,10 +28,10 @@ Usa la parte de contenido **Ext. content** para incorporar al artículo el conte
 
 ## Configurar el origen {/* #configure-the-source */}
 
-1. Elige **File from structure** para usar un archivo de la lista de archivos de página.
-2. Haz clic en el botón de opción junto a un archivo en **Select file**. El archivo seleccionado se almacena directamente; el campo **File/URL** no se usa en este modo.
-3. O elige **Custom path/file or URL** y escribe una ruta o dirección web en el campo **File/URL**.
-4. Haz clic en **Save & close**.
+1. Elige **Archivo desde la estructura** para usar un archivo de la lista de archivos de página.
+2. Haz clic en el botón de opción junto a un archivo en **Seleccionar archivo**. El archivo seleccionado se almacena directamente; el campo **Archivo/URL** no se usa en este modo.
+3. O elige **Ruta/archivo personalizado o URL** y escribe una ruta o dirección web en el campo **Archivo/URL**.
+4. Haz clic en **Guardar & cerrar**.
 
 ## Notas {/* #notes */}
 
@@ -72,7 +72,7 @@ La parte de contenido muestra el mismo archivo en cada solicitud de página. Usa
 :::
 
 :::warning
-En modo **Custom path/file or URL**, la dirección se comprueba al guardar. Una dirección mal formada o que no usa HTTP o HTTPS se rechaza y el campo se vacía. Una dirección válida que no se puede alcanzar se conserva.
+En modo **Ruta/archivo personalizado o URL**, la dirección se comprueba al guardar. Una dirección mal formada o que no usa HTTP o HTTPS se rechaza y el campo se vacía. Una dirección válida que no se puede alcanzar se conserva.
 :::
 
 :::warning

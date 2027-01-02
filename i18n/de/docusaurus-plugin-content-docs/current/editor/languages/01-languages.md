@@ -12,7 +12,7 @@ Eine phpwcms-Website kann Inhalte in mehreren Sprachen bereitstellen. Sie ordnen
 
 ## Sprache von Strukturebenen und Artikeln {/* #language-of-structure-levels-and-articles */}
 1. Öffnen Sie eine Strukturebene oder einen Artikel zur Bearbeitung.
-2. Suchen Sie das Feld **Language**. Es erscheint, wenn die Website mehr als eine Sprache aktiviert.
+2. Suchen Sie das Feld **Sprache**. Es erscheint, wenn die Website mehr als eine Sprache aktiviert.
 3. Wählen Sie die Sprache der Ebene oder des Artikels aus.
 4. Verknüpfen Sie den Eintrag mit dem Auswahlfeld mit seinem Gegenstück in der Standardsprache: Wählen Sie eine Ebene oder einen Artikel der Standardsprache.
 5. Bei einem Artikel werden die Schwesterübersetzungen des verknüpften Eintrags als Links unterhalb des Feldes aufgeführt.
@@ -117,11 +117,11 @@ Das schließende Tag wiederholt den Sprachcode, sodass `[LANG:de]…[/LANG:de]` 
 ## Übersetzungs-Tokens {/* #translation-tokens */}
 Schreiben Sie `@@custom_text@@` um einen Text, den Sie pro Frontend-Sprache übersetzen möchten. Wenn die Übersetzung aktiviert ist, ersetzt phpwcms das Token durch die Übersetzung der aktiven Frontend-Sprache. Der Token-Text wird vor seiner Verwendung getrimmt.
 
-Die Übersetzungen werden pro Frontend-Sprache gespeichert und in **Design** → **Template Translations** bearbeitet. Das erste Rendern eines neuen Tokens erstellt einen Eintrag für die aktive Sprache mit dem Token-Text als Standardübersetzung. In der Liste:
+Die Übersetzungen werden pro Frontend-Sprache gespeichert und in **Design** → **Template-Übersetzungen** bearbeitet. Das erste Rendern eines neuen Tokens erstellt einen Eintrag für die aktive Sprache mit dem Token-Text als Standardübersetzung. In der Liste:
 
-- Die Liste zeigt die Spalten **Token / Default Text** und **Translation**.
-- Verwenden Sie **Filter**, um **All**-Tokens, **Missing translation** oder **Translated**-Einträge anzuzeigen.
-- Geben Sie eine Übersetzung ein und speichern Sie sie, oder klicken Sie auf **Add Token**, um einen Token-Eintrag von Hand zu erstellen.
+- Die Liste zeigt die Spalten **Token / Standardtext** und **Übersetzung**.
+- Verwenden Sie **Filter**, um **Alle**-Tokens, **Fehlende Übersetzung** oder **Übersetzt**-Einträge anzuzeigen.
+- Geben Sie eine Übersetzung ein und speichern Sie sie, oder klicken Sie auf **Token hinzufügen**, um einen Token-Eintrag von Hand zu erstellen.
 - Löschen Sie ein Token mit seiner Löschaktion.
 
 Grenzen schützen die erzeugten Sprachdateien:
@@ -136,7 +136,7 @@ Ein Übersetzungs-Token ist nur reiner Text. Platzieren Sie keinen Code, kein HT
 :::
 
 :::note
-Die Analyse von Sprachblöcken und Übersetzungs-Tokens ist standardmäßig aktiviert. Ein Administrator kann sie in **System** → **Configuration** ausschalten.
+Die Analyse von Sprachblöcken und Übersetzungs-Tokens ist standardmäßig aktiviert. Ein Administrator kann sie in **System** → **Konfiguration** ausschalten.
 :::
 
 :::note

@@ -6,15 +6,15 @@ sidebar_position: 29
 
 # Alias części treści
 
-Użyj części treści **Contentpart alias**, aby wyświetlić istniejącą część treści w innym artykule. Używa ona tej samej zawartości, więc zmiany w oryginalnej części treści pojawiają się wszędzie tam, gdzie użyto aliasu.
+Użyj części treści **Alias treści**, aby wyświetlić istniejącą część treści w innym artykule. Używa ona tej samej zawartości, więc zmiany w oryginalnej części treści pojawiają się wszędzie tam, gdzie użyto aliasu.
 
 ![Ustawienia Contentpart alias w edytorze artykułu](/img/manual/pl/contentpart-alias/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
-1. Otwórz **Articles** w menu głównym i wybierz **Article center**.
+1. Otwórz **Artykuły** w menu głównym i wybierz **Centrum artykułów**.
 2. Rozwiń poziom i kliknij przycisk ołówka w wierszu artykułu.
-3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
-4. Wypełnij formularz i kliknij **Save & close**.
+3. Wybierz typ treści z listy rozwijanej i kliknij **Dodaj nową treść**.
+4. Wypełnij formularz i kliknij **Zapisz i zamknij**.
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |
@@ -32,7 +32,7 @@ Każde pole przejęcia używa tej samej reguły:
 - Zaznaczone: oryginalna część treści zachowuje własną wartość.
 - Niezaznaczone: obowiązuje wartość tej części treści aliasu.
 
-Dla **Visibility of contentpart alias** zaznaczenie dodaje sprawdzenie: oryginalna część treści musi być widoczna, w przeciwnym razie alias nic nie wyświetla.
+Dla **Widoczność treści aliasu** zaznaczenie dodaje sprawdzenie: oryginalna część treści musi być widoczna, w przeciwnym razie alias nic nie wyświetla.
 
 ## Uwagi {/* #notes */}
 :::note
@@ -40,7 +40,7 @@ Część treści aliasu nie tworzy własnej zawartości. Edytuj oryginalną czę
 :::
 
 :::note
-Gdy alias ma prawidłowy cel, przycisk edycji obok **Alias ID** otwiera oryginalną część treści.
+Gdy alias ma prawidłowy cel, przycisk edycji obok **ID aliasu** otwiera oryginalną część treści.
 :::
 
 :::note

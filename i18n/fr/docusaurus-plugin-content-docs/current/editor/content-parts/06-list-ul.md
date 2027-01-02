@@ -6,15 +6,15 @@ sidebar_position: 6
 
 # Liste (liste HTML)
 
-Utilisez la partie de contenu **List (HTML list)** pour construire une liste imbriquée à partir de texte brut. Vous saisissez une entrée par ligne et des tildes placés en début de ligne marquent la profondeur d'imbrication ; vous choisissez aussi si la liste est non ordonnée, numérotée ou une liste de définitions.
+Utilisez la partie de contenu **Liste** pour construire une liste imbriquée à partir de texte brut. Vous saisissez une entrée par ligne et des tildes placés en début de ligne marquent la profondeur d'imbrication ; vous choisissez aussi si la liste est non ordonnée, numérotée ou une liste de définitions.
 
 ![Le formulaire de la partie de contenu List (HTML list) avec les options de type de liste et la zone de texte](/img/manual/fr/list-ul/01-editor.webp)
 
 ## Ajouter cette partie de contenu {/* #add-this-content-part */}
-1. Ouvrez **Articles** dans le menu principal et choisissez **Article center**.
+1. Ouvrez **Articles** dans le menu principal et choisissez **Centre d’articles**.
 2. Développez le niveau et cliquez sur le bouton crayon de la ligne de l'article.
-3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Add new content part**.
-4. Remplissez le formulaire et cliquez sur **Save & close**.
+3. Choisissez le type de contenu dans la liste déroulante et cliquez sur **Ajouter un nouvel élément de contenu**.
+4. Remplissez le formulaire et cliquez sur **Enregistrer & fermer**.
 
 ## Champs {/* #fields */}
 | Champ | Rôle |
@@ -23,7 +23,7 @@ Utilisez la partie de contenu **List (HTML list)** pour construire une liste imb
 | List | Saisissez une entrée par ligne. Utilisez un tilde pour le premier niveau, deux tildes pour le deuxième niveau, et ainsi de suite. Pour une liste de définitions, séparez le terme et la description par une barre verticale. |
 
 ## Exemple {/* #example */}
-Saisissez la liste dans le champ **List** :
+Saisissez la liste dans le champ **Liste à bulles** :
 
 ```text
 ~ First level entry
@@ -55,7 +55,7 @@ Si une ligne n'a pas de tilde en début, phpwcms en ajoute un automatiquement.
 :::
 
 :::note
-Le champ **List** accepte le BBCode de base tel que `[b]`, `[i]`, `[u]`, `[s]`, `[strong]`, `[em]` et `[nowrap]`, et conserve les sauts de ligne simples.
+Le champ **Liste à bulles** accepte le BBCode de base tel que `[b]`, `[i]`, `[u]`, `[s]`, `[strong]`, `[em]` et `[nowrap]`, et conserve les sauts de ligne simples.
 :::
 
 :::note

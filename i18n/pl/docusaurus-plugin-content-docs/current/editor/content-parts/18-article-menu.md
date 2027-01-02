@@ -6,21 +6,21 @@ sidebar_position: 18
 
 # Menu artykułów
 
-Użyj części treści **Article menu**, aby wyświetlić artykuły jednego poziomu struktury jako proste menu. Możesz pokazać opcjonalny tekst podsumowania pod każdym wpisem i oznaczyć aktualnie otwarty artykuł.
+Użyj części treści **Menu artykułów**, aby wyświetlić artykuły jednego poziomu struktury jako proste menu. Możesz pokazać opcjonalny tekst podsumowania pod każdym wpisem i oznaczyć aktualnie otwarty artykuł.
 
 ![Formularz części treści Article menu](/img/manual/pl/article-menu/01-editor.webp)
 
 ## Dodawanie tej części treści {/* #add-this-content-part */}
-1. Otwórz **Articles** w menu głównym i wybierz **Article center**.
+1. Otwórz **Artykuły** w menu głównym i wybierz **Centrum artykułów**.
 2. Rozwiń poziom i kliknij przycisk ołówka w wierszu artykułu.
-3. Wybierz typ treści z listy rozwijanej i kliknij **Add new content part**.
-4. Wypełnij formularz i kliknij **Save & close**.
+3. Wybierz typ treści z listy rozwijanej i kliknij **Dodaj nową treść**.
+4. Wypełnij formularz i kliknij **Zapisz i zamknij**.
 
 ## Pola {/* #fields */}
 | Pole | Przeznaczenie |
 | --- | --- |
-| Site level | Wybierz **Current site level**, aby wyświetlić artykuły poziomu, na którym znajduje się ta część treści, albo wybierz inny poziom z listy struktury. |
-| Display | Wybierz format wyjścia listy: `ul`, `div`, `dl`, `span` lub **Table**. |
+| Site level | Wybierz **Obecny poziom struktury**, aby wyświetlić artykuły poziomu, na którym znajduje się ta część treści, albo wybierz inny poziom z listy struktury. |
+| Display | Wybierz format wyjścia listy: `ul`, `div`, `dl`, `span` lub **Tabela**. |
 | CSS class | Nazwa klasy CSS dla opakowania listy. Aktywny wpis otrzymuje nazwę klasy z dopisanym `-active`. |
 | Numbered instead of article titles | Pokaż numer pozycji każdego wpisu zamiast jego tytułu. |
 | Label | Opcjonalny tekst pokazywany raz wewnątrz listy przed wpisami. |
@@ -32,13 +32,13 @@ Użyj części treści **Article menu**, aby wyświetlić artykuły jednego pozi
 | Hide active article in article menu | Pomiń na liście artykuł, który jest aktualnie wyświetlany. |
 
 ## Konfiguracja menu {/* #configure-the-menu */}
-1. Wybierz **Site level**. **Current site level** wyświetla artykuły poziomu zawierającego tę część treści.
-2. Wybierz format **Display**. Wybierz `ul` lub `div` dla zwykłego menu, `dl` dla list definicji, `span` dla menu w linii albo **Table** dla układu tabeli.
-3. Opcjonalnie: wpisz **CSS class**, aby ostylować listę i aktywny wpis.
-4. Opcjonalnie: włącz **Summary**, potem ustaw **Max. Chars** i tekst **[More…] link**, aby skrócić długie podsumowania.
-5. Opcjonalnie: wpisz **Label** i tekst **Break**, aby oddzielić wpisy.
-6. Opcjonalnie: włącz **Hide active article in article menu**, aby nie pokazywać otwartego artykułu na liście.
-7. Kliknij **Save & close**.
+1. Wybierz **Poziom struktury**. **Obecny poziom struktury** wyświetla artykuły poziomu zawierającego tę część treści.
+2. Wybierz format **Wyświetl**. Wybierz `ul` lub `div` dla zwykłego menu, `dl` dla list definicji, `span` dla menu w linii albo **Tabela** dla układu tabeli.
+3. Opcjonalnie: wpisz **CSS Klasa**, aby ostylować listę i aktywny wpis.
+4. Opcjonalnie: włącz **Podsumowanie**, potem ustaw **Max. znaków** i tekst **[More…] link**, aby skrócić długie podsumowania.
+5. Opcjonalnie: wpisz **Etykieta** i tekst **Przerwa**, aby oddzielić wpisy.
+6. Opcjonalnie: włącz **Ukryj aktywne artykuły w menu artykułów**, aby nie pokazywać otwartego artykułu na liście.
+7. Kliknij **Zapisz i zamknij**.
 
 ## Uwagi {/* #notes */}
 :::note
