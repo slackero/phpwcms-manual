@@ -126,6 +126,114 @@ npm run check:images
 npm run build
 ```
 
+## Translating the manual
+
+English is the source language. German is the first planned translation:
+phpwcms (cmsGO) is widely used in Germany, Austria and Switzerland, and one
+standard German translation serves all German-speaking readers. Do not add
+separate `de-at` or `de-ch` locales; the backend ships those variants, the
+manual language is the standard written form. Other locales (for example
+French, Spanish, Italian, Polish or Turkish) are added when a translator
+commits to maintain them.
+
+### When a locale is enabled
+
+A locale appears in the language selector and under its URL prefix
+(`/de/...`) as soon as it is listed in `docusaurus.config.ts`. Do not enable a
+locale with an empty translation: the site would advertise that language while
+serving English fallback pages. Enable a locale only when it has an owner and
+a first batch covering Getting started and Editor.
+
+### Set up a locale
+
+1. Add the locale to `i18n` in `docusaurus.config.ts`, keeping `en` as
+   `defaultLocale`:
+
+   ```ts
+   i18n: {
+     defaultLocale: 'en',
+     locales: ['en', 'de'],
+   },
+   ```
+
+2. Generate the interface strings:
+
+   ```bash
+   npm run write-translations -- --locale de
+   ```
+
+   This writes `i18n/de/code.json`, `i18n/de/docusaurus-theme-classic/navbar.json`,
+   `i18n/de/docusaurus-theme-classic/footer.json` and
+   `i18n/de/docusaurus-plugin-content-docs/current.json`.
+
+3. Translate the interface strings. `current.json` holds the sidebar and
+   category labels from `sidebars.ts`; theme JSON files hold navbar and footer
+   items.
+
+4. Translate pages by copying the English markdown file to the same relative
+   path under `i18n/de/docusaurus-plugin-content-docs/current/`:
+
+   ```text
+   docs/editor/news/01-manage-news.md
+     -> i18n/de/docusaurus-plugin-content-docs/current/editor/news/01-manage-news.md
+   ```
+
+   Translate front matter `title` and `description`, all prose, tables, alt
+   text and admonitions. Keep `sidebar_position` and the file name unchanged.
+
+5. Translate the Markdown copy only. Do not translate:
+
+   - code blocks, commands, paths and file names
+   - inline code such as configuration keys or template tags
+   - backend UI labels written in bold that name a real button or field
+     (keep the English label, optionally add the translated label in
+     parentheses if the German backend uses a different term)
+   - link targets and image paths
+
+6. Add the language to the local search configuration in
+   `docusaurus.config.ts`:
+
+   ```ts
+   language: ['en', 'de'],
+   ```
+
+7. Check the result locally:
+
+   ```bash
+   npm run build
+   npm run serve -- --locale de
+   ```
+
+   Open a translated and an untranslated page under `/de/...`. Untranslated
+   pages fall back to English by design.
+
+### Keeping a translation current
+
+- Every change to an English page needs the same change in each translated
+  copy. Update the translation in the same pull request when you can.
+- One pull request per locale and topic keeps review simple.
+- An untranslated new page falls back to English until someone translates it.
+  That is expected; do not delete a translated page to hide the gap.
+
+### Screenshots and languages
+
+- Screenshots are shared across locales. The English manual uses the English
+  backend UI.
+- A locale can reuse the shared screenshots. Recapturing with the backend
+  switched to that language is optional and needs its own image folder and a
+  reviewer who checks the labels.
+- Do not change shared screenshot files for one locale; they are referenced by
+  every language version.
+
+### Translation pull request checklist
+
+- Locale is listed in `docusaurus.config.ts` and has an owner.
+- Interface JSON files are translated (no empty values left for visible
+  strings).
+- Markdown copies live under the matching `i18n/<locale>/docusaurus-plugin-content-docs/current/` path.
+- Code, paths, links, image references and UI labels follow the rules above.
+- `npm run build` passes and the `/de/` pages were checked in the browser.
+
 ## Fresh phpwcms install for screenshots
 
 Screenshots are captured from a fresh phpwcms 2.x Docker install. Create it in
