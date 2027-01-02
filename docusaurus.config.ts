@@ -118,6 +118,10 @@ const config: Config = {
           label: 'Tips & tricks',
         },
         {
+          type: 'localeDropdown',
+          position: 'right',
+        },
+        {
           href: 'https://github.com/slackero/phpwcms-manual',
           label: 'GitHub',
           position: 'right',
