@@ -53,6 +53,13 @@ const config: Config = {
 
   plugins: [
     'docusaurus-plugin-image-zoom',
+    [
+      '@docusaurus/plugin-client-redirects',
+      {
+        // Add {from: '/old-path', to: '/new-path'} entries when pages move.
+        redirects: [],
+      },
+    ],
   ],
 
   themes: [
